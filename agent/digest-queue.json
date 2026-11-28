@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "smartrecruiters-ServiceNow-744000155792153",
-      "title": "Staff Inbound Product Manager – Platform and AI Innovation Solutions",
-      "company": "ServiceNow",
-      "location": "Hyderabad, Telangana, India",
-      "url": "https://jobs.smartrecruiters.com/ServiceNow/744000155792153",
-      "source": "SmartRecruiters (ServiceNow)",
-      "queuedOn": "2026-10-15"
-    },
-    {
       "id": "smartrecruiters-swiggy-6000000001491459",
       "title": "Product Manager I",
       "company": "Swiggy",
@@ -3619,6 +3610,15 @@
       "url": "https://www.instahyre.com/job-504139-product-manager-at-oolka-bangalore/",
       "source": "VC board (Lightspeed portfolio)",
       "queuedOn": "2026-11-28"
+    },
+    {
+      "id": "vc-accel-100950039",
+      "title": "Product Manager",
+      "company": "Onsitego",
+      "location": "Mumbai, Maharashtra, India",
+      "url": "https://onsitego.keka.com/careers/jobdetails/171490",
+      "source": "VC board (Accel portfolio)",
+      "queuedOn": "2026-11-29"
     }
   ],
   "signals": [
