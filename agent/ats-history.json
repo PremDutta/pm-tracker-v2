@@ -10049,7 +10049,7 @@
         },
         "2026-11-29": {
           "total": 100,
-          "eng": 53
+          "eng": 55
         }
       },
       "pm": {
@@ -14661,7 +14661,7 @@
           "eng": 15
         },
         "2026-11-29": {
-          "total": 45,
+          "total": 44,
           "eng": 15
         }
       },
@@ -15206,10 +15206,6 @@
     },
     "Qualcomm": {
       "daily": {
-        "2026-10-29": {
-          "total": 71,
-          "eng": 44
-        },
         "2026-10-30": {
           "total": 71,
           "eng": 44
@@ -15329,6 +15325,10 @@
         "2026-11-28": {
           "total": 62,
           "eng": 39
+        },
+        "2026-11-29": {
+          "total": 62,
+          "eng": 39
         }
       },
       "pm": {
@@ -15336,13 +15336,13 @@
           "ids": [
             "eightfold-qualcomm.com-446721309717"
           ],
-          "lastSeen": "2026-11-28"
+          "lastSeen": "2026-11-29"
         },
         "staff director ai hw product management": {
           "ids": [
             "eightfold-qualcomm.com-446717846060"
           ],
-          "lastSeen": "2026-11-28"
+          "lastSeen": "2026-11-29"
         },
         "product manager": {
           "ids": [
@@ -15355,20 +15355,12 @@
           "ids": [
             "eightfold-qualcomm.com-446721996687"
           ],
-          "lastSeen": "2026-11-28"
+          "lastSeen": "2026-11-29"
         }
       }
     },
     "Microsoft": {
       "daily": {
-        "2026-10-28": {
-          "total": 59,
-          "eng": 27
-        },
-        "2026-10-29": {
-          "total": 60,
-          "eng": 27
-        },
         "2026-10-30": {
           "total": 59,
           "eng": 26
@@ -15460,6 +15452,10 @@
         "2026-11-27": {
           "total": 58,
           "eng": 30
+        },
+        "2026-11-29": {
+          "total": 53,
+          "eng": 27
         }
       },
       "pm": {
@@ -15473,9 +15469,10 @@
             "eightfold-microsoft.com-1970393557016611",
             "eightfold-microsoft.com-1970393557041943",
             "eightfold-microsoft.com-1970393557040071",
-            "eightfold-microsoft.com-1970393557041938"
+            "eightfold-microsoft.com-1970393557041938",
+            "eightfold-microsoft.com-1970393557075027"
           ],
-          "lastSeen": "2026-11-27"
+          "lastSeen": "2026-11-29"
         },
         "principal product manager": {
           "ids": [
@@ -15486,9 +15483,10 @@
             "eightfold-microsoft.com-1970393556911401",
             "eightfold-microsoft.com-1970393557042009",
             "eightfold-microsoft.com-1970393557038797",
-            "eightfold-microsoft.com-1970393557040068"
+            "eightfold-microsoft.com-1970393557040068",
+            "eightfold-microsoft.com-1970393557073389"
           ],
-          "lastSeen": "2026-11-27"
+          "lastSeen": "2026-11-29"
         },
         "product manager ii": {
           "ids": [
@@ -15497,7 +15495,7 @@
             "eightfold-microsoft.com-1970393557038894",
             "eightfold-microsoft.com-1970393557041935"
           ],
-          "lastSeen": "2026-11-27"
+          "lastSeen": "2026-11-29"
         },
         "principal product management": {
           "ids": [
@@ -15524,7 +15522,7 @@
           "ids": [
             "eightfold-microsoft.com-1970393557047351"
           ],
-          "lastSeen": "2026-11-27"
+          "lastSeen": "2026-11-29"
         }
       }
     },
@@ -16223,8 +16221,8 @@
           "eng": 552
         },
         "2026-11-29": {
-          "total": 888,
-          "eng": 552
+          "total": 889,
+          "eng": 553
         }
       },
       "pm": {
@@ -22612,7 +22610,7 @@
           "eng": 7
         },
         "2026-11-29": {
-          "total": 30,
+          "total": 31,
           "eng": 7
         }
       },
