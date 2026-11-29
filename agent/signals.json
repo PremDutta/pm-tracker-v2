@@ -2,6 +2,24 @@
   "signals": [
     {
       "type": "eng_spike",
+      "company": "Adobe",
+      "date": "2026-11-29",
+      "detail": "25 engineering openings vs a usual 15"
+    },
+    {
+      "type": "eng_spike",
+      "company": "Nium",
+      "date": "2026-11-29",
+      "detail": "6 engineering openings vs a usual 1"
+    },
+    {
+      "type": "eng_spike",
+      "company": "Skyroot Aerospace",
+      "date": "2026-11-29",
+      "detail": "21 engineering openings vs a usual 10"
+    },
+    {
+      "type": "eng_spike",
       "company": "Accenture",
       "date": "2026-11-28",
       "detail": "159 engineering openings vs a usual 46"
@@ -1459,141 +1477,6 @@
       "url": "https://jobs.smartrecruiters.com/ServiceNow/744000158742369",
       "id": "smartrecruiters-ServiceNow-744000158742369",
       "detail": "closed 2026-10-05, reposted today"
-    },
-    {
-      "type": "eng_spike",
-      "company": "Accenture",
-      "date": "2026-10-29",
-      "detail": "140 engineering openings vs a usual 41"
-    },
-    {
-      "type": "reopened",
-      "company": "Accenture",
-      "date": "2026-10-29",
-      "title": "Portal Product Owner - Life and Annuity Business Unit",
-      "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Hartford-280-Trumbull-Corp/Portal-Product-Owner---Life-and-Annuity-Business-Unit_R00368178",
-      "id": "workday-accenture-/job/Hartford-280-Trumbull-Corp/Portal-Product-Owner---Life-and-Annuity-Business-Unit_R00368178",
-      "detail": "closed 2026-10-14, reposted today"
-    },
-    {
-      "type": "reopened",
-      "company": "Accenture",
-      "date": "2026-10-29",
-      "title": "AI Product Management Practitioner",
-      "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Pune/AI-Product-Management-Practitioner_ATCI-5528584-S2023541-1",
-      "id": "workday-accenture-/job/Pune/AI-Product-Management-Practitioner_ATCI-5528584-S2023541-1",
-      "detail": "closed 2026-10-29, reposted today"
-    },
-    {
-      "type": "funding",
-      "company": "Ace Blend",
-      "title": "Nutrition startup Ace Blend raises $9.91 Mn led by 3one4 Capital",
-      "url": "https://entrackr.com/snippets/nutrition-startup-ace-blend-raises-991-mn-led-by-3one4-capital-12763751",
-      "date": "2026-10-29",
-      "detail": "via Entrackr"
-    },
-    {
-      "type": "funding",
-      "company": "Ace Blend",
-      "title": "Ace Blend bags $9.91M as it looks to scale science-led nutrition",
-      "url": "https://yourstory.com/2026/10/ace-blend-bags-991m-as-it-looks-to-scale-science-led-nutrition",
-      "date": "2026-10-29",
-      "detail": "via YourStory"
-    },
-    {
-      "type": "funding",
-      "company": "Coratia Technologies",
-      "title": "Coratia Technologies raises Rs 18 Cr in bridge round led by MGF Kavachh",
-      "url": "https://entrackr.com/snippets/coratia-technologies-raises-rs-18-cr-in-bridge-round-led-by-mgf-kavachh-12764727",
-      "date": "2026-10-29",
-      "detail": "via Entrackr"
-    },
-    {
-      "type": "funding",
-      "company": "Docterz",
-      "title": "Docterz raises Rs 5 Cr from Vineeta Singh, Avnish Anand and 20 doctor-investors",
-      "url": "https://entrackr.com/snippets/docterz-raises-rs-5-cr-from-vineeta-singh-avnish-anand-and-20-doctor-investors-12765193",
-      "date": "2026-10-29",
-      "detail": "via Entrackr"
-    },
-    {
-      "type": "funding",
-      "company": "ISLAND Beauty",
-      "title": "ISLAND Beauty raises Rs 2.58 Cr from AJ VC to expand skincare range",
-      "url": "https://entrackr.com/snippets/island-beauty-raises-rs-258-cr-from-aj-vc-to-expand-skincare-range-12763206",
-      "date": "2026-10-29",
-      "detail": "via Entrackr"
-    },
-    {
-      "type": "funding",
-      "company": "Jagruti Rehabilitation Centre",
-      "title": "Jagruti Rehabilitation Centre raises Rs 28 Cr in Series A round led by Alkemi",
-      "url": "https://entrackr.com/snippets/jagruti-rehabilitation-centre-raises-rs-28-cr-in-series-a-round-led-by-alkemi-12765269",
-      "date": "2026-10-29",
-      "detail": "via Entrackr"
-    },
-    {
-      "type": "eng_spike",
-      "company": "Netradyne",
-      "date": "2026-10-29",
-      "detail": "21 engineering openings vs a usual 13"
-    },
-    {
-      "type": "eng_spike",
-      "company": "Oracle",
-      "date": "2026-10-29",
-      "detail": "83 engineering openings vs a usual 3"
-    },
-    {
-      "type": "reopened",
-      "company": "ServiceNow",
-      "date": "2026-10-29",
-      "title": "Staff Inbound Product Manager - Hill Climbing Product and Customer Instance Program",
-      "url": "https://jobs.smartrecruiters.com/ServiceNow/744000158441069",
-      "id": "smartrecruiters-ServiceNow-744000158441069",
-      "detail": "closed 2026-10-27, reposted today"
-    },
-    {
-      "type": "reopened",
-      "company": "ServiceNow",
-      "date": "2026-10-29",
-      "title": "Staff Inbound Product Manager - AI Specialist Evals and Quality Standards ",
-      "url": "https://jobs.smartrecruiters.com/ServiceNow/744000158440984",
-      "id": "smartrecruiters-ServiceNow-744000158440984",
-      "detail": "closed 2026-10-27, reposted today"
-    },
-    {
-      "type": "funding",
-      "company": "Tensrai",
-      "title": "Physical AI startup Tensrai raises Rs 3.4 Cr in pre-seed round",
-      "url": "https://entrackr.com/snippets/physical-ai-startup-tensrai-raises-rs-34-cr-in-pre-seed-round-12764908",
-      "date": "2026-10-29",
-      "detail": "via Entrackr"
-    },
-    {
-      "type": "funding",
-      "company": "Venttup",
-      "title": "Venttup raises $3 Mn in pre Series A round led by Rainmatter, Unicorn India Ventures",
-      "url": "https://entrackr.com/snippets/industries-50-startup-venttup-raises-3-mn-in-pre-series-a-led-by-rainmatter-by-zerodha-and-unicorn-india-12764564",
-      "date": "2026-10-29",
-      "detail": "via Entrackr"
-    },
-    {
-      "type": "funding",
-      "company": "Viridian Ingni Propulsion",
-      "title": "Viridian Ingni Propulsion raises Rs 1.47 Cr in pre seed round led by IPV",
-      "url": "https://entrackr.com/snippets/viridian-ingni-propulsion-raises-rs-147-cr-in-pre-seed-round-led-by-ipv-12763438",
-      "date": "2026-10-29",
-      "detail": "via Entrackr"
-    },
-    {
-      "type": "reopened",
-      "company": "Wells Fargo",
-      "date": "2026-10-29",
-      "title": "Product Manager",
-      "url": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Hyderabad-India/Product-Manager_R-575589",
-      "id": "workday-wf-/job/Hyderabad-India/Product-Manager_R-575589",
-      "detail": "closed 2026-10-13, reposted today"
     }
   ]
 }
