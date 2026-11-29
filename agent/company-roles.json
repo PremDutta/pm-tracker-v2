@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-11-29T15:16:02.531Z",
+  "scannedAt": "2026-11-29T23:45:48.542Z",
   "roles": {
     "Amazon": [
       {
@@ -559,6 +559,14 @@
         "firstSeen": "2026-11-10"
       },
       {
+        "id": "sf-careers.hcltech.com-169138",
+        "title": "Data Product Manager",
+        "location": "Chennai",
+        "url": "https://careers.hcltech.com/job/Data-Product-Manager/169138-en_US/",
+        "level": "pm",
+        "firstSeen": "2026-11-29"
+      },
+      {
         "id": "sf-careers.hcltech.com-162176",
         "title": "Product Manager/ Product Lead",
         "location": "Noida",
@@ -752,14 +760,6 @@
       }
     ],
     "Mastercard": [
-      {
-        "id": "workday-mastercard-/job/Gurgaon-India/Manager--Product-Management---Resiliency-Operations--Stand-In---On-Demand-Decisioning-_R-289205",
-        "title": "Manager, Product Management – Resiliency Operations (Stand-In & On-Demand Decisioning)",
-        "location": "Gurgaon, India",
-        "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Gurgaon-India/Manager--Product-Management---Resiliency-Operations--Stand-In---On-Demand-Decisioning-_R-289205",
-        "level": "pm",
-        "firstSeen": "2026-11-16"
-      },
       {
         "id": "workday-mastercard-/job/Pune-India/Senior-Specialist-Product-Manager_R-290092",
         "title": "Senior Specialist Product Manager",
