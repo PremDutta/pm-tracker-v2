@@ -3,6 +3,71 @@
     {
       "type": "eng_spike",
       "company": "Adobe",
+      "date": "2026-11-30",
+      "detail": "24 engineering openings vs a usual 16"
+    },
+    {
+      "type": "funding",
+      "company": "Astrobase",
+      "title": "Astrobase raises $75 Mn in Series A led by Peak XV",
+      "url": "https://entrackr.com/news/astrobase-raises-75-mn-in-series-a-led-by-peak-xv-12852460",
+      "date": "2026-11-30",
+      "detail": "via Entrackr"
+    },
+    {
+      "type": "funding",
+      "company": "Astrobase Space Technologies",
+      "title": "Astrobase Space Technologies raises $75M in Series A led by Peak XV",
+      "url": "https://yourstory.com/2026/11/astrobase-space-technologies-raises-75m-series-a-led-by-peak-xv",
+      "date": "2026-11-30",
+      "detail": "via YourStory"
+    },
+    {
+      "type": "funding",
+      "company": "CoinDCX Cofounder’s Astrobase",
+      "title": "CoinDCX Cofounder’s Astrobase Raises $75 Mn To Build Reusable Rockets",
+      "url": "https://inc42.com/buzz/coindcx-cofounders-astrobase-raises-75-mn-to-build-reusable-rockets/",
+      "date": "2026-11-30",
+      "detail": "via Inc42"
+    },
+    {
+      "type": "eng_spike",
+      "company": "KPMG India",
+      "date": "2026-11-30",
+      "detail": "14 engineering openings vs a usual 7"
+    },
+    {
+      "type": "eng_spike",
+      "company": "Nium",
+      "date": "2026-11-30",
+      "detail": "6 engineering openings vs a usual 1"
+    },
+    {
+      "type": "funding",
+      "company": "Ripik.ai",
+      "title": "Ripik.ai raises $14 Mn in Series B round led by Gaja Capital",
+      "url": "https://entrackr.com/news/ripikai-raises-14-mn-in-series-b-round-led-by-gaja-capital-12852578",
+      "date": "2026-11-30",
+      "detail": "via Entrackr"
+    },
+    {
+      "type": "eng_spike",
+      "company": "Skyroot Aerospace",
+      "date": "2026-11-30",
+      "detail": "22 engineering openings vs a usual 10"
+    },
+    {
+      "type": "reopened",
+      "company": "Wells Fargo",
+      "date": "2026-11-30",
+      "title": "Senior Product Manager",
+      "url": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Bengaluru-India/Senior-Product-Manager_R-583209-1",
+      "id": "workday-wf-/job/Bengaluru-India/Senior-Product-Manager_R-583209-1",
+      "detail": "closed 2026-11-19, reposted today"
+    },
+    {
+      "type": "eng_spike",
+      "company": "Adobe",
       "date": "2026-11-29",
       "detail": "25 engineering openings vs a usual 15"
     },
@@ -444,6 +509,14 @@
       "url": "https://entrackr.com/snippets/disseqt-ai-raises-8-mn-led-by-gresham-house-ventures-rahul-dravid-joins-round-12822900",
       "date": "2026-11-19",
       "detail": "via Entrackr"
+    },
+    {
+      "type": "funding",
+      "company": "Disseqt AI",
+      "title": "Disseqt AI raises $8M to build enterprise AI safeguards",
+      "url": "https://yourstory.com/2026/11/disseqt-ai-raises-8m-to-build-enterprise-ai-safeguards",
+      "date": "2026-11-19",
+      "detail": "via YourStory"
     },
     {
       "type": "reopened",
@@ -1440,49 +1513,6 @@
       "company": "Oracle",
       "date": "2026-10-31",
       "detail": "84 engineering openings vs a usual 4"
-    },
-    {
-      "type": "eng_spike",
-      "company": "Accenture",
-      "date": "2026-10-30",
-      "detail": "134 engineering openings vs a usual 42"
-    },
-    {
-      "type": "funding",
-      "company": "Manastu Space",
-      "title": "Exclusive: Manastu Space Raises ₹22 Cr In Ongoing Funding Round",
-      "url": "https://inc42.com/buzz/exclusive-manastu-space-raises-%e2%82%b922-cr-in-ongoing-funding-round/",
-      "date": "2026-10-30",
-      "detail": "via Inc42"
-    },
-    {
-      "type": "eng_spike",
-      "company": "Netradyne",
-      "date": "2026-10-30",
-      "detail": "23 engineering openings vs a usual 13"
-    },
-    {
-      "type": "eng_spike",
-      "company": "Oracle",
-      "date": "2026-10-30",
-      "detail": "80 engineering openings vs a usual 4"
-    },
-    {
-      "type": "funding",
-      "company": "Qiroko",
-      "title": "Qiroko raises Rs 1.5 Cr in pre-seed round led by ISV Capital",
-      "url": "https://entrackr.com/snippets/qiroko-raises-rs-15-cr-in-pre-seed-round-led-by-isv-capital-12767774",
-      "date": "2026-10-30",
-      "detail": "via Entrackr"
-    },
-    {
-      "type": "reopened",
-      "company": "ServiceNow",
-      "date": "2026-10-30",
-      "title": "Business Systems Product Manager",
-      "url": "https://jobs.smartrecruiters.com/ServiceNow/744000158742369",
-      "id": "smartrecruiters-ServiceNow-744000158742369",
-      "detail": "closed 2026-10-05, reposted today"
     }
   ]
 }

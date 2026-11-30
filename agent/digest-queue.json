@@ -1,24 +1,6 @@
 {
   "jobs": [
     {
-      "id": "smartrecruiters-swiggy-6000000001491459",
-      "title": "Product Manager I",
-      "company": "Swiggy",
-      "location": "Bengaluru, KA, India",
-      "url": "https://jobs.smartrecruiters.com/SWIGGY/6000000001491459",
-      "source": "SmartRecruiters (Swiggy)",
-      "queuedOn": "2026-10-15"
-    },
-    {
-      "id": "workday-wf-/job/Bengaluru-India/Product-Owner--Securities-and-Prime-Services-Delivery--VP-_R-577678-1",
-      "title": "Product Owner: Securities and Prime Services Delivery (VP)",
-      "company": "Wells Fargo",
-      "location": "Bengaluru, India",
-      "url": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Bengaluru-India/Product-Owner--Securities-and-Prime-Services-Delivery--VP-_R-577678-1",
-      "source": "Workday (Wells Fargo)",
-      "queuedOn": "2026-10-15"
-    },
-    {
       "id": "smartrecruiters-ServiceNow-744000155819829",
       "title": "Sr Staff Inbound Product Manager",
       "company": "ServiceNow",
@@ -3619,45 +3601,27 @@
       "url": "https://onsitego.keka.com/careers/jobdetails/171490",
       "source": "VC board (Accel portfolio)",
       "queuedOn": "2026-11-29"
+    },
+    {
+      "id": "greenhouse-inmobi-8420110",
+      "title": "Product Manager - Platform Engineering",
+      "company": "InMobi",
+      "location": "Bangalore",
+      "url": "https://job-boards.greenhouse.io/inmobi/jobs/8420110",
+      "source": "Greenhouse (InMobi)",
+      "queuedOn": "2026-11-30"
+    },
+    {
+      "id": "workday-wf-/job/Bengaluru-India/Senior-Product-Manager_R-583209-1",
+      "title": "Senior Product Manager",
+      "company": "Wells Fargo",
+      "location": "Bengaluru, India",
+      "url": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Bengaluru-India/Senior-Product-Manager_R-583209-1",
+      "source": "Workday (Wells Fargo)",
+      "queuedOn": "2026-11-30"
     }
   ],
   "signals": [
-    {
-      "type": "eng_spike",
-      "company": "GoKwik",
-      "date": "2026-11-03",
-      "detail": "10 engineering openings vs a usual 1"
-    },
-    {
-      "type": "eng_spike",
-      "company": "Netradyne",
-      "date": "2026-11-03",
-      "detail": "23 engineering openings vs a usual 13"
-    },
-    {
-      "type": "eng_spike",
-      "company": "Oracle",
-      "date": "2026-11-03",
-      "detail": "88 engineering openings vs a usual 4"
-    },
-    {
-      "type": "reopened",
-      "company": "ServiceNow",
-      "date": "2026-11-03",
-      "title": "Technical Product Manager, Legal AI and Platforms ",
-      "url": "https://jobs.smartrecruiters.com/ServiceNow/744000159235840",
-      "id": "smartrecruiters-ServiceNow-744000159235840",
-      "detail": "closed 2026-10-24, reposted today"
-    },
-    {
-      "type": "reopened",
-      "company": "GoKwik",
-      "date": "2026-11-03",
-      "title": "Senior Product Manager",
-      "url": "https://gokwik.keka.com/careers/jobdetails/168890",
-      "id": "keka-gokwik-168890",
-      "detail": "closed 2026-10-16, reposted today"
-    },
     {
       "type": "reopened",
       "company": "Wells Fargo",
@@ -4356,6 +4320,39 @@
       "company": "KPMG India",
       "date": "2026-11-29",
       "detail": "14 engineering openings vs a usual 7"
+    },
+    {
+      "type": "eng_spike",
+      "company": "Adobe",
+      "date": "2026-11-30",
+      "detail": "24 engineering openings vs a usual 16"
+    },
+    {
+      "type": "eng_spike",
+      "company": "KPMG India",
+      "date": "2026-11-30",
+      "detail": "14 engineering openings vs a usual 7"
+    },
+    {
+      "type": "eng_spike",
+      "company": "Nium",
+      "date": "2026-11-30",
+      "detail": "6 engineering openings vs a usual 1"
+    },
+    {
+      "type": "eng_spike",
+      "company": "Skyroot Aerospace",
+      "date": "2026-11-30",
+      "detail": "22 engineering openings vs a usual 10"
+    },
+    {
+      "type": "reopened",
+      "company": "Wells Fargo",
+      "date": "2026-11-30",
+      "title": "Senior Product Manager",
+      "url": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Bengaluru-India/Senior-Product-Manager_R-583209-1",
+      "id": "workday-wf-/job/Bengaluru-India/Senior-Product-Manager_R-583209-1",
+      "detail": "closed 2026-11-19, reposted today"
     }
   ],
   "reminders": {}
