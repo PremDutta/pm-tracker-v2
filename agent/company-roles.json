@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-11-30T06:36:27.889Z",
+  "scannedAt": "2026-11-30T12:01:10.180Z",
   "roles": {
     "Amazon": [
       {
@@ -503,6 +503,14 @@
     ],
     "Glance": [
       {
+        "id": "greenhouse-glance-8276036",
+        "title": "Senior Product Manager",
+        "location": "bangalore",
+        "url": "https://job-boards.greenhouse.io/glance/jobs/8276036",
+        "level": "senior",
+        "firstSeen": "2026-11-30"
+      },
+      {
         "id": "greenhouse-glance-8337703",
         "title": "Senior Product Manager - Glance TV - GTM",
         "location": "Bangalore",
@@ -591,18 +599,18 @@
         "firstSeen": "2026-09-30"
       },
       {
-        "id": "sf-careers.hcltech.com-159765",
-        "title": "Product Manager/ Product Lead",
-        "location": "Noida",
-        "url": "https://careers.hcltech.com/job/Product-Manager-Product-Lead/159765-en_US/",
-        "level": "group",
-        "firstSeen": "2026-09-30"
-      },
-      {
         "id": "sf-careers.hcltech.com-158041",
         "title": "Product Manager/ Product Lead",
         "location": "Noida",
         "url": "https://careers.hcltech.com/job/Product-Manager-Product-Lead/158041-en_US/",
+        "level": "group",
+        "firstSeen": "2026-09-30"
+      },
+      {
+        "id": "sf-careers.hcltech.com-159765",
+        "title": "Product Manager/ Product Lead",
+        "location": "Noida",
+        "url": "https://careers.hcltech.com/job/Product-Manager-Product-Lead/159765-en_US/",
         "level": "group",
         "firstSeen": "2026-09-30"
       },
@@ -781,28 +789,12 @@
     ],
     "Meesho": [
       {
-        "id": "lever-meesho-65435df1-9a07-416e-9b97-381045f9f970",
-        "title": "Director - Product",
-        "location": "Bangalore, Karnataka",
-        "url": "https://jobs.lever.co/meesho/65435df1-9a07-416e-9b97-381045f9f970",
-        "level": "leadership",
-        "firstSeen": "2026-09-30"
-      },
-      {
         "id": "lever-meesho-d7924eb1-301e-4098-ab7b-f3a4c92c210a",
         "title": "Group Product Manager",
         "location": "Bangalore, Karnataka",
         "url": "https://jobs.lever.co/meesho/d7924eb1-301e-4098-ab7b-f3a4c92c210a",
         "level": "group",
         "firstSeen": "2026-09-30"
-      },
-      {
-        "id": "lever-meesho-bb950ba6-dd50-4caf-9c52-00d5168a59a5",
-        "title": "Kirana Club : Product Manager II - Commerce",
-        "location": "Bangalore, Karnataka",
-        "url": "https://jobs.lever.co/meesho/bb950ba6-dd50-4caf-9c52-00d5168a59a5",
-        "level": "pm",
-        "firstSeen": "2026-11-26"
       },
       {
         "id": "lever-meesho-1c0052a9-6664-4602-9aad-0e250d9c0980",
@@ -819,6 +811,14 @@
         "url": "https://jobs.lever.co/meesho/5dca8c71-9993-438f-ad51-da3c7f4be692",
         "level": "pm",
         "firstSeen": "2026-10-22"
+      },
+      {
+        "id": "lever-meesho-bb950ba6-dd50-4caf-9c52-00d5168a59a5",
+        "title": "Product Manager II - Commerce (Kirana Club)",
+        "location": "Bangalore, Karnataka",
+        "url": "https://jobs.lever.co/meesho/bb950ba6-dd50-4caf-9c52-00d5168a59a5",
+        "level": "pm",
+        "firstSeen": "2026-11-26"
       },
       {
         "id": "lever-meesho-ee1aa9f3-e5a1-4488-93fb-963127eebe0c",
@@ -1103,12 +1103,12 @@
     ],
     "Paytm": [
       {
-        "id": "lever-paytm-0df36bd7-bf94-4ab3-9457-2f937604066d",
-        "title": "Growth & Product Manager - CVM",
+        "id": "lever-paytm-364ccee8-163f-4950-8ff5-3181a9345809",
+        "title": "Product Management -  UPI Growth",
         "location": "Noida, Uttar Pradesh",
-        "url": "https://jobs.lever.co/paytm/0df36bd7-bf94-4ab3-9457-2f937604066d",
+        "url": "https://jobs.lever.co/paytm/364ccee8-163f-4950-8ff5-3181a9345809",
         "level": "pm",
-        "firstSeen": "2026-11-26"
+        "firstSeen": "2026-11-16"
       },
       {
         "id": "lever-paytm-6cee2f1c-6cae-4e46-9533-d62283f56734",
@@ -1125,14 +1125,6 @@
         "url": "https://jobs.lever.co/paytm/e09a1fc4-47e2-4c49-b17e-6993b958d6ef",
         "level": "pm",
         "firstSeen": "2026-10-21"
-      },
-      {
-        "id": "lever-paytm-364ccee8-163f-4950-8ff5-3181a9345809",
-        "title": "Product Management - App Product",
-        "location": "Noida, Uttar Pradesh",
-        "url": "https://jobs.lever.co/paytm/364ccee8-163f-4950-8ff5-3181a9345809",
-        "level": "pm",
-        "firstSeen": "2026-11-16"
       },
       {
         "id": "lever-paytm-26a6a342-55db-4262-8e75-648bd8338fd0",
@@ -1509,6 +1501,14 @@
         "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Product-Manager_REF089128W-1",
         "level": "pm",
         "firstSeen": "2026-10-09"
+      },
+      {
+        "id": "workday-visa-/job/IN---Bengaluru-India/Senior-Product-Manager--Cyber-Product-Management_REF085004W",
+        "title": "Senior Product Manager, Cyber Product Management",
+        "location": "IN - Bengaluru, India",
+        "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Senior-Product-Manager--Cyber-Product-Management_REF085004W",
+        "level": "senior",
+        "firstSeen": "2026-11-30"
       },
       {
         "id": "workday-visa-/job/IN---Bengaluru-India/Sr-Product-Manager_REF090037W-1",

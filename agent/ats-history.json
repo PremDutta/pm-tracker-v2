@@ -357,7 +357,7 @@
           "eng": 285
         },
         "2026-11-30": {
-          "total": 634,
+          "total": 631,
           "eng": 285
         }
       },
@@ -625,7 +625,7 @@
           "eng": 35
         },
         "2026-11-30": {
-          "total": 79,
+          "total": 78,
           "eng": 35
         }
       },
@@ -2200,7 +2200,7 @@
           "eng": 33
         },
         "2026-11-30": {
-          "total": 106,
+          "total": 105,
           "eng": 33
         }
       },
@@ -2983,7 +2983,7 @@
         },
         "2026-11-30": {
           "total": 875,
-          "eng": 444
+          "eng": 443
         }
       },
       "pm": {
@@ -3669,7 +3669,7 @@
           "eng": 1
         },
         "2026-11-30": {
-          "total": 10,
+          "total": 12,
           "eng": 1
         }
       },
@@ -4082,7 +4082,7 @@
           "eng": 8
         },
         "2026-11-30": {
-          "total": 61,
+          "total": 60,
           "eng": 6
         }
       },
@@ -4091,7 +4091,8 @@
           "ids": [
             "lever-meesho-65435df1-9a07-416e-9b97-381045f9f970"
           ],
-          "lastSeen": "2026-11-30"
+          "lastSeen": "2026-11-30",
+          "closedOn": "2026-11-30"
         },
         "group product manager": {
           "ids": [
@@ -4169,6 +4170,13 @@
           "lastSeen": "2026-11-30"
         },
         "kirana club product manager ii commerce": {
+          "ids": [
+            "lever-meesho-bb950ba6-dd50-4caf-9c52-00d5168a59a5"
+          ],
+          "lastSeen": "2026-11-30",
+          "closedOn": "2026-11-30"
+        },
+        "product manager ii commerce": {
           "ids": [
             "lever-meesho-bb950ba6-dd50-4caf-9c52-00d5168a59a5"
           ],
@@ -4435,7 +4443,7 @@
           "eng": 2
         },
         "2026-11-30": {
-          "total": 18,
+          "total": 19,
           "eng": 2
         }
       },
@@ -5146,7 +5154,7 @@
           "eng": 6
         },
         "2026-11-30": {
-          "total": 20,
+          "total": 24,
           "eng": 6
         }
       },
@@ -5683,7 +5691,7 @@
           "eng": 7
         },
         "2026-11-30": {
-          "total": 156,
+          "total": 157,
           "eng": 7
         }
       },
@@ -5825,8 +5833,8 @@
           "eng": 11
         },
         "2026-11-30": {
-          "total": 24,
-          "eng": 11
+          "total": 23,
+          "eng": 10
         }
       },
       "pm": {
@@ -6857,7 +6865,7 @@
           "eng": 3
         },
         "2026-11-30": {
-          "total": 21,
+          "total": 22,
           "eng": 3
         }
       },
@@ -6878,6 +6886,12 @@
         "senior product manager glance tv gtm": {
           "ids": [
             "greenhouse-glance-8337703"
+          ],
+          "lastSeen": "2026-11-30"
+        },
+        "senior product manager": {
+          "ids": [
+            "greenhouse-glance-8276036"
           ],
           "lastSeen": "2026-11-30"
         }
@@ -7645,7 +7659,7 @@
           "eng": 23
         },
         "2026-11-30": {
-          "total": 94,
+          "total": 93,
           "eng": 23
         }
       },
@@ -7882,7 +7896,7 @@
           "eng": 12
         },
         "2026-11-30": {
-          "total": 38,
+          "total": 33,
           "eng": 12
         }
       },
@@ -8132,7 +8146,7 @@
           "eng": 1
         },
         "2026-11-30": {
-          "total": 10,
+          "total": 9,
           "eng": 1
         }
       },
@@ -8270,7 +8284,7 @@
         },
         "2026-11-30": {
           "total": 44,
-          "eng": 30
+          "eng": 31
         }
       },
       "pm": {
@@ -8416,8 +8430,8 @@
           "spike": true
         },
         "2026-11-30": {
-          "total": 61,
-          "eng": 24,
+          "total": 60,
+          "eng": 25,
           "spike": true
         }
       },
@@ -8433,7 +8447,8 @@
           "ids": [
             "workday-adobe-/job/Noida/Senior-Product-Manager_R167941"
           ],
-          "lastSeen": "2026-11-30"
+          "lastSeen": "2026-11-30",
+          "closedOn": "2026-11-30"
         },
         "internal product manager 3 sales performance management": {
           "ids": [
@@ -8865,7 +8880,7 @@
           "eng": 3
         },
         "2026-11-30": {
-          "total": 58,
+          "total": 59,
           "eng": 3
         }
       },
@@ -9156,7 +9171,7 @@
         },
         "2026-11-30": {
           "total": 100,
-          "eng": 34
+          "eng": 39
         }
       },
       "pm": {
@@ -9903,8 +9918,8 @@
           "eng": 4
         },
         "2026-11-30": {
-          "total": 10,
-          "eng": 3
+          "total": 11,
+          "eng": 4
         }
       },
       "pm": {
@@ -10058,7 +10073,7 @@
         },
         "2026-11-30": {
           "total": 100,
-          "eng": 59
+          "eng": 55
         }
       },
       "pm": {
@@ -10366,7 +10381,7 @@
           "eng": 7
         },
         "2026-11-30": {
-          "total": 197,
+          "total": 198,
           "eng": 7
         }
       },
@@ -10474,7 +10489,8 @@
           "ids": [
             "lever-paytm-364ccee8-163f-4950-8ff5-3181a9345809"
           ],
-          "lastSeen": "2026-11-30"
+          "lastSeen": "2026-11-30",
+          "closedOn": "2026-11-30"
         },
         "product management apm telco": {
           "ids": [
@@ -10500,11 +10516,18 @@
           "ids": [
             "lever-paytm-0df36bd7-bf94-4ab3-9457-2f937604066d"
           ],
-          "lastSeen": "2026-11-30"
+          "lastSeen": "2026-11-30",
+          "closedOn": "2026-11-30"
         },
         "product management international expansion": {
           "ids": [
             "lever-paytm-7deb675f-0250-41df-9bea-033c22c6c54a"
+          ],
+          "lastSeen": "2026-11-30"
+        },
+        "product management upi growth": {
+          "ids": [
+            "lever-paytm-364ccee8-163f-4950-8ff5-3181a9345809"
           ],
           "lastSeen": "2026-11-30"
         }
@@ -10634,7 +10657,7 @@
         },
         "2026-11-30": {
           "total": 100,
-          "eng": 25
+          "eng": 24
         }
       },
       "pm": {
@@ -10823,7 +10846,7 @@
           "eng": 3
         },
         "2026-11-30": {
-          "total": 22,
+          "total": 21,
           "eng": 2
         }
       },
@@ -11258,7 +11281,7 @@
           "eng": 17
         },
         "2026-11-30": {
-          "total": 35,
+          "total": 37,
           "eng": 17
         }
       },
@@ -11981,8 +12004,8 @@
           "eng": 43
         },
         "2026-11-30": {
-          "total": 58,
-          "eng": 42
+          "total": 67,
+          "eng": 47
         }
       },
       "pm": {
@@ -12145,7 +12168,8 @@
           "ids": [
             "workday-mastercard-/job/Dublin-Ireland/Manager--Product-Management---Client-Data-Onboarding--BE-O_R-293039"
           ],
-          "lastSeen": "2026-11-30"
+          "lastSeen": "2026-11-30",
+          "closedOn": "2026-11-30"
         },
         "product manager technical ii": {
           "ids": [
@@ -12415,8 +12439,8 @@
           "eng": 78
         },
         "2026-11-30": {
-          "total": 94,
-          "eng": 79
+          "total": 92,
+          "eng": 77
         }
       },
       "pm": {}
@@ -13247,8 +13271,8 @@
           "eng": 28
         },
         "2026-11-30": {
-          "total": 106,
-          "eng": 28
+          "total": 107,
+          "eng": 29
         }
       },
       "pm": {
@@ -13439,7 +13463,7 @@
           "eng": 2
         },
         "2026-11-30": {
-          "total": 16,
+          "total": 17,
           "eng": 2
         }
       },
@@ -14155,8 +14179,8 @@
           "eng": 46
         },
         "2026-11-30": {
-          "total": 82,
-          "eng": 46
+          "total": 83,
+          "eng": 47
         }
       },
       "pm": {
@@ -14196,6 +14220,12 @@
         "director product development management": {
           "ids": [
             "workday-visa-/job/IN---Bengaluru-India/Director--Product-Development-Management_REF085045W"
+          ],
+          "lastSeen": "2026-11-30"
+        },
+        "senior product manager cyber product management": {
+          "ids": [
+            "workday-visa-/job/IN---Bengaluru-India/Senior-Product-Manager--Cyber-Product-Management_REF085004W"
           ],
           "lastSeen": "2026-11-30"
         }
@@ -14673,7 +14703,7 @@
           "eng": 10
         },
         "2026-11-30": {
-          "total": 29,
+          "total": 41,
           "eng": 10
         }
       },
@@ -14936,8 +14966,8 @@
           "eng": 34
         },
         "2026-11-30": {
-          "total": 63,
-          "eng": 35
+          "total": 67,
+          "eng": 39
         }
       },
       "pm": {
@@ -15098,8 +15128,8 @@
           "eng": 50
         },
         "2026-11-30": {
-          "total": 200,
-          "eng": 50
+          "total": 199,
+          "eng": 51
         }
       },
       "pm": {
@@ -15210,6 +15240,18 @@
         "ai leadership and executive training product lead": {
           "ids": [
             "workday-accenture-/job/New-York-One-Manhattan-West-Corp/AI-Leadership-and-Executive-Training-Product-Lead_R00372535"
+          ],
+          "lastSeen": "2026-11-30"
+        },
+        "product owner digital sales": {
+          "ids": [
+            "workday-accenture-/job/Bengaluru/Product-Owner---Digital-Sales_14965760"
+          ],
+          "lastSeen": "2026-11-30"
+        },
+        "product owner lead to order": {
+          "ids": [
+            "workday-accenture-/job/Bengaluru/Product-Owner----Lead-to-Order_14965729"
           ],
           "lastSeen": "2026-11-30"
         }
@@ -16232,8 +16274,8 @@
           "eng": 553
         },
         "2026-11-30": {
-          "total": 888,
-          "eng": 554
+          "total": 892,
+          "eng": 557
         }
       },
       "pm": {
@@ -17937,7 +17979,7 @@
           "eng": 4
         },
         "2026-11-30": {
-          "total": 12,
+          "total": 11,
           "eng": 4
         }
       },
@@ -19208,7 +19250,7 @@
           "eng": 42
         },
         "2026-11-30": {
-          "total": 88,
+          "total": 89,
           "eng": 43
         }
       },
@@ -19769,8 +19811,8 @@
           "eng": 211
         },
         "2026-11-30": {
-          "total": 737,
-          "eng": 211
+          "total": 732,
+          "eng": 208
         }
       },
       "pm": {
@@ -20229,7 +20271,7 @@
           "eng": 9
         },
         "2026-11-30": {
-          "total": 43,
+          "total": 44,
           "eng": 9
         }
       },
@@ -20510,8 +20552,8 @@
           "eng": 201
         },
         "2026-11-30": {
-          "total": 379,
-          "eng": 200
+          "total": 382,
+          "eng": 201
         }
       },
       "pm": {
@@ -20912,8 +20954,8 @@
           "eng": 36
         },
         "2026-11-30": {
-          "total": 108,
-          "eng": 37
+          "total": 107,
+          "eng": 36
         }
       },
       "pm": {
@@ -21418,7 +21460,7 @@
           "eng": 18
         },
         "2026-11-30": {
-          "total": 387,
+          "total": 386,
           "eng": 18
         }
       },
@@ -21586,7 +21628,7 @@
         },
         "2026-11-30": {
           "total": 17,
-          "eng": 4
+          "eng": 5
         }
       },
       "pm": {
@@ -21863,7 +21905,7 @@
           "eng": 2
         },
         "2026-11-30": {
-          "total": 9,
+          "total": 10,
           "eng": 2
         }
       },
@@ -21992,8 +22034,8 @@
           "eng": 130
         },
         "2026-11-30": {
-          "total": 503,
-          "eng": 130
+          "total": 506,
+          "eng": 132
         }
       },
       "pm": {
@@ -22296,8 +22338,8 @@
           "eng": 15
         },
         "2026-11-30": {
-          "total": 94,
-          "eng": 15
+          "total": 95,
+          "eng": 14
         }
       },
       "pm": {
@@ -22478,7 +22520,7 @@
           "eng": 7
         },
         "2026-11-30": {
-          "total": 80,
+          "total": 81,
           "eng": 7
         }
       },
@@ -22621,7 +22663,7 @@
           "eng": 7
         },
         "2026-11-30": {
-          "total": 31,
+          "total": 32,
           "eng": 7
         }
       },
@@ -22632,6 +22674,12 @@
           ],
           "lastSeen": "2026-11-16",
           "closedOn": "2026-11-16"
+        },
+        "senior product manager": {
+          "ids": [
+            "workable-foodics-085AB927AD"
+          ],
+          "lastSeen": "2026-11-30"
         }
       }
     },
@@ -22758,7 +22806,7 @@
           "eng": 1
         },
         "2026-11-30": {
-          "total": 89,
+          "total": 85,
           "eng": 1
         }
       },
@@ -22895,7 +22943,7 @@
         },
         "2026-11-30": {
           "total": 100,
-          "eng": 22
+          "eng": 21
         }
       },
       "pm": {
@@ -23883,8 +23931,8 @@
           "eng": 3
         },
         "2026-11-30": {
-          "total": 35,
-          "eng": 3
+          "total": 37,
+          "eng": 4
         }
       },
       "pm": {
@@ -23899,8 +23947,13 @@
           "ids": [
             "greenhouse-tamara-4999809101"
           ],
-          "lastSeen": "2026-11-09",
-          "closedOn": "2026-11-09"
+          "lastSeen": "2026-11-30"
+        },
+        "senior product manager card issuance": {
+          "ids": [
+            "greenhouse-tamara-4923367101"
+          ],
+          "lastSeen": "2026-11-30"
         }
       }
     },
@@ -25034,8 +25087,8 @@
           "eng": 142
         },
         "2026-11-30": {
-          "total": 256,
-          "eng": 142
+          "total": 254,
+          "eng": 141
         }
       },
       "pm": {
@@ -25186,7 +25239,7 @@
           "eng": 113
         },
         "2026-11-30": {
-          "total": 244,
+          "total": 243,
           "eng": 113
         }
       },
@@ -26413,10 +26466,10 @@
         "senior product manager wise platform fincrime": {
           "ids": [
             "smartrecruiters-wise-744000158116172",
-            "smartrecruiters-wise-744000161181429"
+            "smartrecruiters-wise-744000161181429",
+            "smartrecruiters-wise-744000164279159"
           ],
-          "lastSeen": "2026-11-14",
-          "closedOn": "2026-11-14"
+          "lastSeen": "2026-11-30"
         },
         "principal product manager apac onboarding kyc": {
           "ids": [

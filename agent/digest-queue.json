@@ -1,42 +1,6 @@
 {
   "jobs": [
     {
-      "id": "smartrecruiters-ServiceNow-744000155819829",
-      "title": "Sr Staff Inbound Product Manager",
-      "company": "ServiceNow",
-      "location": "Hyderabad, Telangana, India",
-      "url": "https://jobs.smartrecruiters.com/ServiceNow/744000155819829",
-      "source": "SmartRecruiters (ServiceNow)",
-      "queuedOn": "2026-10-16"
-    },
-    {
-      "id": "vc-accel-97046915",
-      "title": "Director, Product Management",
-      "company": "Webroot",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://careers.opentext.com/us/en/job/53997",
-      "source": "VC board (Accel portfolio)",
-      "queuedOn": "2026-10-16"
-    },
-    {
-      "id": "oracle-jpmc.fa.oraclecloud.com-210800513",
-      "title": "Product Manager",
-      "company": "JPMorgan Chase",
-      "location": "Hyderabad, Telangana, India",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210800513",
-      "source": "JPMorgan Chase careers",
-      "queuedOn": "2026-10-16"
-    },
-    {
-      "id": "eightfold-microsoft.com-1970393557040598",
-      "title": "Senior Product Manager",
-      "company": "Microsoft",
-      "location": "India, Karnataka, Bangalore; India, Telangana, Hyderabad",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557040598",
-      "source": "Microsoft careers",
-      "queuedOn": "2026-10-16"
-    },
-    {
       "id": "workday-wf-/job/Bengaluru-India/Lead-Product-Manager_R-571003",
       "title": "Lead Product Manager",
       "company": "Wells Fargo",
@@ -3619,18 +3583,45 @@
       "url": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Bengaluru-India/Senior-Product-Manager_R-583209-1",
       "source": "Workday (Wells Fargo)",
       "queuedOn": "2026-11-30"
+    },
+    {
+      "id": "greenhouse-glance-8276036",
+      "title": "Senior Product Manager",
+      "company": "Glance",
+      "location": "bangalore",
+      "url": "https://job-boards.greenhouse.io/glance/jobs/8276036",
+      "source": "Greenhouse (Glance)",
+      "queuedOn": "2026-11-30"
+    },
+    {
+      "id": "workday-visa-/job/IN---Bengaluru-India/Senior-Product-Manager--Cyber-Product-Management_REF085004W",
+      "title": "Senior Product Manager, Cyber Product Management",
+      "company": "Visa",
+      "location": "IN - Bengaluru, India",
+      "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Senior-Product-Manager--Cyber-Product-Management_REF085004W",
+      "source": "Workday (Visa)",
+      "queuedOn": "2026-11-30"
+    },
+    {
+      "id": "vc-accel-100990010",
+      "title": "Product Manager - Consumer Growth",
+      "company": "Rupeek",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://in.linkedin.com/jobs/view/product-manager-consumer-growth-at-rupeek-4494905313",
+      "source": "VC board (Accel portfolio)",
+      "queuedOn": "2026-11-30"
+    },
+    {
+      "id": "vc-accel-100990012",
+      "title": "Product Manager - Consumer Platform",
+      "company": "Rupeek",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://in.linkedin.com/jobs/view/product-manager-consumer-platform-at-rupeek-4494911062",
+      "source": "VC board (Accel portfolio)",
+      "queuedOn": "2026-11-30"
     }
   ],
   "signals": [
-    {
-      "type": "reopened",
-      "company": "Wells Fargo",
-      "date": "2026-11-03",
-      "title": "Senior Product Manager",
-      "url": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Hyderabad-India/Senior-Product-Manager_R-574835",
-      "id": "workday-wf-/job/Hyderabad-India/Senior-Product-Manager_R-574835",
-      "detail": "closed 2026-11-03, reposted today"
-    },
     {
       "type": "eng_spike",
       "company": "Accenture",
@@ -4353,6 +4344,15 @@
       "url": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Bengaluru-India/Senior-Product-Manager_R-583209-1",
       "id": "workday-wf-/job/Bengaluru-India/Senior-Product-Manager_R-583209-1",
       "detail": "closed 2026-11-19, reposted today"
+    },
+    {
+      "type": "reopened",
+      "company": "Wise",
+      "date": "2026-11-30",
+      "title": "Senior Product Manager, Wise Platform Fincrime",
+      "url": "https://jobs.smartrecruiters.com/Wise/744000164279159",
+      "id": "smartrecruiters-wise-744000164279159",
+      "detail": "closed 2026-11-14, reposted today"
     }
   ],
   "reminders": {}
