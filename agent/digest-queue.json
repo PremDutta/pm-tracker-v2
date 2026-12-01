@@ -1,87 +1,6 @@
 {
   "jobs": [
     {
-      "id": "lever-meesho-494d8ba6-22b6-467f-837b-8af9c1aee377",
-      "title": "Product Manager I",
-      "company": "Meesho",
-      "location": "Bangalore, Karnataka",
-      "url": "https://jobs.lever.co/meesho/494d8ba6-22b6-467f-837b-8af9c1aee377",
-      "source": "Lever (Meesho)",
-      "queuedOn": "2026-10-16"
-    },
-    {
-      "id": "workday-target-/job/BangaloreIndia/Director-Product-Management_R0000454114-1",
-      "title": "Director Product Management",
-      "company": "Target India",
-      "location": "Bangalore,India",
-      "url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/BangaloreIndia/Director-Product-Management_R0000454114-1",
-      "source": "Workday (Target India)",
-      "queuedOn": "2026-10-16"
-    },
-    {
-      "id": "workday-wf-/job/Bengaluru-India/Product-Owner--Market-Maker---Options-Clearing--VP-_R-581179-1",
-      "title": "Product Owner: Market Maker & Options Clearing (VP)",
-      "company": "Wells Fargo",
-      "location": "Bengaluru, India",
-      "url": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Bengaluru-India/Product-Owner--Market-Maker---Options-Clearing--VP-_R-581179-1",
-      "source": "Workday (Wells Fargo)",
-      "queuedOn": "2026-10-16"
-    },
-    {
-      "id": "sf-careers.wipro.com-203003",
-      "title": "Associate Product Manager - AI-Powered Enterprise Document Management & Content Intelligence",
-      "company": "Wipro",
-      "location": "Hyderabad, IND-36, IND, 500032<br/>",
-      "url": "https://careers.wipro.com/job/Associate-Product-Manager-AI-Powered-Enterprise-Document-Management-&amp;-Content-Intelligence/203003-en_US/",
-      "source": "Wipro careers",
-      "queuedOn": "2026-10-16"
-    },
-    {
-      "id": "amazon-10581702",
-      "title": "Sr Product Manager – Visibility, Shipment Technologies",
-      "company": "Amazon",
-      "location": "Hyderabad, Telangana, IND",
-      "url": "https://www.amazon.jobs/en/jobs/10581702/sr-product-manager-visibility-shipment-technologies",
-      "source": "Amazon careers",
-      "queuedOn": "2026-10-17"
-    },
-    {
-      "id": "smartrecruiters-ServiceNow-744000156043929",
-      "title": "Sr Staff Inbound Product Manager - Partner Relationship Management(PRM)",
-      "company": "ServiceNow",
-      "location": "Hyderabad, Telangana, India",
-      "url": "https://jobs.smartrecruiters.com/ServiceNow/744000156043929",
-      "source": "SmartRecruiters (ServiceNow)",
-      "queuedOn": "2026-10-17"
-    },
-    {
-      "id": "vc-accel-97225058",
-      "title": "Senior Product Manager",
-      "company": "Swiftkey",
-      "location": "Hyderabad, Telangana, India",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557037770",
-      "source": "VC board (Accel portfolio)",
-      "queuedOn": "2026-10-17"
-    },
-    {
-      "id": "vc-accel-97224535",
-      "title": "Senior Product Manager",
-      "company": "Swiftkey",
-      "location": "Bangalore Urban, Karnataka, India, Bangalore Rural, Karnataka, India",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557040598",
-      "source": "VC board (Accel portfolio)",
-      "queuedOn": "2026-10-17"
-    },
-    {
-      "id": "vc-peakxv-417781",
-      "title": "AI Product Manager",
-      "company": "smallcase",
-      "location": "Bengaluru, Karnataka, India, India",
-      "url": "https://app.pyjamahr.com/careers?company=smallcase&job_id=417781&company_uuid=2615584222",
-      "source": "VC board (Peak XV portfolio)",
-      "queuedOn": "2026-10-17"
-    },
-    {
       "id": "vc-peakxv-494d8ba6-22b6-467f-837b-8af9c1aee377",
       "title": "Product Manager I",
       "company": "Meesho",
@@ -3617,18 +3536,90 @@
       "url": "https://jobs.lever.co/gushwork/229de84f-34fb-45c2-9ec7-b3bb4abd0984",
       "source": "VC board (Lightspeed portfolio)",
       "queuedOn": "2026-12-01"
+    },
+    {
+      "id": "ashby-openai-c33c271c-bb15-4b26-b63c-180a23e1d0f1",
+      "title": "Product Manager, Agent Safety",
+      "company": "OpenAI",
+      "location": "San Francisco",
+      "url": "https://jobs.ashbyhq.com/openai/c33c271c-bb15-4b26-b63c-180a23e1d0f1",
+      "source": "Ashby (OpenAI)",
+      "queuedOn": "2026-12-02"
+    },
+    {
+      "id": "ashby-openai-7f925a0c-c808-40ab-8daf-bbd5ea2aae2b",
+      "title": "Product Manager, Healthcare",
+      "company": "OpenAI",
+      "location": "San Francisco",
+      "url": "https://jobs.ashbyhq.com/openai/7f925a0c-c808-40ab-8daf-bbd5ea2aae2b",
+      "source": "Ashby (OpenAI)",
+      "queuedOn": "2026-12-02"
+    },
+    {
+      "id": "amazon-10617567",
+      "title": "Senior Product Manager, Amazon Now ",
+      "company": "Amazon",
+      "location": "Bengaluru, Karnataka, IND",
+      "url": "https://www.amazon.jobs/en/jobs/10617567/senior-product-manager-amazon-now",
+      "source": "Amazon careers",
+      "queuedOn": "2026-12-02"
+    },
+    {
+      "id": "amazon-10617534",
+      "title": "Sr Product Manager - Tech, IES AFS",
+      "company": "Amazon",
+      "location": "Bengaluru, Karnataka, IND",
+      "url": "https://www.amazon.jobs/en/jobs/10617534/sr-product-manager-tech-ies-afs",
+      "source": "Amazon careers",
+      "queuedOn": "2026-12-02"
+    },
+    {
+      "id": "vc-accel-101508529",
+      "title": "Principal Product Manager",
+      "company": "Cortex by Palo Alto Networks",
+      "location": "Pune, Maharashtra, India",
+      "url": "https://jobs.paloaltonetworks.com/en/job/pune/principal-product-manager/47263/103993843152",
+      "source": "VC board (Accel portfolio)",
+      "queuedOn": "2026-12-02"
+    },
+    {
+      "id": "vc-accel-101492425",
+      "title": "Senior Product Manager",
+      "company": "OPOWER",
+      "location": "India",
+      "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobearch/jobs/350877",
+      "source": "VC board (Accel portfolio)",
+      "queuedOn": "2026-12-02"
+    },
+    {
+      "id": "vc-accel-101459348",
+      "title": "Product Manager, Google One, AI Upgrades",
+      "company": "Google",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/129588321587208902-product-manager-google-one-ai-upgrades?page=121",
+      "source": "VC board (Accel portfolio)",
+      "queuedOn": "2026-12-02"
+    },
+    {
+      "id": "vc-accel-101455816",
+      "title": "Senior Product Manager, Cyber Product Management",
+      "company": "Pismo",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Senior-Product-Manager--Cyber-Product-Management_REF085004W",
+      "source": "VC board (Accel portfolio)",
+      "queuedOn": "2026-12-02"
+    },
+    {
+      "id": "vc-accel-100884509",
+      "title": "Director, Product Development/Management",
+      "company": "Pismo",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Director--Product-Development-Management_REF085045W",
+      "source": "VC board (Accel portfolio)",
+      "queuedOn": "2026-12-02"
     }
   ],
   "signals": [
-    {
-      "type": "reopened",
-      "company": "ServiceNow",
-      "date": "2026-11-04",
-      "title": "Sr Staff Inbound Product Manager (Armis/Veza)",
-      "url": "https://jobs.smartrecruiters.com/ServiceNow/744000159570123",
-      "id": "smartrecruiters-ServiceNow-744000159570123",
-      "detail": "closed 2026-10-28, reposted today"
-    },
     {
       "type": "reopened",
       "company": "PhonePe",
@@ -4351,6 +4342,15 @@
       "company": "Skyroot Aerospace",
       "date": "2026-12-01",
       "detail": "23 engineering openings vs a usual 10"
+    },
+    {
+      "type": "reopened",
+      "company": "MongoDB",
+      "date": "2026-12-01",
+      "title": "Senior Product Manager, Atlas Agent Engine",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8406987",
+      "id": "greenhouse-mongodb-8406987",
+      "detail": "closed 2026-11-18, reposted today"
     }
   ],
   "reminders": {}

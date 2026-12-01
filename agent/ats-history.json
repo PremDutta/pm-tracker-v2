@@ -123,7 +123,7 @@
           "eng": 41
         },
         "2026-12-01": {
-          "total": 104,
+          "total": 102,
           "eng": 38
         }
       },
@@ -180,7 +180,8 @@
           "ids": [
             "greenhouse-asana-8180874"
           ],
-          "lastSeen": "2026-12-01"
+          "lastSeen": "2026-12-01",
+          "closedOn": "2026-12-01"
         },
         "product manager": {
           "ids": [
@@ -357,7 +358,7 @@
           "eng": 285
         },
         "2026-12-01": {
-          "total": 629,
+          "total": 638,
           "eng": 288
         }
       },
@@ -625,8 +626,8 @@
           "eng": 35
         },
         "2026-12-01": {
-          "total": 77,
-          "eng": 35
+          "total": 76,
+          "eng": 34
         }
       },
       "pm": {
@@ -953,8 +954,8 @@
           "eng": 40
         },
         "2026-12-01": {
-          "total": 118,
-          "eng": 39
+          "total": 119,
+          "eng": 38
         }
       },
       "pm": {
@@ -1510,7 +1511,7 @@
           "eng": 74
         },
         "2026-12-01": {
-          "total": 157,
+          "total": 159,
           "eng": 74
         }
       },
@@ -2039,7 +2040,7 @@
         },
         "2026-12-01": {
           "total": 40,
-          "eng": 13
+          "eng": 12
         }
       },
       "pm": {
@@ -2201,7 +2202,7 @@
           "eng": 33
         },
         "2026-12-01": {
-          "total": 106,
+          "total": 107,
           "eng": 30
         }
       },
@@ -2352,8 +2353,8 @@
           "eng": 15
         },
         "2026-12-01": {
-          "total": 29,
-          "eng": 15
+          "total": 28,
+          "eng": 14
         }
       },
       "pm": {
@@ -2368,7 +2369,8 @@
           "ids": [
             "greenhouse-discord-8847080002"
           ],
-          "lastSeen": "2026-12-01"
+          "lastSeen": "2026-12-01",
+          "closedOn": "2026-12-01"
         }
       }
     },
@@ -2495,7 +2497,7 @@
           "eng": 36
         },
         "2026-12-01": {
-          "total": 134,
+          "total": 137,
           "eng": 36
         }
       },
@@ -2835,7 +2837,7 @@
           "eng": 60
         },
         "2026-12-01": {
-          "total": 177,
+          "total": 178,
           "eng": 59
         }
       },
@@ -2984,8 +2986,8 @@
           "eng": 443
         },
         "2026-12-01": {
-          "total": 867,
-          "eng": 438
+          "total": 865,
+          "eng": 439
         }
       },
       "pm": {
@@ -3102,6 +3104,18 @@
         "product manager native learning and credentials": {
           "ids": [
             "ashby-openai-43d75302-2eef-46b6-b991-611e705f9fb1"
+          ],
+          "lastSeen": "2026-12-01"
+        },
+        "product manager agent safety": {
+          "ids": [
+            "ashby-openai-c33c271c-bb15-4b26-b63c-180a23e1d0f1"
+          ],
+          "lastSeen": "2026-12-01"
+        },
+        "product manager healthcare": {
+          "ids": [
+            "ashby-openai-7f925a0c-c808-40ab-8daf-bbd5ea2aae2b"
           ],
           "lastSeen": "2026-12-01"
         }
@@ -4084,8 +4098,8 @@
           "eng": 6
         },
         "2026-12-01": {
-          "total": 60,
-          "eng": 6
+          "total": 65,
+          "eng": 8
         }
       },
       "pm": {
@@ -4873,7 +4887,7 @@
           "eng": 10
         },
         "2026-12-01": {
-          "total": 14,
+          "total": 15,
           "eng": 10
         }
       },
@@ -5156,7 +5170,7 @@
           "eng": 6
         },
         "2026-12-01": {
-          "total": 23,
+          "total": 24,
           "eng": 6
         }
       },
@@ -5316,8 +5330,8 @@
           "eng": 32
         },
         "2026-12-01": {
-          "total": 102,
-          "eng": 34
+          "total": 104,
+          "eng": 35
         }
       },
       "pm": {
@@ -5699,7 +5713,7 @@
           "eng": 7
         },
         "2026-12-01": {
-          "total": 157,
+          "total": 156,
           "eng": 7
         }
       },
@@ -5841,8 +5855,8 @@
           "eng": 10
         },
         "2026-12-01": {
-          "total": 22,
-          "eng": 10
+          "total": 17,
+          "eng": 6
         }
       },
       "pm": {
@@ -6114,7 +6128,7 @@
           "eng": 4
         },
         "2026-12-01": {
-          "total": 69,
+          "total": 71,
           "eng": 4
         }
       },
@@ -6747,6 +6761,12 @@
             "amazon-10609572"
           ],
           "lastSeen": "2026-12-01"
+        },
+        "sr product manager tech ies afs": {
+          "ids": [
+            "amazon-10617534"
+          ],
+          "lastSeen": "2026-12-01"
         }
       }
     },
@@ -7029,7 +7049,7 @@
         },
         "2026-12-01": {
           "total": 100,
-          "eng": 26
+          "eng": 28
         }
       },
       "pm": {
@@ -7341,7 +7361,7 @@
           "eng": 6
         },
         "2026-12-01": {
-          "total": 32,
+          "total": 33,
           "eng": 6
         }
       },
@@ -7470,7 +7490,7 @@
           "eng": 11
         },
         "2026-12-01": {
-          "total": 64,
+          "total": 65,
           "eng": 11
         }
       },
@@ -7512,8 +7532,7 @@
           "ids": [
             "greenhouse-inmobi-8349134"
           ],
-          "lastSeen": "2026-11-25",
-          "closedOn": "2026-11-25"
+          "lastSeen": "2026-12-01"
         },
         "senior product manager core product experience": {
           "ids": [
@@ -7667,7 +7686,7 @@
           "eng": 23
         },
         "2026-12-01": {
-          "total": 91,
+          "total": 90,
           "eng": 23
         }
       },
@@ -7905,8 +7924,8 @@
           "eng": 12
         },
         "2026-12-01": {
-          "total": 33,
-          "eng": 12
+          "total": 27,
+          "eng": 10
         }
       },
       "pm": {}
@@ -8155,7 +8174,7 @@
           "eng": 1
         },
         "2026-12-01": {
-          "total": 10,
+          "total": 9,
           "eng": 2
         }
       },
@@ -8292,8 +8311,8 @@
           "eng": 31
         },
         "2026-12-01": {
-          "total": 44,
-          "eng": 31
+          "total": 42,
+          "eng": 29
         }
       },
       "pm": {
@@ -8440,7 +8459,7 @@
           "spike": true
         },
         "2026-12-01": {
-          "total": 58,
+          "total": 63,
           "eng": 24,
           "spike": true
         }
@@ -8761,8 +8780,8 @@
           "eng": 13
         },
         "2026-12-01": {
-          "total": 30,
-          "eng": 13
+          "total": 29,
+          "eng": 12
         }
       },
       "pm": {}
@@ -9180,7 +9199,7 @@
         },
         "2026-12-01": {
           "total": 100,
-          "eng": 41
+          "eng": 39
         }
       },
       "pm": {
@@ -9656,7 +9675,7 @@
         },
         "2026-12-01": {
           "total": 100,
-          "eng": 14,
+          "eng": 15,
           "spike": true
         }
       },
@@ -9928,7 +9947,7 @@
           "eng": 4
         },
         "2026-12-01": {
-          "total": 10,
+          "total": 11,
           "eng": 3
         }
       },
@@ -10082,7 +10101,7 @@
         },
         "2026-12-01": {
           "total": 100,
-          "eng": 57
+          "eng": 59
         }
       },
       "pm": {
@@ -10390,7 +10409,7 @@
           "eng": 7
         },
         "2026-12-01": {
-          "total": 198,
+          "total": 190,
           "eng": 7
         }
       },
@@ -10442,7 +10461,8 @@
           "ids": [
             "lever-paytm-9c74fdd9-36e1-4e42-839a-d52577bb3d70"
           ],
-          "lastSeen": "2026-12-01"
+          "lastSeen": "2026-12-01",
+          "closedOn": "2026-12-01"
         },
         "product management risk product experience 5 8 yrs": {
           "ids": [
@@ -10666,7 +10686,7 @@
         },
         "2026-12-01": {
           "total": 100,
-          "eng": 24
+          "eng": 21
         }
       },
       "pm": {
@@ -10855,7 +10875,7 @@
           "eng": 2
         },
         "2026-12-01": {
-          "total": 22,
+          "total": 21,
           "eng": 2
         }
       },
@@ -11290,7 +11310,7 @@
           "eng": 17
         },
         "2026-12-01": {
-          "total": 37,
+          "total": 38,
           "eng": 17
         }
       },
@@ -11470,7 +11490,7 @@
         },
         "2026-12-01": {
           "total": 100,
-          "eng": 19
+          "eng": 20
         }
       },
       "pm": {
@@ -12013,8 +12033,8 @@
           "eng": 47
         },
         "2026-12-01": {
-          "total": 60,
-          "eng": 43
+          "total": 59,
+          "eng": 41
         }
       },
       "pm": {
@@ -12320,7 +12340,7 @@
           "eng": 3
         },
         "2026-12-01": {
-          "total": 20,
+          "total": 18,
           "eng": 3
         }
       },
@@ -12449,8 +12469,8 @@
           "eng": 77
         },
         "2026-12-01": {
-          "total": 92,
-          "eng": 77
+          "total": 95,
+          "eng": 80
         }
       },
       "pm": {}
@@ -13282,8 +13302,8 @@
           "eng": 29
         },
         "2026-12-01": {
-          "total": 109,
-          "eng": 30
+          "total": 105,
+          "eng": 31
         }
       },
       "pm": {
@@ -13474,7 +13494,7 @@
           "eng": 2
         },
         "2026-12-01": {
-          "total": 17,
+          "total": 20,
           "eng": 2
         }
       },
@@ -13822,7 +13842,7 @@
           "eng": 12
         },
         "2026-12-01": {
-          "total": 31,
+          "total": 32,
           "eng": 12
         }
       },
@@ -14040,7 +14060,7 @@
           "eng": 14
         },
         "2026-12-01": {
-          "total": 38,
+          "total": 37,
           "eng": 14
         }
       },
@@ -14190,8 +14210,8 @@
           "eng": 47
         },
         "2026-12-01": {
-          "total": 79,
-          "eng": 45
+          "total": 74,
+          "eng": 44
         }
       },
       "pm": {
@@ -14502,7 +14522,7 @@
         },
         "2026-12-01": {
           "total": 60,
-          "eng": 1
+          "eng": 2
         }
       },
       "pm": {
@@ -14721,8 +14741,8 @@
           "eng": 10
         },
         "2026-12-01": {
-          "total": 41,
-          "eng": 11
+          "total": 48,
+          "eng": 14
         }
       },
       "pm": {
@@ -14749,14 +14769,16 @@
           "ids": [
             "workday-wf-/job/Bengaluru-India/Senior-Lead-Digital-Product-Manager---Access---Entitlements-Platform_R-577570-1"
           ],
-          "lastSeen": "2026-12-01"
+          "lastSeen": "2026-12-01",
+          "closedOn": "2026-12-01"
         },
         "senior product manager": {
           "ids": [
             "workday-wf-/job/Bengaluru-India/Senior-Product-Manager_R-575518-1",
             "workday-wf-/job/Hyderabad-India/Senior-Product-Manager_R-574835",
             "workday-wf-/job/Bengaluru-India/Senior-Product-Manager_R-581858-1",
-            "workday-wf-/job/Bengaluru-India/Senior-Product-Manager_R-583209-1"
+            "workday-wf-/job/Bengaluru-India/Senior-Product-Manager_R-583209-1",
+            "workday-wf-/job/Bengaluru-India/Senior-Product-Manager_R-588237"
           ],
           "lastSeen": "2026-12-01"
         },
@@ -14983,8 +15005,8 @@
           "eng": 39
         },
         "2026-12-01": {
-          "total": 69,
-          "eng": 41
+          "total": 76,
+          "eng": 44
         }
       },
       "pm": {
@@ -15146,7 +15168,7 @@
         },
         "2026-12-01": {
           "total": 200,
-          "eng": 52
+          "eng": 58
         }
       },
       "pm": {
@@ -15269,6 +15291,18 @@
         "product owner lead to order": {
           "ids": [
             "workday-accenture-/job/Bengaluru/Product-Owner----Lead-to-Order_14965729"
+          ],
+          "lastSeen": "2026-12-01"
+        },
+        "product manager master s programs": {
+          "ids": [
+            "workday-accenture-/job/New-York-One-Manhattan-West-Corp/Product-Manager--Master-s-Programs_R00372624"
+          ],
+          "lastSeen": "2026-12-01"
+        },
+        "pre sales software product management manager": {
+          "ids": [
+            "workday-accenture-/job/Seattle-1191-2nd-Avenue-Corp/Pre-Sales-Software-Product-Management-Manager_R00373484"
           ],
           "lastSeen": "2026-12-01"
         }
@@ -15397,8 +15431,8 @@
           "eng": 39
         },
         "2026-12-01": {
-          "total": 63,
-          "eng": 38
+          "total": 62,
+          "eng": 37
         }
       },
       "pm": {
@@ -16142,7 +16176,7 @@
           "eng": 8
         },
         "2026-12-01": {
-          "total": 17,
+          "total": 18,
           "eng": 8
         }
       },
@@ -16291,8 +16325,8 @@
           "eng": 557
         },
         "2026-12-01": {
-          "total": 881,
-          "eng": 552
+          "total": 885,
+          "eng": 554
         }
       },
       "pm": {
@@ -16770,8 +16804,8 @@
           "eng": 50
         },
         "2026-12-01": {
-          "total": 120,
-          "eng": 50
+          "total": 118,
+          "eng": 49
         }
       },
       "pm": {
@@ -17425,7 +17459,7 @@
           "eng": 27
         },
         "2026-12-01": {
-          "total": 69,
+          "total": 68,
           "eng": 28
         }
       },
@@ -18372,8 +18406,8 @@
           "eng": 180
         },
         "2026-12-01": {
-          "total": 417,
-          "eng": 181
+          "total": 425,
+          "eng": 185
         }
       },
       "pm": {
@@ -18484,10 +18518,10 @@
         },
         "senior product manager atlas agent engine": {
           "ids": [
-            "greenhouse-mongodb-8094528"
+            "greenhouse-mongodb-8094528",
+            "greenhouse-mongodb-8406987"
           ],
-          "lastSeen": "2026-11-18",
-          "closedOn": "2026-11-18"
+          "lastSeen": "2026-12-01"
         },
         "staff product manager atlas infinite": {
           "ids": [
@@ -18671,8 +18705,8 @@
           "eng": 31
         },
         "2026-12-01": {
-          "total": 65,
-          "eng": 31
+          "total": 59,
+          "eng": 30
         }
       },
       "pm": {
@@ -18719,7 +18753,8 @@
         },
         "oracle incentive compensation product owner": {
           "ids": [
-            "workday-motorolasolutions-/job/Bangalore-offsite-India/Oracle-Incentive-Compensation-Product-Owner_R69610"
+            "workday-motorolasolutions-/job/Bangalore-offsite-India/Oracle-Incentive-Compensation-Product-Owner_R69610",
+            "workday-motorolasolutions-/job/Bangalore-offsite-India/Oracle-Incentive-Compensation-Product-Owner_R70485-1"
           ],
           "lastSeen": "2026-12-01"
         },
@@ -19279,8 +19314,8 @@
           "eng": 43
         },
         "2026-12-01": {
-          "total": 90,
-          "eng": 43
+          "total": 95,
+          "eng": 42
         }
       },
       "pm": {
@@ -19444,7 +19479,7 @@
         },
         "2026-12-01": {
           "total": 200,
-          "eng": 121
+          "eng": 125
         }
       },
       "pm": {
@@ -19627,8 +19662,8 @@
           "eng": 57
         },
         "2026-12-01": {
-          "total": 240,
-          "eng": 57
+          "total": 233,
+          "eng": 55
         }
       },
       "pm": {
@@ -19840,8 +19875,8 @@
           "eng": 208
         },
         "2026-12-01": {
-          "total": 738,
-          "eng": 208
+          "total": 743,
+          "eng": 211
         }
       },
       "pm": {
@@ -20145,7 +20180,7 @@
           "eng": 17
         },
         "2026-12-01": {
-          "total": 67,
+          "total": 66,
           "eng": 17
         }
       },
@@ -20437,8 +20472,8 @@
           "eng": 1
         },
         "2026-12-01": {
-          "total": 4,
-          "eng": 1
+          "total": 1,
+          "eng": 0
         }
       },
       "pm": {
@@ -20983,7 +21018,7 @@
           "eng": 36
         },
         "2026-12-01": {
-          "total": 109,
+          "total": 107,
           "eng": 36
         }
       },
@@ -21194,7 +21229,7 @@
           "eng": 2
         },
         "2026-12-01": {
-          "total": 16,
+          "total": 17,
           "eng": 2
         }
       },
@@ -21489,7 +21524,7 @@
           "eng": 18
         },
         "2026-12-01": {
-          "total": 387,
+          "total": 389,
           "eng": 18
         }
       },
@@ -21934,7 +21969,7 @@
           "eng": 2
         },
         "2026-12-01": {
-          "total": 10,
+          "total": 9,
           "eng": 2
         }
       },
@@ -22063,8 +22098,8 @@
           "eng": 132
         },
         "2026-12-01": {
-          "total": 503,
-          "eng": 132
+          "total": 511,
+          "eng": 131
         }
       },
       "pm": {
@@ -22367,7 +22402,7 @@
           "eng": 14
         },
         "2026-12-01": {
-          "total": 98,
+          "total": 99,
           "eng": 14
         }
       },
@@ -22549,8 +22584,8 @@
           "eng": 7
         },
         "2026-12-01": {
-          "total": 80,
-          "eng": 7
+          "total": 83,
+          "eng": 9
         }
       },
       "pm": {
@@ -22692,7 +22727,7 @@
           "eng": 7
         },
         "2026-12-01": {
-          "total": 33,
+          "total": 32,
           "eng": 7
         }
       },
@@ -22835,7 +22870,7 @@
           "eng": 1
         },
         "2026-12-01": {
-          "total": 85,
+          "total": 84,
           "eng": 1
         }
       },
@@ -22972,7 +23007,7 @@
         },
         "2026-12-01": {
           "total": 100,
-          "eng": 21
+          "eng": 22
         }
       },
       "pm": {
@@ -23278,7 +23313,7 @@
           "eng": 7
         },
         "2026-12-01": {
-          "total": 124,
+          "total": 125,
           "eng": 7
         }
       },
@@ -23502,7 +23537,7 @@
           "eng": 1
         },
         "2026-12-01": {
-          "total": 133,
+          "total": 132,
           "eng": 1
         }
       },
@@ -23636,7 +23671,7 @@
           "spike": true
         },
         "2026-12-01": {
-          "total": 37,
+          "total": 38,
           "eng": 6,
           "spike": true
         }
@@ -23786,8 +23821,8 @@
           "eng": 4
         },
         "2026-12-01": {
-          "total": 28,
-          "eng": 4
+          "total": 25,
+          "eng": 2
         }
       },
       "pm": {
@@ -23961,8 +23996,8 @@
           "eng": 4
         },
         "2026-12-01": {
-          "total": 37,
-          "eng": 4
+          "total": 36,
+          "eng": 2
         }
       },
       "pm": {
@@ -24257,7 +24292,7 @@
         },
         "2026-12-01": {
           "total": 100,
-          "eng": 4
+          "eng": 6
         }
       },
       "pm": {
@@ -24420,8 +24455,8 @@
           "eng": 2
         },
         "2026-12-01": {
-          "total": 18,
-          "eng": 2
+          "total": 17,
+          "eng": 1
         }
       },
       "pm": {
@@ -24717,8 +24752,8 @@
           "eng": 61
         },
         "2026-12-01": {
-          "total": 233,
-          "eng": 60
+          "total": 239,
+          "eng": 61
         }
       },
       "pm": {
@@ -25117,7 +25152,7 @@
         },
         "2026-12-01": {
           "total": 256,
-          "eng": 141
+          "eng": 138
         }
       },
       "pm": {
@@ -25351,7 +25386,8 @@
           "ids": [
             "greenhouse-gitlab-8919537002"
           ],
-          "lastSeen": "2026-12-01"
+          "lastSeen": "2026-12-01",
+          "closedOn": "2026-12-01"
         },
         "director of product management platforms": {
           "ids": [
@@ -26037,7 +26073,7 @@
           "eng": 3
         },
         "2026-12-01": {
-          "total": 25,
+          "total": 22,
           "eng": 2
         }
       },
@@ -26203,7 +26239,7 @@
           "eng": 1
         },
         "2026-12-01": {
-          "total": 2,
+          "total": 3,
           "eng": 1
         }
       },
@@ -26489,7 +26525,7 @@
         },
         "2026-12-01": {
           "total": 100,
-          "eng": 15
+          "eng": 12
         }
       },
       "pm": {
@@ -26572,7 +26608,8 @@
           "ids": [
             "smartrecruiters-wise-744000162688289"
           ],
-          "lastSeen": "2026-12-01"
+          "lastSeen": "2026-12-01",
+          "closedOn": "2026-12-01"
         },
         "senior product manager apac risk controls": {
           "ids": [

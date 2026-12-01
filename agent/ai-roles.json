@@ -1,6 +1,17 @@
 {
   "roles": [
     {
+      "id": "vc-accel-101459348",
+      "title": "Product Manager, Google One, AI Upgrades",
+      "company": "Google",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/129588321587208902-product-manager-google-one-ai-upgrades?page=121",
+      "source": "VC board (Accel portfolio)",
+      "level": "pm",
+      "aiMatch": "title",
+      "firstSeen": "2026-12-01"
+    },
+    {
       "id": "lever-gushwork-229de84f-34fb-45c2-9ec7-b3bb4abd0984",
       "title": "Associate Product Manager",
       "company": "Gushwork",
@@ -18,6 +29,17 @@
       "location": "Bengaluru",
       "url": "https://jobs.lever.co/gushwork/229de84f-34fb-45c2-9ec7-b3bb4abd0984",
       "source": "VC board (Lightspeed portfolio)",
+      "level": "pm",
+      "aiMatch": "company",
+      "firstSeen": "2026-12-01"
+    },
+    {
+      "id": "greenhouse-inmobi-8349134",
+      "title": "Product Manager",
+      "company": "InMobi",
+      "location": "Bangalore",
+      "url": "https://job-boards.greenhouse.io/inmobi/jobs/8349134",
+      "source": "Greenhouse (InMobi)",
       "level": "pm",
       "aiMatch": "company",
       "firstSeen": "2026-12-01"
@@ -41,6 +63,17 @@
       "url": "https://careers.qualcomm.com/careers/job/446717846060",
       "source": "Qualcomm careers",
       "level": "leadership",
+      "aiMatch": "title",
+      "firstSeen": "2026-12-01"
+    },
+    {
+      "id": "vc-accel-100784292",
+      "title": "Lead/Principal Product Management - AI PDLC Coach",
+      "company": "Webroot",
+      "location": "Bengaluru, Karnataka, India, Hyderabad, Telangana, India",
+      "url": "https://careers.opentext.com/us/en/job/54383",
+      "source": "VC board (Accel portfolio)",
+      "level": "group",
       "aiMatch": "title",
       "firstSeen": "2026-12-01"
     },
@@ -177,17 +210,6 @@
       "firstSeen": "2026-11-21"
     },
     {
-      "id": "workday-motorolasolutions-/job/Bangalore-offsite-India/Oracle-Incentive-Compensation-Product-Owner_R69610",
-      "title": "Oracle Incentive Compensation Product Owner",
-      "company": "Motorola Solutions",
-      "location": "Bangalore offsite, India",
-      "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-offsite-India/Oracle-Incentive-Compensation-Product-Owner_R69610",
-      "source": "Workday (Motorola Solutions)",
-      "level": "pm",
-      "aiMatch": "company",
-      "firstSeen": "2026-11-21"
-    },
-    {
       "id": "workday-motorolasolutions-/job/Bangalore-offsite-India/Oracle-Incentive-Compensation-Product-Owner_R70485-1",
       "title": "Oracle Incentive Compensation Product Owner",
       "company": "Motorola Solutions",
@@ -303,17 +325,6 @@
       "company": "Paytm",
       "location": "Noida, Uttar Pradesh",
       "url": "https://jobs.lever.co/paytm/e09a1fc4-47e2-4c49-b17e-6993b958d6ef",
-      "source": "Lever (Paytm)",
-      "level": "pm",
-      "aiMatch": "title",
-      "firstSeen": "2026-11-17"
-    },
-    {
-      "id": "lever-paytm-9c74fdd9-36e1-4e42-839a-d52577bb3d70",
-      "title": "Product Management - Pi Agents - SMB (Experience : 5-9 yrs)",
-      "company": "Paytm",
-      "location": "Noida, Uttar Pradesh",
-      "url": "https://jobs.lever.co/paytm/9c74fdd9-36e1-4e42-839a-d52577bb3d70",
       "source": "Lever (Paytm)",
       "level": "pm",
       "aiMatch": "title",

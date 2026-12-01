@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-01T01:14:59.818Z",
+  "scannedAt": "2026-12-01T19:42:39.258Z",
   "roles": {
     "Amazon": [
       {
@@ -219,6 +219,14 @@
         "firstSeen": "2026-11-16"
       },
       {
+        "id": "amazon-10617567",
+        "title": "Senior Product Manager, Amazon Now ",
+        "location": "Bengaluru, Karnataka, IND",
+        "url": "https://www.amazon.jobs/en/jobs/10617567/senior-product-manager-amazon-now",
+        "level": "senior",
+        "firstSeen": "2026-12-01"
+      },
+      {
         "id": "amazon-10498328",
         "title": "Senior Product Manager, Amazon Shipping",
         "location": "Bengaluru, Karnataka, IND",
@@ -249,6 +257,14 @@
         "url": "https://www.amazon.jobs/en/jobs/10601871/senior-product-manager-technical-amazon-business-analytics",
         "level": "senior",
         "firstSeen": "2026-11-10"
+      },
+      {
+        "id": "amazon-10617534",
+        "title": "Sr Product Manager - Tech, IES AFS",
+        "location": "Bengaluru, Karnataka, IND",
+        "url": "https://www.amazon.jobs/en/jobs/10617534/sr-product-manager-tech-ies-afs",
+        "level": "senior",
+        "firstSeen": "2026-12-01"
       },
       {
         "id": "amazon-10577088",
@@ -681,6 +697,14 @@
     ],
     "InMobi": [
       {
+        "id": "greenhouse-inmobi-8349134",
+        "title": "Product Manager",
+        "location": "Bangalore",
+        "url": "https://job-boards.greenhouse.io/inmobi/jobs/8349134",
+        "level": "pm",
+        "firstSeen": "2026-12-01"
+      },
+      {
         "id": "greenhouse-inmobi-8420110",
         "title": "Product Manager - Platform Engineering",
         "location": "Bangalore",
@@ -985,14 +1009,6 @@
     ],
     "Motorola Solutions": [
       {
-        "id": "workday-motorolasolutions-/job/Bangalore-offsite-India/Oracle-Incentive-Compensation-Product-Owner_R69610",
-        "title": "Oracle Incentive Compensation Product Owner",
-        "location": "Bangalore offsite, India",
-        "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-offsite-India/Oracle-Incentive-Compensation-Product-Owner_R69610",
-        "level": "pm",
-        "firstSeen": "2026-10-29"
-      },
-      {
         "id": "workday-motorolasolutions-/job/Bangalore-offsite-India/Oracle-Incentive-Compensation-Product-Owner_R70485-1",
         "title": "Oracle Incentive Compensation Product Owner",
         "location": "Bangalore offsite, India",
@@ -1185,14 +1201,6 @@
         "firstSeen": "2026-09-30"
       },
       {
-        "id": "lever-paytm-9c74fdd9-36e1-4e42-839a-d52577bb3d70",
-        "title": "Product Management - Pi Agents - SMB (Experience : 5-9 yrs)",
-        "location": "Noida, Uttar Pradesh",
-        "url": "https://jobs.lever.co/paytm/9c74fdd9-36e1-4e42-839a-d52577bb3d70",
-        "level": "pm",
-        "firstSeen": "2026-09-30"
-      },
-      {
         "id": "lever-paytm-cf1076c8-e8be-4fc4-8112-aa55051de742",
         "title": "Product Management - Product Manager II - Travel",
         "location": "Noida, Uttar Pradesh",
@@ -1310,14 +1318,6 @@
       }
     ],
     "Razorpay": [
-      {
-        "id": "greenhouse-razorpaysoftwareprivatelimited-4715389005",
-        "title": "Product Manager II",
-        "location": "Bengaluru",
-        "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4715389005",
-        "level": "pm",
-        "firstSeen": "2026-11-26"
-      },
       {
         "id": "greenhouse-razorpaysoftwareprivatelimited-4751768005",
         "title": "Product Manager II",
@@ -1522,22 +1522,6 @@
       }
     ],
     "Wells Fargo": [
-      {
-        "id": "workday-wf-/job/Bengaluru-India/Senior-Lead-Digital-Product-Manager---Access---Entitlements-Platform_R-577570-1",
-        "title": "Senior Lead Digital Product Manager – Access & Entitlements Platform",
-        "location": "Bengaluru, India",
-        "url": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Bengaluru-India/Senior-Lead-Digital-Product-Manager---Access---Entitlements-Platform_R-577570-1",
-        "level": "group",
-        "firstSeen": "2026-12-01"
-      },
-      {
-        "id": "workday-wf-/job/Bengaluru-India/Senior-Product-Manager_R-583209-1",
-        "title": "Senior Product Manager",
-        "location": "Bengaluru, India",
-        "url": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Bengaluru-India/Senior-Product-Manager_R-583209-1",
-        "level": "senior",
-        "firstSeen": "2026-11-30"
-      },
       {
         "id": "workday-wf-/job/Bengaluru-India/Senior-Product-Manager_R-588237",
         "title": "Senior Product Manager",
