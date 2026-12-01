@@ -3,6 +3,30 @@
     {
       "type": "eng_spike",
       "company": "Adobe",
+      "date": "2026-12-01",
+      "detail": "24 engineering openings vs a usual 16"
+    },
+    {
+      "type": "eng_spike",
+      "company": "KPMG India",
+      "date": "2026-12-01",
+      "detail": "14 engineering openings vs a usual 7"
+    },
+    {
+      "type": "eng_spike",
+      "company": "Nium",
+      "date": "2026-12-01",
+      "detail": "6 engineering openings vs a usual 1"
+    },
+    {
+      "type": "eng_spike",
+      "company": "Skyroot Aerospace",
+      "date": "2026-12-01",
+      "detail": "23 engineering openings vs a usual 10"
+    },
+    {
+      "type": "eng_spike",
+      "company": "Adobe",
       "date": "2026-11-30",
       "detail": "24 engineering openings vs a usual 16"
     },
@@ -1510,26 +1534,6 @@
       "company": "Oracle",
       "date": "2026-11-01",
       "detail": "85 engineering openings vs a usual 4"
-    },
-    {
-      "type": "funding",
-      "company": "CapGrid",
-      "title": "CapGrid Secures ₹50 Cr Funding To Deepen Its Manufacturing Play",
-      "url": "https://inc42.com/buzz/capgrid-secures-%e2%82%b950-cr-funding-to-deepen-its-manufacturing-play/",
-      "date": "2026-10-31",
-      "detail": "via Inc42"
-    },
-    {
-      "type": "eng_spike",
-      "company": "Netradyne",
-      "date": "2026-10-31",
-      "detail": "23 engineering openings vs a usual 13"
-    },
-    {
-      "type": "eng_spike",
-      "company": "Oracle",
-      "date": "2026-10-31",
-      "detail": "84 engineering openings vs a usual 4"
     }
   ]
 }

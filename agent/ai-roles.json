@@ -1,6 +1,50 @@
 {
   "roles": [
     {
+      "id": "lever-gushwork-229de84f-34fb-45c2-9ec7-b3bb4abd0984",
+      "title": "Associate Product Manager",
+      "company": "Gushwork",
+      "location": "Bengaluru",
+      "url": "https://jobs.lever.co/gushwork/229de84f-34fb-45c2-9ec7-b3bb4abd0984",
+      "source": "Lever (Gushwork)",
+      "level": "pm",
+      "aiMatch": "company",
+      "firstSeen": "2026-12-01"
+    },
+    {
+      "id": "vc-lightspeed-229de84f-34fb-45c2-9ec7-b3bb4abd0984",
+      "title": "Associate Product Manager",
+      "company": "Gushwork",
+      "location": "Bengaluru",
+      "url": "https://jobs.lever.co/gushwork/229de84f-34fb-45c2-9ec7-b3bb4abd0984",
+      "source": "VC board (Lightspeed portfolio)",
+      "level": "pm",
+      "aiMatch": "company",
+      "firstSeen": "2026-12-01"
+    },
+    {
+      "id": "eightfold-qualcomm.com-446721996687",
+      "title": "Staff Product Manager - Smartphones and AI",
+      "company": "Qualcomm",
+      "location": "Hyderabad, Telangāna, India",
+      "url": "https://careers.qualcomm.com/careers/job/446721996687",
+      "source": "Qualcomm careers",
+      "level": "group",
+      "aiMatch": "title",
+      "firstSeen": "2026-12-01"
+    },
+    {
+      "id": "eightfold-qualcomm.com-446717846060",
+      "title": "Staff/Director – AI HW Product Management",
+      "company": "Qualcomm",
+      "location": "Bangalore, India",
+      "url": "https://careers.qualcomm.com/careers/job/446717846060",
+      "source": "Qualcomm careers",
+      "level": "leadership",
+      "aiMatch": "title",
+      "firstSeen": "2026-12-01"
+    },
+    {
       "id": "greenhouse-glance-8276036",
       "title": "Senior Product Manager",
       "company": "Glance",
@@ -317,83 +361,6 @@
       "source": "Ashby (UiPath)",
       "level": "group",
       "aiMatch": "company",
-      "firstSeen": "2026-11-14"
-    },
-    {
-      "id": "sf-careers.wipro.com-213300",
-      "title": "Associate Product Manager - AI-Powered Collections Platform",
-      "company": "Wipro",
-      "location": "Chennai, IND-33, IND, 600119<br/>",
-      "url": "https://careers.wipro.com/job/Associate-Product-Manager-AI-Powered-Collections-Platform/213300-en_US/",
-      "source": "Wipro careers",
-      "level": "pm",
-      "aiMatch": "title",
-      "firstSeen": "2026-11-14"
-    },
-    {
-      "id": "sf-careers.wipro.com-212755",
-      "title": "Associate Product Manager - AI-Powered Core Banking Bolt-ons & Adjacencies",
-      "company": "Wipro",
-      "location": "Chennai, IND-33, IND, 600119<br/>",
-      "url": "https://careers.wipro.com/job/Associate-Product-Manager-AI-Powered-Core-Banking-Bolt-ons-&amp;-Adjacencies/212755-en_US/",
-      "source": "Wipro careers",
-      "level": "pm",
-      "aiMatch": "title",
-      "firstSeen": "2026-11-14"
-    },
-    {
-      "id": "sf-careers.wipro.com-213366",
-      "title": "Associate Product Manager - AI-Powered Enterprise Document Management & Content Int",
-      "company": "Wipro",
-      "location": "Chennai, IND-33, IND, 600119<br/>",
-      "url": "https://careers.wipro.com/job/Associate-Product-Manager-AI-Powered-Enterprise-Document-Management-&amp;-Content-Int/213366-en_US/",
-      "source": "Wipro careers",
-      "level": "pm",
-      "aiMatch": "title",
-      "firstSeen": "2026-11-14"
-    },
-    {
-      "id": "sf-careers.wipro.com-203003",
-      "title": "Associate Product Manager - AI-Powered Enterprise Document Management & Content Intelligence",
-      "company": "Wipro",
-      "location": "Hyderabad, IND-36, IND, 500032<br/>",
-      "url": "https://careers.wipro.com/job/Associate-Product-Manager-AI-Powered-Enterprise-Document-Management-&amp;-Content-Intelligence/203003-en_US/",
-      "source": "Wipro careers",
-      "level": "pm",
-      "aiMatch": "title",
-      "firstSeen": "2026-11-14"
-    },
-    {
-      "id": "sf-careers.wipro.com-212754",
-      "title": "Associate Product Manager - AI-Powered Property Appraisal Platform",
-      "company": "Wipro",
-      "location": "Hyderabad, IND-36, IND, 500032<br/>",
-      "url": "https://careers.wipro.com/job/Associate-Product-Manager-AI-Powered-Property-Appraisal-Platform/212754-en_US/",
-      "source": "Wipro careers",
-      "level": "pm",
-      "aiMatch": "title",
-      "firstSeen": "2026-11-14"
-    },
-    {
-      "id": "sf-careers.wipro.com-212738",
-      "title": "Associate Product Manager - AI-Powered Reconciliation Platform",
-      "company": "Wipro",
-      "location": "Chennai, IND-33, IND, 600119<br/>",
-      "url": "https://careers.wipro.com/job/Associate-Product-Manager-AI-Powered-Reconciliation-Platform/212738-en_US/",
-      "source": "Wipro careers",
-      "level": "pm",
-      "aiMatch": "title",
-      "firstSeen": "2026-11-14"
-    },
-    {
-      "id": "sf-careers.wipro.com-213303",
-      "title": "Associate Product Manager - AI-Powered Wealth & Investment Management Platform",
-      "company": "Wipro",
-      "location": "Chennai, IND-33, IND, 600119<br/>",
-      "url": "https://careers.wipro.com/job/Associate-Product-Manager-AI-Powered-Wealth-&amp;-Investment-Management-Platform/213303-en_US/",
-      "source": "Wipro careers",
-      "level": "pm",
-      "aiMatch": "title",
       "firstSeen": "2026-11-14"
     },
     {
