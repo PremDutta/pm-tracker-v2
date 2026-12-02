@@ -1,6 +1,32 @@
 {
-  "scannedAt": "2026-12-01T19:42:39.293Z",
+  "scannedAt": "2026-12-02T01:25:29.921Z",
   "roles": [
+    {
+      "id": "greenhouse-anthropic-5497327008",
+      "title": "Product Manager, GTM Agents",
+      "company": "Anthropic",
+      "location": "New York City, NY; San Francisco, CA; Seattle, WA",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5497327008",
+      "source": "Greenhouse (Anthropic)",
+      "level": "pm",
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-02"
+    },
+    {
+      "id": "oracle-iaaviz.fa.ocs.oraclecloud.com-7795",
+      "title": "Senior Technical Product Manager",
+      "company": "Icertis",
+      "location": "New York, NY, United States",
+      "url": "https://iaaviz.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/7795",
+      "source": "Icertis careers",
+      "level": "senior",
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-02"
+    },
     {
       "id": "greenhouse-adyen-8359357",
       "title": "Principal Product Manager, Internal AI Products",
@@ -171,19 +197,6 @@
       "firstSeen": "2026-11-27"
     },
     {
-      "id": "workday-dbs-/job/Singapore---Central/VP--Product-Manager--Managed-Solutions--Private-Banking--Consumer-Banking-Group_WD90864",
-      "title": "VP, Product Manager, Managed Solutions, Private Banking, Consumer Banking Group",
-      "company": "DBS Bank",
-      "location": "Singapore - Central",
-      "url": "https://dbs.wd3.myworkdayjobs.com/DBS_Careers/job/Singapore---Central/VP--Product-Manager--Managed-Solutions--Private-Banking--Consumer-Banking-Group_WD90864",
-      "source": "Workday (DBS Bank)",
-      "level": "leadership",
-      "regions": [
-        "singapore"
-      ],
-      "firstSeen": "2026-11-26"
-    },
-    {
       "id": "smartrecruiters-grab-744000163597989",
       "title": "Lead Product Manager, Grabmart",
       "company": "Grab",
@@ -250,32 +263,6 @@
       "firstSeen": "2026-11-25"
     },
     {
-      "id": "workday-dbs-/job/Singapore---Central/AVP--Sr-Associate---Specialist--Consumer-Banking-Group--Mortgage-Acquisition-Product-Manager_WD90080",
-      "title": "AVP/ Sr Associate , Specialist, Consumer Banking Group, Mortgage Acquisition Product Manager",
-      "company": "DBS Bank",
-      "location": "Singapore - Central",
-      "url": "https://dbs.wd3.myworkdayjobs.com/DBS_Careers/job/Singapore---Central/AVP--Sr-Associate---Specialist--Consumer-Banking-Group--Mortgage-Acquisition-Product-Manager_WD90080",
-      "source": "Workday (DBS Bank)",
-      "level": "group",
-      "regions": [
-        "singapore"
-      ],
-      "firstSeen": "2026-11-24"
-    },
-    {
-      "id": "workday-dbs-/job/Singapore---Central/SVP--Wealth-Lending-Product-Manager---Private-Banking--Consumer-Banking-Group_WD90692",
-      "title": "SVP, Wealth Lending Product Manager,  Private Banking, Consumer Banking Group",
-      "company": "DBS Bank",
-      "location": "Singapore - Central",
-      "url": "https://dbs.wd3.myworkdayjobs.com/DBS_Careers/job/Singapore---Central/SVP--Wealth-Lending-Product-Manager---Private-Banking--Consumer-Banking-Group_WD90692",
-      "source": "Workday (DBS Bank)",
-      "level": "group",
-      "regions": [
-        "singapore"
-      ],
-      "firstSeen": "2026-11-24"
-    },
-    {
       "id": "greenhouse-adyen-8411308",
       "title": "Product Manager - Business Intelligence and Data DevEx",
       "company": "Adyen",
@@ -327,71 +314,6 @@
         "uk"
       ],
       "firstSeen": "2026-11-23"
-    },
-    {
-      "id": "workday-motorolasolutions-/job/Irvine-CA/Director-of-Product-Management---Electronic-Warfare--EW-_R70522",
-      "title": "Director of Product Management - Electronic Warfare (EW)",
-      "company": "Motorola Solutions",
-      "location": "Irvine, CA, More...",
-      "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Irvine-CA/Director-of-Product-Management---Electronic-Warfare--EW-_R70522",
-      "source": "Workday (Motorola Solutions)",
-      "level": "leadership",
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-21"
-    },
-    {
-      "id": "workday-motorolasolutions-/job/Irvine-CA/Director-of-Product-Management---Software---Spectrum-Dominance_R70527",
-      "title": "Director of Product Management - Software & Spectrum Dominance",
-      "company": "Motorola Solutions",
-      "location": "Irvine, CA, More...",
-      "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Irvine-CA/Director-of-Product-Management---Software---Spectrum-Dominance_R70527",
-      "source": "Workday (Motorola Solutions)",
-      "level": "leadership",
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-21"
-    },
-    {
-      "id": "workday-motorolasolutions-/job/Irvine-CA/Director-of-Product-Management---Tactical-Communications---Integrated-Solutions_R70525",
-      "title": "Director of Product Management - Tactical Communications & Integrated Solutions",
-      "company": "Motorola Solutions",
-      "location": "Irvine, CA, More...",
-      "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Irvine-CA/Director-of-Product-Management---Tactical-Communications---Integrated-Solutions_R70525",
-      "source": "Workday (Motorola Solutions)",
-      "level": "leadership",
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-21"
-    },
-    {
-      "id": "workday-motorolasolutions-/job/Irvine-CA/Technical-Product-Manager---Electronic-Warfare--EW----Sensing-Solutions_R70946",
-      "title": "Technical Product Manager - Electronic Warfare (EW) & Sensing Solutions",
-      "company": "Motorola Solutions",
-      "location": "Irvine, CA, More...",
-      "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Irvine-CA/Technical-Product-Manager---Electronic-Warfare--EW----Sensing-Solutions_R70946",
-      "source": "Workday (Motorola Solutions)",
-      "level": "pm",
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-21"
-    },
-    {
-      "id": "workday-motorolasolutions-/job/Irvine-CA/Technical-Product-Manager---Sensing-Integrated-Solutions_R70947",
-      "title": "Technical Product Manager - Sensing Integrated Solutions",
-      "company": "Motorola Solutions",
-      "location": "Irvine, CA, More...",
-      "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Irvine-CA/Technical-Product-Manager---Sensing-Integrated-Solutions_R70947",
-      "source": "Workday (Motorola Solutions)",
-      "level": "pm",
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-21"
     },
     {
       "id": "greenhouse-adyen-8303418",
@@ -928,19 +850,6 @@
       "firstSeen": "2026-11-16"
     },
     {
-      "id": "workday-dbs-/job/Singapore---Central/AVP-Senior-Associate--Product-Manager--Consumer-Deposits---Consumer-Banking-Group_WD90129-1",
-      "title": "AVP/Senior Associate, Product Manager (Consumer Deposits), Consumer Banking Group",
-      "company": "DBS Bank",
-      "location": "Singapore - Central",
-      "url": "https://dbs.wd3.myworkdayjobs.com/DBS_Careers/job/Singapore---Central/AVP-Senior-Associate--Product-Manager--Consumer-Deposits---Consumer-Banking-Group_WD90129-1",
-      "source": "Workday (DBS Bank)",
-      "level": "group",
-      "regions": [
-        "singapore"
-      ],
-      "firstSeen": "2026-11-16"
-    },
-    {
       "id": "ashby-airwallex-07055859-7ded-4c23-8e2d-fe67c96ea8da",
       "title": "Product Lead, Financial Markets (FX) & Financial Platform ",
       "company": "Airwallex",
@@ -1258,19 +1167,6 @@
       "firstSeen": "2026-10-28"
     },
     {
-      "id": "workday-dbs-/job/Singapore---Central/VP--Product-Manager--Managed-Solutions--Private-Banking--Consumer-Banking-Group_WD90036",
-      "title": "VP, Product Manager, Managed Solutions, Private Banking, Consumer Banking Group",
-      "company": "DBS Bank",
-      "location": "Singapore - Central",
-      "url": "https://dbs.wd3.myworkdayjobs.com/DBS_Careers/job/Singapore---Central/VP--Product-Manager--Managed-Solutions--Private-Banking--Consumer-Banking-Group_WD90036",
-      "source": "Workday (DBS Bank)",
-      "level": "leadership",
-      "regions": [
-        "singapore"
-      ],
-      "firstSeen": "2026-10-27"
-    },
-    {
       "id": "greenhouse-rubrik-8327831",
       "title": "Staff Product Manager, Databases",
       "company": "Rubrik",
@@ -1578,11 +1474,11 @@
       "firstSeen": "2026-10-23"
     },
     {
-      "id": "greenhouse-gleanwork-4525519005",
+      "id": "greenhouse-gleanwork-4694764005",
       "title": "Product Manager, AI",
       "company": "Glean",
-      "location": "San Francisco Bay Area",
-      "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4525519005",
+      "location": "Mountain View, CA",
+      "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4694764005",
       "source": "Greenhouse (Glean)",
       "level": "pm",
       "regions": [
@@ -1591,11 +1487,11 @@
       "firstSeen": "2026-10-23"
     },
     {
-      "id": "greenhouse-gleanwork-4694764005",
+      "id": "greenhouse-gleanwork-4525519005",
       "title": "Product Manager, AI",
       "company": "Glean",
-      "location": "Mountain View, CA",
-      "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4694764005",
+      "location": "San Francisco Bay Area",
+      "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4525519005",
       "source": "Greenhouse (Glean)",
       "level": "pm",
       "regions": [
@@ -1617,11 +1513,11 @@
       "firstSeen": "2026-10-23"
     },
     {
-      "id": "greenhouse-gleanwork-4702151005",
+      "id": "greenhouse-gleanwork-4702367005",
       "title": "Product Manager, Growth",
       "company": "Glean",
-      "location": "San Francisco, CA",
-      "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4702151005",
+      "location": "Mountain View, CA",
+      "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4702367005",
       "source": "Greenhouse (Glean)",
       "level": "pm",
       "regions": [
@@ -1630,11 +1526,11 @@
       "firstSeen": "2026-10-23"
     },
     {
-      "id": "greenhouse-gleanwork-4702367005",
+      "id": "greenhouse-gleanwork-4702151005",
       "title": "Product Manager, Growth",
       "company": "Glean",
-      "location": "Mountain View, CA",
-      "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4702367005",
+      "location": "San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4702151005",
       "source": "Greenhouse (Glean)",
       "level": "pm",
       "regions": [
@@ -2061,11 +1957,11 @@
       "firstSeen": "2026-10-21"
     },
     {
-      "id": "greenhouse-databricks-7863365002",
+      "id": "greenhouse-databricks-7863522002",
       "title": "Sr. Product Manager, Data Governance",
       "company": "Databricks",
-      "location": "San Francisco, California",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7863365002",
+      "location": "Seattle, Washington",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7863522002",
       "source": "Greenhouse (Databricks)",
       "level": "senior",
       "regions": [
@@ -2074,11 +1970,11 @@
       "firstSeen": "2026-10-21"
     },
     {
-      "id": "greenhouse-databricks-7863522002",
+      "id": "greenhouse-databricks-7863365002",
       "title": "Sr. Product Manager, Data Governance",
       "company": "Databricks",
-      "location": "Seattle, Washington",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7863522002",
+      "location": "San Francisco, California",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7863365002",
       "source": "Greenhouse (Databricks)",
       "level": "senior",
       "regions": [
@@ -2307,32 +2203,6 @@
       "level": "group",
       "regions": [
         "us"
-      ],
-      "firstSeen": "2026-10-21"
-    },
-    {
-      "id": "workday-dbs-/job/Singapore---Central/VP---AVP--Regional-Product-Manager---Funds--Consumer-Banking-Group_WD86061",
-      "title": "VP / AVP, Regional Product Manager - Funds, Consumer Banking Group",
-      "company": "DBS Bank",
-      "location": "Singapore - Central",
-      "url": "https://dbs.wd3.myworkdayjobs.com/DBS_Careers/job/Singapore---Central/VP---AVP--Regional-Product-Manager---Funds--Consumer-Banking-Group_WD86061",
-      "source": "Workday (DBS Bank)",
-      "level": "leadership",
-      "regions": [
-        "singapore"
-      ],
-      "firstSeen": "2026-10-21"
-    },
-    {
-      "id": "workday-dbs-/job/Singapore---East/AVP-VP--Product-Owner-cum-Business-Lead--Global-Financial-Markets-Operations--Group-Operations--Group-COO_WD89337",
-      "title": "VP, Product Owner cum Business Lead, Global Financial Markets Operations, Group Operations, Group COO",
-      "company": "DBS Bank",
-      "location": "Singapore - East",
-      "url": "https://dbs.wd3.myworkdayjobs.com/DBS_Careers/job/Singapore---East/AVP-VP--Product-Owner-cum-Business-Lead--Global-Financial-Markets-Operations--Group-Operations--Group-COO_WD89337",
-      "source": "Workday (DBS Bank)",
-      "level": "leadership",
-      "regions": [
-        "singapore"
       ],
       "firstSeen": "2026-10-21"
     },
@@ -2626,19 +2496,6 @@
       "firstSeen": "2026-10-21"
     },
     {
-      "id": "greenhouse-mongodb-8129885",
-      "title": "Staff Product Manager, AI Builder Experience",
-      "company": "MongoDB",
-      "location": "United States",
-      "url": "https://www.mongodb.com/careers/job/?gh_jid=8129885",
-      "source": "Greenhouse (MongoDB)",
-      "level": "group",
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-10-21"
-    },
-    {
       "id": "greenhouse-mongodb-8129887",
       "title": "Staff Product Manager, AI Builder Experience",
       "company": "MongoDB",
@@ -2648,6 +2505,19 @@
       "level": "group",
       "regions": [
         "canada"
+      ],
+      "firstSeen": "2026-10-21"
+    },
+    {
+      "id": "greenhouse-mongodb-8129885",
+      "title": "Staff Product Manager, AI Builder Experience",
+      "company": "MongoDB",
+      "location": "United States",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8129885",
+      "source": "Greenhouse (MongoDB)",
+      "level": "group",
+      "regions": [
+        "us"
       ],
       "firstSeen": "2026-10-21"
     },
@@ -2942,7 +2812,7 @@
       "id": "rippling-rippling-74d11f76-3bdc-4ce3-809c-75f95eff3225",
       "title": "Director, Product Marketing (Hybrid in NYC, SF, or Seattle)",
       "company": "Rippling",
-      "location": "Seattle, WA",
+      "location": "New York, NY",
       "url": "https://ats.rippling.com/rippling/jobs/74d11f76-3bdc-4ce3-809c-75f95eff3225",
       "source": "Rippling (Rippling)",
       "level": "leadership",
@@ -2981,7 +2851,7 @@
       "id": "rippling-rippling-a5b9d8bf-f3e4-4f6d-812f-0b85af42e5b0",
       "title": "Product Lead, Payments",
       "company": "Rippling",
-      "location": "San Francisco, CA",
+      "location": "Seattle, WA",
       "url": "https://ats.rippling.com/rippling/jobs/a5b9d8bf-f3e4-4f6d-812f-0b85af42e5b0",
       "source": "Rippling (Rippling)",
       "level": "group",
@@ -3007,7 +2877,7 @@
       "id": "rippling-rippling-0889e2ac-a30c-43b7-8c8c-5312264416db",
       "title": "Product Lead, Talent Products",
       "company": "Rippling",
-      "location": "San Francisco, CA",
+      "location": "New York, NY",
       "url": "https://ats.rippling.com/rippling/jobs/0889e2ac-a30c-43b7-8c8c-5312264416db",
       "source": "Rippling (Rippling)",
       "level": "group",
@@ -3020,7 +2890,7 @@
       "id": "rippling-rippling-ea9eda50-a3a8-40e9-b6d3-a525f420eece",
       "title": "Senior Director of Product, App Platform",
       "company": "Rippling",
-      "location": "San Francisco, CA",
+      "location": "New York, NY",
       "url": "https://ats.rippling.com/rippling/jobs/ea9eda50-a3a8-40e9-b6d3-a525f420eece",
       "source": "Rippling (Rippling)",
       "level": "leadership",
@@ -3213,7 +3083,7 @@
     },
     {
       "id": "greenhouse-scaleai-4699779005",
-      "title": "Product Manager, Enterprise Core Platform",
+      "title": "Product Manager, Core Platform",
       "company": "Scale AI",
       "location": "New York, NY; San Francisco, CA",
       "url": "https://job-boards.greenhouse.io/scaleai/jobs/4699779005",

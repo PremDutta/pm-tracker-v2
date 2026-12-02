@@ -2,6 +2,24 @@
   "signals": [
     {
       "type": "eng_spike",
+      "company": "KPMG India",
+      "date": "2026-12-02",
+      "detail": "14 engineering openings vs a usual 7"
+    },
+    {
+      "type": "eng_spike",
+      "company": "Nium",
+      "date": "2026-12-02",
+      "detail": "6 engineering openings vs a usual 1"
+    },
+    {
+      "type": "eng_spike",
+      "company": "Skyroot Aerospace",
+      "date": "2026-12-02",
+      "detail": "23 engineering openings vs a usual 10"
+    },
+    {
+      "type": "eng_spike",
       "company": "Adobe",
       "date": "2026-12-01",
       "detail": "24 engineering openings vs a usual 16"
@@ -1603,18 +1621,6 @@
       "url": "https://entrackr.com/news/clean-energy-deployment-platform-two-point-o-capital-raises-10-mn-led-by-transition-vc-12775140",
       "date": "2026-11-02",
       "detail": "via Entrackr"
-    },
-    {
-      "type": "eng_spike",
-      "company": "Netradyne",
-      "date": "2026-11-01",
-      "detail": "23 engineering openings vs a usual 13"
-    },
-    {
-      "type": "eng_spike",
-      "company": "Oracle",
-      "date": "2026-11-01",
-      "detail": "85 engineering openings vs a usual 4"
     }
   ]
 }

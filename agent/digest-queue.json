@@ -1,24 +1,6 @@
 {
   "jobs": [
     {
-      "id": "vc-peakxv-494d8ba6-22b6-467f-837b-8af9c1aee377",
-      "title": "Product Manager I",
-      "company": "Meesho",
-      "location": "Bangalore, Karnataka",
-      "url": "https://jobs.lever.co/meesho/494d8ba6-22b6-467f-837b-8af9c1aee377",
-      "source": "VC board (Peak XV portfolio)",
-      "queuedOn": "2026-10-17"
-    },
-    {
-      "id": "vc-peakxv-96dd27f3-ec27-4c13-ae2f-090d766f4e12",
-      "title": "Product Manager - Storefront",
-      "company": "Purplle",
-      "location": "Mumbai, Maharashtra, India",
-      "url": "https://purplle.turbohire.co/job/publicjobs/TsvZabHvjH4YS1m43AfmthDQmszXw5l4Z3yK0qnOCYpyQM2up9K9I2AtQdWSGhMh",
-      "source": "VC board (Peak XV portfolio)",
-      "queuedOn": "2026-10-17"
-    },
-    {
       "id": "lever-getwingapp-9d79c468-5413-4451-8020-8531588f29a1",
       "title": "Product Manager  - AI",
       "company": "Wing Assistant (M32 AI)",
@@ -3617,33 +3599,27 @@
       "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Director--Product-Development-Management_REF085045W",
       "source": "VC board (Accel portfolio)",
       "queuedOn": "2026-12-02"
+    },
+    {
+      "id": "greenhouse-anthropic-5497327008",
+      "title": "Product Manager, GTM Agents",
+      "company": "Anthropic",
+      "location": "New York City, NY; San Francisco, CA; Seattle, WA",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5497327008",
+      "source": "Greenhouse (Anthropic)",
+      "queuedOn": "2026-12-02"
+    },
+    {
+      "id": "eightfold-microsoft.com-1970393557111076",
+      "title": "Principal Product Manager",
+      "company": "Microsoft",
+      "location": "India, Karnataka, Bangalore",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557111076",
+      "source": "Microsoft careers",
+      "queuedOn": "2026-12-02"
     }
   ],
   "signals": [
-    {
-      "type": "reopened",
-      "company": "PhonePe",
-      "date": "2026-11-04",
-      "title": "Senior Product Manager",
-      "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000005504",
-      "id": "smartrecruiters-PHONEPELIMITED-1000000000005504",
-      "detail": "closed 2026-10-30, reposted today"
-    },
-    {
-      "type": "reopened",
-      "company": "Wells Fargo",
-      "date": "2026-11-04",
-      "title": "Product Manager",
-      "url": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Bengaluru-India/Product-Manager_R-575589",
-      "id": "workday-wf-/job/Bengaluru-India/Product-Manager_R-575589",
-      "detail": "closed 2026-11-03, reposted today"
-    },
-    {
-      "type": "eng_spike",
-      "company": "GoKwik",
-      "date": "2026-11-05",
-      "detail": "8 engineering openings vs a usual 2"
-    },
     {
       "type": "eng_spike",
       "company": "Netradyne",
@@ -4351,6 +4327,24 @@
       "url": "https://www.mongodb.com/careers/job/?gh_jid=8406987",
       "id": "greenhouse-mongodb-8406987",
       "detail": "closed 2026-11-18, reposted today"
+    },
+    {
+      "type": "eng_spike",
+      "company": "Nium",
+      "date": "2026-12-02",
+      "detail": "6 engineering openings vs a usual 1"
+    },
+    {
+      "type": "eng_spike",
+      "company": "KPMG India",
+      "date": "2026-12-02",
+      "detail": "14 engineering openings vs a usual 7"
+    },
+    {
+      "type": "eng_spike",
+      "company": "Skyroot Aerospace",
+      "date": "2026-12-02",
+      "detail": "23 engineering openings vs a usual 10"
     }
   ],
   "reminders": {}
