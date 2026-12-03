@@ -2,6 +2,79 @@
   "signals": [
     {
       "type": "eng_spike",
+      "company": "Adobe",
+      "date": "2026-12-03",
+      "detail": "24 engineering openings vs a usual 16"
+    },
+    {
+      "type": "reopened",
+      "company": "Asana",
+      "date": "2026-12-03",
+      "title": "Product Manager, Command",
+      "url": "https://www.asana.com/jobs/apply/7586966?gh_jid=7586966",
+      "id": "greenhouse-asana-7586966",
+      "detail": "closed 2026-11-03, reposted today"
+    },
+    {
+      "type": "funding",
+      "company": "FarMart",
+      "title": "Agrifood services platform FarMart raises $35 Mn in Series C round",
+      "url": "https://entrackr.com/news/agrifood-services-platform-farmart-raises-35-mn-in-series-c-round-12860927",
+      "date": "2026-12-03",
+      "detail": "via Entrackr"
+    },
+    {
+      "type": "reopened",
+      "company": "JPMorgan Chase",
+      "date": "2026-12-03",
+      "title": "Product Director - Debit Product",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810703",
+      "id": "oracle-jpmc.fa.oraclecloud.com-210810703",
+      "detail": "closed 2026-11-27, reposted today"
+    },
+    {
+      "type": "reopened",
+      "company": "Mastercard",
+      "date": "2026-12-03",
+      "title": "Lead Product Manager- Technical",
+      "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Lead-Product-Manager--Technical_R-289419",
+      "id": "workday-mastercard-/job/Pune-India/Lead-Product-Manager--Technical_R-289419",
+      "detail": "closed 2026-11-25, reposted today"
+    },
+    {
+      "type": "eng_spike",
+      "company": "Nium",
+      "date": "2026-12-03",
+      "detail": "6 engineering openings vs a usual 1"
+    },
+    {
+      "type": "reopened",
+      "company": "Oracle",
+      "date": "2026-12-03",
+      "title": "Principal Product Manager",
+      "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352459",
+      "id": "oracle-eeho.fa.us2.oraclecloud.com-352459",
+      "detail": "closed 2026-11-15, reposted today"
+    },
+    {
+      "type": "reopened",
+      "company": "Swiggy",
+      "date": "2026-12-03",
+      "title": "Senior Product Manager",
+      "url": "https://jobs.smartrecruiters.com/SWIGGY/6000000001622773",
+      "id": "smartrecruiters-swiggy-6000000001622773",
+      "detail": "closed 2026-10-29, reposted today"
+    },
+    {
+      "type": "funding",
+      "company": "Baaz",
+      "title": "Mobility infra startup Baaz raises $5 Mn in Series B led by Big Capital",
+      "url": "https://entrackr.com/snippets/mobility-infra-startup-baaz-raises-5-mn-in-series-b-led-by-big-capital-12859216",
+      "date": "2026-12-02",
+      "detail": "via Entrackr"
+    },
+    {
+      "type": "eng_spike",
       "company": "KPMG India",
       "date": "2026-12-02",
       "detail": "14 engineering openings vs a usual 7"
@@ -13,10 +86,34 @@
       "detail": "6 engineering openings vs a usual 1"
     },
     {
+      "type": "funding",
+      "company": "Rangsons Aerospace",
+      "title": "Exclusive: Rangsons Aerospace raises Rs 170 Cr from ValueQuest at Rs 2,025 Cr valuation",
+      "url": "https://entrackr.com/exclusive/exclusive-rangsons-aerospace-raises-rs-170-cr-from-valuequest-at-rs-2025-cr-valuation-12858566",
+      "date": "2026-12-02",
+      "detail": "via Entrackr"
+    },
+    {
+      "type": "funding",
+      "company": "Secret Alchemist",
+      "title": "Secret Alchemist raises $6 Mn in fresh funding round",
+      "url": "https://entrackr.com/snippets/secret-alchemist-raises-6-mn-in-fresh-funding-round-12859773",
+      "date": "2026-12-02",
+      "detail": "via Entrackr"
+    },
+    {
       "type": "eng_spike",
       "company": "Skyroot Aerospace",
       "date": "2026-12-02",
       "detail": "23 engineering openings vs a usual 10"
+    },
+    {
+      "type": "funding",
+      "company": "VedaNova",
+      "title": "VedaNova raises $200K in pre-seed round at $3 Mn valuation",
+      "url": "https://entrackr.com/snippets/vedanova-raises-200k-in-pre-seed-round-at-3-mn-valuation-12858761",
+      "date": "2026-12-02",
+      "detail": "via Entrackr"
     },
     {
       "type": "eng_spike",
@@ -1547,80 +1644,6 @@
       "url": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Hyderabad-India/Senior-Product-Manager_R-574835",
       "id": "workday-wf-/job/Hyderabad-India/Senior-Product-Manager_R-574835",
       "detail": "closed 2026-11-03, reposted today"
-    },
-    {
-      "type": "funding",
-      "company": "Clinics On Cloud",
-      "title": "Health-tech startup Clinics On Cloud raises $12.5 Mn in Series A round",
-      "url": "https://entrackr.com/news/health-tech-startup-clinics-on-cloud-raises-125-mn-in-series-a-round-12776580",
-      "date": "2026-11-02",
-      "detail": "via Entrackr"
-    },
-    {
-      "type": "funding",
-      "company": "Clinics On Cloud",
-      "title": "Clinics On Cloud raises $12.5M to expand microclinic network",
-      "url": "https://yourstory.com/2026/11/clinics-on-cloud-raises-125m-expand-microclinic-network",
-      "date": "2026-11-02",
-      "detail": "via YourStory"
-    },
-    {
-      "type": "eng_spike",
-      "company": "GoKwik",
-      "date": "2026-11-02",
-      "detail": "10 engineering openings vs a usual 1"
-    },
-    {
-      "type": "funding",
-      "company": "Hyeglo Beauty",
-      "title": "Beauty and personal care brand Hyeglo Beauty raises Rs 7 Cr led by Sauce",
-      "url": "https://entrackr.com/snippets/beauty-and-personal-care-brand-hyeglo-beauty-raises-rs-7-cr-led-by-sauce-12775595",
-      "date": "2026-11-02",
-      "detail": "via Entrackr"
-    },
-    {
-      "type": "eng_spike",
-      "company": "Netradyne",
-      "date": "2026-11-02",
-      "detail": "23 engineering openings vs a usual 13"
-    },
-    {
-      "type": "funding",
-      "company": "OBSESS",
-      "title": "Fitness platform OBSESS raises Rs 3 Cr in angel round",
-      "url": "https://entrackr.com/snippets/fitness-platform-obsess-raises-rs-3-cr-in-angel-round-12775998",
-      "date": "2026-11-02",
-      "detail": "via Entrackr"
-    },
-    {
-      "type": "eng_spike",
-      "company": "Oracle",
-      "date": "2026-11-02",
-      "detail": "88 engineering openings vs a usual 4"
-    },
-    {
-      "type": "funding",
-      "company": "PowerUp Money",
-      "title": "PowerUp Money Raises $10 Mn To Expand Wealth Management Services",
-      "url": "https://inc42.com/buzz/powerup-money-raises-10-mn-to-expand-wealth-management-services/",
-      "date": "2026-11-02",
-      "detail": "via Inc42"
-    },
-    {
-      "type": "funding",
-      "company": "Two Point O",
-      "title": "Two Point O raises $10M led by Transition Venture Capital",
-      "url": "https://yourstory.com/2026/11/two-point-o-raises-10-million-led-by-transition-venture-capital",
-      "date": "2026-11-02",
-      "detail": "via YourStory"
-    },
-    {
-      "type": "funding",
-      "company": "Two Point O Capital",
-      "title": "Clean energy deployment platform Two Point O Capital raises $10 Mn led by Transition VC",
-      "url": "https://entrackr.com/news/clean-energy-deployment-platform-two-point-o-capital-raises-10-mn-led-by-transition-vc-12775140",
-      "date": "2026-11-02",
-      "detail": "via Entrackr"
     }
   ]
 }

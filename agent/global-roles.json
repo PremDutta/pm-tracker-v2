@@ -1,6 +1,111 @@
 {
-  "scannedAt": "2026-12-02T01:25:29.921Z",
+  "scannedAt": "2026-12-03T00:50:17.092Z",
   "roles": [
+    {
+      "id": "ashby-ema-75924111-7537-4f90-946a-1df02a90b7b1",
+      "title": "Head of Product Marketing",
+      "company": "Ema",
+      "location": "Mountain View, California",
+      "url": "https://jobs.ashbyhq.com/ema/75924111-7537-4f90-946a-1df02a90b7b1",
+      "source": "Ashby (Ema)",
+      "level": "leadership",
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-03"
+    },
+    {
+      "id": "oracle-iaaviz.fa.ocs.oraclecloud.com-7857",
+      "title": "Product Manager, GTM Systems & AI",
+      "company": "Icertis",
+      "location": "United States",
+      "url": "https://iaaviz.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/7857",
+      "source": "Icertis careers",
+      "level": "pm",
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-03"
+    },
+    {
+      "id": "greenhouse-mongodb-8395643",
+      "title": "Product Manager, Tax and Treasury Systems",
+      "company": "MongoDB",
+      "location": "United States",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8395643",
+      "source": "Greenhouse (MongoDB)",
+      "level": "pm",
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-03"
+    },
+    {
+      "id": "ashby-openai-00fdad34-20a7-4e8c-9471-afba29ebcbc4",
+      "title": "Product Manager, Ads Format",
+      "company": "OpenAI",
+      "location": "San Francisco",
+      "url": "https://jobs.ashbyhq.com/openai/00fdad34-20a7-4e8c-9471-afba29ebcbc4",
+      "source": "Ashby (OpenAI)",
+      "level": "pm",
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-03"
+    },
+    {
+      "id": "greenhouse-scaleai-4644742005",
+      "title": "Forward Deployed Product Manager, Enterprise",
+      "company": "Scale AI",
+      "location": "London, UK",
+      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4644742005",
+      "source": "Greenhouse (Scale AI)",
+      "level": "pm",
+      "regions": [
+        "uk"
+      ],
+      "firstSeen": "2026-12-03"
+    },
+    {
+      "id": "ashby-snowflake-be406932-652d-4967-aa7d-47e74cf583dd",
+      "title": "SENIOR PRODUCT MANAGER, DYNAMIC TABLES",
+      "company": "Snowflake",
+      "location": "DE-Berlin-Trion Building",
+      "url": "https://jobs.ashbyhq.com/snowflake/be406932-652d-4967-aa7d-47e74cf583dd",
+      "source": "Ashby (Snowflake)",
+      "level": "senior",
+      "regions": [
+        "germany",
+        "europe"
+      ],
+      "firstSeen": "2026-12-03"
+    },
+    {
+      "id": "smartrecruiters-DeliveryHero-744000164742684",
+      "title": "Principal Product Manager - Network & Supply Chain",
+      "company": "Talabat (Delivery Hero)",
+      "location": "Dubai, Dubai, United Arab Emirates",
+      "url": "https://jobs.smartrecruiters.com/DeliveryHero/744000164742684",
+      "source": "SmartRecruiters (Talabat (Delivery Hero))",
+      "level": "group",
+      "regions": [
+        "uae"
+      ],
+      "firstSeen": "2026-12-03"
+    },
+    {
+      "id": "greenhouse-verse-5498562008",
+      "title": "Director of Product Marketing",
+      "company": "Verse Innovation (Dailyhunt/Josh)",
+      "location": "San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/verse/jobs/5498562008",
+      "source": "Greenhouse (Verse Innovation (Dailyhunt/Josh))",
+      "level": "leadership",
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-03"
+    },
     {
       "id": "greenhouse-anthropic-5497327008",
       "title": "Product Manager, GTM Agents",
@@ -303,19 +408,6 @@
       "firstSeen": "2026-11-23"
     },
     {
-      "id": "smartrecruiters-wise-744000163241389",
-      "title": "Product Lead - Money Laundering Prevention",
-      "company": "Wise",
-      "location": "London, , United Kingdom",
-      "url": "https://jobs.smartrecruiters.com/Wise/744000163241389",
-      "source": "SmartRecruiters (Wise)",
-      "level": "group",
-      "regions": [
-        "uk"
-      ],
-      "firstSeen": "2026-11-23"
-    },
-    {
       "id": "greenhouse-adyen-8303418",
       "title": "Senior Product Manager, Capital",
       "company": "Adyen",
@@ -538,7 +630,7 @@
     },
     {
       "id": "lever-netomi-28e755b4-9e42-4728-8f46-9f4995ef299a",
-      "title": "Sr. Agentic Product Manager (North America)",
+      "title": "Senior Agentic Product Manager (North America)",
       "company": "Netomi",
       "location": "Toronto , Canada",
       "url": "https://jobs.lever.co/netomi/28e755b4-9e42-4728-8f46-9f4995ef299a",
@@ -931,7 +1023,7 @@
     },
     {
       "id": "greenhouse-asana-7586966",
-      "title": "Product Manager",
+      "title": "Product Manager, Command",
       "company": "Asana",
       "location": "Warsaw",
       "url": "https://www.asana.com/jobs/apply/7586966?gh_jid=7586966",
@@ -1091,7 +1183,7 @@
       "id": "rippling-rippling-c2045722-3cee-4987-9a3a-1aac03c98c99",
       "title": "Product Manager, Growth Platform (Cross-Sell Marketing)",
       "company": "Rippling",
-      "location": "Hybrid (New York, New York, US)",
+      "location": "Hybrid (San Francisco, California, US)",
       "url": "https://ats.rippling.com/rippling/jobs/c2045722-3cee-4987-9a3a-1aac03c98c99",
       "source": "Rippling (Rippling)",
       "level": "pm",
@@ -1448,11 +1540,11 @@
       "firstSeen": "2026-10-26"
     },
     {
-      "id": "greenhouse-gleanwork-4694761005",
+      "id": "greenhouse-gleanwork-4579657005",
       "title": "Product Manager, Agent Security & Governance",
       "company": "Glean",
-      "location": "San Francisco, CA",
-      "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4694761005",
+      "location": "Mountain View, CA",
+      "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4579657005",
       "source": "Greenhouse (Glean)",
       "level": "pm",
       "regions": [
@@ -1461,11 +1553,11 @@
       "firstSeen": "2026-10-23"
     },
     {
-      "id": "greenhouse-gleanwork-4579657005",
+      "id": "greenhouse-gleanwork-4694761005",
       "title": "Product Manager, Agent Security & Governance",
       "company": "Glean",
-      "location": "Mountain View, CA",
-      "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4579657005",
+      "location": "San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4694761005",
       "source": "Greenhouse (Glean)",
       "level": "pm",
       "regions": [
@@ -1617,19 +1709,6 @@
       "firstSeen": "2026-10-21"
     },
     {
-      "id": "ashby-airwallex-2fd283e7-a736-46b0-ba17-5fd3a5cefe17",
-      "title": "Staff Product Manager, Card Schemes",
-      "company": "Airwallex",
-      "location": "US - San Francisco",
-      "url": "https://jobs.ashbyhq.com/airwallex/2fd283e7-a736-46b0-ba17-5fd3a5cefe17",
-      "source": "Ashby (Airwallex)",
-      "level": "group",
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-10-21"
-    },
-    {
       "id": "ashby-airwallex-d18f4a94-34a8-4548-b3e4-85589f2c620d",
       "title": "Staff Product Manager, Embedded Finance",
       "company": "Airwallex",
@@ -1648,6 +1727,19 @@
       "company": "Airwallex",
       "location": "US - San Francisco",
       "url": "https://jobs.ashbyhq.com/airwallex/3aeb4a81-9dcd-4e32-811c-97c2812241e6",
+      "source": "Ashby (Airwallex)",
+      "level": "group",
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-10-21"
+    },
+    {
+      "id": "ashby-airwallex-2fd283e7-a736-46b0-ba17-5fd3a5cefe17",
+      "title": "Staff Product Manager, Payments",
+      "company": "Airwallex",
+      "location": "US - San Francisco",
+      "url": "https://jobs.ashbyhq.com/airwallex/2fd283e7-a736-46b0-ba17-5fd3a5cefe17",
       "source": "Ashby (Airwallex)",
       "level": "group",
       "regions": [
@@ -1708,19 +1800,6 @@
       "firstSeen": "2026-10-21"
     },
     {
-      "id": "greenhouse-anthropic-5457043008",
-      "title": "Product Manager, Claude Marketplace",
-      "company": "Anthropic",
-      "location": "San Francisco, CA | New York City, NY",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5457043008",
-      "source": "Greenhouse (Anthropic)",
-      "level": "pm",
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-10-21"
-    },
-    {
       "id": "greenhouse-anthropic-5394887008",
       "title": "Product Manager, Claude Science",
       "company": "Anthropic",
@@ -1739,19 +1818,6 @@
       "company": "Anthropic",
       "location": "San Francisco, CA | New York City, NY",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5434369008",
-      "source": "Greenhouse (Anthropic)",
-      "level": "pm",
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-10-21"
-    },
-    {
-      "id": "greenhouse-anthropic-5153924008",
-      "title": "Product Manager, Multi-Cloud Growth - Google",
-      "company": "Anthropic",
-      "location": "San Francisco, CA",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5153924008",
       "source": "Greenhouse (Anthropic)",
       "level": "pm",
       "regions": [
@@ -2101,20 +2167,6 @@
       "firstSeen": "2026-10-21"
     },
     {
-      "id": "greenhouse-databricks-7649411002",
-      "title": "Staff Product Manager",
-      "company": "Databricks",
-      "location": "Berlin, Germany",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7649411002",
-      "source": "Greenhouse (Databricks)",
-      "level": "group",
-      "regions": [
-        "germany",
-        "europe"
-      ],
-      "firstSeen": "2026-10-21"
-    },
-    {
       "id": "greenhouse-databricks-7649409002",
       "title": "Staff Product Manager",
       "company": "Databricks",
@@ -2124,6 +2176,20 @@
       "level": "group",
       "regions": [
         "netherlands",
+        "europe"
+      ],
+      "firstSeen": "2026-10-21"
+    },
+    {
+      "id": "greenhouse-databricks-7649411002",
+      "title": "Staff Product Manager",
+      "company": "Databricks",
+      "location": "Berlin, Germany",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7649411002",
+      "source": "Greenhouse (Databricks)",
+      "level": "group",
+      "regions": [
+        "germany",
         "europe"
       ],
       "firstSeen": "2026-10-21"
@@ -2155,11 +2221,11 @@
       "firstSeen": "2026-10-21"
     },
     {
-      "id": "greenhouse-databricks-7110499002",
+      "id": "greenhouse-databricks-7110509002",
       "title": "Staff Product Manager, Security",
       "company": "Databricks",
-      "location": "San Francisco, California",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7110499002",
+      "location": "Seattle, Washington",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7110509002",
       "source": "Greenhouse (Databricks)",
       "level": "group",
       "regions": [
@@ -2168,11 +2234,11 @@
       "firstSeen": "2026-10-21"
     },
     {
-      "id": "greenhouse-databricks-7110509002",
+      "id": "greenhouse-databricks-7110499002",
       "title": "Staff Product Manager, Security",
       "company": "Databricks",
-      "location": "Seattle, Washington",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7110509002",
+      "location": "San Francisco, California",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7110499002",
       "source": "Greenhouse (Databricks)",
       "level": "group",
       "regions": [
@@ -2402,6 +2468,19 @@
       "firstSeen": "2026-10-21"
     },
     {
+      "id": "greenhouse-mongodb-8128356",
+      "title": "Senior Product Manager",
+      "company": "MongoDB",
+      "location": "San Francisco",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8128356",
+      "source": "Greenhouse (MongoDB)",
+      "level": "senior",
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-10-21"
+    },
+    {
       "id": "greenhouse-mongodb-7113803",
       "title": "Senior Product Manager",
       "company": "MongoDB",
@@ -2412,19 +2491,6 @@
       "regions": [
         "ireland",
         "europe"
-      ],
-      "firstSeen": "2026-10-21"
-    },
-    {
-      "id": "greenhouse-mongodb-8128356",
-      "title": "Senior Product Manager",
-      "company": "MongoDB",
-      "location": "San Francisco",
-      "url": "https://www.mongodb.com/careers/job/?gh_jid=8128356",
-      "source": "Greenhouse (MongoDB)",
-      "level": "senior",
-      "regions": [
-        "us"
       ],
       "firstSeen": "2026-10-21"
     },
@@ -2851,7 +2917,7 @@
       "id": "rippling-rippling-a5b9d8bf-f3e4-4f6d-812f-0b85af42e5b0",
       "title": "Product Lead, Payments",
       "company": "Rippling",
-      "location": "Seattle, WA",
+      "location": "San Francisco, CA",
       "url": "https://ats.rippling.com/rippling/jobs/a5b9d8bf-f3e4-4f6d-812f-0b85af42e5b0",
       "source": "Rippling (Rippling)",
       "level": "group",
@@ -2864,7 +2930,7 @@
       "id": "rippling-rippling-34d2abc5-206c-4472-803a-6b8713382bc6",
       "title": "Product Lead, Reporting and Analytics",
       "company": "Rippling",
-      "location": "San Francisco, CA",
+      "location": "Seattle, WA",
       "url": "https://ats.rippling.com/rippling/jobs/34d2abc5-206c-4472-803a-6b8713382bc6",
       "source": "Rippling (Rippling)",
       "level": "group",
@@ -2877,7 +2943,7 @@
       "id": "rippling-rippling-0889e2ac-a30c-43b7-8c8c-5312264416db",
       "title": "Product Lead, Talent Products",
       "company": "Rippling",
-      "location": "New York, NY",
+      "location": "San Francisco, CA",
       "url": "https://ats.rippling.com/rippling/jobs/0889e2ac-a30c-43b7-8c8c-5312264416db",
       "source": "Rippling (Rippling)",
       "level": "group",
@@ -2890,7 +2956,7 @@
       "id": "rippling-rippling-ea9eda50-a3a8-40e9-b6d3-a525f420eece",
       "title": "Senior Director of Product, App Platform",
       "company": "Rippling",
-      "location": "New York, NY",
+      "location": "San Francisco, CA",
       "url": "https://ats.rippling.com/rippling/jobs/ea9eda50-a3a8-40e9-b6d3-a525f420eece",
       "source": "Rippling (Rippling)",
       "level": "leadership",

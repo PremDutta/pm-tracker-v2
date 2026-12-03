@@ -1,7 +1,15 @@
 {
-  "scannedAt": "2026-12-02T01:25:29.849Z",
+  "scannedAt": "2026-12-03T00:50:17.049Z",
   "roles": {
     "Amazon": [
+      {
+        "id": "amazon-10618753",
+        "title": "Principal Product Manager - Tech, AI-First Tools, International Seller Growth",
+        "location": "Hyderabad, Telangana, IND",
+        "url": "https://www.amazon.jobs/en/jobs/10618753/principal-product-manager-tech-ai-first-tools-international-seller-growth",
+        "level": "group",
+        "firstSeen": "2026-12-03"
+      },
       {
         "id": "amazon-10578219",
         "title": "Principal Product Manager- Technical, Amazon Finance Technology",
@@ -139,12 +147,12 @@
         "firstSeen": "2026-10-12"
       },
       {
-        "id": "amazon-10504416",
-        "title": "Senior Product Manager - Tech, Global Transportation Technology Services",
-        "location": "Hyderabad, Telangana, IND",
-        "url": "https://www.amazon.jobs/en/jobs/10504416/senior-product-manager-tech-global-transportation-technology-services",
+        "id": "amazon-10619005",
+        "title": "Senior Product Manager - Tech, Transportation Financial Systems",
+        "location": "Bengaluru, Karnataka, IND",
+        "url": "https://www.amazon.jobs/en/jobs/10619005/senior-product-manager-tech-transportation-financial-systems",
         "level": "senior",
-        "firstSeen": "2026-09-30"
+        "firstSeen": "2026-12-03"
       },
       {
         "id": "amazon-10599321",
@@ -183,14 +191,6 @@
         "title": "Senior Product Manager, Amazon - Sub Same Day",
         "location": "Bengaluru, Karnataka, IND",
         "url": "https://www.amazon.jobs/en/jobs/10551513/senior-product-manager-amazon-sub-same-day",
-        "level": "senior",
-        "firstSeen": "2026-09-30"
-      },
-      {
-        "id": "amazon-10554308",
-        "title": "Senior Product Manager, Amazon Fashion",
-        "location": "Bengaluru, Karnataka, IND",
-        "url": "https://www.amazon.jobs/en/jobs/10554308/senior-product-manager-amazon-fashion",
         "level": "senior",
         "firstSeen": "2026-09-30"
       },
@@ -331,14 +331,6 @@
         "firstSeen": "2026-09-30"
       },
       {
-        "id": "amazon-10521530",
-        "title": "Sr. Product Manager - Tech, India Ads ",
-        "location": "Bengaluru, Karnataka, IND",
-        "url": "https://www.amazon.jobs/en/jobs/10521530/sr-product-manager-tech-india-ads",
-        "level": "senior",
-        "firstSeen": "2026-09-30"
-      },
-      {
         "id": "amazon-10531340",
         "title": "Sr. Product Manager - Tech, India Ads ",
         "location": "Bengaluru, Karnataka, IND",
@@ -351,6 +343,14 @@
         "title": "Sr. Product Manager - Tech, India Ads ",
         "location": "Bengaluru, Karnataka, IND",
         "url": "https://www.amazon.jobs/en/jobs/10523477/sr-product-manager-tech-india-ads",
+        "level": "senior",
+        "firstSeen": "2026-09-30"
+      },
+      {
+        "id": "amazon-10521530",
+        "title": "Sr. Product Manager - Tech, India Ads ",
+        "location": "Bengaluru, Karnataka, IND",
+        "url": "https://www.amazon.jobs/en/jobs/10521530/sr-product-manager-tech-india-ads",
         "level": "senior",
         "firstSeen": "2026-09-30"
       },
@@ -443,14 +443,6 @@
         "url": "https://apply.workable.com/j/373A0BA7B9",
         "level": "pm",
         "firstSeen": "2026-10-26"
-      },
-      {
-        "id": "workable-apna-75D192CDBD",
-        "title": "Product Manager",
-        "location": "Bengaluru, India",
-        "url": "https://apply.workable.com/j/75D192CDBD",
-        "level": "pm",
-        "firstSeen": "2026-09-30"
       }
     ],
     "Couchbase": [
@@ -536,6 +528,14 @@
       }
     ],
     "GoKwik": [
+      {
+        "id": "keka-gokwik-168890",
+        "title": "Senior Product Manager",
+        "location": "Bangalore",
+        "url": "https://gokwik.keka.com/careers/jobdetails/168890",
+        "level": "senior",
+        "firstSeen": "2026-12-03"
+      },
       {
         "id": "keka-gokwik-168878",
         "title": "Senior Product Manager",
@@ -737,6 +737,14 @@
         "url": "https://apply.workable.com/j/7F0483C6C3",
         "level": "pm",
         "firstSeen": "2026-11-12"
+      },
+      {
+        "id": "workable-innovaccer-analytics-100F644144",
+        "title": "4884- Senior Product Manager",
+        "location": "Noida, India",
+        "url": "https://apply.workable.com/j/100F644144",
+        "level": "senior",
+        "firstSeen": "2026-12-03"
       }
     ],
     "JPMorgan Chase": [
@@ -747,6 +755,14 @@
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210800065",
         "level": "leadership",
         "firstSeen": "2026-10-22"
+      },
+      {
+        "id": "oracle-jpmc.fa.oraclecloud.com-210810703",
+        "title": "Product Director - Debit Product",
+        "location": "Hyderabad, Telangana, India",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810703",
+        "level": "leadership",
+        "firstSeen": "2026-12-03"
       },
       {
         "id": "oracle-jpmc.fa.oraclecloud.com-210808753",
@@ -796,6 +812,14 @@
       }
     ],
     "Mastercard": [
+      {
+        "id": "workday-mastercard-/job/Pune-India/Lead-Product-Manager--Technical_R-289419",
+        "title": "Lead Product Manager- Technical",
+        "location": "Pune, India",
+        "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Lead-Product-Manager--Technical_R-289419",
+        "level": "group",
+        "firstSeen": "2026-12-03"
+      },
       {
         "id": "workday-mastercard-/job/Pune-India/Senior-Specialist-Product-Manager_R-290092",
         "title": "Senior Specialist Product Manager",
@@ -873,14 +897,6 @@
     ],
     "Microsoft": [
       {
-        "id": "eightfold-microsoft.com-1970393557073389",
-        "title": "Principal Product Manager",
-        "location": "India, Karnataka, Bangalore",
-        "url": "https://apply.careers.microsoft.com/careers/job/1970393557073389",
-        "level": "group",
-        "firstSeen": "2026-11-20"
-      },
-      {
         "id": "eightfold-microsoft.com-1970393557111076",
         "title": "Principal Product Manager",
         "location": "India, Karnataka, Bangalore",
@@ -897,12 +913,12 @@
         "firstSeen": "2026-11-18"
       },
       {
-        "id": "eightfold-microsoft.com-1970393557040068",
+        "id": "eightfold-microsoft.com-1970393557073389",
         "title": "Principal Product Manager",
-        "location": "India, Telangana, Hyderabad",
-        "url": "https://apply.careers.microsoft.com/careers/job/1970393557040068",
+        "location": "India, Karnataka, Bangalore",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557073389",
         "level": "group",
-        "firstSeen": "2026-11-06"
+        "firstSeen": "2026-11-20"
       },
       {
         "id": "eightfold-microsoft.com-1970393557076498",
@@ -913,12 +929,20 @@
         "firstSeen": "2026-11-27"
       },
       {
-        "id": "eightfold-microsoft.com-1970393557041935",
-        "title": "Product Manager -II",
-        "location": "India, Uttar Pradesh, Noida",
-        "url": "https://apply.careers.microsoft.com/careers/job/1970393557041935",
-        "level": "pm",
-        "firstSeen": "2026-10-21"
+        "id": "eightfold-microsoft.com-1970393557040068",
+        "title": "Principal Product Manager",
+        "location": "India, Telangana, Hyderabad",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557040068",
+        "level": "group",
+        "firstSeen": "2026-11-06"
+      },
+      {
+        "id": "eightfold-microsoft.com-1970393557040071",
+        "title": "Senior Product Manager",
+        "location": "India, Telangana, Hyderabad",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557040071",
+        "level": "senior",
+        "firstSeen": "2026-12-03"
       },
       {
         "id": "eightfold-microsoft.com-1970393557075027",
@@ -927,14 +951,6 @@
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557075027",
         "level": "senior",
         "firstSeen": "2026-11-21"
-      },
-      {
-        "id": "eightfold-microsoft.com-1970393557041943",
-        "title": "Senior Product Manager",
-        "location": "India, Uttar Pradesh, Noida",
-        "url": "https://apply.careers.microsoft.com/careers/job/1970393557041943",
-        "level": "senior",
-        "firstSeen": "2026-10-20"
       }
     ],
     "Mihup": [
@@ -1094,6 +1110,46 @@
       }
     ],
     "Oracle": [
+      {
+        "id": "oracle-eeho.fa.us2.oraclecloud.com-352459",
+        "title": "Principal Product Manager",
+        "location": "BENGALURU, KARNATAKA, India",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352459",
+        "level": "group",
+        "firstSeen": "2026-12-03"
+      },
+      {
+        "id": "oracle-eeho.fa.us2.oraclecloud.com-352460",
+        "title": "Principal Product Manager",
+        "location": "BENGALURU, KARNATAKA, India",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352460",
+        "level": "group",
+        "firstSeen": "2026-12-03"
+      },
+      {
+        "id": "oracle-eeho.fa.us2.oraclecloud.com-352461",
+        "title": "Principal Product Manager",
+        "location": "BENGALURU, KARNATAKA, India",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352461",
+        "level": "group",
+        "firstSeen": "2026-12-03"
+      },
+      {
+        "id": "oracle-eeho.fa.us2.oraclecloud.com-352462",
+        "title": "Principal Product Manager",
+        "location": "BENGALURU, KARNATAKA, India",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352462",
+        "level": "group",
+        "firstSeen": "2026-12-03"
+      },
+      {
+        "id": "oracle-eeho.fa.us2.oraclecloud.com-340054",
+        "title": "Principal Product Manager - Oracle APEX Technical Evangelist",
+        "location": "HYDERABAD, TELANGANA, India",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/340054",
+        "level": "group",
+        "firstSeen": "2026-12-03"
+      },
       {
         "id": "oracle-eeho.fa.us2.oraclecloud.com-350877",
         "title": "Senior Product Manager",
@@ -1277,28 +1333,12 @@
     ],
     "Qualcomm": [
       {
-        "id": "eightfold-qualcomm.com-446721309717",
-        "title": "Senior Android SW Product Manager",
-        "location": "Hyderabad, Telangāna, India",
-        "url": "https://careers.qualcomm.com/careers/job/446721309717",
-        "level": "senior",
-        "firstSeen": "2026-09-30"
-      },
-      {
         "id": "eightfold-qualcomm.com-446721996687",
         "title": "Staff Product Manager - Smartphones and AI",
         "location": "Hyderabad, Telangāna, India",
         "url": "https://careers.qualcomm.com/careers/job/446721996687",
         "level": "group",
         "firstSeen": "2026-11-12"
-      },
-      {
-        "id": "eightfold-qualcomm.com-446717846060",
-        "title": "Staff/Director – AI HW Product Management",
-        "location": "Bangalore, India",
-        "url": "https://careers.qualcomm.com/careers/job/446717846060",
-        "level": "leadership",
-        "firstSeen": "2026-11-18"
       }
     ],
     "Razorpay": [
@@ -1417,6 +1457,16 @@
         "firstSeen": "2026-10-05"
       }
     ],
+    "Swiggy": [
+      {
+        "id": "smartrecruiters-swiggy-6000000001622773",
+        "title": "Senior Product Manager",
+        "location": "Bengaluru, KA, India",
+        "url": "https://jobs.smartrecruiters.com/SWIGGY/6000000001622773",
+        "level": "senior",
+        "firstSeen": "2026-12-03"
+      }
+    ],
     "Target India": [
       {
         "id": "workday-target-/job/BangaloreIndia/Product-Manager---Organic-Social_R0000481753",
@@ -1503,16 +1553,6 @@
         "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Sr-Product-Manager_REF090037W-1",
         "level": "senior",
         "firstSeen": "2026-11-18"
-      }
-    ],
-    "Wells Fargo": [
-      {
-        "id": "workday-wf-/job/Bengaluru-India/Senior-Product-Manager_R-588237",
-        "title": "Senior Product Manager",
-        "location": "Bengaluru, India",
-        "url": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Bengaluru-India/Senior-Product-Manager_R-588237",
-        "level": "senior",
-        "firstSeen": "2026-12-01"
       }
     ],
     "Wing Assistant (M32 AI)": [
@@ -1702,158 +1742,158 @@
   },
   "lastRead": {
     "Accenture": "2026-12-01",
-    "Adobe": "2026-12-01",
-    "Adyen": "2026-12-02",
-    "AI71": "2026-12-02",
-    "Airwallex": "2026-12-02",
-    "Amazon": "2026-12-02",
-    "Anthropic": "2026-12-02",
-    "Apna": "2026-12-02",
-    "Asana": "2026-12-02",
-    "Ashby": "2026-12-02",
-    "Atlan": "2026-12-02",
-    "Autodesk": "2026-12-01",
+    "Adobe": "2026-12-03",
+    "Adyen": "2026-12-03",
+    "AI71": "2026-12-03",
+    "Airwallex": "2026-12-03",
+    "Amazon": "2026-12-03",
+    "Anthropic": "2026-12-03",
+    "Apna": "2026-12-03",
+    "Asana": "2026-12-03",
+    "Ashby": "2026-12-03",
+    "Atlan": "2026-12-03",
+    "Autodesk": "2026-12-03",
     "Browserstack": "2026-12-01",
-    "Careem": "2026-12-02",
-    "Carousell": "2026-12-02",
-    "Celonis": "2026-12-02",
-    "Cisco": "2026-12-01",
-    "Cohere": "2026-12-02",
-    "Composio": "2026-12-02",
-    "Confluent": "2026-12-02",
-    "Couchbase": "2026-12-02",
-    "CRED": "2026-12-02",
-    "Crypto.com": "2026-12-02",
-    "Databricks": "2026-12-02",
+    "Careem": "2026-12-03",
+    "Carousell": "2026-12-03",
+    "Celonis": "2026-12-03",
+    "Cisco": "2026-12-03",
+    "Cohere": "2026-12-03",
+    "Composio": "2026-12-03",
+    "Confluent": "2026-12-03",
+    "Couchbase": "2026-12-03",
+    "CRED": "2026-12-03",
+    "Crypto.com": "2026-12-03",
+    "Databricks": "2026-12-03",
     "DBS Bank": "2026-12-01",
-    "Deepgram": "2026-12-02",
-    "Descript": "2026-12-02",
+    "Deepgram": "2026-12-03",
+    "Descript": "2026-12-03",
     "Dhan": "2026-10-28",
-    "Discord": "2026-12-02",
-    "Druva": "2026-12-02",
-    "e& (etisalat)": "2026-12-02",
-    "ElevenLabs": "2026-12-02",
-    "Ema": "2026-12-02",
-    "Emergent": "2026-12-02",
-    "Figma": "2026-12-02",
-    "Foodics": "2026-12-02",
-    "Fractal": "2026-12-01",
-    "Freshworks": "2026-12-02",
-    "Funding Societies": "2026-12-02",
-    "GitLab": "2026-12-02",
-    "Glance": "2026-12-02",
-    "Glean": "2026-12-02",
-    "GoComet": "2026-12-02",
-    "GoKwik": "2026-12-02",
-    "Grab": "2026-12-02",
-    "Groww": "2026-12-02",
-    "Gushwork": "2026-12-02",
-    "GW RhythmX": "2026-12-02",
-    "HackerOne": "2026-12-02",
-    "Haptik": "2026-12-02",
-    "Harness": "2026-12-02",
-    "HCLTech": "2026-12-02",
-    "Hevo Data": "2026-12-02",
-    "HighRadius": "2026-12-02",
+    "Discord": "2026-12-03",
+    "Druva": "2026-12-03",
+    "e& (etisalat)": "2026-12-03",
+    "ElevenLabs": "2026-12-03",
+    "Ema": "2026-12-03",
+    "Emergent": "2026-12-03",
+    "Figma": "2026-12-03",
+    "Foodics": "2026-12-03",
+    "Fractal": "2026-12-03",
+    "Freshworks": "2026-12-03",
+    "Funding Societies": "2026-12-03",
+    "GitLab": "2026-12-03",
+    "Glance": "2026-12-03",
+    "Glean": "2026-12-03",
+    "GoComet": "2026-12-03",
+    "GoKwik": "2026-12-03",
+    "Grab": "2026-12-03",
+    "Groww": "2026-12-03",
+    "Gushwork": "2026-12-03",
+    "GW RhythmX": "2026-12-03",
+    "HackerOne": "2026-12-03",
+    "Haptik": "2026-12-03",
+    "Harness": "2026-12-03",
+    "HCLTech": "2026-12-03",
+    "Hevo Data": "2026-12-03",
+    "HighRadius": "2026-12-03",
     "HPE": "2026-12-01",
-    "Icertis": "2026-12-02",
-    "InMobi": "2026-12-02",
-    "Innovaccer": "2026-12-02",
-    "JPMorgan Chase": "2026-12-02",
-    "Karat": "2026-12-02",
-    "KPMG India": "2026-12-02",
-    "Lean Technologies": "2026-12-02",
-    "LetsTransport": "2026-12-02",
-    "Linear": "2026-12-02",
-    "Lowe's India": "2026-12-01",
+    "Icertis": "2026-12-03",
+    "InMobi": "2026-12-03",
+    "Innovaccer": "2026-12-03",
+    "JPMorgan Chase": "2026-12-03",
+    "Karat": "2026-12-03",
+    "KPMG India": "2026-12-03",
+    "Lean Technologies": "2026-12-03",
+    "LetsTransport": "2026-12-03",
+    "Linear": "2026-12-03",
+    "Lowe's India": "2026-12-03",
     "Lyzr": "2026-10-22",
-    "Mastercard": "2026-12-01",
-    "MBC Group (Shahid)": "2026-12-02",
-    "MBZUAI": "2026-12-02",
-    "Meesho": "2026-12-02",
-    "Mensa Brands (BRND.ME)": "2026-12-02",
-    "Microsoft": "2026-12-02",
-    "Mihup": "2026-12-02",
-    "Mindtickle": "2026-12-02",
-    "Mollie": "2026-12-02",
-    "MongoDB": "2026-12-02",
-    "Morgan Stanley": "2026-12-02",
+    "Mastercard": "2026-12-03",
+    "MBC Group (Shahid)": "2026-12-03",
+    "MBZUAI": "2026-12-03",
+    "Meesho": "2026-12-03",
+    "Mensa Brands (BRND.ME)": "2026-12-03",
+    "Microsoft": "2026-12-03",
+    "Mihup": "2026-12-03",
+    "Mindtickle": "2026-12-03",
+    "Mollie": "2026-12-03",
+    "MongoDB": "2026-12-03",
+    "Morgan Stanley": "2026-12-03",
     "Motorola Solutions": "2026-12-01",
-    "MyOperator": "2026-12-02",
-    "N26": "2026-12-02",
-    "Netomi": "2026-12-02",
-    "Netradyne": "2026-12-02",
-    "Neuron7.ai": "2026-12-02",
-    "Ninja Van": "2026-12-02",
-    "Nium": "2026-12-02",
-    "Noise": "2026-12-02",
-    "Notion": "2026-12-02",
-    "Nurix AI": "2026-12-02",
+    "MyOperator": "2026-12-03",
+    "N26": "2026-12-03",
+    "Netomi": "2026-12-03",
+    "Netradyne": "2026-12-03",
+    "Neuron7.ai": "2026-12-03",
+    "Ninja Van": "2026-12-03",
+    "Nium": "2026-12-03",
+    "Noise": "2026-12-03",
+    "Notion": "2026-12-03",
+    "Nurix AI": "2026-12-03",
     "NVIDIA": "2026-12-01",
-    "Observe.AI": "2026-12-02",
-    "OneTrust": "2026-12-02",
-    "Open Financial Technologies": "2026-12-02",
-    "OpenAI": "2026-12-02",
-    "Oracle": "2026-12-02",
-    "PayPal": "2026-12-02",
-    "Paytm": "2026-12-02",
-    "Perplexity": "2026-12-02",
-    "PhonePe": "2026-12-02",
-    "Photoroom": "2026-12-02",
-    "Pika": "2026-12-02",
-    "Polygon Labs": "2026-12-02",
-    "Postman": "2026-12-01",
-    "Presight": "2026-12-02",
+    "Observe.AI": "2026-12-03",
+    "OneTrust": "2026-12-03",
+    "Open Financial Technologies": "2026-12-03",
+    "OpenAI": "2026-12-03",
+    "Oracle": "2026-12-03",
+    "PayPal": "2026-12-03",
+    "Paytm": "2026-12-03",
+    "Perplexity": "2026-12-03",
+    "PhonePe": "2026-12-03",
+    "Photoroom": "2026-12-03",
+    "Pika": "2026-12-03",
+    "Polygon Labs": "2026-12-03",
+    "Postman": "2026-12-03",
+    "Presight": "2026-12-03",
     "PwC India": "2026-12-01",
-    "Qualcomm": "2026-12-01",
-    "Ramp": "2026-12-02",
-    "Razorpay": "2026-12-02",
-    "Rippling": "2026-12-02",
-    "Rubrik": "2026-12-02",
-    "Runway": "2026-12-02",
+    "Qualcomm": "2026-12-03",
+    "Ramp": "2026-12-03",
+    "Razorpay": "2026-12-03",
+    "Rippling": "2026-12-03",
+    "Rubrik": "2026-12-03",
+    "Runway": "2026-12-03",
     "Salesforce": "2026-12-01",
-    "Salla": "2026-12-02",
+    "Salla": "2026-12-03",
     "Samsung R&D India": "2026-12-01",
-    "Sarvam AI": "2026-12-02",
-    "Saviynt": "2026-12-02",
-    "Scale AI": "2026-12-02",
-    "ServiceNow": "2026-12-02",
-    "Shopflo": "2026-12-02",
-    "Sigmoid": "2026-12-02",
-    "Simpplr": "2026-12-02",
-    "Skyroot Aerospace": "2026-12-02",
-    "Slice": "2026-12-02",
-    "Snowflake": "2026-12-02",
-    "SpotDraft": "2026-12-02",
-    "Spotify": "2026-12-02",
-    "Sprinklr": "2026-12-01",
-    "Spyne": "2026-12-02",
-    "Stability AI": "2026-12-02",
-    "Swiggy": "2026-12-02",
-    "Synthesia": "2026-12-02",
-    "Talabat (Delivery Hero)": "2026-12-02",
-    "Tamara": "2026-12-02",
+    "Sarvam AI": "2026-12-03",
+    "Saviynt": "2026-12-03",
+    "Scale AI": "2026-12-03",
+    "ServiceNow": "2026-12-03",
+    "Shopflo": "2026-12-03",
+    "Sigmoid": "2026-12-03",
+    "Simpplr": "2026-12-03",
+    "Skyroot Aerospace": "2026-12-03",
+    "Slice": "2026-12-03",
+    "Snowflake": "2026-12-03",
+    "SpotDraft": "2026-12-03",
+    "Spotify": "2026-12-03",
+    "Sprinklr": "2026-12-03",
+    "Spyne": "2026-12-03",
+    "Stability AI": "2026-12-03",
+    "Swiggy": "2026-12-03",
+    "Synthesia": "2026-12-03",
+    "Talabat (Delivery Hero)": "2026-12-03",
+    "Tamara": "2026-12-03",
     "Target India": "2026-12-01",
-    "Thunes": "2026-12-02",
-    "TravClan": "2026-12-02",
-    "UiPath": "2026-12-02",
-    "Uniphore": "2026-12-01",
-    "Vedantu": "2026-12-02",
-    "Verse Innovation (Dailyhunt/Josh)": "2026-12-02",
+    "Thunes": "2026-12-03",
+    "TravClan": "2026-12-03",
+    "UiPath": "2026-12-03",
+    "Uniphore": "2026-12-03",
+    "Vedantu": "2026-12-03",
+    "Verse Innovation (Dailyhunt/Josh)": "2026-12-03",
     "Visa": "2026-12-01",
-    "VMware/Broadcom": "2026-12-01",
-    "Wells Fargo": "2026-12-02",
-    "Wing Assistant (M32 AI)": "2026-12-02",
-    "Wipro": "2026-12-02",
-    "Wise": "2026-12-02",
-    "Xendit": "2026-12-02",
-    "Yubi": "2026-12-02",
-    "Zendesk": "2026-12-01",
-    "Zenoti": "2026-12-02",
-    "Zensar": "2026-12-02",
-    "Zeta": "2026-12-02",
-    "Zetwerk": "2026-12-02",
-    "Ziina": "2026-12-02",
-    "Zluri": "2026-12-02"
+    "VMware/Broadcom": "2026-12-03",
+    "Wells Fargo": "2026-12-03",
+    "Wing Assistant (M32 AI)": "2026-12-03",
+    "Wipro": "2026-12-03",
+    "Wise": "2026-12-03",
+    "Xendit": "2026-12-03",
+    "Yubi": "2026-12-03",
+    "Zendesk": "2026-12-03",
+    "Zenoti": "2026-12-03",
+    "Zensar": "2026-12-03",
+    "Zeta": "2026-12-03",
+    "Zetwerk": "2026-12-03",
+    "Ziina": "2026-12-03",
+    "Zluri": "2026-12-03"
   }
 }

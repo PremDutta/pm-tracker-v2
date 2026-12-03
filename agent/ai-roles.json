@@ -1,22 +1,88 @@
 {
   "roles": [
     {
-      "id": "vc-lightspeed-4750360005",
+      "id": "amazon-10618753",
+      "title": "Principal Product Manager - Tech, AI-First Tools, International Seller Growth",
+      "company": "Amazon",
+      "location": "Hyderabad, Telangana, IND",
+      "url": "https://www.amazon.jobs/en/jobs/10618753/principal-product-manager-tech-ai-first-tools-international-seller-growth",
+      "source": "Amazon careers",
+      "level": "group",
+      "aiMatch": "title",
+      "firstSeen": "2026-12-03"
+    },
+    {
+      "id": "vc-peakxv-59397",
+      "title": "Product Manager - AI and Agentic",
+      "company": "Brightmoney",
+      "location": "Bangalore Division, Karnataka, India",
+      "url": "https://careers.kula.ai/brightmoney/59397",
+      "source": "VC board (Peak XV portfolio)",
+      "level": "pm",
+      "aiMatch": "title",
+      "firstSeen": "2026-12-03"
+    },
+    {
+      "id": "workday-fractal-/job/Bengaluru/Senior-Product-Manager---Cogentiq-CX_SR-47842",
+      "title": "Senior Product Manager - Cogentiq CX",
+      "company": "Fractal",
+      "location": "Bengaluru",
+      "url": "https://fractal.wd1.myworkdayjobs.com/Careers/job/Bengaluru/Senior-Product-Manager---Cogentiq-CX_SR-47842",
+      "source": "Workday (Fractal)",
+      "level": "senior",
+      "aiMatch": "company",
+      "firstSeen": "2026-12-03"
+    },
+    {
+      "id": "eightfold-qualcomm.com-446721996687",
+      "title": "Staff Product Manager - Smartphones and AI",
+      "company": "Qualcomm",
+      "location": "Hyderabad, Telangāna, India",
+      "url": "https://careers.qualcomm.com/careers/job/446721996687",
+      "source": "Qualcomm careers",
+      "level": "group",
+      "aiMatch": "title",
+      "firstSeen": "2026-12-03"
+    },
+    {
+      "id": "vc-peakxv-4750360005",
       "title": "Product Manager II - AI",
       "company": "Razorpay",
       "location": "Bengaluru",
       "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4750360005",
-      "source": "VC board (Lightspeed portfolio)",
+      "source": "VC board (Peak XV portfolio)",
       "level": "pm",
       "aiMatch": "title",
-      "firstSeen": "2026-12-02"
+      "firstSeen": "2026-12-03"
+    },
+    {
+      "id": "workday-zendesk-/job/Pune-India/Senior-Product-Manager_R33982",
+      "title": "Senior Product Manager",
+      "company": "Zendesk",
+      "location": "Pune, India",
+      "url": "https://zendesk.wd1.myworkdayjobs.com/zendesk/job/Pune-India/Senior-Product-Manager_R33982",
+      "source": "Workday (Zendesk)",
+      "level": "senior",
+      "aiMatch": "company",
+      "firstSeen": "2026-12-03"
+    },
+    {
+      "id": "workday-zendesk-/job/Pune-India/Senior-Product-Manager_R34220",
+      "title": "Senior Product Manager",
+      "company": "Zendesk",
+      "location": "Pune, India",
+      "url": "https://zendesk.wd1.myworkdayjobs.com/zendesk/job/Pune-India/Senior-Product-Manager_R34220",
+      "source": "Workday (Zendesk)",
+      "level": "senior",
+      "aiMatch": "company",
+      "firstSeen": "2026-12-03"
     },
     {
       "id": "vc-accel-101459348",
       "title": "Product Manager, Google One, AI Upgrades",
       "company": "Google",
       "location": "Bengaluru, Karnataka, India",
-      "url": "https://www.google.com/about/careers/applications/jobs/results/129588321587208902-product-manager-google-one-ai-upgrades?page=121",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/129588321587208902-product-manager-google-one-ai-upgrades?page=124",
       "source": "VC board (Accel portfolio)",
       "level": "pm",
       "aiMatch": "title",
@@ -53,17 +119,6 @@
       "source": "Greenhouse (InMobi)",
       "level": "pm",
       "aiMatch": "company",
-      "firstSeen": "2026-12-01"
-    },
-    {
-      "id": "vc-accel-100784292",
-      "title": "Lead/Principal Product Management - AI PDLC Coach",
-      "company": "Webroot",
-      "location": "Bengaluru, Karnataka, India, Hyderabad, Telangana, India",
-      "url": "https://careers.opentext.com/us/en/job/54383",
-      "source": "VC board (Accel portfolio)",
-      "level": "group",
-      "aiMatch": "title",
       "firstSeen": "2026-12-01"
     },
     {
