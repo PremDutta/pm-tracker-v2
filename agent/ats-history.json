@@ -634,7 +634,7 @@
           "eng": 34
         },
         "2026-12-03": {
-          "total": 76,
+          "total": 75,
           "eng": 33
         }
       },
@@ -1390,8 +1390,8 @@
           "eng": 1
         },
         "2026-12-03": {
-          "total": 4,
-          "eng": 2
+          "total": 5,
+          "eng": 3
         }
       },
       "pm": {}
@@ -1519,7 +1519,7 @@
           "eng": 74
         },
         "2026-12-03": {
-          "total": 162,
+          "total": 161,
           "eng": 74
         }
       },
@@ -2512,7 +2512,7 @@
           "eng": 36
         },
         "2026-12-03": {
-          "total": 137,
+          "total": 136,
           "eng": 36
         }
       },
@@ -3001,8 +3001,8 @@
           "eng": 437
         },
         "2026-12-03": {
-          "total": 870,
-          "eng": 441
+          "total": 874,
+          "eng": 444
         }
       },
       "pm": {
@@ -6141,7 +6141,7 @@
           "eng": 4
         },
         "2026-12-03": {
-          "total": 71,
+          "total": 72,
           "eng": 4
         }
       },
@@ -6664,8 +6664,7 @@
           "ids": [
             "amazon-10599305"
           ],
-          "lastSeen": "2026-11-23",
-          "closedOn": "2026-11-23"
+          "lastSeen": "2026-12-03"
         },
         "senior product manager technical amazon business analytics": {
           "ids": [
@@ -7267,14 +7266,6 @@
     },
     "Browserstack": {
       "daily": {
-        "2026-11-01": {
-          "total": 28,
-          "eng": 5
-        },
-        "2026-11-02": {
-          "total": 27,
-          "eng": 5
-        },
         "2026-11-03": {
           "total": 28,
           "eng": 5
@@ -7389,6 +7380,10 @@
         },
         "2026-12-01": {
           "total": 33,
+          "eng": 6
+        },
+        "2026-12-03": {
+          "total": 34,
           "eng": 6
         }
       },
@@ -9232,7 +9227,7 @@
         },
         "2026-12-03": {
           "total": 100,
-          "eng": 41
+          "eng": 39
         }
       },
       "pm": {
@@ -9710,7 +9705,7 @@
         },
         "2026-12-03": {
           "total": 100,
-          "eng": 10
+          "eng": 11
         }
       },
       "pm": {
@@ -9981,7 +9976,7 @@
           "eng": 3
         },
         "2026-12-03": {
-          "total": 9,
+          "total": 8,
           "eng": 1
         }
       },
@@ -10133,7 +10128,7 @@
         },
         "2026-12-03": {
           "total": 100,
-          "eng": 48
+          "eng": 46
         }
       },
       "pm": {
@@ -10906,7 +10901,7 @@
           "eng": 2
         },
         "2026-12-03": {
-          "total": 23,
+          "total": 22,
           "eng": 2
         }
       },
@@ -11341,8 +11336,8 @@
           "eng": 17
         },
         "2026-12-03": {
-          "total": 41,
-          "eng": 18
+          "total": 42,
+          "eng": 19
         }
       },
       "pm": {
@@ -12647,7 +12642,7 @@
           "spike": true
         },
         "2026-12-03": {
-          "total": 49,
+          "total": 48,
           "eng": 23
         }
       },
@@ -12802,7 +12797,8 @@
             "smartrecruiters-swiggy-6000000001530714",
             "smartrecruiters-swiggy-6000000001622773"
           ],
-          "lastSeen": "2026-12-03"
+          "lastSeen": "2026-12-03",
+          "closedOn": "2026-12-03"
         },
         "principal product manager": {
           "ids": [
@@ -14086,7 +14082,7 @@
           "eng": 14
         },
         "2026-12-03": {
-          "total": 37,
+          "total": 36,
           "eng": 14
         }
       },
@@ -14767,7 +14763,7 @@
           "eng": 14
         },
         "2026-12-03": {
-          "total": 57,
+          "total": 61,
           "eng": 16
         }
       },
@@ -14844,10 +14840,10 @@
         },
         "data product management consultant": {
           "ids": [
-            "workday-wf-/job/Bengaluru-India/Data-Product-Management-Consultant_R-579868"
+            "workday-wf-/job/Bengaluru-India/Data-Product-Management-Consultant_R-579868",
+            "workday-wf-/job/Bengaluru-India/Data-Product-Management-Consultant_R-589447"
           ],
-          "lastSeen": "2026-10-19",
-          "closedOn": "2026-10-19"
+          "lastSeen": "2026-12-03"
         },
         "product owner securities and prime services delivery": {
           "ids": [
@@ -14902,10 +14898,16 @@
         "senior data product management consultant": {
           "ids": [
             "workday-wf-/job/Bengaluru-India/Senior-Data-Product-Management-Consultant_R-583784-1",
-            "workday-wf-/job/PARAMUS-NJ/Senior-Data-Product-Management-Consultant_R-586784"
+            "workday-wf-/job/PARAMUS-NJ/Senior-Data-Product-Management-Consultant_R-586784",
+            "workday-wf-/job/Bengaluru-India/Senior-Data-Product-Management-Consultant_R-589224"
           ],
-          "lastSeen": "2026-11-21",
-          "closedOn": "2026-11-22"
+          "lastSeen": "2026-12-03"
+        },
+        "lead data product management consultant": {
+          "ids": [
+            "workday-wf-/job/Bengaluru-India/Lead-Data-Product-Management-Consultant_R-589634"
+          ],
+          "lastSeen": "2026-12-03"
         }
       }
     },
@@ -15032,8 +15034,8 @@
           "eng": 44
         },
         "2026-12-03": {
-          "total": 80,
-          "eng": 46
+          "total": 83,
+          "eng": 45
         }
       },
       "pm": {
@@ -15575,8 +15577,8 @@
           "eng": 22
         },
         "2026-12-03": {
-          "total": 46,
-          "eng": 22
+          "total": 45,
+          "eng": 21
         }
       },
       "pm": {
@@ -15597,7 +15599,6 @@
         },
         "principal product manager": {
           "ids": [
-            "eightfold-microsoft.com-1970393556998872",
             "eightfold-microsoft.com-1970393556997831",
             "eightfold-microsoft.com-1970393556944984",
             "eightfold-microsoft.com-1970393556999250",
@@ -15606,7 +15607,8 @@
             "eightfold-microsoft.com-1970393557038797",
             "eightfold-microsoft.com-1970393557040068",
             "eightfold-microsoft.com-1970393557073389",
-            "eightfold-microsoft.com-1970393557111076"
+            "eightfold-microsoft.com-1970393557111076",
+            "eightfold-microsoft.com-1970393557076498"
           ],
           "lastSeen": "2026-12-03"
         },
@@ -16346,7 +16348,7 @@
         },
         "2026-12-03": {
           "total": 879,
-          "eng": 553
+          "eng": 552
         }
       },
       "pm": {
@@ -18612,14 +18614,6 @@
     },
     "Motorola Solutions": {
       "daily": {
-        "2026-11-01": {
-          "total": 65,
-          "eng": 30
-        },
-        "2026-11-02": {
-          "total": 65,
-          "eng": 30
-        },
         "2026-11-03": {
           "total": 64,
           "eng": 28
@@ -18735,6 +18729,10 @@
         "2026-12-01": {
           "total": 59,
           "eng": 30
+        },
+        "2026-12-03": {
+          "total": 61,
+          "eng": 31
         }
       },
       "pm": {
@@ -18770,7 +18768,7 @@
           "ids": [
             "workday-motorolasolutions-/job/Bangalore-India/Technical-Product-Manager_R68278"
           ],
-          "lastSeen": "2026-12-01"
+          "lastSeen": "2026-12-03"
         },
         "technical product manager sensing solutions": {
           "ids": [
@@ -18784,37 +18782,49 @@
             "workday-motorolasolutions-/job/Bangalore-offsite-India/Oracle-Incentive-Compensation-Product-Owner_R69610",
             "workday-motorolasolutions-/job/Bangalore-offsite-India/Oracle-Incentive-Compensation-Product-Owner_R70485-1"
           ],
-          "lastSeen": "2026-12-01"
+          "lastSeen": "2026-12-03"
         },
         "director of product management electronic warfare": {
           "ids": [
             "workday-motorolasolutions-/job/Irvine-CA/Director-of-Product-Management---Electronic-Warfare--EW-_R70522"
           ],
-          "lastSeen": "2026-12-01"
+          "lastSeen": "2026-12-03"
         },
         "director of product management software spectrum dominance": {
           "ids": [
             "workday-motorolasolutions-/job/Irvine-CA/Director-of-Product-Management---Software---Spectrum-Dominance_R70527"
           ],
-          "lastSeen": "2026-12-01"
+          "lastSeen": "2026-12-03"
         },
         "director of product management tactical communications integrated solutions": {
           "ids": [
             "workday-motorolasolutions-/job/Irvine-CA/Director-of-Product-Management---Tactical-Communications---Integrated-Solutions_R70525"
           ],
-          "lastSeen": "2026-12-01"
+          "lastSeen": "2026-12-03"
         },
         "technical product manager sensing integrated solutions": {
           "ids": [
             "workday-motorolasolutions-/job/Irvine-CA/Technical-Product-Manager---Sensing-Integrated-Solutions_R70947"
           ],
-          "lastSeen": "2026-12-01"
+          "lastSeen": "2026-12-03"
         },
         "technical product manager electronic warfare sensing solutions": {
           "ids": [
             "workday-motorolasolutions-/job/Irvine-CA/Technical-Product-Manager---Electronic-Warfare--EW----Sensing-Solutions_R70946"
           ],
-          "lastSeen": "2026-12-01"
+          "lastSeen": "2026-12-03"
+        },
+        "technical product manager integrated solutions": {
+          "ids": [
+            "workday-motorolasolutions-/job/Irvine-CA/Technical-Product-Manager---Integrated-Solutions_R71076"
+          ],
+          "lastSeen": "2026-12-03"
+        },
+        "technical product manager spectrum dominance": {
+          "ids": [
+            "workday-motorolasolutions-/job/Irvine-CA/Technical-Product-Manager---Spectrum-Dominance_R71078"
+          ],
+          "lastSeen": "2026-12-03"
         }
       }
     },
@@ -19690,7 +19700,7 @@
           "eng": 55
         },
         "2026-12-03": {
-          "total": 230,
+          "total": 229,
           "eng": 56
         }
       },
@@ -19903,8 +19913,8 @@
           "eng": 216
         },
         "2026-12-03": {
-          "total": 740,
-          "eng": 216
+          "total": 739,
+          "eng": 215
         }
       },
       "pm": {
@@ -20208,8 +20218,8 @@
           "eng": 17
         },
         "2026-12-03": {
-          "total": 70,
-          "eng": 18
+          "total": 71,
+          "eng": 19
         }
       },
       "pm": {
@@ -20363,8 +20373,8 @@
           "eng": 9
         },
         "2026-12-03": {
-          "total": 43,
-          "eng": 8
+          "total": 42,
+          "eng": 7
         }
       },
       "pm": {
@@ -20644,8 +20654,8 @@
           "eng": 204
         },
         "2026-12-03": {
-          "total": 389,
-          "eng": 206
+          "total": 388,
+          "eng": 205
         }
       },
       "pm": {
@@ -22131,7 +22141,7 @@
           "eng": 130
         },
         "2026-12-03": {
-          "total": 514,
+          "total": 513,
           "eng": 128
         }
       },
@@ -22624,7 +22634,7 @@
           "eng": 9
         },
         "2026-12-03": {
-          "total": 84,
+          "total": 83,
           "eng": 9
         }
       },
@@ -22910,7 +22920,7 @@
           "eng": 1
         },
         "2026-12-03": {
-          "total": 87,
+          "total": 88,
           "eng": 1
         }
       },
@@ -23047,7 +23057,7 @@
         },
         "2026-12-03": {
           "total": 100,
-          "eng": 24
+          "eng": 23
         }
       },
       "pm": {
@@ -23077,7 +23087,8 @@
           "ids": [
             "smartrecruiters-grab-744000162425429"
           ],
-          "lastSeen": "2026-12-03"
+          "lastSeen": "2026-12-03",
+          "closedOn": "2026-12-03"
         },
         "lead product manager transaction platform": {
           "ids": [
@@ -23577,7 +23588,7 @@
           "eng": 1
         },
         "2026-12-03": {
-          "total": 128,
+          "total": 122,
           "eng": 1
         }
       },
@@ -24187,8 +24198,8 @@
           "eng": 10
         },
         "2026-12-03": {
-          "total": 36,
-          "eng": 9
+          "total": 35,
+          "eng": 8
         }
       },
       "pm": {
@@ -24503,8 +24514,8 @@
           "eng": 1
         },
         "2026-12-03": {
-          "total": 15,
-          "eng": 2
+          "total": 17,
+          "eng": 3
         }
       },
       "pm": {
@@ -24800,8 +24811,8 @@
           "eng": 62
         },
         "2026-12-03": {
-          "total": 247,
-          "eng": 67
+          "total": 246,
+          "eng": 66
         }
       },
       "pm": {
@@ -25199,8 +25210,8 @@
           "eng": 138
         },
         "2026-12-03": {
-          "total": 254,
-          "eng": 135
+          "total": 253,
+          "eng": 134
         }
       },
       "pm": {

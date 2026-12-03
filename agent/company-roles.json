@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-03T00:50:17.049Z",
+  "scannedAt": "2026-12-03T06:25:28.308Z",
   "roles": {
     "Amazon": [
       {
@@ -33,6 +33,14 @@
         "url": "https://www.amazon.jobs/en/jobs/10563526/principal-product-manager-retail-business-services-rbs-cost-to-serve",
         "level": "group",
         "firstSeen": "2026-09-30"
+      },
+      {
+        "id": "amazon-10599305",
+        "title": "Principal Product Manager, Technical, Customer Anecdote Miner (CAM)",
+        "location": "Bengaluru, Karnataka, IND",
+        "url": "https://www.amazon.jobs/en/jobs/10599305/principal-product-manager-technical-customer-anecdote-miner-cam",
+        "level": "group",
+        "firstSeen": "2026-12-03"
       },
       {
         "id": "amazon-10601744",
@@ -331,6 +339,14 @@
         "firstSeen": "2026-09-30"
       },
       {
+        "id": "amazon-10521530",
+        "title": "Sr. Product Manager - Tech, India Ads ",
+        "location": "Bengaluru, Karnataka, IND",
+        "url": "https://www.amazon.jobs/en/jobs/10521530/sr-product-manager-tech-india-ads",
+        "level": "senior",
+        "firstSeen": "2026-09-30"
+      },
+      {
         "id": "amazon-10531340",
         "title": "Sr. Product Manager - Tech, India Ads ",
         "location": "Bengaluru, Karnataka, IND",
@@ -343,14 +359,6 @@
         "title": "Sr. Product Manager - Tech, India Ads ",
         "location": "Bengaluru, Karnataka, IND",
         "url": "https://www.amazon.jobs/en/jobs/10523477/sr-product-manager-tech-india-ads",
-        "level": "senior",
-        "firstSeen": "2026-09-30"
-      },
-      {
-        "id": "amazon-10521530",
-        "title": "Sr. Product Manager - Tech, India Ads ",
-        "location": "Bengaluru, Karnataka, IND",
-        "url": "https://www.amazon.jobs/en/jobs/10521530/sr-product-manager-tech-india-ads",
         "level": "senior",
         "firstSeen": "2026-09-30"
       },
@@ -897,6 +905,22 @@
     ],
     "Microsoft": [
       {
+        "id": "eightfold-microsoft.com-1970393557076498",
+        "title": "Principal Product Manager",
+        "location": "India, Telangana, Hyderabad",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557076498",
+        "level": "group",
+        "firstSeen": "2026-11-27"
+      },
+      {
+        "id": "eightfold-microsoft.com-1970393557040068",
+        "title": "Principal Product Manager",
+        "location": "India, Telangana, Hyderabad",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557040068",
+        "level": "group",
+        "firstSeen": "2026-11-06"
+      },
+      {
         "id": "eightfold-microsoft.com-1970393557111076",
         "title": "Principal Product Manager",
         "location": "India, Karnataka, Bangalore",
@@ -919,22 +943,6 @@
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557073389",
         "level": "group",
         "firstSeen": "2026-11-20"
-      },
-      {
-        "id": "eightfold-microsoft.com-1970393557076498",
-        "title": "Principal Product Manager",
-        "location": "India, Telangana, Hyderabad",
-        "url": "https://apply.careers.microsoft.com/careers/job/1970393557076498",
-        "level": "group",
-        "firstSeen": "2026-11-27"
-      },
-      {
-        "id": "eightfold-microsoft.com-1970393557040068",
-        "title": "Principal Product Manager",
-        "location": "India, Telangana, Hyderabad",
-        "url": "https://apply.careers.microsoft.com/careers/job/1970393557040068",
-        "level": "group",
-        "firstSeen": "2026-11-06"
       },
       {
         "id": "eightfold-microsoft.com-1970393557040071",
@@ -1457,16 +1465,6 @@
         "firstSeen": "2026-10-05"
       }
     ],
-    "Swiggy": [
-      {
-        "id": "smartrecruiters-swiggy-6000000001622773",
-        "title": "Senior Product Manager",
-        "location": "Bengaluru, KA, India",
-        "url": "https://jobs.smartrecruiters.com/SWIGGY/6000000001622773",
-        "level": "senior",
-        "firstSeen": "2026-12-03"
-      }
-    ],
     "Target India": [
       {
         "id": "workday-target-/job/BangaloreIndia/Product-Manager---Organic-Social_R0000481753",
@@ -1555,6 +1553,40 @@
         "firstSeen": "2026-11-18"
       }
     ],
+    "Wells Fargo": [
+      {
+        "id": "workday-wf-/job/Bengaluru-India/Data-Product-Management-Consultant_R-589447",
+        "title": "Data Product Management Consultant",
+        "location": "Bengaluru, India",
+        "url": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Bengaluru-India/Data-Product-Management-Consultant_R-589447",
+        "level": "pm",
+        "firstSeen": "2026-12-03"
+      },
+      {
+        "id": "workday-wf-/job/Bengaluru-India/Data-Product-Management-Consultant_R-588235",
+        "title": "Data Product Management Consultant",
+        "location": "Bengaluru, India",
+        "url": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Bengaluru-India/Data-Product-Management-Consultant_R-588235",
+        "level": "pm",
+        "firstSeen": "2026-12-03"
+      },
+      {
+        "id": "workday-wf-/job/Bengaluru-India/Lead-Data-Product-Management-Consultant_R-589634",
+        "title": "Lead Data Product Management Consultant",
+        "location": "Bengaluru, India",
+        "url": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Bengaluru-India/Lead-Data-Product-Management-Consultant_R-589634",
+        "level": "group",
+        "firstSeen": "2026-12-03"
+      },
+      {
+        "id": "workday-wf-/job/Bengaluru-India/Senior-Data-Product-Management-Consultant_R-589224",
+        "title": "Senior Data Product Management Consultant",
+        "location": "Bengaluru, India",
+        "url": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Bengaluru-India/Senior-Data-Product-Management-Consultant_R-589224",
+        "level": "senior",
+        "firstSeen": "2026-12-03"
+      }
+    ],
     "Wing Assistant (M32 AI)": [
       {
         "id": "lever-getwingapp-9d79c468-5413-4451-8020-8531588f29a1",
@@ -1635,18 +1667,18 @@
         "firstSeen": "2026-09-30"
       },
       {
-        "id": "zoho-go-yubi-66789000036412626",
-        "title": "Senior Product Manager",
-        "location": "Bangalore South, India",
-        "url": "https://go-yubi.zohorecruit.in/jobs/Careers/66789000036412626/Senior-Product-Manager?source=CareerSite",
-        "level": "senior",
-        "firstSeen": "2026-09-30"
-      },
-      {
         "id": "zoho-go-yubi-66789000016213700",
         "title": "Senior Product Manager",
         "location": "Chennai, India",
         "url": "https://go-yubi.zohorecruit.in/jobs/Careers/66789000016213700/Senior-Product-Manager?source=CareerSite",
+        "level": "senior",
+        "firstSeen": "2026-09-30"
+      },
+      {
+        "id": "zoho-go-yubi-66789000036412626",
+        "title": "Senior Product Manager",
+        "location": "Bangalore South, India",
+        "url": "https://go-yubi.zohorecruit.in/jobs/Careers/66789000036412626/Senior-Product-Manager?source=CareerSite",
         "level": "senior",
         "firstSeen": "2026-09-30"
       }
@@ -1753,7 +1785,7 @@
     "Ashby": "2026-12-03",
     "Atlan": "2026-12-03",
     "Autodesk": "2026-12-03",
-    "Browserstack": "2026-12-01",
+    "Browserstack": "2026-12-03",
     "Careem": "2026-12-03",
     "Carousell": "2026-12-03",
     "Celonis": "2026-12-03",
@@ -1818,7 +1850,7 @@
     "Mollie": "2026-12-03",
     "MongoDB": "2026-12-03",
     "Morgan Stanley": "2026-12-03",
-    "Motorola Solutions": "2026-12-01",
+    "Motorola Solutions": "2026-12-03",
     "MyOperator": "2026-12-03",
     "N26": "2026-12-03",
     "Netomi": "2026-12-03",
