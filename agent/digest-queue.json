@@ -1,33 +1,6 @@
 {
   "jobs": [
     {
-      "id": "oracle-jpmc.fa.oraclecloud.com-210796619",
-      "title": "Product Owner - AI and Large Language Models (LLM) - Associate",
-      "company": "JPMorgan Chase",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210796619",
-      "source": "JPMorgan Chase careers",
-      "queuedOn": "2026-10-21"
-    },
-    {
-      "id": "vc-accel-97577696",
-      "title": "Senior Product Manager - Forge (Developer Platform)",
-      "company": "Atlassian",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://join.atlassian.com/jobs/27274?lang=en-us",
-      "source": "VC board (Accel portfolio)",
-      "queuedOn": "2026-10-21"
-    },
-    {
-      "id": "vc-accel-97577513",
-      "title": "Principal Technical Product Manager - Commerce (Billing & Monetization)",
-      "company": "Atlassian",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://join.atlassian.com/jobs/27217?lang=en-us",
-      "source": "VC board (Accel portfolio)",
-      "queuedOn": "2026-10-21"
-    },
-    {
       "id": "vc-accel-97577497",
       "title": "Principal Product Manager (CMK/Encryption Platform)",
       "company": "Atlassian",
@@ -3617,15 +3590,36 @@
       "url": "https://www.salesforce.com/company/careers/jobs/JR369576/product-management-director-employee-service/",
       "source": "VC board (Accel portfolio)",
       "queuedOn": "2026-12-04"
+    },
+    {
+      "id": "amazon-10613805",
+      "title": "Sr Product Manager - Tech, Basket Building",
+      "company": "Amazon",
+      "location": "Bengaluru, Karnataka, IND",
+      "url": "https://www.amazon.jobs/en/jobs/10613805/sr-product-manager-tech-basket-building",
+      "source": "Amazon careers",
+      "queuedOn": "2026-12-04"
+    },
+    {
+      "id": "amazon-10619801",
+      "title": "Sr. Product Manager, Seller Performance, External Fulfillment",
+      "company": "Amazon",
+      "location": "Bengaluru, Karnataka, IND",
+      "url": "https://www.amazon.jobs/en/jobs/10619801/sr-product-manager-seller-performance-external-fulfillment",
+      "source": "Amazon careers",
+      "queuedOn": "2026-12-04"
+    },
+    {
+      "id": "workday-wf-/job/Bengaluru-India/Lead-Digital-Product-Manager_R-586139-1",
+      "title": "Lead Digital Product Manager",
+      "company": "Wells Fargo",
+      "location": "Bengaluru, India",
+      "url": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Bengaluru-India/Lead-Digital-Product-Manager_R-586139-1",
+      "source": "Workday (Wells Fargo)",
+      "queuedOn": "2026-12-04"
     }
   ],
   "signals": [
-    {
-      "type": "eng_spike",
-      "company": "Oracle",
-      "date": "2026-11-08",
-      "detail": "87 engineering openings vs a usual 56"
-    },
     {
       "type": "eng_spike",
       "company": "Netradyne",
@@ -4354,6 +4348,15 @@
       "company": "Target India",
       "date": "2026-12-04",
       "detail": "15 engineering openings vs a usual 10"
+    },
+    {
+      "type": "reopened",
+      "company": "Wells Fargo",
+      "date": "2026-12-04",
+      "title": "Lead Digital Product Manager",
+      "url": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Bengaluru-India/Lead-Digital-Product-Manager_R-586139-1",
+      "id": "workday-wf-/job/Bengaluru-India/Lead-Digital-Product-Manager_R-586139-1",
+      "detail": "closed 2026-11-24, reposted today"
     }
   ],
   "reminders": {}
