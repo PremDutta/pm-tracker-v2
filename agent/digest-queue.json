@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "vc-accel-97577497",
-      "title": "Principal Product Manager (CMK/Encryption Platform)",
-      "company": "Atlassian",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://join.atlassian.com/jobs/27197?lang=en-us",
-      "source": "VC board (Accel portfolio)",
-      "queuedOn": "2026-10-21"
-    },
-    {
       "id": "vc-accel-97577464",
       "title": "Senior Product Manager - IT Operations",
       "company": "Atlassian",
@@ -3617,6 +3608,15 @@
       "url": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Bengaluru-India/Lead-Digital-Product-Manager_R-586139-1",
       "source": "Workday (Wells Fargo)",
       "queuedOn": "2026-12-04"
+    },
+    {
+      "id": "vc-lightspeed-522134",
+      "title": "Product Manager",
+      "company": "Zepto",
+      "location": "Bangalore",
+      "url": "https://www.instahyre.com/job-522134-product-manager-at-zepto-bangalore/",
+      "source": "VC board (Lightspeed portfolio)",
+      "queuedOn": "2026-12-05"
     }
   ],
   "signals": [

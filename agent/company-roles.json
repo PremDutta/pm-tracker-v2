@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-04T07:34:30.029Z",
+  "scannedAt": "2026-12-04T20:24:39.955Z",
   "roles": {
     "Amazon": [
       {
@@ -513,14 +513,6 @@
     ],
     "GoKwik": [
       {
-        "id": "keka-gokwik-168890",
-        "title": "Senior Product Manager",
-        "location": "Bangalore",
-        "url": "https://gokwik.keka.com/careers/jobdetails/168890",
-        "level": "senior",
-        "firstSeen": "2026-12-03"
-      },
-      {
         "id": "keka-gokwik-168878",
         "title": "Senior Product Manager",
         "location": "Bangalore",
@@ -577,6 +569,14 @@
         "firstSeen": "2026-11-29"
       },
       {
+        "id": "sf-careers.hcltech.com-169138",
+        "title": "Data Product Manager",
+        "location": "Chennai",
+        "url": "https://careers.hcltech.com/job/Data-Product-Manager/169138-en_US/",
+        "level": "pm",
+        "firstSeen": "2026-11-29"
+      },
+      {
         "id": "sf-careers.hcltech.com-162176",
         "title": "Product Manager/ Product Lead",
         "location": "Noida",
@@ -591,14 +591,6 @@
         "url": "https://careers.hcltech.com/job/Product-Manager-Product-Lead/178154-en_US/",
         "level": "group",
         "firstSeen": "2026-10-08"
-      },
-      {
-        "id": "sf-careers.hcltech.com-159765",
-        "title": "Product Manager/ Product Lead",
-        "location": "Noida",
-        "url": "https://careers.hcltech.com/job/Product-Manager-Product-Lead/159765-en_US/",
-        "level": "group",
-        "firstSeen": "2026-09-30"
       },
       {
         "id": "sf-careers.hcltech.com-158041",
@@ -621,6 +613,14 @@
         "title": "Product Manager/ Product Lead",
         "location": "Noida",
         "url": "https://careers.hcltech.com/job/Product-Manager-Product-Lead/158038-en_US/",
+        "level": "group",
+        "firstSeen": "2026-09-30"
+      },
+      {
+        "id": "sf-careers.hcltech.com-159765",
+        "title": "Product Manager/ Product Lead",
+        "location": "Noida",
+        "url": "https://careers.hcltech.com/job/Product-Manager-Product-Lead/159765-en_US/",
         "level": "group",
         "firstSeen": "2026-09-30"
       },
