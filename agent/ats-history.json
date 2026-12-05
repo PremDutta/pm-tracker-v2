@@ -6151,7 +6151,7 @@
           "eng": 5
         },
         "2026-12-05": {
-          "total": 71,
+          "total": 72,
           "eng": 5
         }
       },
@@ -8246,14 +8246,6 @@
     },
     "Fractal": {
       "daily": {
-        "2026-11-03": {
-          "total": 41,
-          "eng": 31
-        },
-        "2026-11-04": {
-          "total": 43,
-          "eng": 33
-        },
         "2026-11-05": {
           "total": 43,
           "eng": 33
@@ -8365,6 +8357,10 @@
         "2026-12-03": {
           "total": 43,
           "eng": 30
+        },
+        "2026-12-05": {
+          "total": 43,
+          "eng": 30
         }
       },
       "pm": {
@@ -8379,7 +8375,7 @@
           "ids": [
             "workday-fractal-/job/Bengaluru/Senior-Product-Manager---Cogentiq-CX_SR-47842"
           ],
-          "lastSeen": "2026-12-03"
+          "lastSeen": "2026-12-05"
         }
       }
     },
@@ -9259,7 +9255,7 @@
         },
         "2026-12-05": {
           "total": 100,
-          "eng": 42
+          "eng": 41
         }
       },
       "pm": {
@@ -9738,7 +9734,7 @@
         },
         "2026-12-05": {
           "total": 100,
-          "eng": 10
+          "eng": 11
         }
       },
       "pm": {
@@ -10466,8 +10462,8 @@
           "eng": 7
         },
         "2026-12-05": {
-          "total": 183,
-          "eng": 8
+          "total": 184,
+          "eng": 9
         }
       },
       "pm": {
@@ -11971,10 +11967,6 @@
     },
     "Mastercard": {
       "daily": {
-        "2026-11-04": {
-          "total": 127,
-          "eng": 70
-        },
         "2026-11-05": {
           "total": 130,
           "eng": 71
@@ -12090,6 +12082,10 @@
         "2026-12-04": {
           "total": 55,
           "eng": 34
+        },
+        "2026-12-05": {
+          "total": 53,
+          "eng": 33
         }
       },
       "pm": {
@@ -12146,13 +12142,13 @@
           "ids": [
             "workday-mastercard-/job/Shanghai-China/Director--Product-Management_R-291279"
           ],
-          "lastSeen": "2026-12-04"
+          "lastSeen": "2026-12-05"
         },
         "specialist product manager": {
           "ids": [
             "workday-mastercard-/job/Pune-India/Specialist-Product-Manager_R-290356"
           ],
-          "lastSeen": "2026-12-04"
+          "lastSeen": "2026-12-05"
         },
         "director product management technical ai transformation": {
           "ids": [
@@ -12171,7 +12167,7 @@
             "workday-mastercard-/job/Pune-India/Lead-Product-Manager--Technical_R-291502",
             "workday-mastercard-/job/Pune-India/Lead-Product-Manager--Technical_R-289419"
           ],
-          "lastSeen": "2026-12-04"
+          "lastSeen": "2026-12-05"
         },
         "manager product management product resilience": {
           "ids": [
@@ -12233,7 +12229,7 @@
           "ids": [
             "workday-mastercard-/job/Pune-India/Senior-Specialist-Product-Manager_R-290092"
           ],
-          "lastSeen": "2026-12-04"
+          "lastSeen": "2026-12-05"
         },
         "lead product manager 2": {
           "ids": [
@@ -13232,22 +13228,6 @@
     },
     "Salesforce": {
       "daily": {
-        "2026-11-01": {
-          "total": 95,
-          "eng": 34
-        },
-        "2026-11-02": {
-          "total": 90,
-          "eng": 32
-        },
-        "2026-11-03": {
-          "total": 104,
-          "eng": 31
-        },
-        "2026-11-04": {
-          "total": 106,
-          "eng": 31
-        },
         "2026-11-05": {
           "total": 105,
           "eng": 31
@@ -13355,6 +13335,10 @@
         "2026-12-01": {
           "total": 105,
           "eng": 31
+        },
+        "2026-12-05": {
+          "total": 109,
+          "eng": 32
         }
       },
       "pm": {
@@ -13370,7 +13354,7 @@
             "workday-salesforce-/job/New-York---New-York/Senior-Product-Manager--Emerging-Technology_JR355248",
             "workday-salesforce-/job/New-York---New-York/Senior-Product-Manager--Emerging-Technology_JR363267"
           ],
-          "lastSeen": "2026-12-01"
+          "lastSeen": "2026-12-05"
         },
         "senior product manager finance systems workday": {
           "ids": [
@@ -13418,7 +13402,19 @@
           "ids": [
             "workday-salesforce-/job/Indiana---Indianapolis/Director--Product-Renewals-Partner_JR368527"
           ],
-          "lastSeen": "2026-12-01"
+          "lastSeen": "2026-12-05"
+        },
+        "director product management core platform": {
+          "ids": [
+            "workday-salesforce-/job/California---San-Francisco/Director--Product-Management--Core-Platform_JR369486"
+          ],
+          "lastSeen": "2026-12-05"
+        },
+        "product management director": {
+          "ids": [
+            "workday-salesforce-/job/India---Hyderabad/Product-Management-Director--Employee-Service-_JR369576"
+          ],
+          "lastSeen": "2026-12-05"
         }
       }
     },
@@ -15055,7 +15051,7 @@
           "eng": 46
         },
         "2026-12-05": {
-          "total": 84,
+          "total": 85,
           "eng": 45
         }
       },
@@ -15513,10 +15509,6 @@
     },
     "Microsoft": {
       "daily": {
-        "2026-11-04": {
-          "total": 58,
-          "eng": 28
-        },
         "2026-11-05": {
           "total": 57,
           "eng": 28
@@ -15600,6 +15592,10 @@
         "2026-12-04": {
           "total": 46,
           "eng": 23
+        },
+        "2026-12-05": {
+          "total": 45,
+          "eng": 22
         }
       },
       "pm": {
@@ -15616,7 +15612,7 @@
             "eightfold-microsoft.com-1970393557041938",
             "eightfold-microsoft.com-1970393557075027"
           ],
-          "lastSeen": "2026-12-04"
+          "lastSeen": "2026-12-05"
         },
         "principal product manager": {
           "ids": [
@@ -15631,7 +15627,7 @@
             "eightfold-microsoft.com-1970393557111076",
             "eightfold-microsoft.com-1970393557076498"
           ],
-          "lastSeen": "2026-12-04"
+          "lastSeen": "2026-12-05"
         },
         "product manager ii": {
           "ids": [
@@ -17135,10 +17131,6 @@
     },
     "Autodesk": {
       "daily": {
-        "2026-11-04": {
-          "total": 0,
-          "eng": 0
-        },
         "2026-11-05": {
           "total": 0,
           "eng": 0
@@ -17252,6 +17244,10 @@
           "eng": 0
         },
         "2026-12-04": {
+          "total": 0,
+          "eng": 0
+        },
+        "2026-12-05": {
           "total": 0,
           "eng": 0
         }
@@ -18487,7 +18483,7 @@
           "eng": 189
         },
         "2026-12-05": {
-          "total": 433,
+          "total": 432,
           "eng": 189
         }
       },
@@ -21210,14 +21206,6 @@
     },
     "Sprinklr": {
       "daily": {
-        "2026-11-03": {
-          "total": 19,
-          "eng": 2
-        },
-        "2026-11-04": {
-          "total": 20,
-          "eng": 2
-        },
         "2026-11-05": {
           "total": 20,
           "eng": 2
@@ -21327,6 +21315,10 @@
           "eng": 2
         },
         "2026-12-03": {
+          "total": 17,
+          "eng": 2
+        },
+        "2026-12-05": {
           "total": 17,
           "eng": 2
         }
@@ -21668,10 +21660,6 @@
     },
     "Zendesk": {
       "daily": {
-        "2026-11-04": {
-          "total": 21,
-          "eng": 7
-        },
         "2026-11-05": {
           "total": 21,
           "eng": 7
@@ -21787,6 +21775,10 @@
         "2026-12-04": {
           "total": 17,
           "eng": 5
+        },
+        "2026-12-05": {
+          "total": 17,
+          "eng": 5
         }
       },
       "pm": {
@@ -21794,7 +21786,7 @@
           "ids": [
             "workday-zendesk-/job/Pune-India/Senior-Product-Manager_R33982"
           ],
-          "lastSeen": "2026-12-04"
+          "lastSeen": "2026-12-05"
         }
       }
     },
@@ -22199,7 +22191,7 @@
           "eng": 129
         },
         "2026-12-05": {
-          "total": 517,
+          "total": 519,
           "eng": 128
         }
       },

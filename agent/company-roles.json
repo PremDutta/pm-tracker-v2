@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-05T06:22:16.859Z",
+  "scannedAt": "2026-12-05T11:00:12.990Z",
   "roles": {
     "Amazon": [
       {
@@ -195,6 +195,14 @@
         "firstSeen": "2026-09-30"
       },
       {
+        "id": "amazon-10499561",
+        "title": "Senior Product Manager, Amazon Now",
+        "location": "Bengaluru, Karnataka, IND",
+        "url": "https://www.amazon.jobs/en/jobs/10499561/senior-product-manager-amazon-now",
+        "level": "senior",
+        "firstSeen": "2026-12-05"
+      },
+      {
         "id": "amazon-10576706",
         "title": "Senior Product Manager, Amazon Now",
         "location": "Bengaluru, Karnataka, IND",
@@ -315,18 +323,18 @@
         "firstSeen": "2026-09-30"
       },
       {
-        "id": "amazon-10531340",
-        "title": "Sr. Product Manager - Tech, India Ads ",
-        "location": "Bengaluru, Karnataka, IND",
-        "url": "https://www.amazon.jobs/en/jobs/10531340/sr-product-manager-tech-india-ads",
-        "level": "senior",
-        "firstSeen": "2026-09-30"
-      },
-      {
         "id": "amazon-10523477",
         "title": "Sr. Product Manager - Tech, India Ads ",
         "location": "Bengaluru, Karnataka, IND",
         "url": "https://www.amazon.jobs/en/jobs/10523477/sr-product-manager-tech-india-ads",
+        "level": "senior",
+        "firstSeen": "2026-09-30"
+      },
+      {
+        "id": "amazon-10531340",
+        "title": "Sr. Product Manager - Tech, India Ads ",
+        "location": "Bengaluru, Karnataka, IND",
+        "url": "https://www.amazon.jobs/en/jobs/10531340/sr-product-manager-tech-india-ads",
         "level": "senior",
         "firstSeen": "2026-09-30"
       },
@@ -907,14 +915,6 @@
         "firstSeen": "2026-12-02"
       },
       {
-        "id": "eightfold-microsoft.com-1970393557073389",
-        "title": "Principal Product Manager",
-        "location": "India, Karnataka, Bangalore",
-        "url": "https://apply.careers.microsoft.com/careers/job/1970393557073389",
-        "level": "group",
-        "firstSeen": "2026-11-20"
-      },
-      {
         "id": "eightfold-microsoft.com-1970393557038797",
         "title": "Principal Product Manager",
         "location": "India, Telangana, Hyderabad; India, Karnataka, Bangalore",
@@ -923,12 +923,12 @@
         "firstSeen": "2026-11-18"
       },
       {
-        "id": "eightfold-microsoft.com-1970393557040071",
-        "title": "Senior Product Manager",
-        "location": "India, Telangana, Hyderabad",
-        "url": "https://apply.careers.microsoft.com/careers/job/1970393557040071",
-        "level": "senior",
-        "firstSeen": "2026-12-03"
+        "id": "eightfold-microsoft.com-1970393557073389",
+        "title": "Principal Product Manager",
+        "location": "India, Karnataka, Bangalore",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557073389",
+        "level": "group",
+        "firstSeen": "2026-11-20"
       },
       {
         "id": "eightfold-microsoft.com-1970393557075027",
@@ -937,6 +937,14 @@
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557075027",
         "level": "senior",
         "firstSeen": "2026-11-21"
+      },
+      {
+        "id": "eightfold-microsoft.com-1970393557040071",
+        "title": "Senior Product Manager",
+        "location": "India, Telangana, Hyderabad",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557040071",
+        "level": "senior",
+        "firstSeen": "2026-12-03"
       }
     ],
     "Mihup": [
@@ -1413,6 +1421,16 @@
         "firstSeen": "2026-10-05"
       }
     ],
+    "Salesforce": [
+      {
+        "id": "workday-salesforce-/job/India---Hyderabad/Product-Management-Director--Employee-Service-_JR369576",
+        "title": "Product Management Director (Employee Service)",
+        "location": "India - Hyderabad",
+        "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Product-Management-Director--Employee-Service-_JR369576",
+        "level": "leadership",
+        "firstSeen": "2026-12-05"
+      }
+    ],
     "Sarvam AI": [
       {
         "id": "ashby-sarvam-c4bb3b2c-7608-4d57-8761-650b4222ac13",
@@ -1776,7 +1794,7 @@
     "Asana": "2026-12-05",
     "Ashby": "2026-12-05",
     "Atlan": "2026-12-05",
-    "Autodesk": "2026-12-04",
+    "Autodesk": "2026-12-05",
     "Browserstack": "2026-12-03",
     "Careem": "2026-12-05",
     "Carousell": "2026-12-05",
@@ -1801,7 +1819,7 @@
     "Emergent": "2026-12-05",
     "Figma": "2026-12-05",
     "Foodics": "2026-12-05",
-    "Fractal": "2026-12-03",
+    "Fractal": "2026-12-05",
     "Freshworks": "2026-12-05",
     "Funding Societies": "2026-12-05",
     "GitLab": "2026-12-05",
@@ -1831,12 +1849,12 @@
     "Linear": "2026-12-05",
     "Lowe's India": "2026-12-04",
     "Lyzr": "2026-10-22",
-    "Mastercard": "2026-12-04",
+    "Mastercard": "2026-12-05",
     "MBC Group (Shahid)": "2026-12-05",
     "MBZUAI": "2026-12-05",
     "Meesho": "2026-12-05",
     "Mensa Brands (BRND.ME)": "2026-12-05",
-    "Microsoft": "2026-12-04",
+    "Microsoft": "2026-12-05",
     "Mihup": "2026-12-05",
     "Mindtickle": "2026-12-05",
     "Mollie": "2026-12-05",
@@ -1875,7 +1893,7 @@
     "Rippling": "2026-12-05",
     "Rubrik": "2026-12-05",
     "Runway": "2026-12-05",
-    "Salesforce": "2026-12-01",
+    "Salesforce": "2026-12-05",
     "Salla": "2026-12-05",
     "Samsung R&D India": "2026-12-01",
     "Sarvam AI": "2026-12-05",
@@ -1890,7 +1908,7 @@
     "Snowflake": "2026-12-05",
     "SpotDraft": "2026-12-05",
     "Spotify": "2026-12-05",
-    "Sprinklr": "2026-12-03",
+    "Sprinklr": "2026-12-05",
     "Spyne": "2026-12-05",
     "Stability AI": "2026-12-05",
     "Swiggy": "2026-12-05",
@@ -1912,7 +1930,7 @@
     "Wise": "2026-12-05",
     "Xendit": "2026-12-05",
     "Yubi": "2026-12-05",
-    "Zendesk": "2026-12-04",
+    "Zendesk": "2026-12-05",
     "Zenoti": "2026-12-05",
     "Zensar": "2026-12-05",
     "Zeta": "2026-12-05",

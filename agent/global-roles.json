@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-05T06:22:16.894Z",
+  "scannedAt": "2026-12-05T11:00:13.026Z",
   "roles": [
     {
       "id": "ashby-openai-d6870f09-938d-4fc8-bdbe-7f557b3c659c",
@@ -134,6 +134,19 @@
       "firstSeen": "2026-12-04"
     },
     {
+      "id": "greenhouse-mongodb-8439002",
+      "title": "Senior Director, Product Analytics",
+      "company": "MongoDB",
+      "location": "New York City; United States",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8439002",
+      "source": "Greenhouse (MongoDB)",
+      "level": "leadership",
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-04"
+    },
+    {
       "id": "greenhouse-mongodb-8443388",
       "title": "Senior Director, Product Analytics",
       "company": "MongoDB",
@@ -144,19 +157,6 @@
       "regions": [
         "ireland",
         "europe"
-      ],
-      "firstSeen": "2026-12-04"
-    },
-    {
-      "id": "greenhouse-mongodb-8439002",
-      "title": "Senior Director, Product Analytics",
-      "company": "MongoDB",
-      "location": "New York City; United States",
-      "url": "https://www.mongodb.com/careers/job/?gh_jid=8439002",
-      "source": "Greenhouse (MongoDB)",
-      "level": "leadership",
-      "regions": [
-        "us"
       ],
       "firstSeen": "2026-12-04"
     },
