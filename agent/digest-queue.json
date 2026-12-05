@@ -1,33 +1,6 @@
 {
   "jobs": [
     {
-      "id": "vc-accel-97577464",
-      "title": "Senior Product Manager - IT Operations",
-      "company": "Atlassian",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://join.atlassian.com/jobs/27326?lang=en-us",
-      "source": "VC board (Accel portfolio)",
-      "queuedOn": "2026-10-21"
-    },
-    {
-      "id": "lever-nium-f37f91b1-9894-4516-a84d-9dc9cb22ec1e",
-      "title": "Staff Product Manager  – Digital Assets",
-      "company": "Nium",
-      "location": "Bangalore",
-      "url": "https://jobs.lever.co/nium/f37f91b1-9894-4516-a84d-9dc9cb22ec1e",
-      "source": "Lever (Nium)",
-      "queuedOn": "2026-10-21"
-    },
-    {
-      "id": "greenhouse-xendit-8032565003",
-      "title": "Senior Product Manager - XenPlatform",
-      "company": "Xendit",
-      "location": "Bangalore, India ; Jakarta, Indonesia; Kuala Lumpur, Malaysia; Manila, Philippines; Mumbai, India; Singapore, Singapore",
-      "url": "https://job-boards.greenhouse.io/xendit/jobs/8032565003",
-      "source": "Greenhouse (Xendit)",
-      "queuedOn": "2026-10-21"
-    },
-    {
       "id": "govt-notice-6fe5fdb672a5d54c",
       "title": "Program Manager (AI) Delhi",
       "company": "National e-Governance Division",
@@ -3617,15 +3590,36 @@
       "url": "https://www.instahyre.com/job-522134-product-manager-at-zepto-bangalore/",
       "source": "VC board (Lightspeed portfolio)",
       "queuedOn": "2026-12-05"
+    },
+    {
+      "id": "ashby-openai-d6870f09-938d-4fc8-bdbe-7f557b3c659c",
+      "title": "Product Manager, ChatGPT Sites",
+      "company": "OpenAI",
+      "location": "San Francisco",
+      "url": "https://jobs.ashbyhq.com/openai/d6870f09-938d-4fc8-bdbe-7f557b3c659c",
+      "source": "Ashby (OpenAI)",
+      "queuedOn": "2026-12-05"
+    },
+    {
+      "id": "oracle-eeho.fa.us2.oraclecloud.com-352817",
+      "title": "Principal Product Manager",
+      "company": "Oracle",
+      "location": "BENGALURU, KARNATAKA, India",
+      "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352817",
+      "source": "Oracle careers",
+      "queuedOn": "2026-12-05"
+    },
+    {
+      "id": "vc-peakxv-a661d39c-f90a-4623-a615-e4d7d382984f",
+      "title": "Senior Product Manager -Retention and Post-Order Experience",
+      "company": "Purplle",
+      "location": "Mumbai, Maharashtra, India",
+      "url": "https://purplle.turbohire.co/job/publicjobs/c0foZR5GTQC_klwUPadr6o8gHWZotZedTKqgID9m9LNGmcNQvGwC6Tr5UwbZsAlx",
+      "source": "VC board (Peak XV portfolio)",
+      "queuedOn": "2026-12-05"
     }
   ],
   "signals": [
-    {
-      "type": "eng_spike",
-      "company": "Netradyne",
-      "date": "2026-11-09",
-      "detail": "23 engineering openings vs a usual 14"
-    },
     {
       "type": "reopened",
       "company": "Asana",
@@ -4357,6 +4351,12 @@
       "url": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Bengaluru-India/Lead-Digital-Product-Manager_R-586139-1",
       "id": "workday-wf-/job/Bengaluru-India/Lead-Digital-Product-Manager_R-586139-1",
       "detail": "closed 2026-11-24, reposted today"
+    },
+    {
+      "type": "eng_spike",
+      "company": "Nium",
+      "date": "2026-12-05",
+      "detail": "6 engineering openings vs a usual 1"
     }
   ],
   "reminders": {}

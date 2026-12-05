@@ -2,6 +2,12 @@
   "signals": [
     {
       "type": "eng_spike",
+      "company": "Nium",
+      "date": "2026-12-05",
+      "detail": "6 engineering openings vs a usual 1"
+    },
+    {
+      "type": "eng_spike",
       "company": "Adobe",
       "date": "2026-12-04",
       "detail": "24 engineering openings vs a usual 16"
@@ -1560,99 +1566,6 @@
       "url": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Bengaluru-India/Product-Manager_R-581330",
       "id": "workday-wf-/job/Bengaluru-India/Product-Manager_R-581330",
       "detail": "closed 2026-11-04, reposted today"
-    },
-    {
-      "type": "funding",
-      "company": "Decision Models Go Live, GIVA",
-      "title": "Decision Models Go Live, GIVA Nets $103 Mn & More",
-      "url": "https://inc42.com/buzz/decision-models-go-live-giva-nets-103-mn-more/",
-      "date": "2026-11-04",
-      "detail": "via Inc42"
-    },
-    {
-      "type": "funding",
-      "company": "EloElo Group",
-      "title": "EloElo Group raises $80 Mn in Series C led by Hornbill Capital, NBCUniversal",
-      "url": "https://entrackr.com/news/eloelo-group-raises-80-mn-in-series-c-led-by-hornbill-capital-nbcuniversal-12780928",
-      "date": "2026-11-04",
-      "detail": "via Entrackr"
-    },
-    {
-      "type": "funding",
-      "company": "EloElo Group",
-      "title": "EloElo Group raises $80M in Series C led by Hornbill Capital and NBCUniversal",
-      "url": "https://yourstory.com/2026/11/eloelo-group-raises-80-million-series-c-led-by-hornbill-capital-nbcuniversal",
-      "date": "2026-11-04",
-      "detail": "via YourStory"
-    },
-    {
-      "type": "eng_spike",
-      "company": "GoKwik",
-      "date": "2026-11-04",
-      "detail": "10 engineering openings vs a usual 1"
-    },
-    {
-      "type": "eng_spike",
-      "company": "Netradyne",
-      "date": "2026-11-04",
-      "detail": "23 engineering openings vs a usual 14"
-    },
-    {
-      "type": "funding",
-      "company": "OneStack",
-      "title": "Fintech infra startup OneStack raises Rs 12.5 Cr from Shepherd's Hill, others",
-      "url": "https://entrackr.com/snippets/fintech-infra-startup-onestack-raises-rs-125-cr-from-shepherds-hill-others-12782259",
-      "date": "2026-11-04",
-      "detail": "via Entrackr"
-    },
-    {
-      "type": "eng_spike",
-      "company": "Oracle",
-      "date": "2026-11-04",
-      "detail": "88 engineering openings vs a usual 4"
-    },
-    {
-      "type": "funding",
-      "company": "Peppermint Robotics",
-      "title": "Peppermint Robotics raises Rs 100 Cr in Pre-Series B led by pi Ventures, Crane Venture Partners",
-      "url": "https://entrackr.com/news/peppermint-robotics-raises-rs-100-cr-in-pre-series-b-led-by-pi-ventures-crane-venture-partners-12781643",
-      "date": "2026-11-04",
-      "detail": "via Entrackr"
-    },
-    {
-      "type": "funding",
-      "company": "Peppermint Robotics",
-      "title": "Peppermint Robotics bags Rs 100 Cr in pre-Series B funding round",
-      "url": "https://yourstory.com/2026/11/peppermint-robotics-bags-rs-100-cr-in-pre-series-b-funding-round",
-      "date": "2026-11-04",
-      "detail": "via YourStory"
-    },
-    {
-      "type": "reopened",
-      "company": "PhonePe",
-      "date": "2026-11-04",
-      "title": "Senior Product Manager",
-      "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000005504",
-      "id": "smartrecruiters-PHONEPELIMITED-1000000000005504",
-      "detail": "closed 2026-10-30, reposted today"
-    },
-    {
-      "type": "reopened",
-      "company": "ServiceNow",
-      "date": "2026-11-04",
-      "title": "Sr Staff Inbound Product Manager (Armis/Veza)",
-      "url": "https://jobs.smartrecruiters.com/ServiceNow/744000159570123",
-      "id": "smartrecruiters-ServiceNow-744000159570123",
-      "detail": "closed 2026-10-28, reposted today"
-    },
-    {
-      "type": "reopened",
-      "company": "Wells Fargo",
-      "date": "2026-11-04",
-      "title": "Product Manager",
-      "url": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Bengaluru-India/Product-Manager_R-575589",
-      "id": "workday-wf-/job/Bengaluru-India/Product-Manager_R-575589",
-      "detail": "closed 2026-11-03, reposted today"
     }
   ]
 }
