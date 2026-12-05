@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-05T11:00:12.990Z",
+  "scannedAt": "2026-12-05T19:57:47.288Z",
   "roles": {
     "Amazon": [
       {
@@ -323,18 +323,18 @@
         "firstSeen": "2026-09-30"
       },
       {
-        "id": "amazon-10523477",
-        "title": "Sr. Product Manager - Tech, India Ads ",
-        "location": "Bengaluru, Karnataka, IND",
-        "url": "https://www.amazon.jobs/en/jobs/10523477/sr-product-manager-tech-india-ads",
-        "level": "senior",
-        "firstSeen": "2026-09-30"
-      },
-      {
         "id": "amazon-10531340",
         "title": "Sr. Product Manager - Tech, India Ads ",
         "location": "Bengaluru, Karnataka, IND",
         "url": "https://www.amazon.jobs/en/jobs/10531340/sr-product-manager-tech-india-ads",
+        "level": "senior",
+        "firstSeen": "2026-09-30"
+      },
+      {
+        "id": "amazon-10523477",
+        "title": "Sr. Product Manager - Tech, India Ads ",
+        "location": "Bengaluru, Karnataka, IND",
+        "url": "https://www.amazon.jobs/en/jobs/10523477/sr-product-manager-tech-india-ads",
         "level": "senior",
         "firstSeen": "2026-09-30"
       },
@@ -795,16 +795,6 @@
         "firstSeen": "2026-09-30"
       }
     ],
-    "Lowe's India": [
-      {
-        "id": "workday-lowes-/job/Bengaluru/Lead-product-Manager_JR-02712540",
-        "title": "Lead Product Manager",
-        "location": "Bengaluru",
-        "url": "https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Bengaluru/Lead-product-Manager_JR-02712540",
-        "level": "group",
-        "firstSeen": "2026-12-04"
-      }
-    ],
     "Mastercard": [
       {
         "id": "workday-mastercard-/job/Pune-India/Lead-Product-Manager--Technical_R-289419",
@@ -1104,14 +1094,6 @@
       }
     ],
     "Oracle": [
-      {
-        "id": "oracle-eeho.fa.us2.oraclecloud.com-352459",
-        "title": "Principal Product Manager",
-        "location": "BENGALURU, KARNATAKA, India",
-        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352459",
-        "level": "group",
-        "firstSeen": "2026-12-03"
-      },
       {
         "id": "oracle-eeho.fa.us2.oraclecloud.com-352460",
         "title": "Principal Product Manager",
@@ -1784,7 +1766,7 @@
   },
   "lastRead": {
     "Accenture": "2026-12-01",
-    "Adobe": "2026-12-04",
+    "Adobe": "2026-12-05",
     "Adyen": "2026-12-05",
     "AI71": "2026-12-05",
     "Airwallex": "2026-12-05",
@@ -1795,11 +1777,11 @@
     "Ashby": "2026-12-05",
     "Atlan": "2026-12-05",
     "Autodesk": "2026-12-05",
-    "Browserstack": "2026-12-03",
+    "Browserstack": "2026-12-05",
     "Careem": "2026-12-05",
     "Carousell": "2026-12-05",
     "Celonis": "2026-12-05",
-    "Cisco": "2026-12-04",
+    "Cisco": "2026-12-05",
     "Cohere": "2026-12-05",
     "Composio": "2026-12-05",
     "Confluent": "2026-12-05",
@@ -1807,7 +1789,7 @@
     "CRED": "2026-12-05",
     "Crypto.com": "2026-12-05",
     "Databricks": "2026-12-05",
-    "DBS Bank": "2026-12-01",
+    "DBS Bank": "2026-12-05",
     "Deepgram": "2026-12-05",
     "Descript": "2026-12-05",
     "Dhan": "2026-10-28",
@@ -1847,7 +1829,7 @@
     "Lean Technologies": "2026-12-05",
     "LetsTransport": "2026-12-05",
     "Linear": "2026-12-05",
-    "Lowe's India": "2026-12-04",
+    "Lowe's India": "2026-12-05",
     "Lyzr": "2026-10-22",
     "Mastercard": "2026-12-05",
     "MBC Group (Shahid)": "2026-12-05",

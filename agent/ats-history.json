@@ -358,7 +358,7 @@
           "eng": 287
         },
         "2026-12-05": {
-          "total": 668,
+          "total": 667,
           "eng": 288
         }
       },
@@ -5905,10 +5905,6 @@
     },
     "Cisco": {
       "daily": {
-        "2026-11-04": {
-          "total": 12,
-          "eng": 7
-        },
         "2026-11-05": {
           "total": 11,
           "eng": 7
@@ -6022,6 +6018,10 @@
           "eng": 5
         },
         "2026-12-04": {
+          "total": 9,
+          "eng": 5
+        },
+        "2026-12-05": {
           "total": 9,
           "eng": 5
         }
@@ -7292,14 +7292,6 @@
     },
     "Browserstack": {
       "daily": {
-        "2026-11-03": {
-          "total": 28,
-          "eng": 5
-        },
-        "2026-11-04": {
-          "total": 28,
-          "eng": 6
-        },
         "2026-11-05": {
           "total": 28,
           "eng": 6
@@ -7411,6 +7403,10 @@
         "2026-12-03": {
           "total": 34,
           "eng": 6
+        },
+        "2026-12-05": {
+          "total": 35,
+          "eng": 8
         }
       },
       "pm": {}
@@ -8107,10 +8103,6 @@
     },
     "Lowe's India": {
       "daily": {
-        "2026-11-04": {
-          "total": 13,
-          "eng": 4
-        },
         "2026-11-05": {
           "total": 14,
           "eng": 4
@@ -8226,6 +8218,10 @@
         "2026-12-04": {
           "total": 11,
           "eng": 2
+        },
+        "2026-12-05": {
+          "total": 10,
+          "eng": 2
         }
       },
       "pm": {
@@ -8240,7 +8236,8 @@
           "ids": [
             "workday-lowes-/job/Bengaluru/Lead-product-Manager_JR-02712540"
           ],
-          "lastSeen": "2026-12-04"
+          "lastSeen": "2026-12-04",
+          "closedOn": "2026-12-05"
         }
       }
     },
@@ -8381,10 +8378,6 @@
     },
     "Adobe": {
       "daily": {
-        "2026-11-04": {
-          "total": 45,
-          "eng": 17
-        },
         "2026-11-05": {
           "total": 44,
           "eng": 16
@@ -8506,6 +8499,11 @@
         },
         "2026-12-04": {
           "total": 66,
+          "eng": 24,
+          "spike": true
+        },
+        "2026-12-05": {
+          "total": 61,
           "eng": 24,
           "spike": true
         }
@@ -9255,7 +9253,7 @@
         },
         "2026-12-05": {
           "total": 100,
-          "eng": 41
+          "eng": 42
         }
       },
       "pm": {
@@ -9734,7 +9732,7 @@
         },
         "2026-12-05": {
           "total": 100,
-          "eng": 11
+          "eng": 12
         }
       },
       "pm": {
@@ -10178,7 +10176,8 @@
           "ids": [
             "oracle-eeho.fa.us2.oraclecloud.com-340889",
             "oracle-eeho.fa.us2.oraclecloud.com-340054",
-            "oracle-eeho.fa.us2.oraclecloud.com-352459"
+            "oracle-eeho.fa.us2.oraclecloud.com-352459",
+            "oracle-eeho.fa.us2.oraclecloud.com-352460"
           ],
           "lastSeen": "2026-12-05"
         },
@@ -12084,7 +12083,7 @@
           "eng": 34
         },
         "2026-12-05": {
-          "total": 53,
+          "total": 51,
           "eng": 33
         }
       },
@@ -15051,8 +15050,8 @@
           "eng": 46
         },
         "2026-12-05": {
-          "total": 85,
-          "eng": 45
+          "total": 83,
+          "eng": 43
         }
       },
       "pm": {
@@ -19413,7 +19412,7 @@
           "eng": 42
         },
         "2026-12-05": {
-          "total": 97,
+          "total": 96,
           "eng": 42
         }
       },
@@ -23294,22 +23293,6 @@
     },
     "DBS Bank": {
       "daily": {
-        "2026-11-01": {
-          "total": 117,
-          "eng": 5
-        },
-        "2026-11-02": {
-          "total": 119,
-          "eng": 5
-        },
-        "2026-11-03": {
-          "total": 119,
-          "eng": 5
-        },
-        "2026-11-04": {
-          "total": 119,
-          "eng": 5
-        },
         "2026-11-05": {
           "total": 117,
           "eng": 5
@@ -23417,6 +23400,10 @@
         "2026-12-01": {
           "total": 125,
           "eng": 7
+        },
+        "2026-12-05": {
+          "total": 125,
+          "eng": 7
         }
       },
       "pm": {
@@ -23439,7 +23426,7 @@
             "workday-dbs-/job/Singapore---Central/SVP--Wealth-Lending-Product-Manager---Private-Banking--Consumer-Banking-Group_WD88673",
             "workday-dbs-/job/Singapore---Central/SVP--Wealth-Lending-Product-Manager---Private-Banking--Consumer-Banking-Group_WD90692"
           ],
-          "lastSeen": "2026-12-01"
+          "lastSeen": "2026-12-05"
         },
         "avp product manager consumer banking group": {
           "ids": [
@@ -23466,7 +23453,7 @@
           "ids": [
             "workday-dbs-/job/Singapore---Central/VP---AVP--Regional-Product-Manager---Funds--Consumer-Banking-Group_WD86061"
           ],
-          "lastSeen": "2026-12-01"
+          "lastSeen": "2026-12-05"
         },
         "vp product manager consumer banking group": {
           "ids": [
@@ -23480,7 +23467,7 @@
             "workday-dbs-/job/Singapore---Central/VP--Product-Manager--Managed-Solutions--Private-Banking--Consumer-Banking-Group_WD90036",
             "workday-dbs-/job/Singapore---Central/VP--Product-Manager--Managed-Solutions--Private-Banking--Consumer-Banking-Group_WD90864"
           ],
-          "lastSeen": "2026-12-01"
+          "lastSeen": "2026-12-05"
         },
         "vice president regional product manager wealth lending consumer banking group": {
           "ids": [
@@ -23493,13 +23480,14 @@
           "ids": [
             "workday-dbs-/job/Singapore---Central/AVP-Senior-Associate--Product-Manager--Consumer-Deposits---Consumer-Banking-Group_WD90129-1"
           ],
-          "lastSeen": "2026-12-01"
+          "lastSeen": "2026-12-05"
         },
         "vp product owner cum business lead global financial markets operations group operations group coo": {
           "ids": [
             "workday-dbs-/job/Singapore---East/AVP-VP--Product-Owner-cum-Business-Lead--Global-Financial-Markets-Operations--Group-Operations--Group-COO_WD89337"
           ],
-          "lastSeen": "2026-12-01"
+          "lastSeen": "2026-12-01",
+          "closedOn": "2026-12-05"
         },
         "vp gi product manager bancassurance advisory channels consumer banking group": {
           "ids": [
@@ -23512,7 +23500,7 @@
           "ids": [
             "workday-dbs-/job/Singapore---Central/AVP--Sr-Associate---Specialist--Consumer-Banking-Group--Mortgage-Acquisition-Product-Manager_WD90080"
           ],
-          "lastSeen": "2026-12-01"
+          "lastSeen": "2026-12-05"
         }
       }
     },
@@ -24398,7 +24386,7 @@
         },
         "2026-12-05": {
           "total": 100,
-          "eng": 8
+          "eng": 7
         }
       },
       "pm": {
@@ -24573,7 +24561,7 @@
           "eng": 2
         },
         "2026-12-05": {
-          "total": 18,
+          "total": 19,
           "eng": 2
         }
       },
@@ -26655,7 +26643,7 @@
         },
         "2026-12-05": {
           "total": 100,
-          "eng": 17
+          "eng": 18
         }
       },
       "pm": {

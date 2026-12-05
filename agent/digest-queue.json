@@ -1,24 +1,6 @@
 {
   "jobs": [
     {
-      "id": "greenhouse-figma-6228774004",
-      "title": "Product Manager, Figma Pattern Library ",
-      "company": "Figma",
-      "location": "San Francisco, CA • New York, NY • United States",
-      "url": "https://boards.greenhouse.io/figma/jobs/6228774004?gh_jid=6228774004",
-      "source": "Greenhouse (Figma)",
-      "queuedOn": "2026-10-21"
-    },
-    {
-      "id": "lever-paytm-e09a1fc4-47e2-4c49-b17e-6993b958d6ef",
-      "title": "Product Management - AI Payments",
-      "company": "Paytm",
-      "location": "Noida, Uttar Pradesh",
-      "url": "https://jobs.lever.co/paytm/e09a1fc4-47e2-4c49-b17e-6993b958d6ef",
-      "source": "Lever (Paytm)",
-      "queuedOn": "2026-10-21"
-    },
-    {
       "id": "vc-accel-97629725",
       "title": "Product Manager -II",
       "company": "Swiftkey",
@@ -3615,18 +3597,27 @@
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Product-Management-Director--Employee-Service-_JR369576",
       "source": "Workday (Salesforce)",
       "queuedOn": "2026-12-05"
+    },
+    {
+      "id": "vc-accel-102105802",
+      "title": "Principal Product Manager",
+      "company": "OPOWER",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobearch/jobs/352817",
+      "source": "VC board (Accel portfolio)",
+      "queuedOn": "2026-12-06"
+    },
+    {
+      "id": "vc-accel-102088011",
+      "title": "Senior Product Manager, Google Pay",
+      "company": "Google",
+      "location": "Bengaluru, Karnataka, India, Hyderabad, Telangana, India",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/114814561801904838-senior-product-manager-google-pay?page=62",
+      "source": "VC board (Accel portfolio)",
+      "queuedOn": "2026-12-06"
     }
   ],
   "signals": [
-    {
-      "type": "reopened",
-      "company": "Asana",
-      "date": "2026-11-10",
-      "title": "Product Manager",
-      "url": "https://www.asana.com/jobs/apply/7586966?gh_jid=7586966",
-      "id": "greenhouse-asana-7586966",
-      "detail": "closed 2026-10-09, reposted today"
-    },
     {
       "type": "eng_spike",
       "company": "Netradyne",
@@ -4355,6 +4346,12 @@
       "company": "Nium",
       "date": "2026-12-05",
       "detail": "6 engineering openings vs a usual 1"
+    },
+    {
+      "type": "eng_spike",
+      "company": "Adobe",
+      "date": "2026-12-05",
+      "detail": "24 engineering openings vs a usual 16"
     }
   ],
   "reminders": {}
