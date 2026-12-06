@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "vc-accel-97629725",
-      "title": "Product Manager -II",
-      "company": "Swiftkey",
-      "location": "Noida, Uttar Pradesh, India",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557041935",
-      "source": "VC board (Accel portfolio)",
-      "queuedOn": "2026-10-21"
-    },
-    {
       "id": "ashby-Ashby-40320f3a-9d7d-4d53-a30e-a1bf7d74793b",
       "title": "Staff Product Manager",
       "company": "Ashby",
@@ -3615,15 +3606,18 @@
       "url": "https://www.google.com/about/careers/applications/jobs/results/114814561801904838-senior-product-manager-google-pay?page=62",
       "source": "VC board (Accel portfolio)",
       "queuedOn": "2026-12-06"
+    },
+    {
+      "id": "workday-visa-/job/IN---Bengaluru-India/Sr-Consultant--Technical-Product-Management--8-to-12-years--Card-Issuance-_REF090961W",
+      "title": "Sr. Consultant, Technical Product Management (8 to 12 years, Card)",
+      "company": "Visa",
+      "location": "IN - Bengaluru, India",
+      "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Sr-Consultant--Technical-Product-Management--8-to-12-years--Card-Issuance-_REF090961W",
+      "source": "Workday (Visa)",
+      "queuedOn": "2026-12-06"
     }
   ],
   "signals": [
-    {
-      "type": "eng_spike",
-      "company": "Netradyne",
-      "date": "2026-11-10",
-      "detail": "23 engineering openings vs a usual 14"
-    },
     {
       "type": "reopened",
       "company": "ServiceNow",
@@ -4352,6 +4346,12 @@
       "company": "Adobe",
       "date": "2026-12-05",
       "detail": "24 engineering openings vs a usual 16"
+    },
+    {
+      "type": "eng_spike",
+      "company": "Nium",
+      "date": "2026-12-06",
+      "detail": "6 engineering openings vs a usual 1"
     }
   ],
   "reminders": {}

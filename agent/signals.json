@@ -2,6 +2,12 @@
   "signals": [
     {
       "type": "eng_spike",
+      "company": "Nium",
+      "date": "2026-12-06",
+      "detail": "6 engineering openings vs a usual 1"
+    },
+    {
+      "type": "eng_spike",
       "company": "Adobe",
       "date": "2026-12-05",
       "detail": "24 engineering openings vs a usual 16"
@@ -1484,94 +1490,6 @@
       "url": "https://jobs.smartrecruiters.com/ServiceNow/744000159985479",
       "id": "smartrecruiters-ServiceNow-744000159985479",
       "detail": "closed 2026-10-21, reposted today"
-    },
-    {
-      "type": "eng_spike",
-      "company": "Accenture",
-      "date": "2026-11-05",
-      "detail": "119 engineering openings vs a usual 44"
-    },
-    {
-      "type": "funding",
-      "company": "altM",
-      "title": "altM raises $10.3M in Series A funding led by Rainmatter, Mela Ventures",
-      "url": "https://yourstory.com/2026/11/altm-raises-103m-series-a-funding-rainmatter-mela-ventures",
-      "date": "2026-11-05",
-      "detail": "via YourStory"
-    },
-    {
-      "type": "funding",
-      "company": "altM",
-      "title": "Specialty chemicals startup altM raises $10.3 Mn led by Rainmatter, Mela Ventures",
-      "url": "https://entrackr.com/news/specialty-chemicals-startup-altm-raises-103-mn-led-by-rainmatter-mela-ventures-12784954",
-      "date": "2026-11-05",
-      "detail": "via Entrackr"
-    },
-    {
-      "type": "funding",
-      "company": "Cosmoserve",
-      "title": "Spacetech startup Cosmoserve raises $6M in seed round",
-      "url": "https://yourstory.com/2026/11/spacetech-startup-cosmoserve-raises-6-million-in-seed-round",
-      "date": "2026-11-05",
-      "detail": "via YourStory"
-    },
-    {
-      "type": "funding",
-      "company": "Cosmoserve Space",
-      "title": "Spacetech startup Cosmoserve Space raises $6 Mn in seed round",
-      "url": "https://entrackr.com/snippets/spacetech-startup-cosmoserve-space-raises-6-mn-in-seed-round-12787035",
-      "date": "2026-11-05",
-      "detail": "via Entrackr"
-    },
-    {
-      "type": "eng_spike",
-      "company": "GoKwik",
-      "date": "2026-11-05",
-      "detail": "8 engineering openings vs a usual 2"
-    },
-    {
-      "type": "eng_spike",
-      "company": "Netradyne",
-      "date": "2026-11-05",
-      "detail": "23 engineering openings vs a usual 14"
-    },
-    {
-      "type": "eng_spike",
-      "company": "Oracle",
-      "date": "2026-11-05",
-      "detail": "88 engineering openings vs a usual 4"
-    },
-    {
-      "type": "reopened",
-      "company": "ServiceNow",
-      "date": "2026-11-05",
-      "title": "Sr Staff Product Manager - Network Security (Armis/Veza)",
-      "url": "https://jobs.smartrecruiters.com/ServiceNow/744000159830299",
-      "id": "smartrecruiters-ServiceNow-744000159830299",
-      "detail": "closed 2026-10-12, reposted today"
-    },
-    {
-      "type": "eng_spike",
-      "company": "Talabat (Delivery Hero)",
-      "date": "2026-11-05",
-      "detail": "11 engineering openings vs a usual 6"
-    },
-    {
-      "type": "funding",
-      "company": "Venomics AI",
-      "title": "Bio-tech startup Venomics AI raises $2.7 Mn in pre-seed round",
-      "url": "https://entrackr.com/snippets/bio-tech-startup-venomics-ai-raises-27-mn-in-pre-seed-round-12785718",
-      "date": "2026-11-05",
-      "detail": "via Entrackr"
-    },
-    {
-      "type": "reopened",
-      "company": "Wells Fargo",
-      "date": "2026-11-05",
-      "title": "Product Manager",
-      "url": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Bengaluru-India/Product-Manager_R-581330",
-      "id": "workday-wf-/job/Bengaluru-India/Product-Manager_R-581330",
-      "detail": "closed 2026-11-04, reposted today"
     }
   ]
 }
