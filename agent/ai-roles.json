@@ -1,6 +1,28 @@
 {
   "roles": [
     {
+      "id": "vc-lightspeed-229de84f-34fb-45c2-9ec7-b3bb4abd0984",
+      "title": "Associate Product Manager",
+      "company": "Gushwork",
+      "location": "Bengaluru",
+      "url": "https://jobs.lever.co/gushwork/229de84f-34fb-45c2-9ec7-b3bb4abd0984",
+      "source": "VC board (Lightspeed portfolio)",
+      "level": "pm",
+      "aiMatch": "company",
+      "firstSeen": "2026-12-06"
+    },
+    {
+      "id": "vc-lightspeed-c4bb3b2c-7608-4d57-8761-650b4222ac13",
+      "title": "Product Manager",
+      "company": "Sarvam AI",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://jobs.ashbyhq.com/sarvam/c4bb3b2c-7608-4d57-8761-650b4222ac13",
+      "source": "VC board (Lightspeed portfolio)",
+      "level": "pm",
+      "aiMatch": "company",
+      "firstSeen": "2026-12-06"
+    },
+    {
       "id": "vc-peakxv-59397",
       "title": "Product Manager - AI and Agentic",
       "company": "Brightmoney",
