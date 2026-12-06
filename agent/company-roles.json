@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-06T10:41:10.647Z",
+  "scannedAt": "2026-12-06T19:57:33.513Z",
   "roles": {
     "Amazon": [
       {
@@ -331,18 +331,18 @@
         "firstSeen": "2026-09-30"
       },
       {
-        "id": "amazon-10523477",
-        "title": "Sr. Product Manager - Tech, India Ads ",
-        "location": "Bengaluru, Karnataka, IND",
-        "url": "https://www.amazon.jobs/en/jobs/10523477/sr-product-manager-tech-india-ads",
-        "level": "senior",
-        "firstSeen": "2026-09-30"
-      },
-      {
         "id": "amazon-10521530",
         "title": "Sr. Product Manager - Tech, India Ads ",
         "location": "Bengaluru, Karnataka, IND",
         "url": "https://www.amazon.jobs/en/jobs/10521530/sr-product-manager-tech-india-ads",
+        "level": "senior",
+        "firstSeen": "2026-09-30"
+      },
+      {
+        "id": "amazon-10523477",
+        "title": "Sr. Product Manager - Tech, India Ads ",
+        "location": "Bengaluru, Karnataka, IND",
+        "url": "https://www.amazon.jobs/en/jobs/10523477/sr-product-manager-tech-india-ads",
         "level": "senior",
         "firstSeen": "2026-09-30"
       },
@@ -1071,14 +1071,6 @@
     ],
     "Oracle": [
       {
-        "id": "oracle-eeho.fa.us2.oraclecloud.com-352460",
-        "title": "Principal Product Manager",
-        "location": "BENGALURU, KARNATAKA, India",
-        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352460",
-        "level": "group",
-        "firstSeen": "2026-12-03"
-      },
-      {
         "id": "oracle-eeho.fa.us2.oraclecloud.com-352817",
         "title": "Principal Product Manager",
         "location": "BENGALURU, KARNATAKA, India",
@@ -1744,7 +1736,7 @@
     "Asana": "2026-12-06",
     "Ashby": "2026-12-06",
     "Atlan": "2026-12-06",
-    "Autodesk": "2026-12-05",
+    "Autodesk": "2026-12-06",
     "Browserstack": "2026-12-05",
     "Careem": "2026-12-06",
     "Carousell": "2026-12-06",
