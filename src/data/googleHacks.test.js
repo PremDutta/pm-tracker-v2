@@ -1,4 +1,5 @@
 import { GOOGLE_HACKS } from './googleHacks';
+import { withFreshness } from './freshness';
 import { ROLES, fillRole } from './roles';
 import { fillLocation, googleWords, INDIA_CITIES, ABROAD, DEFAULT_LOCATION } from './location';
 
@@ -32,4 +33,13 @@ test('India cities are OR-ed; cities that would break the limit are reported, no
 test('hack ids are unique and every ATS card searches for the selected role', () => {
   expect(new Set(GOOGLE_HACKS.map(h => h.id)).size).toBe(GOOGLE_HACKS.length);
   for (const h of GOOGLE_HACKS.filter(h => h.category === 'ats')) expect(h.query).toContain('{ROLE}');
+});
+
+test('every hack still fits 32 words once a dated after: token is appended', () => {
+  const now = new Date('2026-12-07T12:00:00');
+  for (const h of GOOGLE_HACKS) for (const role of ROLES) for (const loc of LOCATIONS) {
+    const { query } = fillLocation(fillRole(h.query, role), loc, 1);
+    const dated = withFreshness({ ...h, query }, 'w', now).query;
+    expect([h.id, role.label, loc.region, googleWords(dated) <= 32]).toEqual([h.id, role.label, loc.region, true]);
+  }
 });

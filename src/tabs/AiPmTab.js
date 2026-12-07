@@ -9,6 +9,8 @@ import HackCard from '../components/HackCard';
 import LocationPicker from '../components/LocationPicker';
 import { fillLocation } from '../data/location';
 import NewBadge from '../components/NewBadge';
+import AgePill from '../components/AgePill';
+import { isStale, byNewest, STALE_AFTER_DAYS } from '../data/freshness';
 
 // Written every 6 hours by the scanner (agent/ai-roles.json): AI / ML / GenAI
 // product roles in India or remote-India, from company boards, VC portfolio
@@ -28,6 +30,7 @@ export default function AiPmTab({ t, theme, card, btnPrimary, btnSecondary, badg
   const [live, setLive] = useState({ status: 'loading', roles: [] });
   const [levels, setLevels] = useState([]);           // empty = all levels
   const [ycOnly, setYcOnly] = useState(false);
+  const [hideStale, setHideStale] = useState(false);
   const [query, setQuery] = useState('');
   const [network] = useState(() => getNetwork());
 
@@ -46,7 +49,9 @@ export default function AiPmTab({ t, theme, card, btnPrimary, btnSecondary, badg
   const visible = live.roles
     .filter(r => !levels.length || levels.includes(r.level))
     .filter(r => !ycOnly || r.id.startsWith('yc-'))
-    .filter(r => !q || `${r.title} ${r.company} ${r.location}`.toLowerCase().includes(q));
+    .filter(r => !q || `${r.title} ${r.company} ${r.location}`.toLowerCase().includes(q))
+    .filter(r => !hideStale || !isStale(r.firstSeen))
+    .sort(byNewest);
   const countBy = (id) => live.roles.filter(r => r.level === id).length;
 
   const aiHacks = GOOGLE_HACKS.filter(h => h.category === 'ai').map(h => ({ ...h, ...fillLocation(fillRole(h.query, role), loc) }));
@@ -97,6 +102,7 @@ export default function AiPmTab({ t, theme, card, btnPrimary, btnSecondary, badg
                     {r.eligibility === 'remote' && <span style={{ ...badge('#fff', t.success), fontSize:'9px' }}>REMOTE</span>}
                     {r.id.startsWith('yc-') && <span style={{ ...badge('#fff', '#FF6600'), fontSize:'9px' }}>YC</span>}
                     {anyOld && isFresh(r.firstSeen) && <span style={{ ...badge('#fff', t.accent), fontSize:'9px' }}>NEW ROLE</span>}
+                    <AgePill firstSeen={r.firstSeen} t={t} />
                   </div>
                   <div style={{ fontSize:'12px', color:t.textSecondary }}>{[r.company, r.location].filter(Boolean).join(' · ')}</div>
                   <ContactFlag company={r.company} t={t} network={network} />

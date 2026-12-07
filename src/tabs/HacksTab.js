@@ -4,6 +4,7 @@ import { fillRole } from '../data/roles';
 import NewBadge from '../components/NewBadge';
 import HackCard from '../components/HackCard';
 import LocationPicker from '../components/LocationPicker';
+import { FRESHNESS, DEFAULT_FRESHNESS, withFreshness } from '../data/freshness';
 import { fillLocation } from '../data/location';
 
 export default function HacksTab({ t, theme, card, btnPrimary, btnSecondary, badge, isLoaded, role, focus, loc, setLoc }) {
@@ -11,7 +12,15 @@ export default function HacksTab({ t, theme, card, btnPrimary, btnSecondary, bad
   // "Go to feature" from the announcements opens a specific category.
   useEffect(() => { if (focus?.hackCategory) setHackCategory(focus.hackCategory); }, [focus?.nonce, focus?.hackCategory]);
 
-  const hacks = GOOGLE_HACKS.map(h => { const { query, dropped } = fillLocation(fillRole(h.query, role), loc); return { ...h, query, dropped, googleJobsUrl: fillRole(h.googleJobsUrl, role) }; });
+  const [freshness, setFreshness] = useState(DEFAULT_FRESHNESS);
+  // A dated `after:` token costs one word of Google's 32-word budget, so the
+  // location filler has to leave room for it.
+  const reserve = FRESHNESS.find(f => f.id === freshness)?.days ? 1 : 0;
+  const hacks = GOOGLE_HACKS.map(h => {
+    const { query, dropped } = fillLocation(fillRole(h.query, role), loc, reserve);
+    const base = { ...h, query, dropped, googleJobsUrl: fillRole(h.googleJobsUrl, role) };
+    return h.news ? base : withFreshness(base, freshness);   // news hacks keep their own window
+  });
   const filteredHacks = hackCategory === 'all' ? hacks : hacks.filter(h => h.category === hackCategory);
 
 
@@ -24,6 +33,19 @@ export default function HacksTab({ t, theme, card, btnPrimary, btnSecondary, bad
       </div>
 
       <LocationPicker t={t} loc={loc} onChange={setLoc} />
+
+      <div id="hack-freshness" style={{ ...card, marginBottom:'20px', display:'flex', alignItems:'center', gap:'10px', flexWrap:'wrap', scrollMarginTop:'140px' }}>
+        <span style={{ fontSize:'13px', fontWeight:600 }}>Posted within</span>
+        {FRESHNESS.map(f => (
+          <button key={f.id} onClick={()=>setFreshness(f.id)} aria-pressed={freshness===f.id} aria-label={`Posted within: ${f.label}`}
+            style={{ padding:'7px 14px', borderRadius:'980px', border:`1px solid ${freshness===f.id?t.accent:t.border}`, background:freshness===f.id?t.accent:t.cardBg, color:freshness===f.id?'#fff':t.textSecondary, fontSize:'12px', fontWeight:500, cursor:'pointer' }}>
+            {f.label}
+          </button>
+        ))}
+        <span style={{ fontSize:'11px', color:t.textTertiary, flex:'1 1 240px' }}>
+          Adds a real cutoff date to every search string, so a copied string still means the same thing tomorrow.
+        </span>
+      </div>
 
       <div style={{ display:'flex', gap:'8px', flexWrap:'wrap', marginBottom:'28px' }}>
         {HACK_CATEGORIES.map(c => (

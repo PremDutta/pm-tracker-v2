@@ -40,17 +40,17 @@ export const googleWords = (q) => q.replace(/[()]/g, ' ').replace(/"[^"]*"/g, (m
  * Fills {LOC}. Returns { query, dropped } where dropped lists the city labels
  * left out to keep the query within 32 words.
  */
-export function fillLocation(query, loc) {
+export function fillLocation(query, loc, reserve = 0) {
   if (!query || !query.includes('{LOC}')) return { query, dropped: [] };
   if (loc.mode === 'abroad') {
     const region = ABROAD.find(r => r.id === loc.region) || ABROAD[0];
     // Long queries get the region's one-word form ("Dubai" for UAE) to stay within 32 words.
-    const fits = googleWords(query.replace(/\{LOC\}/g, region.term)) <= 32;
+    const fits = googleWords(query.replace(/\{LOC\}/g, region.term)) <= 32 - reserve;
     return { query: query.replace(/\{LOC\}/g, fits ? region.term : (region.short || region.term)), dropped: [] };
   }
   const chosen = INDIA_CITIES.filter(c => loc.cities.includes(c.id));
   const cities = chosen.length ? chosen : INDIA_CITIES.filter(c => c.id === 'india');
-  const budget = 32 - googleWords(query.replace(/\{LOC\}/g, ''));
+  const budget = 32 - reserve - googleWords(query.replace(/\{LOC\}/g, ''));
   const kept = [];
   for (const c of cities) {
     const next = [...kept, c];

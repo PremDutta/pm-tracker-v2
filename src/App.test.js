@@ -3,6 +3,7 @@ import { render, screen, fireEvent, within, waitFor } from '@testing-library/rea
 import userEvent from '@testing-library/user-event';
 import App from './App';
 import { WHATS_NEW } from './data/whatsNew';
+import { afterToken } from './data/freshness';
 import * as clock from './clock';
 
 beforeEach(() => {
@@ -406,10 +407,15 @@ test('Hack cards: copy the search string, or the full Google link with the time 
   await user.click(screen.getByRole('button', { name: 'Hacks' }));
   const writeText = jest.spyOn(navigator.clipboard, 'writeText');
   await user.click(screen.getByRole('button', { name: 'Copy search string: Singapore PM Roles' }));
+  // Default window is "past week", which stamps a real cutoff date into the string
+  expect(writeText).toHaveBeenLastCalledWith(`"product manager" Singapore (hiring OR jobs) -intern ${afterToken(7)}`);
+  await user.click(screen.getByRole('button', { name: 'Posted within: Any time' }));
+  await user.click(screen.getByRole('button', { name: 'Copy search string: Singapore PM Roles' }));
   expect(writeText).toHaveBeenLastCalledWith('"product manager" Singapore (hiring OR jobs) -intern');
+  await user.click(screen.getByRole('button', { name: 'Posted within: Past week' }));
   await user.click(screen.getAllByRole('button', { name: /Copy link \(Past week\)/ })[0]);
   expect(writeText.mock.calls.at(-1)[0]).toMatch(/^https:\/\/www\.google\.com\/search\?q=.+&tbs=qdr:/);
-});
+}, 20000); // re-renders all 55 hack cards on each freshness change
 
 test('Each tab has its own URL, and back returns to the previous tab', async () => {
   const user = userEvent.setup();

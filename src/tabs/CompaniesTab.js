@@ -6,6 +6,8 @@ import { COMPANY_DIRECTORY, COMPANY_DIRECTORY_VERIFIED } from '../data/companyDi
 import { getNetwork } from '../storage';
 import { ContactFlag, NetworkEditor } from '../components/Network';
 import NewBadge from '../components/NewBadge';
+import AgePill from '../components/AgePill';
+import { isStale, byNewest, STALE_AFTER_DAYS } from '../data/freshness';
 
 // Written every 6 hours by the scanner (agent/company-roles.json), read straight
 // from GitHub. REACT_APP_COMPANY_ROLES_URL overrides it for local previews.
@@ -38,6 +40,7 @@ export default function CompaniesTab({ t, card, btnPrimary, btnSecondary, badge,
   useEffect(() => { if (focus?.companyGroup) setGroup(focus.companyGroup); }, [focus?.nonce, focus?.companyGroup]);
   const [query, setQuery] = useState('');
   const [hiringOnly, setHiringOnly] = useState(false);
+  const [hideStale, setHideStale] = useState(false);
   const [open, setOpen] = useState(null);
   const [network, setNetworkState] = useState(() => getNetwork());
 
@@ -58,10 +61,11 @@ export default function CompaniesTab({ t, card, btnPrimary, btnSecondary, badge,
   const roleMatches = (r) =>
     (!levels.length || levels.includes(r.level || 'pm')) &&
     (city === 'all' || new RegExp(city, 'i').test(r.location || '')) &&
-    (!newOnly || isFresh(r.firstSeen));
+    (!newOnly || isFresh(r.firstSeen)) &&
+    (!hideStale || !isStale(r.firstSeen));
   const allRolesOf = (c) => live.roles[c.name] || [];
-  const rolesOf = (c) => allRolesOf(c).filter(roleMatches);
-  const filtersOn = levels.length > 0 || city !== 'all' || newOnly;
+  const rolesOf = (c) => allRolesOf(c).filter(roleMatches).sort(byNewest);
+  const filtersOn = levels.length > 0 || city !== 'all' || newOnly || hideStale;
   const q = query.trim().toLowerCase();
   const visible = COMPANY_DIRECTORY
     .filter(c => group === 'all' || c.group === group)
@@ -109,6 +113,7 @@ export default function CompaniesTab({ t, card, btnPrimary, btnSecondary, badge,
         </div>
         <button onClick={()=>setHiringOnly(v=>!v)} style={chip(hiringOnly)}>Hiring PMs now</button>
         <button onClick={()=>setNewOnly(v=>!v)} aria-pressed={newOnly} style={chip(newOnly)}>New (3 days)</button>
+        <button onClick={()=>setHideStale(v=>!v)} aria-pressed={hideStale} style={chip(hideStale)}>Hide {STALE_AFTER_DAYS}d+ old</button>
         <select value={city} onChange={e=>setCity(e.target.value)} aria-label="Filter roles by city"
           style={{ ...chip(city !== 'all'), appearance:'auto' }}>
           <option value="all">All cities</option>
@@ -162,6 +167,7 @@ export default function CompaniesTab({ t, card, btnPrimary, btnSecondary, badge,
                         <span style={{ fontWeight:600 }}>{r.title}</span>
                         {fresh(r) && <span style={{ ...badge('#fff', t.accent), fontSize:'8px', marginLeft:'6px' }}>NEW ROLE</span>}
                         <span style={{ color:t.textSecondary }}> · {r.location}</span>
+                        <span style={{ marginLeft:'6px' }}><AgePill firstSeen={r.firstSeen} t={t} /></span>
                       </a>
                     ))}
                   </div>
