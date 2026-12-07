@@ -2,6 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { Briefcase, Target, Lightbulb, MessageSquare, Sun, Moon, Sparkles, FileSearch, Landmark, Radar, Building, Bot } from 'lucide-react';
 import { getProfile, getTheme, setTheme as saveTheme, getHackLocation, setHackLocation } from './storage';
 import { DEFAULT_LOCATION } from './data/location';
+import { tabForPath, pathForTab } from './routes';
 import ResumeMatch from './components/ResumeMatch';
 import IntlTab from './tabs/IntlTab';
 import HacksTab from './tabs/HacksTab';
@@ -23,7 +24,18 @@ import { ROLES, FRESHNESS_OPTIONS, EXPERIENCE_LEVELS, roleByKeyword } from './da
 export default function App() {
   const [theme, setThemeState]    = useState(() => getTheme()); // light by default; remembers your toggle
   const setTheme = (next) => { setThemeState(next); saveTheme(next); };
-  const [activeTab, setActiveTab] = useState('home');
+  const [activeTab, setActiveTabState] = useState(() => tabForPath(window.location.pathname));
+  // Every tab has its own URL, so it can be bookmarked and shared.
+  const setActiveTab = (tab) => {
+    setActiveTabState(tab);
+    const path = pathForTab(tab);
+    if (window.location.pathname !== path) window.history.pushState({ tab }, '', path);
+  };
+  useEffect(() => {
+    const onPop = () => setActiveTabState(tabForPath(window.location.pathname));
+    window.addEventListener('popstate', onPop);
+    return () => window.removeEventListener('popstate', onPop);
+  }, []);
   // Set by "Go to feature": which Hacks category to open; nonce re-triggers it.
   const [focus, setFocus] = useState({ hackCategory: null, companyGroup: null, nonce: 0 });
   const goToFeature = (f) => {

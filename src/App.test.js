@@ -1,5 +1,5 @@
 import React from 'react';
-import { render, screen, fireEvent, within } from '@testing-library/react';
+import { render, screen, fireEvent, within, waitFor } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import App from './App';
 import { WHATS_NEW } from './data/whatsNew';
@@ -409,4 +409,15 @@ test('Hack cards: copy the search string, or the full Google link with the time 
   expect(writeText).toHaveBeenLastCalledWith('"product manager" Singapore (hiring OR jobs) -intern');
   await user.click(screen.getAllByRole('button', { name: /Copy link \(Past week\)/ })[0]);
   expect(writeText.mock.calls.at(-1)[0]).toMatch(/^https:\/\/www\.google\.com\/search\?q=.+&tbs=qdr:/);
+});
+
+test('Each tab has its own URL, and back returns to the previous tab', async () => {
+  const user = userEvent.setup();
+  render(<App />);
+  await user.click(screen.getByRole('button', { name: 'Hacks' }));
+  expect(window.location.pathname).toBe('/hacks');
+  await user.click(screen.getByRole('button', { name: 'Companies' }));
+  expect(window.location.pathname).toBe('/companies');
+  window.history.back();
+  await waitFor(() => expect(screen.getByText(/Google Search Hacks/)).toBeInTheDocument());
 });
