@@ -1,6 +1,36 @@
 {
   "signals": [
     {
+      "type": "funding",
+      "company": "Algorithmic Biologics",
+      "title": "Algorithmic Biologics raises $499K from Gates Foundation",
+      "url": "https://entrackr.com/snippets/algorithmic-biologics-raises-499k-from-gates-foundation-12872865",
+      "date": "2026-12-07",
+      "detail": "via Entrackr"
+    },
+    {
+      "type": "eng_spike",
+      "company": "Nium",
+      "date": "2026-12-07",
+      "detail": "6 engineering openings vs a usual 1"
+    },
+    {
+      "type": "funding",
+      "company": "PathnSitu",
+      "title": "Cancer diagnostics startup PathnSitu raises Rs 105 Cr from HealthQuad",
+      "url": "https://entrackr.com/news/cancer-diagnostics-startup-pathnsitu-raises-rs-105-cr-from-healthquad-12872580",
+      "date": "2026-12-07",
+      "detail": "via Entrackr"
+    },
+    {
+      "type": "funding",
+      "company": "Trackk",
+      "title": "Z47 leads $8 Mn Series A round in investment platform Trackk",
+      "url": "https://entrackr.com/news/z47-leads-8-mn-series-a-round-in-investment-platformtrackk-12871924",
+      "date": "2026-12-07",
+      "detail": "via Entrackr"
+    },
+    {
       "type": "eng_spike",
       "company": "Nium",
       "date": "2026-12-06",
@@ -1451,45 +1481,6 @@
       "company": "Oracle",
       "date": "2026-11-07",
       "detail": "87 engineering openings vs a usual 17"
-    },
-    {
-      "type": "reopened",
-      "company": "Asana",
-      "date": "2026-11-06",
-      "title": "Lead Product Manager, APIs and MCP",
-      "url": "https://www.asana.com/jobs/apply/8338202?gh_jid=8338202",
-      "id": "greenhouse-asana-8338202",
-      "detail": "closed 2026-10-24, reposted today"
-    },
-    {
-      "type": "eng_spike",
-      "company": "Netradyne",
-      "date": "2026-11-06",
-      "detail": "22 engineering openings vs a usual 14"
-    },
-    {
-      "type": "eng_spike",
-      "company": "Oracle",
-      "date": "2026-11-06",
-      "detail": "89 engineering openings vs a usual 6"
-    },
-    {
-      "type": "reopened",
-      "company": "Oracle",
-      "date": "2026-11-06",
-      "title": "Product Manager/Strategy 3-ProdDev",
-      "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/349703",
-      "id": "oracle-eeho.fa.us2.oraclecloud.com-349703",
-      "detail": "closed 2026-10-21, reposted today"
-    },
-    {
-      "type": "reopened",
-      "company": "ServiceNow",
-      "date": "2026-11-06",
-      "title": "Senior Director, Product Creative Direction",
-      "url": "https://jobs.smartrecruiters.com/ServiceNow/744000159985479",
-      "id": "smartrecruiters-ServiceNow-744000159985479",
-      "detail": "closed 2026-10-21, reposted today"
     }
   ]
 }

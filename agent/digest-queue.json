@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "ashby-Ashby-40320f3a-9d7d-4d53-a30e-a1bf7d74793b",
-      "title": "Staff Product Manager",
-      "company": "Ashby",
-      "location": "Remote - US",
-      "url": "https://jobs.ashbyhq.com/Ashby/40320f3a-9d7d-4d53-a30e-a1bf7d74793b",
-      "source": "Ashby (Ashby)",
-      "queuedOn": "2026-10-22"
-    },
-    {
       "id": "ashby-Ashby-9599c771-a837-462f-8e03-39d18be54a51",
       "title": "Senior Product Manager",
       "company": "Ashby",
@@ -3615,18 +3606,18 @@
       "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Sr-Consultant--Technical-Product-Management--8-to-12-years--Card-Issuance-_REF090961W",
       "source": "Workday (Visa)",
       "queuedOn": "2026-12-06"
+    },
+    {
+      "id": "amazon-10621736",
+      "title": "Senior Product Manager, ROW (Rest Of World- APAC, LATAM, MENA) First Mile Product",
+      "company": "Amazon",
+      "location": "Bengaluru, Karnataka, IND",
+      "url": "https://www.amazon.jobs/en/jobs/10621736/senior-product-manager-row-rest-of-world-apac-latam-mena-first-mile-product",
+      "source": "Amazon careers",
+      "queuedOn": "2026-12-07"
     }
   ],
   "signals": [
-    {
-      "type": "reopened",
-      "company": "ServiceNow",
-      "date": "2026-11-10",
-      "title": "Staff Inbound Product Manager - ServiceNow University",
-      "url": "https://jobs.smartrecruiters.com/ServiceNow/744000160740103",
-      "id": "smartrecruiters-ServiceNow-744000160740103",
-      "detail": "closed 2026-10-08, reposted today"
-    },
     {
       "type": "reopened",
       "company": "Razorpay",
@@ -4351,6 +4342,12 @@
       "type": "eng_spike",
       "company": "Nium",
       "date": "2026-12-06",
+      "detail": "6 engineering openings vs a usual 1"
+    },
+    {
+      "type": "eng_spike",
+      "company": "Nium",
+      "date": "2026-12-07",
       "detail": "6 engineering openings vs a usual 1"
     }
   ],
