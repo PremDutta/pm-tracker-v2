@@ -1,12 +1,32 @@
 {
   "signals": [
     {
+      "type": "eng_spike",
+      "company": "Adobe",
+      "date": "2026-12-07",
+      "detail": "24 engineering openings vs a usual 16"
+    },
+    {
       "type": "funding",
       "company": "Algorithmic Biologics",
       "title": "Algorithmic Biologics raises $499K from Gates Foundation",
       "url": "https://entrackr.com/snippets/algorithmic-biologics-raises-499k-from-gates-foundation-12872865",
       "date": "2026-12-07",
       "detail": "via Entrackr"
+    },
+    {
+      "type": "eng_spike",
+      "company": "GoKwik",
+      "date": "2026-12-07",
+      "detail": "10 engineering openings vs a usual 5"
+    },
+    {
+      "type": "funding",
+      "company": "Namma Yatri Parent Moving Tech",
+      "title": "Namma Yatri Parent Moving Tech Raises ₹27 Cr To Expand Mobility Network",
+      "url": "https://inc42.com/buzz/namma-yatri-parent-moving-tech-raises-%e2%82%b927-cr-to-expand-mobility-network/",
+      "date": "2026-12-07",
+      "detail": "via Inc42"
     },
     {
       "type": "eng_spike",
@@ -19,6 +39,14 @@
       "company": "PathnSitu",
       "title": "Cancer diagnostics startup PathnSitu raises Rs 105 Cr from HealthQuad",
       "url": "https://entrackr.com/news/cancer-diagnostics-startup-pathnsitu-raises-rs-105-cr-from-healthquad-12872580",
+      "date": "2026-12-07",
+      "detail": "via Entrackr"
+    },
+    {
+      "type": "funding",
+      "company": "The Sweet Change",
+      "title": "The Sweet Change raises Rs 7.5 Cr in pre-Series A round",
+      "url": "https://entrackr.com/snippets/the-sweet-change-raises-rs-75-cr-in-pre-series-a-round-12873304",
       "date": "2026-12-07",
       "detail": "via Entrackr"
     },
@@ -409,6 +437,14 @@
       "url": "https://entrackr.com/news/ripikai-raises-14-mn-in-series-b-round-led-by-gaja-capital-12852578",
       "date": "2026-11-30",
       "detail": "via Entrackr"
+    },
+    {
+      "type": "funding",
+      "company": "Ripik.ai",
+      "title": "Physical AI startup Ripik.ai raises $14M led by Gaja Capital",
+      "url": "https://yourstory.com/2026/11/physical-ai-startup-ripikai-raises-14-million-led-by-gaja-capital",
+      "date": "2026-11-30",
+      "detail": "via YourStory"
     },
     {
       "type": "eng_spike",

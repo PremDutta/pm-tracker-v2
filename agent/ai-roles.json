@@ -1,12 +1,56 @@
 {
   "roles": [
     {
+      "id": "greenhouse-couchbaseinc-4730330006",
+      "title": "Sr Product Manager",
+      "company": "Couchbase",
+      "location": "Bangalore, India",
+      "url": "https://job-boards.greenhouse.io/couchbaseinc/jobs/4730330006",
+      "source": "Greenhouse (Couchbase)",
+      "level": "senior",
+      "aiMatch": "company",
+      "firstSeen": "2026-12-07"
+    },
+    {
       "id": "workday-fractal-/job/Bengaluru/Senior-Product-Manager---Cogentiq-CX_SR-47842",
       "title": "Senior Product Manager - Cogentiq CX",
       "company": "Fractal",
       "location": "Bengaluru",
       "url": "https://fractal.wd1.myworkdayjobs.com/Careers/job/Bengaluru/Senior-Product-Manager---Cogentiq-CX_SR-47842",
       "source": "Workday (Fractal)",
+      "level": "senior",
+      "aiMatch": "company",
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "id": "vc-lightspeed-4750360005",
+      "title": "Product Manager II - AI",
+      "company": "Razorpay",
+      "location": "Bengaluru",
+      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4750360005",
+      "source": "VC board (Lightspeed portfolio)",
+      "level": "pm",
+      "aiMatch": "title",
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "id": "workday-zendesk-/job/Pune-India/Senior-Product-Manager_R33982",
+      "title": "Senior Product Manager",
+      "company": "Zendesk",
+      "location": "Pune, India",
+      "url": "https://zendesk.wd1.myworkdayjobs.com/zendesk/job/Pune-India/Senior-Product-Manager_R33982",
+      "source": "Workday (Zendesk)",
+      "level": "senior",
+      "aiMatch": "company",
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "id": "workday-zendesk-/job/Pune-India/Senior-Product-Manager_R34220",
+      "title": "Senior Product Manager",
+      "company": "Zendesk",
+      "location": "Pune, India",
+      "url": "https://zendesk.wd1.myworkdayjobs.com/zendesk/job/Pune-India/Senior-Product-Manager_R34220",
+      "source": "Workday (Zendesk)",
       "level": "senior",
       "aiMatch": "company",
       "firstSeen": "2026-12-07"
@@ -34,17 +78,6 @@
       "firstSeen": "2026-12-06"
     },
     {
-      "id": "vc-peakxv-59397",
-      "title": "Product Manager - AI and Agentic",
-      "company": "Brightmoney",
-      "location": "Bangalore Division, Karnataka, India",
-      "url": "https://careers.kula.ai/brightmoney/59397",
-      "source": "VC board (Peak XV portfolio)",
-      "level": "pm",
-      "aiMatch": "title",
-      "firstSeen": "2026-12-05"
-    },
-    {
       "id": "eightfold-qualcomm.com-446721996687",
       "title": "Staff Product Manager - Smartphones and AI",
       "company": "Qualcomm",
@@ -52,17 +85,6 @@
       "url": "https://careers.qualcomm.com/careers/job/446721996687",
       "source": "Qualcomm careers",
       "level": "group",
-      "aiMatch": "title",
-      "firstSeen": "2026-12-05"
-    },
-    {
-      "id": "vc-peakxv-4750360005",
-      "title": "Product Manager II - AI",
-      "company": "Razorpay",
-      "location": "Bengaluru",
-      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4750360005",
-      "source": "VC board (Peak XV portfolio)",
-      "level": "pm",
       "aiMatch": "title",
       "firstSeen": "2026-12-05"
     },
@@ -387,12 +409,12 @@
     },
     {
       "id": "rippling-rippling-1b2bd0fa-cfd3-4774-8c8f-7c00685f3476",
-      "title": "Product Lead, Analytics",
+      "title": "Product Manager(Analytics Team)",
       "company": "Rippling",
       "location": "Bangalore, India",
       "url": "https://ats.rippling.com/rippling/jobs/1b2bd0fa-cfd3-4774-8c8f-7c00685f3476",
       "source": "Rippling (Rippling)",
-      "level": "group",
+      "level": "pm",
       "aiMatch": "company",
       "firstSeen": "2026-10-15"
     },

@@ -358,7 +358,7 @@
           "eng": 288
         },
         "2026-12-07": {
-          "total": 667,
+          "total": 671,
           "eng": 289
         }
       },
@@ -2219,7 +2219,7 @@
           "eng": 27
         },
         "2026-12-07": {
-          "total": 95,
+          "total": 92,
           "eng": 27
         }
       },
@@ -2854,8 +2854,8 @@
           "eng": 60
         },
         "2026-12-07": {
-          "total": 178,
-          "eng": 60
+          "total": 177,
+          "eng": 59
         }
       },
       "pm": {
@@ -3003,7 +3003,7 @@
           "eng": 445
         },
         "2026-12-07": {
-          "total": 883,
+          "total": 887,
           "eng": 445
         }
       },
@@ -3451,7 +3451,7 @@
           "eng": 0
         },
         "2026-12-07": {
-          "total": 9,
+          "total": 8,
           "eng": 0
         }
       },
@@ -5197,8 +5197,9 @@
           "eng": 8
         },
         "2026-12-07": {
-          "total": 25,
-          "eng": 6
+          "total": 27,
+          "eng": 10,
+          "spike": true
         }
       },
       "pm": {
@@ -5357,7 +5358,7 @@
           "eng": 39
         },
         "2026-12-07": {
-          "total": 111,
+          "total": 109,
           "eng": 39
         }
       },
@@ -5738,8 +5739,8 @@
           "eng": 7
         },
         "2026-12-07": {
-          "total": 158,
-          "eng": 7
+          "total": 160,
+          "eng": 9
         }
       },
       "pm": {
@@ -7264,7 +7265,7 @@
           "eng": 21
         },
         "2026-12-07": {
-          "total": 65,
+          "total": 67,
           "eng": 20
         }
       },
@@ -7731,7 +7732,7 @@
           "eng": 22
         },
         "2026-12-07": {
-          "total": 91,
+          "total": 90,
           "eng": 22
         }
       },
@@ -8217,7 +8218,7 @@
           "eng": 2
         },
         "2026-12-07": {
-          "total": 10,
+          "total": 9,
           "eng": 2
         }
       },
@@ -8371,14 +8372,6 @@
     },
     "Adobe": {
       "daily": {
-        "2026-11-05": {
-          "total": 44,
-          "eng": 16
-        },
-        "2026-11-06": {
-          "total": 44,
-          "eng": 16
-        },
         "2026-11-07": {
           "total": 44,
           "eng": 16
@@ -8497,6 +8490,11 @@
         },
         "2026-12-05": {
           "total": 61,
+          "eng": 24,
+          "spike": true
+        },
+        "2026-12-07": {
+          "total": 64,
           "eng": 24,
           "spike": true
         }
@@ -9244,7 +9242,7 @@
         },
         "2026-12-07": {
           "total": 100,
-          "eng": 39
+          "eng": 42
         }
       },
       "pm": {
@@ -9424,7 +9422,8 @@
             "oracle-jpmc.fa.oraclecloud.com-210776755",
             "oracle-jpmc.fa.oraclecloud.com-210810703"
           ],
-          "lastSeen": "2026-12-07"
+          "lastSeen": "2026-12-07",
+          "closedOn": "2026-12-07"
         },
         "product manager capture controls": {
           "ids": [
@@ -9723,7 +9722,7 @@
         },
         "2026-12-07": {
           "total": 100,
-          "eng": 10
+          "eng": 11
         }
       },
       "pm": {
@@ -9994,8 +9993,8 @@
           "eng": 1
         },
         "2026-12-07": {
-          "total": 8,
-          "eng": 1
+          "total": 7,
+          "eng": 0
         }
       },
       "pm": {
@@ -10142,7 +10141,7 @@
         },
         "2026-12-07": {
           "total": 100,
-          "eng": 60
+          "eng": 61
         }
       },
       "pm": {
@@ -10451,7 +10450,7 @@
           "eng": 9
         },
         "2026-12-07": {
-          "total": 185,
+          "total": 186,
           "eng": 9
         }
       },
@@ -10728,7 +10727,7 @@
         },
         "2026-12-07": {
           "total": 100,
-          "eng": 23
+          "eng": 22
         }
       },
       "pm": {
@@ -10917,7 +10916,7 @@
           "eng": 2
         },
         "2026-12-07": {
-          "total": 13,
+          "total": 14,
           "eng": 1
         }
       },
@@ -11924,14 +11923,6 @@
     },
     "Mastercard": {
       "daily": {
-        "2026-11-05": {
-          "total": 130,
-          "eng": 71
-        },
-        "2026-11-06": {
-          "total": 129,
-          "eng": 70
-        },
         "2026-11-07": {
           "total": 127,
           "eng": 68
@@ -12043,6 +12034,10 @@
         "2026-12-05": {
           "total": 51,
           "eng": 33
+        },
+        "2026-12-07": {
+          "total": 56,
+          "eng": 35
         }
       },
       "pm": {
@@ -12099,13 +12094,13 @@
           "ids": [
             "workday-mastercard-/job/Shanghai-China/Director--Product-Management_R-291279"
           ],
-          "lastSeen": "2026-12-05"
+          "lastSeen": "2026-12-07"
         },
         "specialist product manager": {
           "ids": [
             "workday-mastercard-/job/Pune-India/Specialist-Product-Manager_R-290356"
           ],
-          "lastSeen": "2026-12-05"
+          "lastSeen": "2026-12-07"
         },
         "director product management technical ai transformation": {
           "ids": [
@@ -12124,7 +12119,7 @@
             "workday-mastercard-/job/Pune-India/Lead-Product-Manager--Technical_R-291502",
             "workday-mastercard-/job/Pune-India/Lead-Product-Manager--Technical_R-289419"
           ],
-          "lastSeen": "2026-12-05"
+          "lastSeen": "2026-12-07"
         },
         "manager product management product resilience": {
           "ids": [
@@ -12186,7 +12181,7 @@
           "ids": [
             "workday-mastercard-/job/Pune-India/Senior-Specialist-Product-Manager_R-290092"
           ],
-          "lastSeen": "2026-12-05"
+          "lastSeen": "2026-12-07"
         },
         "lead product manager 2": {
           "ids": [
@@ -12348,7 +12343,7 @@
           "eng": 3
         },
         "2026-12-07": {
-          "total": 13,
+          "total": 11,
           "eng": 3
         }
       },
@@ -13064,14 +13059,6 @@
     },
     "VMware/Broadcom": {
       "daily": {
-        "2026-11-05": {
-          "total": 2,
-          "eng": 1
-        },
-        "2026-11-06": {
-          "total": 2,
-          "eng": 1
-        },
         "2026-11-07": {
           "total": 2,
           "eng": 1
@@ -13177,6 +13164,10 @@
           "eng": 1
         },
         "2026-12-05": {
+          "total": 3,
+          "eng": 1
+        },
+        "2026-12-07": {
           "total": 3,
           "eng": 1
         }
@@ -13294,7 +13285,7 @@
           "eng": 31
         },
         "2026-12-07": {
-          "total": 107,
+          "total": 106,
           "eng": 31
         }
       },
@@ -14728,8 +14719,8 @@
           "eng": 18
         },
         "2026-12-07": {
-          "total": 52,
-          "eng": 18
+          "total": 60,
+          "eng": 20
         }
       },
       "pm": {
@@ -14791,7 +14782,8 @@
             "workday-wf-/job/Bengaluru-India/Product-Manager_R-575589",
             "workday-wf-/job/Bengaluru-India/Product-Manager_R-581330"
           ],
-          "lastSeen": "2026-12-07"
+          "lastSeen": "2026-12-07",
+          "closedOn": "2026-12-07"
         },
         "lead product manager": {
           "ids": [
@@ -14997,7 +14989,7 @@
           "eng": 41
         },
         "2026-12-07": {
-          "total": 90,
+          "total": 94,
           "eng": 45
         }
       },
@@ -15420,7 +15412,7 @@
         },
         "2026-12-07": {
           "total": 58,
-          "eng": 32
+          "eng": 33
         }
       },
       "pm": {
@@ -15455,14 +15447,6 @@
     },
     "Microsoft": {
       "daily": {
-        "2026-11-05": {
-          "total": 57,
-          "eng": 28
-        },
-        "2026-11-06": {
-          "total": 57,
-          "eng": 28
-        },
         "2026-11-07": {
           "total": 57,
           "eng": 28
@@ -15542,6 +15526,10 @@
         "2026-12-05": {
           "total": 45,
           "eng": 22
+        },
+        "2026-12-07": {
+          "total": 43,
+          "eng": 19
         }
       },
       "pm": {
@@ -15558,7 +15546,7 @@
             "eightfold-microsoft.com-1970393557041938",
             "eightfold-microsoft.com-1970393557075027"
           ],
-          "lastSeen": "2026-12-05"
+          "lastSeen": "2026-12-07"
         },
         "principal product manager": {
           "ids": [
@@ -15573,7 +15561,7 @@
             "eightfold-microsoft.com-1970393557111076",
             "eightfold-microsoft.com-1970393557076498"
           ],
-          "lastSeen": "2026-12-05"
+          "lastSeen": "2026-12-07"
         },
         "product manager ii": {
           "ids": [
@@ -16162,7 +16150,7 @@
         },
         "2026-12-07": {
           "total": 16,
-          "eng": 9
+          "eng": 8
         }
       },
       "pm": {
@@ -16181,7 +16169,8 @@
         "sr product manager": {
           "ids": [
             "greenhouse-couchbaseinc-4726542006",
-            "greenhouse-couchbaseinc-4730220006"
+            "greenhouse-couchbaseinc-4730220006",
+            "greenhouse-couchbaseinc-4730330006"
           ],
           "lastSeen": "2026-12-07"
         }
@@ -16310,8 +16299,8 @@
           "eng": 529
         },
         "2026-12-07": {
-          "total": 845,
-          "eng": 530
+          "total": 840,
+          "eng": 527
         }
       },
       "pm": {
@@ -17645,7 +17634,7 @@
           "eng": 1
         },
         "2026-12-07": {
-          "total": 14,
+          "total": 13,
           "eng": 1
         }
       },
@@ -17917,8 +17906,8 @@
           "eng": 19
         },
         "2026-12-07": {
-          "total": 42,
-          "eng": 19
+          "total": 41,
+          "eng": 18
         }
       },
       "pm": {
@@ -18429,8 +18418,8 @@
           "eng": 189
         },
         "2026-12-07": {
-          "total": 431,
-          "eng": 188
+          "total": 429,
+          "eng": 190
         }
       },
       "pm": {
@@ -19699,8 +19688,8 @@
           "eng": 57
         },
         "2026-12-07": {
-          "total": 231,
-          "eng": 56
+          "total": 230,
+          "eng": 55
         }
       },
       "pm": {
@@ -19912,8 +19901,8 @@
           "eng": 212
         },
         "2026-12-07": {
-          "total": 734,
-          "eng": 212
+          "total": 731,
+          "eng": 211
         }
       },
       "pm": {
@@ -20051,7 +20040,8 @@
           "ids": [
             "rippling-rippling-1b2bd0fa-cfd3-4774-8c8f-7c00685f3476"
           ],
-          "lastSeen": "2026-12-07"
+          "lastSeen": "2026-12-07",
+          "closedOn": "2026-12-07"
         },
         "product lead reporting and analytics": {
           "ids": [
@@ -20089,6 +20079,12 @@
         "product manager growth platform": {
           "ids": [
             "rippling-rippling-c2045722-3cee-4987-9a3a-1aac03c98c99"
+          ],
+          "lastSeen": "2026-12-07"
+        },
+        "product manager": {
+          "ids": [
+            "rippling-rippling-1b2bd0fa-cfd3-4774-8c8f-7c00685f3476"
           ],
           "lastSeen": "2026-12-07"
         }
@@ -20653,7 +20649,7 @@
           "eng": 210
         },
         "2026-12-07": {
-          "total": 402,
+          "total": 399,
           "eng": 211
         }
       },
@@ -21062,8 +21058,8 @@
           "eng": 36
         },
         "2026-12-07": {
-          "total": 109,
-          "eng": 36
+          "total": 108,
+          "eng": 34
         }
       },
       "pm": {
@@ -21152,14 +21148,6 @@
     },
     "Sprinklr": {
       "daily": {
-        "2026-11-05": {
-          "total": 20,
-          "eng": 2
-        },
-        "2026-11-06": {
-          "total": 20,
-          "eng": 2
-        },
         "2026-11-07": {
           "total": 20,
           "eng": 2
@@ -21266,6 +21254,10 @@
         },
         "2026-12-05": {
           "total": 17,
+          "eng": 2
+        },
+        "2026-12-07": {
+          "total": 15,
           "eng": 2
         }
       },
@@ -21560,7 +21552,7 @@
           "eng": 18
         },
         "2026-12-07": {
-          "total": 390,
+          "total": 391,
           "eng": 18
         }
       },
@@ -21606,14 +21598,6 @@
     },
     "Zendesk": {
       "daily": {
-        "2026-11-05": {
-          "total": 21,
-          "eng": 7
-        },
-        "2026-11-06": {
-          "total": 25,
-          "eng": 8
-        },
         "2026-11-07": {
           "total": 25,
           "eng": 8
@@ -21725,6 +21709,10 @@
         "2026-12-05": {
           "total": 17,
           "eng": 5
+        },
+        "2026-12-07": {
+          "total": 16,
+          "eng": 4
         }
       },
       "pm": {
@@ -21732,7 +21720,7 @@
           "ids": [
             "workday-zendesk-/job/Pune-India/Senior-Product-Manager_R33982"
           ],
-          "lastSeen": "2026-12-05"
+          "lastSeen": "2026-12-07"
         }
       }
     },
@@ -22231,7 +22219,8 @@
           "ids": [
             "ashby-airwallex-879ff772-adc3-4873-a011-09bc1f747b8d"
           ],
-          "lastSeen": "2026-12-07"
+          "lastSeen": "2026-12-07",
+          "closedOn": "2026-12-07"
         },
         "senior product manager t 0 finance": {
           "ids": [
@@ -22302,7 +22291,8 @@
           "ids": [
             "ashby-airwallex-07055859-7ded-4c23-8e2d-fe67c96ea8da"
           ],
-          "lastSeen": "2026-12-07"
+          "lastSeen": "2026-12-07",
+          "closedOn": "2026-12-07"
         },
         "product lead issuing": {
           "ids": [
@@ -22320,6 +22310,12 @@
         "staff product manager payments": {
           "ids": [
             "ashby-airwallex-2fd283e7-a736-46b0-ba17-5fd3a5cefe17"
+          ],
+          "lastSeen": "2026-12-07"
+        },
+        "staff product manager liquidity fx platform": {
+          "ids": [
+            "ashby-airwallex-879ff772-adc3-4873-a011-09bc1f747b8d"
           ],
           "lastSeen": "2026-12-07"
         }
@@ -22631,7 +22627,7 @@
         },
         "2026-12-07": {
           "total": 80,
-          "eng": 9
+          "eng": 8
         }
       },
       "pm": {
@@ -23059,7 +23055,7 @@
         },
         "2026-12-07": {
           "total": 100,
-          "eng": 25
+          "eng": 26
         }
       },
       "pm": {
@@ -24340,7 +24336,7 @@
         },
         "2026-12-07": {
           "total": 100,
-          "eng": 7
+          "eng": 5
         }
       },
       "pm": {
@@ -24812,8 +24808,8 @@
           "eng": 64
         },
         "2026-12-07": {
-          "total": 247,
-          "eng": 64
+          "total": 243,
+          "eng": 62
         }
       },
       "pm": {
@@ -25216,7 +25212,7 @@
           "eng": 123
         },
         "2026-12-07": {
-          "total": 237,
+          "total": 235,
           "eng": 124
         }
       },
@@ -25994,7 +25990,7 @@
         },
         "2026-12-07": {
           "total": 44,
-          "eng": 13
+          "eng": 14
         }
       },
       "pm": {
@@ -26144,8 +26140,8 @@
           "eng": 2
         },
         "2026-12-07": {
-          "total": 25,
-          "eng": 2
+          "total": 26,
+          "eng": 0
         }
       },
       "pm": {
@@ -26689,8 +26685,7 @@
           "ids": [
             "smartrecruiters-wise-744000163974329"
           ],
-          "lastSeen": "2026-12-04",
-          "closedOn": "2026-12-04"
+          "lastSeen": "2026-12-07"
         },
         "senior product manager aml investigator experience": {
           "ids": [

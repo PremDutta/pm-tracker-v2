@@ -1,24 +1,6 @@
 {
   "jobs": [
     {
-      "id": "ashby-Ashby-9599c771-a837-462f-8e03-39d18be54a51",
-      "title": "Senior Product Manager",
-      "company": "Ashby",
-      "location": "Remote - US",
-      "url": "https://jobs.ashbyhq.com/Ashby/9599c771-a837-462f-8e03-39d18be54a51",
-      "source": "Ashby (Ashby)",
-      "queuedOn": "2026-10-22"
-    },
-    {
-      "id": "ashby-notion-11e56782-ee28-4025-ba0e-76222b0bfcea",
-      "title": "AI Product Manager, Growth Marketing",
-      "company": "Notion",
-      "location": "New York, New York",
-      "url": "https://jobs.ashbyhq.com/notion/11e56782-ee28-4025-ba0e-76222b0bfcea",
-      "source": "Ashby (Notion)",
-      "queuedOn": "2026-10-22"
-    },
-    {
       "id": "amazon-10585524",
       "title": "Principle Product Manager Tech, Global Corporate Procurement Tech",
       "company": "Amazon",
@@ -3615,27 +3597,31 @@
       "url": "https://www.amazon.jobs/en/jobs/10621736/senior-product-manager-row-rest-of-world-apac-latam-mena-first-mile-product",
       "source": "Amazon careers",
       "queuedOn": "2026-12-07"
+    },
+    {
+      "id": "greenhouse-couchbaseinc-4730330006",
+      "title": "Sr Product Manager",
+      "company": "Couchbase",
+      "location": "Bangalore, India",
+      "url": "https://job-boards.greenhouse.io/couchbaseinc/jobs/4730330006",
+      "source": "Greenhouse (Couchbase)",
+      "queuedOn": "2026-12-07"
+    },
+    {
+      "id": "govt-npci-190737000007973932",
+      "title": "Lead - Acceptance Product Manager",
+      "company": "National Payments Corporation of India",
+      "location": "Mumbai",
+      "url": "https://careers.npci.org.in/jobs/Careers/190737000007973932/Lead-Acceptance-Product-Manager?source=CareerSite",
+      "source": "🏛️ Govt (NPCI)",
+      "deadline": null,
+      "flags": [
+        "mba_mentioned"
+      ],
+      "queuedOn": "2026-12-07"
     }
   ],
   "signals": [
-    {
-      "type": "reopened",
-      "company": "Razorpay",
-      "date": "2026-11-10",
-      "title": "Product Manager II",
-      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4751768005",
-      "id": "greenhouse-razorpaysoftwareprivatelimited-4751768005",
-      "detail": "closed 2026-10-16, reposted today"
-    },
-    {
-      "type": "funding",
-      "company": "InMobi",
-      "title": "InMobi Secures Naming Rights For Bengaluru’s Ibbaluru Metro Station For ₹65 Cr",
-      "url": "https://inc42.com/buzz/inmobi-secures-naming-rights-for-bengalurus-ibbaluru-metro-station-for-%e2%82%b965-cr/",
-      "date": "2026-11-10",
-      "detail": "via Inc42",
-      "watched": true
-    },
     {
       "type": "reopened",
       "company": "HCLTech",
@@ -4349,6 +4335,18 @@
       "company": "Nium",
       "date": "2026-12-07",
       "detail": "6 engineering openings vs a usual 1"
+    },
+    {
+      "type": "eng_spike",
+      "company": "GoKwik",
+      "date": "2026-12-07",
+      "detail": "10 engineering openings vs a usual 5"
+    },
+    {
+      "type": "eng_spike",
+      "company": "Adobe",
+      "date": "2026-12-07",
+      "detail": "24 engineering openings vs a usual 16"
     }
   ],
   "reminders": {}
