@@ -1,33 +1,6 @@
 {
   "jobs": [
     {
-      "id": "oracle-jpmc.fa.oraclecloud.com-210800065",
-      "title": "Chief Data Office - Reference Data Product Manager - Vice President",
-      "company": "JPMorgan Chase",
-      "location": "Hyderabad, Telangana, India",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210800065",
-      "source": "JPMorgan Chase careers",
-      "queuedOn": "2026-10-22"
-    },
-    {
-      "id": "sf-careers.wipro.com-212755",
-      "title": "Associate Product Manager - AI-Powered Reconciliation Platform",
-      "company": "Wipro",
-      "location": "Chennai, IND-33, IND, 600119<br/>",
-      "url": "https://careers.wipro.com/job/Associate-Product-Manager-AI-Powered-Reconciliation-Platform/212755-en_US/",
-      "source": "Wipro careers",
-      "queuedOn": "2026-10-22"
-    },
-    {
-      "id": "sf-careers.wipro.com-212754",
-      "title": "Associate Product Manager - AI-Powered Core Banking Bolt-ons & Adjacencies",
-      "company": "Wipro",
-      "location": "Hyderabad, IND-36, IND, 500032<br/>",
-      "url": "https://careers.wipro.com/job/Associate-Product-Manager-AI-Powered-Core-Banking-Bolt-ons-&amp;-Adjacencies/212754-en_US/",
-      "source": "Wipro careers",
-      "queuedOn": "2026-10-22"
-    },
-    {
       "id": "greenhouse-zenoti-8029893003",
       "title": "Senior Manager -  Product Management (Payments/Fintech)",
       "company": "Zenoti",
@@ -3619,15 +3592,36 @@
       "url": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Bengaluru-India/Data-Product-Management-Consultant_R-590496",
       "source": "Workday (Wells Fargo)",
       "queuedOn": "2026-12-08"
+    },
+    {
+      "id": "oracle-jpmc.fa.oraclecloud.com-210812267",
+      "title": "Data Product Owner Lead",
+      "company": "JPMorgan Chase",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812267",
+      "source": "JPMorgan Chase careers",
+      "queuedOn": "2026-12-08"
+    },
+    {
+      "id": "eightfold-morganstanley.com-549801752647",
+      "title": "Alternative Product Management, Investment Solutions, Analyst, Wealth Management",
+      "company": "Morgan Stanley",
+      "location": "Mumbai, Maharashtra, India",
+      "url": "https://morganstanley.eightfold.ai/careers/job/549801752647",
+      "source": "Morgan Stanley careers",
+      "queuedOn": "2026-12-08"
+    },
+    {
+      "id": "rippling-rippling-70d801ae-7d24-4f88-9987-d7702ec0c674",
+      "title": "Product Lead, Benefits Marketplace",
+      "company": "Rippling",
+      "location": "Bangalore, India",
+      "url": "https://ats.rippling.com/rippling/jobs/70d801ae-7d24-4f88-9987-d7702ec0c674",
+      "source": "Rippling (Rippling)",
+      "queuedOn": "2026-12-08"
     }
   ],
   "signals": [
-    {
-      "type": "eng_spike",
-      "company": "Netradyne",
-      "date": "2026-11-11",
-      "detail": "22 engineering openings vs a usual 14"
-    },
     {
       "type": "eng_spike",
       "company": "Skyroot Aerospace",
@@ -4344,6 +4338,12 @@
       "date": "2026-12-08",
       "detail": "via YourStory",
       "watched": true
+    },
+    {
+      "type": "eng_spike",
+      "company": "Adobe",
+      "date": "2026-12-08",
+      "detail": "25 engineering openings vs a usual 16"
     }
   ],
   "reminders": {}

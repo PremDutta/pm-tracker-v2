@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-08T13:32:33.518Z",
+  "scannedAt": "2026-12-08T17:46:26.632Z",
   "roles": {
     "Amazon": [
       {
@@ -339,18 +339,18 @@
         "firstSeen": "2026-09-30"
       },
       {
-        "id": "amazon-10521530",
-        "title": "Sr. Product Manager - Tech, India Ads ",
-        "location": "Bengaluru, Karnataka, IND",
-        "url": "https://www.amazon.jobs/en/jobs/10521530/sr-product-manager-tech-india-ads",
-        "level": "senior",
-        "firstSeen": "2026-09-30"
-      },
-      {
         "id": "amazon-10523477",
         "title": "Sr. Product Manager - Tech, India Ads ",
         "location": "Bengaluru, Karnataka, IND",
         "url": "https://www.amazon.jobs/en/jobs/10523477/sr-product-manager-tech-india-ads",
+        "level": "senior",
+        "firstSeen": "2026-09-30"
+      },
+      {
+        "id": "amazon-10521530",
+        "title": "Sr. Product Manager - Tech, India Ads ",
+        "location": "Bengaluru, Karnataka, IND",
+        "url": "https://www.amazon.jobs/en/jobs/10521530/sr-product-manager-tech-india-ads",
         "level": "senior",
         "firstSeen": "2026-09-30"
       },
@@ -725,6 +725,14 @@
         "firstSeen": "2026-10-22"
       },
       {
+        "id": "oracle-jpmc.fa.oraclecloud.com-210812267",
+        "title": "Data Product Owner Lead",
+        "location": "Bengaluru, Karnataka, India",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812267",
+        "level": "group",
+        "firstSeen": "2026-12-08"
+      },
+      {
         "id": "oracle-jpmc.fa.oraclecloud.com-210810703",
         "title": "Product Director - Debit Product",
         "location": "Hyderabad, Telangana, India",
@@ -974,6 +982,14 @@
       }
     ],
     "Morgan Stanley": [
+      {
+        "id": "eightfold-morganstanley.com-549801752647",
+        "title": "Alternative Product Management, Investment Solutions, Analyst, Wealth Management",
+        "location": "Mumbai, Maharashtra, India",
+        "url": "https://morganstanley.eightfold.ai/careers/job/549801752647",
+        "level": "pm",
+        "firstSeen": "2026-12-08"
+      },
       {
         "id": "eightfold-morganstanley.com-549801752568",
         "title": "Alternative Product Management, Investment Solutions, Associate, Wealth Management",
@@ -1373,6 +1389,14 @@
         "title": "Lead Product Manager",
         "location": "Bangalore, India",
         "url": "https://ats.rippling.com/rippling/jobs/fc01dba6-a320-42f9-8a7f-60afa7556ad8",
+        "level": "group",
+        "firstSeen": "2026-12-08"
+      },
+      {
+        "id": "rippling-rippling-70d801ae-7d24-4f88-9987-d7702ec0c674",
+        "title": "Product Lead, Benefits Marketplace",
+        "location": "Bangalore, India",
+        "url": "https://ats.rippling.com/rippling/jobs/70d801ae-7d24-4f88-9987-d7702ec0c674",
         "level": "group",
         "firstSeen": "2026-12-08"
       },
@@ -1816,7 +1840,7 @@
   },
   "lastRead": {
     "Accenture": "2026-12-01",
-    "Adobe": "2026-12-07",
+    "Adobe": "2026-12-08",
     "Adyen": "2026-12-08",
     "AI71": "2026-12-08",
     "Airwallex": "2026-12-08",
@@ -1879,7 +1903,7 @@
     "Lean Technologies": "2026-12-08",
     "LetsTransport": "2026-12-08",
     "Linear": "2026-12-08",
-    "Lowe's India": "2026-12-07",
+    "Lowe's India": "2026-12-08",
     "Lyzr": "2026-10-22",
     "Mastercard": "2026-12-08",
     "MBC Group (Shahid)": "2026-12-08",

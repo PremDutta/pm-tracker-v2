@@ -1,6 +1,12 @@
 {
   "signals": [
     {
+      "type": "eng_spike",
+      "company": "Adobe",
+      "date": "2026-12-08",
+      "detail": "25 engineering openings vs a usual 16"
+    },
+    {
       "type": "funding",
       "company": "ARKLE Energy",
       "title": "ARKLE Energy Nets ₹20 Cr To Expand Battery Production",
@@ -29,6 +35,14 @@
       "company": "Curefoods",
       "title": "Curefoods raises Rs 125 Cr from BlackSoil",
       "url": "https://entrackr.com/snippets/curefoods-raises-rs-125-cr-from-blacksoil-12876579",
+      "date": "2026-12-08",
+      "detail": "via Entrackr"
+    },
+    {
+      "type": "funding",
+      "company": "EarthEn Energy",
+      "title": "EarthEn Energy raises $4.2 Mn in seed round led by Transition VC",
+      "url": "https://entrackr.com/snippets/earthen-energy-raises-42-mn-in-seed-round-led-by-transition-vc-12878137",
       "date": "2026-12-08",
       "detail": "via Entrackr"
     },

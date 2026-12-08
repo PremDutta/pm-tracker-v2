@@ -123,7 +123,7 @@
           "eng": 39
         },
         "2026-12-08": {
-          "total": 110,
+          "total": 106,
           "eng": 37
         }
       },
@@ -358,7 +358,7 @@
           "eng": 289
         },
         "2026-12-08": {
-          "total": 680,
+          "total": 677,
           "eng": 288
         }
       },
@@ -642,7 +642,7 @@
           "eng": 33
         },
         "2026-12-08": {
-          "total": 72,
+          "total": 71,
           "eng": 34
         }
       },
@@ -970,8 +970,8 @@
           "eng": 31
         },
         "2026-12-08": {
-          "total": 111,
-          "eng": 30
+          "total": 110,
+          "eng": 29
         }
       },
       "pm": {
@@ -1765,7 +1765,7 @@
           "eng": 2
         },
         "2026-12-08": {
-          "total": 9,
+          "total": 8,
           "eng": 2
         }
       },
@@ -2226,7 +2226,7 @@
           "eng": 27
         },
         "2026-12-08": {
-          "total": 91,
+          "total": 92,
           "eng": 26
         }
       },
@@ -2521,8 +2521,8 @@
           "eng": 35
         },
         "2026-12-08": {
-          "total": 137,
-          "eng": 35
+          "total": 138,
+          "eng": 34
         }
       },
       "pm": {
@@ -2861,7 +2861,7 @@
           "eng": 59
         },
         "2026-12-08": {
-          "total": 173,
+          "total": 174,
           "eng": 58
         }
       },
@@ -3010,8 +3010,8 @@
           "eng": 445
         },
         "2026-12-08": {
-          "total": 885,
-          "eng": 446
+          "total": 886,
+          "eng": 444
         }
       },
       "pm": {
@@ -3280,7 +3280,7 @@
           "eng": 42
         },
         "2026-12-08": {
-          "total": 185,
+          "total": 183,
           "eng": 42
         }
       },
@@ -7273,8 +7273,8 @@
           "eng": 20
         },
         "2026-12-08": {
-          "total": 68,
-          "eng": 20
+          "total": 69,
+          "eng": 21
         }
       },
       "pm": {
@@ -8119,10 +8119,6 @@
     },
     "Lowe's India": {
       "daily": {
-        "2026-11-07": {
-          "total": 13,
-          "eng": 3
-        },
         "2026-11-08": {
           "total": 13,
           "eng": 3
@@ -8232,6 +8228,10 @@
           "eng": 2
         },
         "2026-12-07": {
+          "total": 9,
+          "eng": 2
+        },
+        "2026-12-08": {
           "total": 9,
           "eng": 2
         }
@@ -8386,10 +8386,6 @@
     },
     "Adobe": {
       "daily": {
-        "2026-11-07": {
-          "total": 44,
-          "eng": 16
-        },
         "2026-11-08": {
           "total": 43,
           "eng": 16
@@ -8510,6 +8506,11 @@
         "2026-12-07": {
           "total": 64,
           "eng": 24,
+          "spike": true
+        },
+        "2026-12-08": {
+          "total": 68,
+          "eng": 25,
           "spike": true
         }
       },
@@ -8829,8 +8830,8 @@
           "eng": 11
         },
         "2026-12-08": {
-          "total": 26,
-          "eng": 9
+          "total": 25,
+          "eng": 8
         }
       },
       "pm": {
@@ -9468,6 +9469,12 @@
             "oracle-jpmc.fa.oraclecloud.com-210811972"
           ],
           "lastSeen": "2026-12-08"
+        },
+        "data product owner lead": {
+          "ids": [
+            "oracle-jpmc.fa.oraclecloud.com-210812267"
+          ],
+          "lastSeen": "2026-12-08"
         }
       }
     },
@@ -9739,7 +9746,7 @@
         },
         "2026-12-08": {
           "total": 100,
-          "eng": 9
+          "eng": 10
         }
       },
       "pm": {
@@ -10157,7 +10164,7 @@
         },
         "2026-12-08": {
           "total": 100,
-          "eng": 68
+          "eng": 69
         }
       },
       "pm": {
@@ -10933,7 +10940,7 @@
           "eng": 1
         },
         "2026-12-08": {
-          "total": 13,
+          "total": 14,
           "eng": 1
         }
       },
@@ -12357,7 +12364,7 @@
           "eng": 3
         },
         "2026-12-08": {
-          "total": 11,
+          "total": 10,
           "eng": 3
         }
       },
@@ -12767,7 +12774,7 @@
         },
         "2026-12-08": {
           "total": 100,
-          "eng": 2
+          "eng": 1
         }
       },
       "pm": {
@@ -13299,8 +13306,8 @@
           "eng": 31
         },
         "2026-12-08": {
-          "total": 111,
-          "eng": 33
+          "total": 110,
+          "eng": 34
         }
       },
       "pm": {
@@ -13503,7 +13510,7 @@
           "eng": 2
         },
         "2026-12-08": {
-          "total": 20,
+          "total": 21,
           "eng": 2
         }
       },
@@ -13577,6 +13584,12 @@
         "alternative product management investment solutions associate wealth management": {
           "ids": [
             "eightfold-morganstanley.com-549801752568"
+          ],
+          "lastSeen": "2026-12-08"
+        },
+        "alternative product management investment solutions analyst wealth management": {
+          "ids": [
+            "eightfold-morganstanley.com-549801752647"
           ],
           "lastSeen": "2026-12-08"
         }
@@ -14739,7 +14752,7 @@
           "eng": 20
         },
         "2026-12-08": {
-          "total": 71,
+          "total": 73,
           "eng": 22
         }
       },
@@ -15010,7 +15023,7 @@
         },
         "2026-12-08": {
           "total": 93,
-          "eng": 47
+          "eng": 46
         }
       },
       "pm": {
@@ -15430,8 +15443,8 @@
           "eng": 33
         },
         "2026-12-08": {
-          "total": 59,
-          "eng": 34
+          "total": 64,
+          "eng": 38
         }
       },
       "pm": {
@@ -15874,8 +15887,8 @@
           "eng": 15
         },
         "2026-12-08": {
-          "total": 31,
-          "eng": 15
+          "total": 32,
+          "eng": 17
         }
       },
       "pm": {}
@@ -16318,8 +16331,8 @@
           "eng": 527
         },
         "2026-12-08": {
-          "total": 832,
-          "eng": 523
+          "total": 825,
+          "eng": 518
         }
       },
       "pm": {
@@ -19368,7 +19381,7 @@
           "eng": 42
         },
         "2026-12-08": {
-          "total": 95,
+          "total": 96,
           "eng": 42
         }
       },
@@ -19708,7 +19721,7 @@
           "eng": 55
         },
         "2026-12-08": {
-          "total": 230,
+          "total": 231,
           "eng": 55
         }
       },
@@ -19921,8 +19934,8 @@
           "eng": 211
         },
         "2026-12-08": {
-          "total": 735,
-          "eng": 210
+          "total": 740,
+          "eng": 212
         }
       },
       "pm": {
@@ -20111,6 +20124,12 @@
         "lead product manager": {
           "ids": [
             "rippling-rippling-fc01dba6-a320-42f9-8a7f-60afa7556ad8"
+          ],
+          "lastSeen": "2026-12-08"
+        },
+        "product lead benefits marketplace": {
+          "ids": [
+            "rippling-rippling-70d801ae-7d24-4f88-9987-d7702ec0c674"
           ],
           "lastSeen": "2026-12-08"
         }
@@ -20675,7 +20694,7 @@
           "eng": 211
         },
         "2026-12-08": {
-          "total": 398,
+          "total": 397,
           "eng": 214
         }
       },
@@ -21084,7 +21103,7 @@
           "eng": 34
         },
         "2026-12-08": {
-          "total": 115,
+          "total": 116,
           "eng": 35
         }
       },
@@ -21578,7 +21597,7 @@
           "eng": 18
         },
         "2026-12-08": {
-          "total": 394,
+          "total": 393,
           "eng": 18
         }
       },
@@ -24364,7 +24383,7 @@
         },
         "2026-12-08": {
           "total": 100,
-          "eng": 6
+          "eng": 8
         }
       },
       "pm": {
@@ -24837,7 +24856,7 @@
           "eng": 62
         },
         "2026-12-08": {
-          "total": 240,
+          "total": 238,
           "eng": 62
         }
       },
@@ -24897,7 +24916,8 @@
           "ids": [
             "greenhouse-adyen-7941728"
           ],
-          "lastSeen": "2026-12-08"
+          "lastSeen": "2026-12-08",
+          "closedOn": "2026-12-08"
         },
         "senior product manager domestic card schemes": {
           "ids": [
@@ -24942,8 +24962,7 @@
           "ids": [
             "greenhouse-adyen-8179443"
           ],
-          "lastSeen": "2026-11-26",
-          "closedOn": "2026-11-26"
+          "lastSeen": "2026-12-08"
         },
         "vice president of product management in store experience": {
           "ids": [
@@ -24974,7 +24993,8 @@
           "ids": [
             "greenhouse-adyen-8359357"
           ],
-          "lastSeen": "2026-12-08"
+          "lastSeen": "2026-12-08",
+          "closedOn": "2026-12-08"
         },
         "product manager business intelligence and data devex": {
           "ids": [
@@ -25242,8 +25262,8 @@
           "eng": 124
         },
         "2026-12-08": {
-          "total": 239,
-          "eng": 124
+          "total": 241,
+          "eng": 125
         }
       },
       "pm": {
@@ -25394,8 +25414,8 @@
           "eng": 104
         },
         "2026-12-08": {
-          "total": 229,
-          "eng": 103
+          "total": 231,
+          "eng": 105
         }
       },
       "pm": {
@@ -26021,7 +26041,7 @@
         },
         "2026-12-08": {
           "total": 45,
-          "eng": 14
+          "eng": 15
         }
       },
       "pm": {
@@ -26171,7 +26191,7 @@
           "eng": 0
         },
         "2026-12-08": {
-          "total": 27,
+          "total": 28,
           "eng": 0
         }
       },
@@ -26624,7 +26644,7 @@
         },
         "2026-12-08": {
           "total": 100,
-          "eng": 22
+          "eng": 21
         }
       },
       "pm": {
@@ -26634,7 +26654,8 @@
             "smartrecruiters-wise-744000161181429",
             "smartrecruiters-wise-744000164279159"
           ],
-          "lastSeen": "2026-12-08"
+          "lastSeen": "2026-12-08",
+          "closedOn": "2026-12-08"
         },
         "principal product manager apac onboarding kyc": {
           "ids": [

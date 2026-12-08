@@ -23,17 +23,6 @@
       "firstSeen": "2026-12-08"
     },
     {
-      "id": "workday-fractal-/job/Bengaluru/Senior-Product-Manager---Cogentiq-CX_SR-47842",
-      "title": "Senior Product Manager - Cogentiq CX",
-      "company": "Fractal",
-      "location": "Bengaluru",
-      "url": "https://fractal.wd1.myworkdayjobs.com/Careers/job/Bengaluru/Senior-Product-Manager---Cogentiq-CX_SR-47842",
-      "source": "Workday (Fractal)",
-      "level": "senior",
-      "aiMatch": "company",
-      "firstSeen": "2026-12-08"
-    },
-    {
       "id": "greenhouse-inmobi-8441685",
       "title": "Group Product Manager, CTV",
       "company": "InMobi",
@@ -42,6 +31,17 @@
       "source": "Greenhouse (InMobi)",
       "level": "group",
       "aiMatch": "company",
+      "firstSeen": "2026-12-08"
+    },
+    {
+      "id": "eightfold-qualcomm.com-446721996687",
+      "title": "Staff Product Manager - Smartphones and AI",
+      "company": "Qualcomm",
+      "location": "Hyderabad, Telangāna, India",
+      "url": "https://careers.qualcomm.com/careers/job/446721996687",
+      "source": "Qualcomm careers",
+      "level": "group",
+      "aiMatch": "title",
       "firstSeen": "2026-12-08"
     },
     {
@@ -67,24 +67,13 @@
       "firstSeen": "2026-12-08"
     },
     {
-      "id": "workday-zendesk-/job/Pune-India/Senior-Product-Manager_R33982",
-      "title": "Senior Product Manager",
-      "company": "Zendesk",
-      "location": "Pune, India",
-      "url": "https://zendesk.wd1.myworkdayjobs.com/zendesk/job/Pune-India/Senior-Product-Manager_R33982",
-      "source": "Workday (Zendesk)",
-      "level": "senior",
-      "aiMatch": "company",
-      "firstSeen": "2026-12-08"
-    },
-    {
-      "id": "workday-zendesk-/job/Pune-India/Senior-Product-Manager_R34220",
-      "title": "Senior Product Manager",
-      "company": "Zendesk",
-      "location": "Pune, India",
-      "url": "https://zendesk.wd1.myworkdayjobs.com/zendesk/job/Pune-India/Senior-Product-Manager_R34220",
-      "source": "Workday (Zendesk)",
-      "level": "senior",
+      "id": "rippling-rippling-70d801ae-7d24-4f88-9987-d7702ec0c674",
+      "title": "Product Lead, Benefits Marketplace",
+      "company": "Rippling",
+      "location": "Bangalore, India",
+      "url": "https://ats.rippling.com/rippling/jobs/70d801ae-7d24-4f88-9987-d7702ec0c674",
+      "source": "Rippling (Rippling)",
+      "level": "group",
       "aiMatch": "company",
       "firstSeen": "2026-12-08"
     },
