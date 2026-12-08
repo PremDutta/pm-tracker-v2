@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-08T01:25:44.900Z",
+  "scannedAt": "2026-12-08T13:32:33.518Z",
   "roles": {
     "Amazon": [
       {
@@ -195,14 +195,6 @@
         "firstSeen": "2026-09-30"
       },
       {
-        "id": "amazon-10499561",
-        "title": "Senior Product Manager, Amazon Now",
-        "location": "Bengaluru, Karnataka, IND",
-        "url": "https://www.amazon.jobs/en/jobs/10499561/senior-product-manager-amazon-now",
-        "level": "senior",
-        "firstSeen": "2026-12-05"
-      },
-      {
         "id": "amazon-10576706",
         "title": "Senior Product Manager, Amazon Now",
         "location": "Bengaluru, Karnataka, IND",
@@ -347,18 +339,18 @@
         "firstSeen": "2026-09-30"
       },
       {
-        "id": "amazon-10523477",
-        "title": "Sr. Product Manager - Tech, India Ads ",
-        "location": "Bengaluru, Karnataka, IND",
-        "url": "https://www.amazon.jobs/en/jobs/10523477/sr-product-manager-tech-india-ads",
-        "level": "senior",
-        "firstSeen": "2026-09-30"
-      },
-      {
         "id": "amazon-10521530",
         "title": "Sr. Product Manager - Tech, India Ads ",
         "location": "Bengaluru, Karnataka, IND",
         "url": "https://www.amazon.jobs/en/jobs/10521530/sr-product-manager-tech-india-ads",
+        "level": "senior",
+        "firstSeen": "2026-09-30"
+      },
+      {
+        "id": "amazon-10523477",
+        "title": "Sr. Product Manager - Tech, India Ads ",
+        "location": "Bengaluru, Karnataka, IND",
+        "url": "https://www.amazon.jobs/en/jobs/10523477/sr-product-manager-tech-india-ads",
         "level": "senior",
         "firstSeen": "2026-09-30"
       },
@@ -409,14 +401,6 @@
         "url": "https://www.amazon.jobs/en/jobs/10603030/sr-product-manager-in-prime",
         "level": "senior",
         "firstSeen": "2026-11-12"
-      },
-      {
-        "id": "amazon-10458117",
-        "title": "Sr. Product Manager, Returns, Worldwide Returns and Recommerce",
-        "location": "Hyderabad, Telangana, IND",
-        "url": "https://www.amazon.jobs/en/jobs/10458117/sr-product-manager-returns-worldwide-returns-and-recommerce",
-        "level": "senior",
-        "firstSeen": "2026-09-30"
       },
       {
         "id": "amazon-10619801",
@@ -471,20 +455,20 @@
         "firstSeen": "2026-10-05"
       },
       {
-        "id": "greenhouse-couchbaseinc-4730330006",
-        "title": "Sr Product Manager",
-        "location": "Bangalore, India",
-        "url": "https://job-boards.greenhouse.io/couchbaseinc/jobs/4730330006",
-        "level": "senior",
-        "firstSeen": "2026-12-07"
-      },
-      {
         "id": "greenhouse-couchbaseinc-4730220006",
         "title": "Sr Product Manager",
         "location": "Bangalore, India",
         "url": "https://job-boards.greenhouse.io/couchbaseinc/jobs/4730220006",
         "level": "senior",
         "firstSeen": "2026-11-25"
+      },
+      {
+        "id": "greenhouse-couchbaseinc-4730330006",
+        "title": "Sr Product Manager",
+        "location": "Bangalore, India",
+        "url": "https://job-boards.greenhouse.io/couchbaseinc/jobs/4730330006",
+        "level": "senior",
+        "firstSeen": "2026-12-07"
       }
     ],
     "Ema": [
@@ -617,14 +601,6 @@
         "firstSeen": "2026-10-08"
       },
       {
-        "id": "sf-careers.hcltech.com-159765",
-        "title": "Product Manager/ Product Lead",
-        "location": "Noida",
-        "url": "https://careers.hcltech.com/job/Product-Manager-Product-Lead/159765-en_US/",
-        "level": "group",
-        "firstSeen": "2026-09-30"
-      },
-      {
         "id": "sf-careers.hcltech.com-185071",
         "title": "Product Manager/ Product Lead",
         "location": "Noida",
@@ -749,12 +725,36 @@
         "firstSeen": "2026-10-22"
       },
       {
+        "id": "oracle-jpmc.fa.oraclecloud.com-210810703",
+        "title": "Product Director - Debit Product",
+        "location": "Hyderabad, Telangana, India",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810703",
+        "level": "leadership",
+        "firstSeen": "2026-12-08"
+      },
+      {
         "id": "oracle-jpmc.fa.oraclecloud.com-210808753",
         "title": "Product Management - Investments Advisory - Vice President",
         "location": "Bengaluru, Karnataka, India",
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210808753",
         "level": "leadership",
         "firstSeen": "2026-11-18"
+      },
+      {
+        "id": "oracle-jpmc.fa.oraclecloud.com-210811972",
+        "title": "Product Manager - Controls Room – Vice President",
+        "location": "Mumbai, Maharashtra, India",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811972",
+        "level": "leadership",
+        "firstSeen": "2026-12-08"
+      },
+      {
+        "id": "oracle-jpmc.fa.oraclecloud.com-210806709",
+        "title": "Vice President - Lending Product Owner",
+        "location": "Mumbai, Maharashtra, India",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210806709",
+        "level": "leadership",
+        "firstSeen": "2026-12-08"
       }
     ],
     "Karat": [
@@ -796,6 +796,14 @@
       }
     ],
     "Mastercard": [
+      {
+        "id": "workday-mastercard-/job/Pune-India/Director--Product-Management_R-296398",
+        "title": "Director, Product Management",
+        "location": "Pune, India",
+        "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Director--Product-Management_R-296398",
+        "level": "leadership",
+        "firstSeen": "2026-12-08"
+      },
       {
         "id": "workday-mastercard-/job/Pune-India/Lead-Product-Manager--Technical_R-291502",
         "title": "Lead Product Manager- Technical",
@@ -967,6 +975,14 @@
     ],
     "Morgan Stanley": [
       {
+        "id": "eightfold-morganstanley.com-549801752568",
+        "title": "Alternative Product Management, Investment Solutions, Associate, Wealth Management",
+        "location": "Mumbai, Maharashtra, India",
+        "url": "https://morganstanley.eightfold.ai/careers/job/549801752568",
+        "level": "pm",
+        "firstSeen": "2026-12-08"
+      },
+      {
         "id": "eightfold-morganstanley.com-549800817695",
         "title": "Fund Accounting_Director_Product Support & Services IM",
         "location": "Bengaluru, Karnataka, India",
@@ -1109,14 +1125,6 @@
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352817",
         "level": "group",
         "firstSeen": "2026-12-05"
-      },
-      {
-        "id": "oracle-eeho.fa.us2.oraclecloud.com-352462",
-        "title": "Principal Product Manager",
-        "location": "BENGALURU, KARNATAKA, India",
-        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352462",
-        "level": "group",
-        "firstSeen": "2026-12-03"
       },
       {
         "id": "oracle-eeho.fa.us2.oraclecloud.com-340054",
@@ -1341,6 +1349,14 @@
         "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4750360005",
         "level": "pm",
         "firstSeen": "2026-11-25"
+      },
+      {
+        "id": "greenhouse-razorpaysoftwareprivatelimited-4749341005",
+        "title": "Senior Product Manager",
+        "location": "Bengaluru",
+        "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4749341005",
+        "level": "senior",
+        "firstSeen": "2026-12-08"
       }
     ],
     "Rippling": [
@@ -1351,6 +1367,14 @@
         "url": "https://ats.rippling.com/rippling/jobs/d8797dce-0abf-406a-bf5f-0f288b9800ad",
         "level": "leadership",
         "firstSeen": "2026-10-05"
+      },
+      {
+        "id": "rippling-rippling-fc01dba6-a320-42f9-8a7f-60afa7556ad8",
+        "title": "Lead Product Manager",
+        "location": "Bangalore, India",
+        "url": "https://ats.rippling.com/rippling/jobs/fc01dba6-a320-42f9-8a7f-60afa7556ad8",
+        "level": "group",
+        "firstSeen": "2026-12-08"
       },
       {
         "id": "rippling-rippling-9276fd2e-0929-4843-9f5e-c7b7bb9119ab",
@@ -1547,12 +1571,28 @@
         "firstSeen": "2026-12-03"
       },
       {
+        "id": "workday-wf-/job/Bengaluru-India/Data-Product-Management-Consultant_R-590496",
+        "title": "Data Product Management Consultant",
+        "location": "Bengaluru, India",
+        "url": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Bengaluru-India/Data-Product-Management-Consultant_R-590496",
+        "level": "pm",
+        "firstSeen": "2026-12-08"
+      },
+      {
         "id": "workday-wf-/job/Bengaluru-India/Lead-Data-Product-Management-Consultant_R-589634",
         "title": "Lead Data Product Management Consultant",
         "location": "Bengaluru, India",
         "url": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Bengaluru-India/Lead-Data-Product-Management-Consultant_R-589634",
         "level": "group",
         "firstSeen": "2026-12-03"
+      },
+      {
+        "id": "workday-wf-/job/Bengaluru-India/Lead-Product-Manager_R-571003",
+        "title": "Lead Product Manager",
+        "location": "Bengaluru, India",
+        "url": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Bengaluru-India/Lead-Product-Manager_R-571003",
+        "level": "group",
+        "firstSeen": "2026-12-08"
       },
       {
         "id": "workday-wf-/job/Hyderabad-India/Lead-Product-Manager_R-580375",
@@ -1569,6 +1609,14 @@
         "url": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Bengaluru-India/Senior-Data-Product-Management-Consultant_R-589224",
         "level": "senior",
         "firstSeen": "2026-12-03"
+      },
+      {
+        "id": "workday-wf-/job/Bengaluru-India/Senior-Product-Manager_R-581858-1",
+        "title": "Senior Product Manager",
+        "location": "Bengaluru, India",
+        "url": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Bengaluru-India/Senior-Product-Manager_R-581858-1",
+        "level": "senior",
+        "firstSeen": "2026-12-08"
       }
     ],
     "Wing Assistant (M32 AI)": [
@@ -1778,7 +1826,7 @@
     "Asana": "2026-12-08",
     "Ashby": "2026-12-08",
     "Atlan": "2026-12-08",
-    "Autodesk": "2026-12-07",
+    "Autodesk": "2026-12-08",
     "Browserstack": "2026-12-05",
     "Careem": "2026-12-08",
     "Carousell": "2026-12-08",
@@ -1803,7 +1851,7 @@
     "Emergent": "2026-12-08",
     "Figma": "2026-12-08",
     "Foodics": "2026-12-08",
-    "Fractal": "2026-12-07",
+    "Fractal": "2026-12-08",
     "Freshworks": "2026-12-08",
     "Funding Societies": "2026-12-08",
     "GitLab": "2026-12-08",
@@ -1833,7 +1881,7 @@
     "Linear": "2026-12-08",
     "Lowe's India": "2026-12-07",
     "Lyzr": "2026-10-22",
-    "Mastercard": "2026-12-07",
+    "Mastercard": "2026-12-08",
     "MBC Group (Shahid)": "2026-12-08",
     "MBZUAI": "2026-12-08",
     "Meesho": "2026-12-08",
@@ -1870,7 +1918,7 @@
     "Polygon Labs": "2026-12-08",
     "Postman": "2026-12-08",
     "Presight": "2026-12-08",
-    "PwC India": "2026-12-06",
+    "PwC India": "2026-12-08",
     "Qualcomm": "2026-12-08",
     "Ramp": "2026-12-08",
     "Razorpay": "2026-12-08",
@@ -1892,7 +1940,7 @@
     "Snowflake": "2026-12-08",
     "SpotDraft": "2026-12-08",
     "Spotify": "2026-12-08",
-    "Sprinklr": "2026-12-07",
+    "Sprinklr": "2026-12-08",
     "Spyne": "2026-12-08",
     "Stability AI": "2026-12-08",
     "Swiggy": "2026-12-08",
@@ -1914,7 +1962,7 @@
     "Wise": "2026-12-08",
     "Xendit": "2026-12-08",
     "Yubi": "2026-12-08",
-    "Zendesk": "2026-12-07",
+    "Zendesk": "2026-12-08",
     "Zenoti": "2026-12-08",
     "Zensar": "2026-12-08",
     "Zeta": "2026-12-08",

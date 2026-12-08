@@ -1,51 +1,6 @@
 {
   "jobs": [
     {
-      "id": "sf-careers.hcltech.com-170322",
-      "title": "SAFe Senior Product Owner/Product Manager",
-      "company": "HCLTech",
-      "location": "Chennai",
-      "url": "https://careers.hcltech.com/job/SAFe-Senior-Product-OwnerProduct-Manager/170322-en_US/",
-      "source": "HCLTech careers",
-      "queuedOn": "2026-10-22"
-    },
-    {
-      "id": "workday-wf-/job/Bengaluru-India/Lead-Product-Manager_R-580706",
-      "title": "Lead Product Manager",
-      "company": "Wells Fargo",
-      "location": "Bengaluru, India",
-      "url": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Bengaluru-India/Lead-Product-Manager_R-580706",
-      "source": "Workday (Wells Fargo)",
-      "queuedOn": "2026-10-22"
-    },
-    {
-      "id": "oracle-fa-etvl-saasfaprod1.fa.ocs.oraclecloud.com-150220",
-      "title": "Product Owner",
-      "company": "Zensar",
-      "location": "India",
-      "url": "https://fa-etvl-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/150220",
-      "source": "Zensar careers",
-      "queuedOn": "2026-10-22"
-    },
-    {
-      "id": "smartrecruiters-ServiceNow-744000157087789",
-      "title": "Staff Inbound Product Manager - Hill Climbing Product and Customer Instance Program",
-      "company": "ServiceNow",
-      "location": "Bangalore, Karnataka, India",
-      "url": "https://jobs.smartrecruiters.com/ServiceNow/744000157087789",
-      "source": "SmartRecruiters (ServiceNow)",
-      "queuedOn": "2026-10-22"
-    },
-    {
-      "id": "smartrecruiters-ServiceNow-744000157087019",
-      "title": "Staff Inbound Product Manager - AI Specialist Evals and Quality Standards ",
-      "company": "ServiceNow",
-      "location": "Bangalore, Karnataka, India",
-      "url": "https://jobs.smartrecruiters.com/ServiceNow/744000157087019",
-      "source": "SmartRecruiters (ServiceNow)",
-      "queuedOn": "2026-10-22"
-    },
-    {
       "id": "oracle-jpmc.fa.oraclecloud.com-210800065",
       "title": "Chief Data Office - Reference Data Product Manager - Vice President",
       "company": "JPMorgan Chase",
@@ -3619,27 +3574,54 @@
       "url": "https://boards.greenhouse.io/couchbaseinc/jobs/4730330006",
       "source": "VC board (Accel portfolio)",
       "queuedOn": "2026-12-08"
+    },
+    {
+      "id": "oracle-jpmc.fa.oraclecloud.com-210811972",
+      "title": "Product Manager - Controls Room – Vice President",
+      "company": "JPMorgan Chase",
+      "location": "Mumbai, Maharashtra, India",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811972",
+      "source": "JPMorgan Chase careers",
+      "queuedOn": "2026-12-08"
+    },
+    {
+      "id": "workday-mastercard-/job/Pune-India/Director--Product-Management_R-296398",
+      "title": "Director, Product Management",
+      "company": "Mastercard",
+      "location": "Pune, India",
+      "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Director--Product-Management_R-296398",
+      "source": "Workday (Mastercard)",
+      "queuedOn": "2026-12-08"
+    },
+    {
+      "id": "eightfold-morganstanley.com-549801752568",
+      "title": "Alternative Product Management, Investment Solutions, Associate, Wealth Management",
+      "company": "Morgan Stanley",
+      "location": "Mumbai, Maharashtra, India",
+      "url": "https://morganstanley.eightfold.ai/careers/job/549801752568",
+      "source": "Morgan Stanley careers",
+      "queuedOn": "2026-12-08"
+    },
+    {
+      "id": "rippling-rippling-fc01dba6-a320-42f9-8a7f-60afa7556ad8",
+      "title": "Lead Product Manager",
+      "company": "Rippling",
+      "location": "Bangalore, India",
+      "url": "https://ats.rippling.com/rippling/jobs/fc01dba6-a320-42f9-8a7f-60afa7556ad8",
+      "source": "Rippling (Rippling)",
+      "queuedOn": "2026-12-08"
+    },
+    {
+      "id": "workday-wf-/job/Bengaluru-India/Data-Product-Management-Consultant_R-590496",
+      "title": "Data Product Management Consultant",
+      "company": "Wells Fargo",
+      "location": "Bengaluru, India",
+      "url": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Bengaluru-India/Data-Product-Management-Consultant_R-590496",
+      "source": "Workday (Wells Fargo)",
+      "queuedOn": "2026-12-08"
     }
   ],
   "signals": [
-    {
-      "type": "reopened",
-      "company": "Oracle",
-      "date": "2026-11-10",
-      "title": "Principal Product Manager",
-      "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/340054",
-      "id": "oracle-eeho.fa.us2.oraclecloud.com-340054",
-      "detail": "closed 2026-10-27, reposted today"
-    },
-    {
-      "type": "reopened",
-      "company": "Talabat (Delivery Hero)",
-      "date": "2026-11-10",
-      "title": "Product Manager - (Logistics, Service Automations)",
-      "url": "https://jobs.smartrecruiters.com/DeliveryHero/744000160897530",
-      "id": "smartrecruiters-DeliveryHero-744000160897530",
-      "detail": "closed 2026-11-04, reposted today"
-    },
     {
       "type": "eng_spike",
       "company": "Netradyne",
@@ -4344,6 +4326,24 @@
       "company": "Nium",
       "date": "2026-12-08",
       "detail": "6 engineering openings vs a usual 1"
+    },
+    {
+      "type": "reopened",
+      "company": "Talabat (Delivery Hero)",
+      "date": "2026-12-08",
+      "title": "Senior Product Manager - (Logistics, Time Estimations)",
+      "url": "https://jobs.smartrecruiters.com/DeliveryHero/744000165954587",
+      "id": "smartrecruiters-DeliveryHero-744000165954587",
+      "detail": "closed 2026-11-03, reposted today"
+    },
+    {
+      "type": "funding",
+      "company": "slice",
+      "title": "slice raises $100M led by Goodwater Capital and Neo Group",
+      "url": "https://yourstory.com/2026/12/slice-raises-100-million-led-by-goodwater-capital-and-neo-group",
+      "date": "2026-12-08",
+      "detail": "via YourStory",
+      "watched": true
     }
   ],
   "reminders": {}
