@@ -1,51 +1,6 @@
 {
   "jobs": [
     {
-      "id": "amazon-10585524",
-      "title": "Principle Product Manager Tech, Global Corporate Procurement Tech",
-      "company": "Amazon",
-      "location": "Bengaluru, Karnataka, IND",
-      "url": "https://www.amazon.jobs/en/jobs/10585524/principle-product-manager-tech-global-corporate-procurement-tech",
-      "source": "Amazon careers",
-      "queuedOn": "2026-10-22"
-    },
-    {
-      "id": "smartrecruiters-ServiceNow-744000156861272",
-      "title": "Staff AI Product Manager",
-      "company": "ServiceNow",
-      "location": "Hyderabad, Telangana, India",
-      "url": "https://jobs.smartrecruiters.com/ServiceNow/744000156861272",
-      "source": "SmartRecruiters (ServiceNow)",
-      "queuedOn": "2026-10-22"
-    },
-    {
-      "id": "vc-peakxv-293475",
-      "title": "Product Manager- Publisher",
-      "company": "smallcase",
-      "location": "Bengaluru, Karnataka, India, India",
-      "url": "https://app.pyjamahr.com/careers?company=smallcase&job_id=293475&company_uuid=2615584222",
-      "source": "VC board (Peak XV portfolio)",
-      "queuedOn": "2026-10-22"
-    },
-    {
-      "id": "greenhouse-anthropic-5415822008",
-      "title": "Product Manager (Technical), Product Support Experience",
-      "company": "Anthropic",
-      "location": "San Francisco, CA | New York City, NY",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5415822008",
-      "source": "Greenhouse (Anthropic)",
-      "queuedOn": "2026-10-22"
-    },
-    {
-      "id": "workday-autodesk-/job/Bengaluru-IND/Senior-Product-Manager--GTM-Automation_26WD101350-2",
-      "title": "Senior Product Manager, GTM Automation",
-      "company": "Autodesk",
-      "location": "Bengaluru, IND",
-      "url": "https://autodesk.wd1.myworkdayjobs.com/Ext/job/Bengaluru-IND/Senior-Product-Manager--GTM-Automation_26WD101350-2",
-      "source": "Workday (Autodesk)",
-      "queuedOn": "2026-10-22"
-    },
-    {
       "id": "sf-careers.hcltech.com-170322",
       "title": "SAFe Senior Product Owner/Product Manager",
       "company": "HCLTech",
@@ -3619,18 +3574,54 @@
         "mba_mentioned"
       ],
       "queuedOn": "2026-12-07"
+    },
+    {
+      "id": "greenhouse-anthropic-5504571008",
+      "title": "Product Manager, Platform Intelligence",
+      "company": "Anthropic",
+      "location": "San Francisco, CA | New York City, NY",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5504571008",
+      "source": "Greenhouse (Anthropic)",
+      "queuedOn": "2026-12-08"
+    },
+    {
+      "id": "amazon-10622095",
+      "title": "Senior Product Manager, Technical",
+      "company": "Amazon",
+      "location": "Bengaluru, Karnataka, IND",
+      "url": "https://www.amazon.jobs/en/jobs/10622095/senior-product-manager-technical",
+      "source": "Amazon careers",
+      "queuedOn": "2026-12-08"
+    },
+    {
+      "id": "greenhouse-inmobi-8441685",
+      "title": "Group Product Manager, CTV",
+      "company": "InMobi",
+      "location": "Bangalore, India",
+      "url": "https://job-boards.greenhouse.io/inmobi/jobs/8441685",
+      "source": "Greenhouse (InMobi)",
+      "queuedOn": "2026-12-08"
+    },
+    {
+      "id": "lever-paytm-2f6af73f-9690-4d03-acfc-5f301128712b",
+      "title": "Product Management - Lending Product (CIR) | Experience : 5 -12 yrs",
+      "company": "Paytm",
+      "location": "Noida, Uttar Pradesh",
+      "url": "https://jobs.lever.co/paytm/2f6af73f-9690-4d03-acfc-5f301128712b",
+      "source": "Lever (Paytm)",
+      "queuedOn": "2026-12-08"
+    },
+    {
+      "id": "vc-accel-102206363",
+      "title": "Sr Product Manager",
+      "company": "Couchbase",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://boards.greenhouse.io/couchbaseinc/jobs/4730330006",
+      "source": "VC board (Accel portfolio)",
+      "queuedOn": "2026-12-08"
     }
   ],
   "signals": [
-    {
-      "type": "reopened",
-      "company": "HCLTech",
-      "date": "2026-11-10",
-      "title": "AI Product Manager I",
-      "url": "https://careers.hcltech.com/job/AI-Product-Manager-I/157248-en_US/",
-      "id": "sf-careers.hcltech.com-157248",
-      "detail": "closed 2026-11-08, reposted today"
-    },
     {
       "type": "reopened",
       "company": "Oracle",
@@ -4347,6 +4338,12 @@
       "company": "Adobe",
       "date": "2026-12-07",
       "detail": "24 engineering openings vs a usual 16"
+    },
+    {
+      "type": "eng_spike",
+      "company": "Nium",
+      "date": "2026-12-08",
+      "detail": "6 engineering openings vs a usual 1"
     }
   ],
   "reminders": {}

@@ -1,56 +1,56 @@
 {
   "roles": [
     {
+      "id": "vc-peakxv-59397",
+      "title": "Product Manager - AI and Agentic",
+      "company": "Brightmoney",
+      "location": "Bangalore Division, Karnataka, India",
+      "url": "https://careers.kula.ai/brightmoney/59397",
+      "source": "VC board (Peak XV portfolio)",
+      "level": "pm",
+      "aiMatch": "title",
+      "firstSeen": "2026-12-08"
+    },
+    {
+      "id": "vc-accel-102206363",
+      "title": "Sr Product Manager",
+      "company": "Couchbase",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://boards.greenhouse.io/couchbaseinc/jobs/4730330006",
+      "source": "VC board (Accel portfolio)",
+      "level": "senior",
+      "aiMatch": "company",
+      "firstSeen": "2026-12-08"
+    },
+    {
+      "id": "greenhouse-inmobi-8441685",
+      "title": "Group Product Manager, CTV",
+      "company": "InMobi",
+      "location": "Bangalore, India",
+      "url": "https://job-boards.greenhouse.io/inmobi/jobs/8441685",
+      "source": "Greenhouse (InMobi)",
+      "level": "group",
+      "aiMatch": "company",
+      "firstSeen": "2026-12-08"
+    },
+    {
+      "id": "vc-peakxv-4750360005",
+      "title": "Product Manager II - AI",
+      "company": "Razorpay",
+      "location": "Bengaluru",
+      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4750360005",
+      "source": "VC board (Peak XV portfolio)",
+      "level": "pm",
+      "aiMatch": "title",
+      "firstSeen": "2026-12-08"
+    },
+    {
       "id": "greenhouse-couchbaseinc-4730330006",
       "title": "Sr Product Manager",
       "company": "Couchbase",
       "location": "Bangalore, India",
       "url": "https://job-boards.greenhouse.io/couchbaseinc/jobs/4730330006",
       "source": "Greenhouse (Couchbase)",
-      "level": "senior",
-      "aiMatch": "company",
-      "firstSeen": "2026-12-07"
-    },
-    {
-      "id": "workday-fractal-/job/Bengaluru/Senior-Product-Manager---Cogentiq-CX_SR-47842",
-      "title": "Senior Product Manager - Cogentiq CX",
-      "company": "Fractal",
-      "location": "Bengaluru",
-      "url": "https://fractal.wd1.myworkdayjobs.com/Careers/job/Bengaluru/Senior-Product-Manager---Cogentiq-CX_SR-47842",
-      "source": "Workday (Fractal)",
-      "level": "senior",
-      "aiMatch": "company",
-      "firstSeen": "2026-12-07"
-    },
-    {
-      "id": "vc-lightspeed-4750360005",
-      "title": "Product Manager II - AI",
-      "company": "Razorpay",
-      "location": "Bengaluru",
-      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4750360005",
-      "source": "VC board (Lightspeed portfolio)",
-      "level": "pm",
-      "aiMatch": "title",
-      "firstSeen": "2026-12-07"
-    },
-    {
-      "id": "workday-zendesk-/job/Pune-India/Senior-Product-Manager_R33982",
-      "title": "Senior Product Manager",
-      "company": "Zendesk",
-      "location": "Pune, India",
-      "url": "https://zendesk.wd1.myworkdayjobs.com/zendesk/job/Pune-India/Senior-Product-Manager_R33982",
-      "source": "Workday (Zendesk)",
-      "level": "senior",
-      "aiMatch": "company",
-      "firstSeen": "2026-12-07"
-    },
-    {
-      "id": "workday-zendesk-/job/Pune-India/Senior-Product-Manager_R34220",
-      "title": "Senior Product Manager",
-      "company": "Zendesk",
-      "location": "Pune, India",
-      "url": "https://zendesk.wd1.myworkdayjobs.com/zendesk/job/Pune-India/Senior-Product-Manager_R34220",
-      "source": "Workday (Zendesk)",
       "level": "senior",
       "aiMatch": "company",
       "firstSeen": "2026-12-07"
@@ -126,7 +126,7 @@
       "title": "Product Manager, Google One, AI Upgrades",
       "company": "Google",
       "location": "Bengaluru, Karnataka, India",
-      "url": "https://www.google.com/about/careers/applications/jobs/results/129588321587208902-product-manager-google-one-ai-upgrades?page=124",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/129588321587208902-product-manager-google-one-ai-upgrades?page=120",
       "source": "VC board (Accel portfolio)",
       "level": "pm",
       "aiMatch": "title",

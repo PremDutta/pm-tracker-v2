@@ -1,6 +1,20 @@
 {
   "signals": [
     {
+      "type": "funding",
+      "company": "ARKLE Energy",
+      "title": "ARKLE Energy Nets ₹20 Cr To Expand Battery Production",
+      "url": "https://inc42.com/buzz/arkle-energy-nets-%e2%82%b920-cr-to-expand-battery-production/",
+      "date": "2026-12-08",
+      "detail": "via Inc42"
+    },
+    {
+      "type": "eng_spike",
+      "company": "Nium",
+      "date": "2026-12-08",
+      "detail": "6 engineering openings vs a usual 1"
+    },
+    {
       "type": "eng_spike",
       "company": "Adobe",
       "date": "2026-12-07",
@@ -19,6 +33,14 @@
       "company": "GoKwik",
       "date": "2026-12-07",
       "detail": "10 engineering openings vs a usual 5"
+    },
+    {
+      "type": "funding",
+      "company": "Hesper AI",
+      "title": "Hesper AI raises $1.5 Mn in pre-seed round led by Afore Capital",
+      "url": "https://entrackr.com/snippets/hesper-ai-raises-15-mn-in-pre-seed-round-led-by-afore-capital-12874308",
+      "date": "2026-12-07",
+      "detail": "via Entrackr"
     },
     {
       "type": "funding",
@@ -304,6 +326,14 @@
       "url": "https://entrackr.com/news/home-loan-distribution-startup-ambak-raises-15-mn-led-by-z47-and-quona-capital-12855227",
       "date": "2026-12-01",
       "detail": "via Entrackr"
+    },
+    {
+      "type": "funding",
+      "company": "Ambak",
+      "title": "Ambak raises $15M in Series A led by Z47 and Quona Capital",
+      "url": "https://yourstory.com/2026/12/ambak-raises-15-million-series-a-to-digitise-indias-home-loan-journey",
+      "date": "2026-12-01",
+      "detail": "via YourStory"
     },
     {
       "type": "funding",
@@ -1505,18 +1535,6 @@
       "company": "Oracle",
       "date": "2026-11-08",
       "detail": "87 engineering openings vs a usual 56"
-    },
-    {
-      "type": "eng_spike",
-      "company": "Netradyne",
-      "date": "2026-11-07",
-      "detail": "23 engineering openings vs a usual 14"
-    },
-    {
-      "type": "eng_spike",
-      "company": "Oracle",
-      "date": "2026-11-07",
-      "detail": "87 engineering openings vs a usual 17"
     }
   ]
 }
