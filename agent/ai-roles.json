@@ -1,6 +1,28 @@
 {
   "roles": [
     {
+      "id": "workday-fractal-/job/Bengaluru/Senior-Product-Manager---Cogentiq-CX_SR-47842",
+      "title": "Senior Product Manager - Cogentiq CX",
+      "company": "Fractal",
+      "location": "Bengaluru",
+      "url": "https://fractal.wd1.myworkdayjobs.com/Careers/job/Bengaluru/Senior-Product-Manager---Cogentiq-CX_SR-47842",
+      "source": "Workday (Fractal)",
+      "level": "senior",
+      "aiMatch": "company",
+      "firstSeen": "2026-12-09"
+    },
+    {
+      "id": "vc-lightspeed-fc01dba6-a320-42f9-8a7f-60afa7556ad8",
+      "title": "Lead Product Manager",
+      "company": "Rippling",
+      "location": "Bangalore, India",
+      "url": "https://ats.rippling.com/rippling/jobs/fc01dba6-a320-42f9-8a7f-60afa7556ad8",
+      "source": "VC board (Lightspeed portfolio)",
+      "level": "group",
+      "aiMatch": "company",
+      "firstSeen": "2026-12-09"
+    },
+    {
       "id": "vc-peakxv-59397",
       "title": "Product Manager - AI and Agentic",
       "company": "Brightmoney",
@@ -31,17 +53,6 @@
       "source": "Greenhouse (InMobi)",
       "level": "group",
       "aiMatch": "company",
-      "firstSeen": "2026-12-08"
-    },
-    {
-      "id": "eightfold-qualcomm.com-446721996687",
-      "title": "Staff Product Manager - Smartphones and AI",
-      "company": "Qualcomm",
-      "location": "Hyderabad, Telangāna, India",
-      "url": "https://careers.qualcomm.com/careers/job/446721996687",
-      "source": "Qualcomm careers",
-      "level": "group",
-      "aiMatch": "title",
       "firstSeen": "2026-12-08"
     },
     {

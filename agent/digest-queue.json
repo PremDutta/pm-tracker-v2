@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "greenhouse-zenoti-8029893003",
-      "title": "Senior Manager -  Product Management (Payments/Fintech)",
-      "company": "Zenoti",
-      "location": "Hyderabad, Telangana, India",
-      "url": "https://job-boards.greenhouse.io/zenoti/jobs/8029893003",
-      "source": "Greenhouse (Zenoti)",
-      "queuedOn": "2026-10-22"
-    },
-    {
       "id": "govt-notice-022e61d847dfc2ce",
       "title": "Product Manager (AI) Delhi",
       "company": "National e-Governance Division",
@@ -3619,15 +3610,18 @@
       "url": "https://ats.rippling.com/rippling/jobs/70d801ae-7d24-4f88-9987-d7702ec0c674",
       "source": "Rippling (Rippling)",
       "queuedOn": "2026-12-08"
+    },
+    {
+      "id": "vc-lightspeed-fc01dba6-a320-42f9-8a7f-60afa7556ad8",
+      "title": "Lead Product Manager",
+      "company": "Rippling",
+      "location": "Bangalore, India",
+      "url": "https://ats.rippling.com/rippling/jobs/fc01dba6-a320-42f9-8a7f-60afa7556ad8",
+      "source": "VC board (Lightspeed portfolio)",
+      "queuedOn": "2026-12-09"
     }
   ],
   "signals": [
-    {
-      "type": "eng_spike",
-      "company": "Skyroot Aerospace",
-      "date": "2026-11-11",
-      "detail": "10 engineering openings vs a usual 5"
-    },
     {
       "type": "eng_spike",
       "company": "Skyroot Aerospace",
@@ -4344,6 +4338,12 @@
       "company": "Adobe",
       "date": "2026-12-08",
       "detail": "25 engineering openings vs a usual 16"
+    },
+    {
+      "type": "eng_spike",
+      "company": "Nium",
+      "date": "2026-12-09",
+      "detail": "6 engineering openings vs a usual 1"
     }
   ],
   "reminders": {}

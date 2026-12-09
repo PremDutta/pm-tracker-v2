@@ -1,6 +1,20 @@
 {
   "signals": [
     {
+      "type": "funding",
+      "company": "Basil",
+      "title": "D2C Lunchbox Brand Basil Raises ₹60 Cr To Expand Into New Categories",
+      "url": "https://inc42.com/buzz/d2c-lunchbox-brand-basil-raises-%e2%82%b960-cr-to-expand-into-new-categories/",
+      "date": "2026-12-09",
+      "detail": "via Inc42"
+    },
+    {
+      "type": "eng_spike",
+      "company": "Nium",
+      "date": "2026-12-09",
+      "detail": "6 engineering openings vs a usual 1"
+    },
+    {
       "type": "eng_spike",
       "company": "Adobe",
       "date": "2026-12-08",
@@ -1619,18 +1633,6 @@
       "company": "Netradyne",
       "date": "2026-11-09",
       "detail": "23 engineering openings vs a usual 14"
-    },
-    {
-      "type": "eng_spike",
-      "company": "Netradyne",
-      "date": "2026-11-08",
-      "detail": "23 engineering openings vs a usual 14"
-    },
-    {
-      "type": "eng_spike",
-      "company": "Oracle",
-      "date": "2026-11-08",
-      "detail": "87 engineering openings vs a usual 56"
     }
   ]
 }
