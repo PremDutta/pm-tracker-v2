@@ -1,6 +1,20 @@
 {
-  "scannedAt": "2026-12-09T03:20:39.884Z",
+  "scannedAt": "2026-12-09T15:14:31.048Z",
   "roles": [
+    {
+      "id": "greenhouse-adyen-7941728",
+      "title": "Senior Product Manager - Developer Experience",
+      "company": "Adyen",
+      "location": "Amsterdam",
+      "url": "https://job-boards.greenhouse.io/adyen/jobs/7941728",
+      "source": "Greenhouse (Adyen)",
+      "level": "senior",
+      "regions": [
+        "netherlands",
+        "europe"
+      ],
+      "firstSeen": "2026-12-09"
+    },
     {
       "id": "greenhouse-adyen-8245953",
       "title": "Senior Product Manager - Local Payment Methods EMEA",
@@ -25,6 +39,32 @@
       "level": "pm",
       "regions": [
         "us"
+      ],
+      "firstSeen": "2026-12-09"
+    },
+    {
+      "id": "greenhouse-figma-6282558004",
+      "title": "Product Manager, Wayfinding",
+      "company": "Figma",
+      "location": "San Francisco, CA • New York, NY • United States",
+      "url": "https://boards.greenhouse.io/figma/jobs/6282558004?gh_jid=6282558004",
+      "source": "Greenhouse (Figma)",
+      "level": "pm",
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-09"
+    },
+    {
+      "id": "smartrecruiters-wise-744000166200864",
+      "title": "Senior Product Manager - AML Investigator Experience",
+      "company": "Wise",
+      "location": "London, , United Kingdom",
+      "url": "https://jobs.smartrecruiters.com/Wise/744000166200864",
+      "source": "SmartRecruiters (Wise)",
+      "level": "senior",
+      "regions": [
+        "uk"
       ],
       "firstSeen": "2026-12-09"
     },
@@ -214,19 +254,6 @@
       "firstSeen": "2026-12-04"
     },
     {
-      "id": "smartrecruiters-DeliveryHero-744000165175169",
-      "title": "Director Product Manager",
-      "company": "Talabat (Delivery Hero)",
-      "location": "Dubai, Dubai, United Arab Emirates",
-      "url": "https://jobs.smartrecruiters.com/DeliveryHero/744000165175169",
-      "source": "SmartRecruiters (Talabat (Delivery Hero))",
-      "level": "leadership",
-      "regions": [
-        "uae"
-      ],
-      "firstSeen": "2026-12-04"
-    },
-    {
       "id": "smartrecruiters-wise-744000165235651",
       "title": "Principal Product Manager - Agentic Support Automation",
       "company": "Wise",
@@ -234,19 +261,6 @@
       "url": "https://jobs.smartrecruiters.com/Wise/744000165235651",
       "source": "SmartRecruiters (Wise)",
       "level": "group",
-      "regions": [
-        "uk"
-      ],
-      "firstSeen": "2026-12-04"
-    },
-    {
-      "id": "smartrecruiters-wise-744000165276147",
-      "title": "Senior Product Manager - AML Investigator Experience",
-      "company": "Wise",
-      "location": "London, , United Kingdom",
-      "url": "https://jobs.smartrecruiters.com/Wise/744000165276147",
-      "source": "SmartRecruiters (Wise)",
-      "level": "senior",
       "regions": [
         "uk"
       ],
@@ -406,19 +420,6 @@
       "level": "pm",
       "regions": [
         "us"
-      ],
-      "firstSeen": "2026-12-01"
-    },
-    {
-      "id": "lever-spotify-2e14b737-4949-464f-85fe-424b15bc9b32",
-      "title": "Senior Product Manager - Core Experience, Playback",
-      "company": "Spotify",
-      "location": "London",
-      "url": "https://jobs.lever.co/spotify/2e14b737-4949-464f-85fe-424b15bc9b32",
-      "source": "Lever (Spotify)",
-      "level": "senior",
-      "regions": [
-        "uk"
       ],
       "firstSeen": "2026-12-01"
     },
@@ -672,19 +673,6 @@
       "firstSeen": "2026-11-18"
     },
     {
-      "id": "lever-spotify-5ddb2fa1-4494-48a9-84c0-b646da91edb8",
-      "title": "Senior Product Manager - Free and Premium Conversion",
-      "company": "Spotify",
-      "location": "London",
-      "url": "https://jobs.lever.co/spotify/5ddb2fa1-4494-48a9-84c0-b646da91edb8",
-      "source": "Lever (Spotify)",
-      "level": "senior",
-      "regions": [
-        "uk"
-      ],
-      "firstSeen": "2026-11-18"
-    },
-    {
       "id": "greenhouse-verse-5448559008",
       "title": "Product Manager, Fleet Telemetry, Controls & Optimization",
       "company": "Verse Innovation (Dailyhunt/Josh)",
@@ -821,98 +809,6 @@
       "location": "Remote US",
       "url": "https://jobs.lever.co/saviynt/bc178398-a102-4c60-9647-e170c704f9fc",
       "source": "Lever (Saviynt)",
-      "level": "leadership",
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-17"
-    },
-    {
-      "id": "lever-spotify-080868dd-fc8c-4648-b6ab-6780d8ca3d63",
-      "title": "Principal Product Manager - Audio and Media Playback",
-      "company": "Spotify",
-      "location": "Stockholm",
-      "url": "https://jobs.lever.co/spotify/080868dd-fc8c-4648-b6ab-6780d8ca3d63",
-      "source": "Lever (Spotify)",
-      "level": "group",
-      "regions": [
-        "nordics",
-        "europe"
-      ],
-      "firstSeen": "2026-11-17"
-    },
-    {
-      "id": "lever-spotify-ef3985d1-522e-4950-ba6e-af57dd93c788",
-      "title": "Principal Product Manager - Format Foundations",
-      "company": "Spotify",
-      "location": "London",
-      "url": "https://jobs.lever.co/spotify/ef3985d1-522e-4950-ba6e-af57dd93c788",
-      "source": "Lever (Spotify)",
-      "level": "group",
-      "regions": [
-        "uk"
-      ],
-      "firstSeen": "2026-11-17"
-    },
-    {
-      "id": "lever-spotify-22a796f2-2bfd-4f44-aab3-a0a20a7783fc",
-      "title": "Principal Product Manager - TV & Desktop",
-      "company": "Spotify",
-      "location": "London",
-      "url": "https://jobs.lever.co/spotify/22a796f2-2bfd-4f44-aab3-a0a20a7783fc",
-      "source": "Lever (Spotify)",
-      "level": "group",
-      "regions": [
-        "uk"
-      ],
-      "firstSeen": "2026-11-17"
-    },
-    {
-      "id": "lever-spotify-e7b01c1e-4246-4f31-83ea-9219c8b22c83",
-      "title": "Senior Product Manager - Audiobooks Format Foundations",
-      "company": "Spotify",
-      "location": "London",
-      "url": "https://jobs.lever.co/spotify/e7b01c1e-4246-4f31-83ea-9219c8b22c83",
-      "source": "Lever (Spotify)",
-      "level": "senior",
-      "regions": [
-        "uk"
-      ],
-      "firstSeen": "2026-11-17"
-    },
-    {
-      "id": "lever-spotify-a57db22d-dc0d-4f36-9a2e-34acdf1ec046",
-      "title": "Senior Product Manager - Subscriptions (Premium Desirability)",
-      "company": "Spotify",
-      "location": "London",
-      "url": "https://jobs.lever.co/spotify/a57db22d-dc0d-4f36-9a2e-34acdf1ec046",
-      "source": "Lever (Spotify)",
-      "level": "senior",
-      "regions": [
-        "uk"
-      ],
-      "firstSeen": "2026-11-17"
-    },
-    {
-      "id": "lever-spotify-94a10740-8d2c-430a-8ef3-2d988142541a",
-      "title": "Senior Product Manager — Subscriptions (Freemium)",
-      "company": "Spotify",
-      "location": "London",
-      "url": "https://jobs.lever.co/spotify/94a10740-8d2c-430a-8ef3-2d988142541a",
-      "source": "Lever (Spotify)",
-      "level": "senior",
-      "regions": [
-        "uk"
-      ],
-      "firstSeen": "2026-11-17"
-    },
-    {
-      "id": "lever-spotify-1a1c0754-29b1-4651-a399-3c078866b9d0",
-      "title": "VP, Head of Product - Advertising",
-      "company": "Spotify",
-      "location": "New York, NY",
-      "url": "https://jobs.lever.co/spotify/1a1c0754-29b1-4651-a399-3c078866b9d0",
-      "source": "Lever (Spotify)",
       "level": "leadership",
       "regions": [
         "us"
@@ -1291,7 +1187,7 @@
       "id": "rippling-rippling-c2045722-3cee-4987-9a3a-1aac03c98c99",
       "title": "Product Manager, Growth Platform (Cross-Sell Marketing)",
       "company": "Rippling",
-      "location": "Hybrid (New York, New York, US)",
+      "location": "Hybrid (San Francisco, California, US)",
       "url": "https://ats.rippling.com/rippling/jobs/c2045722-3cee-4987-9a3a-1aac03c98c99",
       "source": "Rippling (Rippling)",
       "level": "pm",
@@ -1430,20 +1326,6 @@
       "level": "pm",
       "regions": [
         "us"
-      ],
-      "firstSeen": "2026-10-26"
-    },
-    {
-      "id": "greenhouse-adyen-8060230",
-      "title": "Senior Product Manager - Banking Networks Global",
-      "company": "Adyen",
-      "location": "Amsterdam",
-      "url": "https://job-boards.greenhouse.io/adyen/jobs/8060230",
-      "source": "Greenhouse (Adyen)",
-      "level": "senior",
-      "regions": [
-        "netherlands",
-        "europe"
       ],
       "firstSeen": "2026-10-26"
     },
@@ -1608,11 +1490,11 @@
       "firstSeen": "2026-10-26"
     },
     {
-      "id": "greenhouse-gleanwork-4579657005",
+      "id": "greenhouse-gleanwork-4694761005",
       "title": "Product Manager, Agent Security & Governance",
       "company": "Glean",
-      "location": "Mountain View, CA",
-      "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4579657005",
+      "location": "San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4694761005",
       "source": "Greenhouse (Glean)",
       "level": "pm",
       "regions": [
@@ -1621,11 +1503,11 @@
       "firstSeen": "2026-10-23"
     },
     {
-      "id": "greenhouse-gleanwork-4694761005",
+      "id": "greenhouse-gleanwork-4579657005",
       "title": "Product Manager, Agent Security & Governance",
       "company": "Glean",
-      "location": "San Francisco, CA",
-      "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4694761005",
+      "location": "Mountain View, CA",
+      "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4579657005",
       "source": "Greenhouse (Glean)",
       "level": "pm",
       "regions": [
@@ -1673,11 +1555,11 @@
       "firstSeen": "2026-10-23"
     },
     {
-      "id": "greenhouse-gleanwork-4702151005",
+      "id": "greenhouse-gleanwork-4702367005",
       "title": "Product Manager, Growth",
       "company": "Glean",
-      "location": "San Francisco, CA",
-      "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4702151005",
+      "location": "Mountain View, CA",
+      "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4702367005",
       "source": "Greenhouse (Glean)",
       "level": "pm",
       "regions": [
@@ -1686,11 +1568,11 @@
       "firstSeen": "2026-10-23"
     },
     {
-      "id": "greenhouse-gleanwork-4702367005",
+      "id": "greenhouse-gleanwork-4702151005",
       "title": "Product Manager, Growth",
       "company": "Glean",
-      "location": "Mountain View, CA",
-      "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4702367005",
+      "location": "San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4702151005",
       "source": "Greenhouse (Glean)",
       "level": "pm",
       "regions": [
@@ -2052,19 +1934,6 @@
       "firstSeen": "2026-10-21"
     },
     {
-      "id": "greenhouse-databricks-7863522002",
-      "title": "Sr. Product Manager, Data Governance",
-      "company": "Databricks",
-      "location": "Seattle, Washington",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7863522002",
-      "source": "Greenhouse (Databricks)",
-      "level": "senior",
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-10-21"
-    },
-    {
       "id": "greenhouse-databricks-7863365002",
       "title": "Sr. Product Manager, Data Governance",
       "company": "Databricks",
@@ -2078,11 +1947,11 @@
       "firstSeen": "2026-10-21"
     },
     {
-      "id": "greenhouse-databricks-8136071002",
-      "title": "Sr. Product Manager, Databricks AI",
+      "id": "greenhouse-databricks-7863522002",
+      "title": "Sr. Product Manager, Data Governance",
       "company": "Databricks",
-      "location": "San Francisco, California",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8136071002",
+      "location": "Seattle, Washington",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7863522002",
       "source": "Greenhouse (Databricks)",
       "level": "senior",
       "regions": [
@@ -2104,11 +1973,11 @@
       "firstSeen": "2026-10-21"
     },
     {
-      "id": "greenhouse-databricks-8235785002",
-      "title": "Sr. Product Manager, Databricks Free Edition",
+      "id": "greenhouse-databricks-8136071002",
+      "title": "Sr. Product Manager, Databricks AI",
       "company": "Databricks",
-      "location": "Seattle, Washington",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8235785002",
+      "location": "San Francisco, California",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8136071002",
       "source": "Greenhouse (Databricks)",
       "level": "senior",
       "regions": [
@@ -2122,6 +1991,19 @@
       "company": "Databricks",
       "location": "San Francisco, California",
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7680573002",
+      "source": "Greenhouse (Databricks)",
+      "level": "senior",
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-10-21"
+    },
+    {
+      "id": "greenhouse-databricks-8235785002",
+      "title": "Sr. Product Manager, Databricks Free Edition",
+      "company": "Databricks",
+      "location": "Seattle, Washington",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8235785002",
       "source": "Greenhouse (Databricks)",
       "level": "senior",
       "regions": [
@@ -2196,20 +2078,6 @@
       "firstSeen": "2026-10-21"
     },
     {
-      "id": "greenhouse-databricks-7649409002",
-      "title": "Staff Product Manager",
-      "company": "Databricks",
-      "location": "Amsterdam, Netherlands",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7649409002",
-      "source": "Greenhouse (Databricks)",
-      "level": "group",
-      "regions": [
-        "netherlands",
-        "europe"
-      ],
-      "firstSeen": "2026-10-21"
-    },
-    {
       "id": "greenhouse-databricks-7649411002",
       "title": "Staff Product Manager",
       "company": "Databricks",
@@ -2219,6 +2087,20 @@
       "level": "group",
       "regions": [
         "germany",
+        "europe"
+      ],
+      "firstSeen": "2026-10-21"
+    },
+    {
+      "id": "greenhouse-databricks-7649409002",
+      "title": "Staff Product Manager",
+      "company": "Databricks",
+      "location": "Amsterdam, Netherlands",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7649409002",
+      "source": "Greenhouse (Databricks)",
+      "level": "group",
+      "regions": [
+        "netherlands",
         "europe"
       ],
       "firstSeen": "2026-10-21"
@@ -2250,19 +2132,6 @@
       "firstSeen": "2026-10-21"
     },
     {
-      "id": "greenhouse-databricks-7110509002",
-      "title": "Staff Product Manager, Security",
-      "company": "Databricks",
-      "location": "Seattle, Washington",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7110509002",
-      "source": "Greenhouse (Databricks)",
-      "level": "group",
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-10-21"
-    },
-    {
       "id": "greenhouse-databricks-7110499002",
       "title": "Staff Product Manager, Security",
       "company": "Databricks",
@@ -2276,11 +2145,11 @@
       "firstSeen": "2026-10-21"
     },
     {
-      "id": "greenhouse-databricks-8420607002",
-      "title": "Staff Product Manager, Serverless Workspaces",
+      "id": "greenhouse-databricks-7110509002",
+      "title": "Staff Product Manager, Security",
       "company": "Databricks",
-      "location": "San Francisco, California",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8420607002",
+      "location": "Seattle, Washington",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7110509002",
       "source": "Greenhouse (Databricks)",
       "level": "group",
       "regions": [
@@ -2294,6 +2163,19 @@
       "company": "Databricks",
       "location": "Seattle, Washington",
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8427954002",
+      "source": "Greenhouse (Databricks)",
+      "level": "group",
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-10-21"
+    },
+    {
+      "id": "greenhouse-databricks-8420607002",
+      "title": "Staff Product Manager, Serverless Workspaces",
+      "company": "Databricks",
+      "location": "San Francisco, California",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8420607002",
       "source": "Greenhouse (Databricks)",
       "level": "group",
       "regions": [
@@ -2497,6 +2379,19 @@
       "firstSeen": "2026-10-21"
     },
     {
+      "id": "greenhouse-mongodb-8128356",
+      "title": "Senior Product Manager",
+      "company": "MongoDB",
+      "location": "San Francisco",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8128356",
+      "source": "Greenhouse (MongoDB)",
+      "level": "senior",
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-10-21"
+    },
+    {
       "id": "greenhouse-mongodb-7113803",
       "title": "Senior Product Manager",
       "company": "MongoDB",
@@ -2507,19 +2402,6 @@
       "regions": [
         "ireland",
         "europe"
-      ],
-      "firstSeen": "2026-10-21"
-    },
-    {
-      "id": "greenhouse-mongodb-8128356",
-      "title": "Senior Product Manager",
-      "company": "MongoDB",
-      "location": "San Francisco",
-      "url": "https://www.mongodb.com/careers/job/?gh_jid=8128356",
-      "source": "Greenhouse (MongoDB)",
-      "level": "senior",
-      "regions": [
-        "us"
       ],
       "firstSeen": "2026-10-21"
     },
@@ -2855,7 +2737,7 @@
       "id": "rippling-rippling-74d11f76-3bdc-4ce3-809c-75f95eff3225",
       "title": "Director, Product Marketing (Hybrid in NYC, SF, or Seattle)",
       "company": "Rippling",
-      "location": "San Francisco, CA",
+      "location": "Seattle, WA",
       "url": "https://ats.rippling.com/rippling/jobs/74d11f76-3bdc-4ce3-809c-75f95eff3225",
       "source": "Rippling (Rippling)",
       "level": "leadership",
@@ -2894,7 +2776,7 @@
       "id": "rippling-rippling-a5b9d8bf-f3e4-4f6d-812f-0b85af42e5b0",
       "title": "Product Lead, Payments",
       "company": "Rippling",
-      "location": "Seattle, WA",
+      "location": "San Francisco, CA",
       "url": "https://ats.rippling.com/rippling/jobs/a5b9d8bf-f3e4-4f6d-812f-0b85af42e5b0",
       "source": "Rippling (Rippling)",
       "level": "group",
@@ -2920,7 +2802,7 @@
       "id": "rippling-rippling-0889e2ac-a30c-43b7-8c8c-5312264416db",
       "title": "Product Lead, Talent Products",
       "company": "Rippling",
-      "location": "New York, NY",
+      "location": "San Francisco, CA",
       "url": "https://ats.rippling.com/rippling/jobs/0889e2ac-a30c-43b7-8c8c-5312264416db",
       "source": "Rippling (Rippling)",
       "level": "group",
@@ -3086,19 +2968,6 @@
       "firstSeen": "2026-10-21"
     },
     {
-      "id": "greenhouse-scaleai-4650514005",
-      "title": "Product Manager of AI Applications, Global Public Sector",
-      "company": "Scale AI",
-      "location": "Riyadh, Saudi Arabia",
-      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4650514005",
-      "source": "Greenhouse (Scale AI)",
-      "level": "pm",
-      "regions": [
-        "saudi"
-      ],
-      "firstSeen": "2026-10-21"
-    },
-    {
       "id": "greenhouse-scaleai-4589749005",
       "title": "Product Manager of AI Applications, Global Public Sector",
       "company": "Scale AI",
@@ -3108,6 +2977,19 @@
       "level": "pm",
       "regions": [
         "uae"
+      ],
+      "firstSeen": "2026-10-21"
+    },
+    {
+      "id": "greenhouse-scaleai-4650514005",
+      "title": "Product Manager of AI Applications, Global Public Sector",
+      "company": "Scale AI",
+      "location": "Riyadh, Saudi Arabia",
+      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4650514005",
+      "source": "Greenhouse (Scale AI)",
+      "level": "pm",
+      "regions": [
+        "saudi"
       ],
       "firstSeen": "2026-10-21"
     },

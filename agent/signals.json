@@ -9,10 +9,58 @@
       "detail": "via Inc42"
     },
     {
+      "type": "funding",
+      "company": "Basil",
+      "title": "Kids’ lifestyle brand Basil raises Rs 60 Cr led by Vertex Ventures",
+      "url": "https://entrackr.com/news/kids-lifestyle-brand-basil-raises-rs-60-cr-led-by-vertex-ventures-12879174",
+      "date": "2026-12-09",
+      "detail": "via Entrackr"
+    },
+    {
+      "type": "eng_spike",
+      "company": "Browserstack",
+      "date": "2026-12-09",
+      "detail": "11 engineering openings vs a usual 6"
+    },
+    {
+      "type": "funding",
+      "company": "Curium",
+      "title": "GEO AI startup Curium raises $9M led by General Catalyst and Nexus Venture Partners",
+      "url": "https://yourstory.com/2026/12/geo-ai-startup-curium-funding-general-catalyst-nexus-venture-partners",
+      "date": "2026-12-09",
+      "detail": "via YourStory"
+    },
+    {
+      "type": "funding",
+      "company": "EarthEn",
+      "title": "EarthEn Raises $4.2 Mn Seed Funding To Scale Thermal Energy Storage Solutions",
+      "url": "https://inc42.com/buzz/earthen-raises-4-2-mn-seed-funding-to-scale-thermal-energy-storage-solutions/",
+      "date": "2026-12-09",
+      "detail": "via Inc42"
+    },
+    {
+      "type": "reopened",
+      "company": "InMobi",
+      "date": "2026-12-09",
+      "title": "Director Product Management",
+      "url": "https://job-boards.greenhouse.io/inmobi/jobs/8418619",
+      "id": "greenhouse-inmobi-8418619",
+      "detail": "closed 2026-10-09, reposted today"
+    },
+    {
       "type": "eng_spike",
       "company": "Nium",
       "date": "2026-12-09",
       "detail": "6 engineering openings vs a usual 1"
+    },
+    {
+      "type": "reopened",
+      "company": "PayPal",
+      "date": "2026-12-09",
+      "title": "Sr Product Manager",
+      "url": "https://paypal.eightfold.ai/careers/job/274923792657",
+      "id": "eightfold-paypal.com-274923792657",
+      "detail": "closed 2026-10-28, reposted today"
     },
     {
       "type": "eng_spike",
@@ -214,6 +262,14 @@
       "url": "https://jobs.smartrecruiters.com/Grab/744000164966539",
       "id": "smartrecruiters-grab-744000164966539",
       "detail": "closed 2026-10-27, reposted today"
+    },
+    {
+      "type": "funding",
+      "company": "Isomorph",
+      "title": "Isomorph raises $3.5M in seed round led by RTP Global",
+      "url": "https://yourstory.com/2026/12/isomorph-raises-seed-round-led-by-rtp-global",
+      "date": "2026-12-04",
+      "detail": "via YourStory"
     },
     {
       "type": "eng_spike",

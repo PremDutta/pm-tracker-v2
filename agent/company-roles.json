@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-09T03:20:39.840Z",
+  "scannedAt": "2026-12-09T15:14:30.987Z",
   "roles": {
     "Amazon": [
       {
@@ -153,6 +153,14 @@
         "url": "https://www.amazon.jobs/en/jobs/10619005/senior-product-manager-tech-transportation-financial-systems",
         "level": "senior",
         "firstSeen": "2026-12-03"
+      },
+      {
+        "id": "amazon-10624248",
+        "title": "Senior Product Manager - Tech, WW Seller Economics and Fees",
+        "location": "Bengaluru, Karnataka, IND",
+        "url": "https://www.amazon.jobs/en/jobs/10624248/senior-product-manager-tech-ww-seller-economics-and-fees",
+        "level": "senior",
+        "firstSeen": "2026-12-09"
       },
       {
         "id": "amazon-10599321",
@@ -657,6 +665,14 @@
     ],
     "InMobi": [
       {
+        "id": "greenhouse-inmobi-8410783",
+        "title": "Group Product Manager – Ads Intelligence Platform (ML)",
+        "location": "Bengaluru",
+        "url": "https://job-boards.greenhouse.io/inmobi/jobs/8410783",
+        "level": "group",
+        "firstSeen": "2026-12-09"
+      },
+      {
         "id": "greenhouse-inmobi-8441685",
         "title": "Group Product Manager, CTV",
         "location": "Bangalore, India",
@@ -679,6 +695,30 @@
         "url": "https://job-boards.greenhouse.io/inmobi/jobs/8420110",
         "level": "pm",
         "firstSeen": "2026-11-30"
+      },
+      {
+        "id": "greenhouse-inmobi-8410796",
+        "title": "Product Manager – Ads Data Platform",
+        "location": "Bengaluru",
+        "url": "https://job-boards.greenhouse.io/inmobi/jobs/8410796",
+        "level": "pm",
+        "firstSeen": "2026-12-09"
+      },
+      {
+        "id": "greenhouse-inmobi-8410724",
+        "title": "Product Manager- Ad Supply Platform",
+        "location": "Bengaluru",
+        "url": "https://job-boards.greenhouse.io/inmobi/jobs/8410724",
+        "level": "pm",
+        "firstSeen": "2026-12-09"
+      },
+      {
+        "id": "greenhouse-inmobi-8410755",
+        "title": "Senior Product Manager- Ad Experiences Platform",
+        "location": "Bengaluru",
+        "url": "https://job-boards.greenhouse.io/inmobi/jobs/8410755",
+        "level": "senior",
+        "firstSeen": "2026-12-09"
       }
     ],
     "Innovaccer": [
@@ -708,10 +748,10 @@
       },
       {
         "id": "workable-innovaccer-analytics-100F644144",
-        "title": "4884 - Senior Product Manager",
+        "title": "4884 - Associate Director - Product Management",
         "location": "Noida, India",
         "url": "https://apply.workable.com/j/100F644144",
-        "level": "senior",
+        "level": "leadership",
         "firstSeen": "2026-12-03"
       }
     ],
@@ -723,14 +763,6 @@
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210800065",
         "level": "leadership",
         "firstSeen": "2026-10-22"
-      },
-      {
-        "id": "oracle-jpmc.fa.oraclecloud.com-210810703",
-        "title": "Product Director - Debit Product",
-        "location": "Hyderabad, Telangana, India",
-        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810703",
-        "level": "leadership",
-        "firstSeen": "2026-12-08"
       },
       {
         "id": "oracle-jpmc.fa.oraclecloud.com-210808753",
@@ -745,14 +777,6 @@
         "title": "Product Manager - Controls Room – Vice President",
         "location": "Mumbai, Maharashtra, India",
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811972",
-        "level": "leadership",
-        "firstSeen": "2026-12-08"
-      },
-      {
-        "id": "oracle-jpmc.fa.oraclecloud.com-210806709",
-        "title": "Vice President - Lending Product Owner",
-        "location": "Mumbai, Maharashtra, India",
-        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210806709",
         "level": "leadership",
         "firstSeen": "2026-12-08"
       }
@@ -897,22 +921,6 @@
     ],
     "Microsoft": [
       {
-        "id": "eightfold-microsoft.com-1970393557038797",
-        "title": "Principal Product Manager",
-        "location": "India, Telangana, Hyderabad; India, Karnataka, Bangalore",
-        "url": "https://apply.careers.microsoft.com/careers/job/1970393557038797",
-        "level": "group",
-        "firstSeen": "2026-11-18"
-      },
-      {
-        "id": "eightfold-microsoft.com-1970393557073389",
-        "title": "Principal Product Manager",
-        "location": "India, Karnataka, Bangalore",
-        "url": "https://apply.careers.microsoft.com/careers/job/1970393557073389",
-        "level": "group",
-        "firstSeen": "2026-11-20"
-      },
-      {
         "id": "eightfold-microsoft.com-1970393557040068",
         "title": "Principal Product Manager",
         "location": "India, Telangana, Hyderabad",
@@ -929,20 +937,28 @@
         "firstSeen": "2026-11-27"
       },
       {
-        "id": "eightfold-microsoft.com-1970393557111076",
+        "id": "eightfold-microsoft.com-1970393557038797",
         "title": "Principal Product Manager",
-        "location": "India, Karnataka, Bangalore",
-        "url": "https://apply.careers.microsoft.com/careers/job/1970393557111076",
+        "location": "India, Telangana, Hyderabad; India, Karnataka, Bangalore",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557038797",
         "level": "group",
-        "firstSeen": "2026-12-02"
+        "firstSeen": "2026-11-18"
       },
       {
-        "id": "eightfold-microsoft.com-1970393557075027",
-        "title": "Senior Product Manager",
+        "id": "eightfold-microsoft.com-1970393557073389",
+        "title": "Principal Product Manager",
         "location": "India, Karnataka, Bangalore",
-        "url": "https://apply.careers.microsoft.com/careers/job/1970393557075027",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557073389",
+        "level": "group",
+        "firstSeen": "2026-11-20"
+      },
+      {
+        "id": "eightfold-microsoft.com-1970393557040598",
+        "title": "Senior Product Manager",
+        "location": "India, Karnataka, Bangalore; India, Telangana, Hyderabad",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557040598",
         "level": "senior",
-        "firstSeen": "2026-11-21"
+        "firstSeen": "2026-12-09"
       },
       {
         "id": "eightfold-microsoft.com-1970393557040071",
@@ -951,6 +967,14 @@
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557040071",
         "level": "senior",
         "firstSeen": "2026-12-03"
+      },
+      {
+        "id": "eightfold-microsoft.com-1970393557075027",
+        "title": "Senior Product Manager",
+        "location": "India, Karnataka, Bangalore",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557075027",
+        "level": "senior",
+        "firstSeen": "2026-11-21"
       }
     ],
     "Mihup": [
@@ -989,6 +1013,14 @@
         "url": "https://morganstanley.eightfold.ai/careers/job/549801752568",
         "level": "pm",
         "firstSeen": "2026-12-08"
+      },
+      {
+        "id": "eightfold-morganstanley.com-549801573854",
+        "title": "Direct, Workplace, and Tax Operations_Director_Product Support & Services WM",
+        "location": "Mumbai, Maharashtra, India",
+        "url": "https://morganstanley.eightfold.ai/careers/job/549801573854",
+        "level": "pm",
+        "firstSeen": "2026-12-09"
       },
       {
         "id": "eightfold-morganstanley.com-549800817695",
@@ -1127,12 +1159,28 @@
     ],
     "Oracle": [
       {
+        "id": "oracle-eeho.fa.us2.oraclecloud.com-352461",
+        "title": "Principal Product Manager",
+        "location": "BENGALURU, KARNATAKA, India",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352461",
+        "level": "group",
+        "firstSeen": "2026-12-09"
+      },
+      {
         "id": "oracle-eeho.fa.us2.oraclecloud.com-352817",
         "title": "Principal Product Manager",
         "location": "BENGALURU, KARNATAKA, India",
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352817",
         "level": "group",
         "firstSeen": "2026-12-05"
+      },
+      {
+        "id": "oracle-eeho.fa.us2.oraclecloud.com-339906",
+        "title": "Principal Product Manager",
+        "location": "HYDERABAD, TELANGANA, India",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/339906",
+        "level": "group",
+        "firstSeen": "2026-12-09"
       },
       {
         "id": "oracle-eeho.fa.us2.oraclecloud.com-340054",
@@ -1151,7 +1199,25 @@
         "firstSeen": "2026-11-30"
       }
     ],
+    "PayPal": [
+      {
+        "id": "eightfold-paypal.com-274923792657",
+        "title": "Sr Product Manager",
+        "location": "Bangalore, Karnataka, India",
+        "url": "https://paypal.eightfold.ai/careers/job/274923792657",
+        "level": "senior",
+        "firstSeen": "2026-12-09"
+      }
+    ],
     "Paytm": [
+      {
+        "id": "lever-paytm-82d0e251-cf63-42dc-afd8-5bc26be330c7",
+        "title": "PPSL - Product Management - P4B (Experience : 6-9 yrs)",
+        "location": "Noida, Uttar Pradesh",
+        "url": "https://jobs.lever.co/paytm/82d0e251-cf63-42dc-afd8-5bc26be330c7",
+        "level": "pm",
+        "firstSeen": "2026-12-09"
+      },
       {
         "id": "lever-paytm-364ccee8-163f-4950-8ff5-3181a9345809",
         "title": "Product Management -  UPI Growth",
@@ -1193,18 +1259,18 @@
         "firstSeen": "2026-12-08"
       },
       {
-        "id": "lever-paytm-f24d29df-a4ad-4991-ae78-1c5c24c63c75",
-        "title": "Product Management - Lending Product | Experience : 4 -8 yrs",
+        "id": "lever-paytm-75992181-c0d0-44e7-805a-6dddfd0fe23b",
+        "title": "Product Management - Lending Product (LMS) | Experience : 5 -12 yrs",
         "location": "Noida, Uttar Pradesh",
-        "url": "https://jobs.lever.co/paytm/f24d29df-a4ad-4991-ae78-1c5c24c63c75",
+        "url": "https://jobs.lever.co/paytm/75992181-c0d0-44e7-805a-6dddfd0fe23b",
         "level": "pm",
         "firstSeen": "2026-09-30"
       },
       {
-        "id": "lever-paytm-75992181-c0d0-44e7-805a-6dddfd0fe23b",
-        "title": "Product Management - Lending Product | Experience : 5 -12 yrs",
+        "id": "lever-paytm-f24d29df-a4ad-4991-ae78-1c5c24c63c75",
+        "title": "Product Management - Lending Product | Experience : 4 -8 yrs",
         "location": "Noida, Uttar Pradesh",
-        "url": "https://jobs.lever.co/paytm/75992181-c0d0-44e7-805a-6dddfd0fe23b",
+        "url": "https://jobs.lever.co/paytm/f24d29df-a4ad-4991-ae78-1c5c24c63c75",
         "level": "pm",
         "firstSeen": "2026-09-30"
       },
@@ -1323,6 +1389,14 @@
         "firstSeen": "2026-11-03"
       },
       {
+        "id": "smartrecruiters-PHONEPELIMITED-1000000000008233",
+        "title": "Senior Product Manager",
+        "location": "Bengaluru, Karnataka, India",
+        "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008233",
+        "level": "senior",
+        "firstSeen": "2026-12-09"
+      },
+      {
         "id": "smartrecruiters-PHONEPELIMITED-1000000000005504",
         "title": "Senior Product Manager",
         "location": "Bengaluru, Karnataka, India",
@@ -1393,14 +1467,6 @@
         "firstSeen": "2026-12-08"
       },
       {
-        "id": "rippling-rippling-9276fd2e-0929-4843-9f5e-c7b7bb9119ab",
-        "title": "Product Lead, Benefits Marketplace & PEO",
-        "location": "Bangalore, India",
-        "url": "https://ats.rippling.com/rippling/jobs/9276fd2e-0929-4843-9f5e-c7b7bb9119ab",
-        "level": "group",
-        "firstSeen": "2026-10-05"
-      },
-      {
         "id": "rippling-rippling-f8aeff93-84a4-440b-a3b2-f9e5ccc3f82f",
         "title": "Product Lead, Finance Accounting",
         "location": "Bangalore, India",
@@ -1413,6 +1479,14 @@
         "title": "Product Lead, Finance Experience",
         "location": "Bangalore, India",
         "url": "https://ats.rippling.com/rippling/jobs/dc87eb0d-23ed-4539-9298-17f52f81ff7e",
+        "level": "group",
+        "firstSeen": "2026-10-05"
+      },
+      {
+        "id": "rippling-rippling-9276fd2e-0929-4843-9f5e-c7b7bb9119ab",
+        "title": "Product Lead, PEO Growth ",
+        "location": "Bangalore, India",
+        "url": "https://ats.rippling.com/rippling/jobs/9276fd2e-0929-4843-9f5e-c7b7bb9119ab",
         "level": "group",
         "firstSeen": "2026-10-05"
       },
@@ -1773,16 +1847,6 @@
         "firstSeen": "2026-10-22"
       }
     ],
-    "Zensar": [
-      {
-        "id": "oracle-fa-etvl-saasfaprod1.fa.ocs.oraclecloud.com-150220",
-        "title": "Product Owner",
-        "location": "India",
-        "url": "https://fa-etvl-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/150220",
-        "level": "pm",
-        "firstSeen": "2026-12-08"
-      }
-    ],
     "Zeta": [
       {
         "id": "lever-zeta-632d6320-6db1-4504-8640-a89aed0bbd2b",
@@ -1825,11 +1889,11 @@
     "Ashby": "2026-12-09",
     "Atlan": "2026-12-09",
     "Autodesk": "2026-12-09",
-    "Browserstack": "2026-12-05",
+    "Browserstack": "2026-12-09",
     "Careem": "2026-12-09",
     "Carousell": "2026-12-09",
     "Celonis": "2026-12-09",
-    "Cisco": "2026-12-08",
+    "Cisco": "2026-12-09",
     "Cohere": "2026-12-09",
     "Composio": "2026-12-09",
     "Confluent": "2026-12-09",
@@ -1877,14 +1941,14 @@
     "Lean Technologies": "2026-12-09",
     "LetsTransport": "2026-12-09",
     "Linear": "2026-12-09",
-    "Lowe's India": "2026-12-08",
+    "Lowe's India": "2026-12-09",
     "Lyzr": "2026-10-22",
     "Mastercard": "2026-12-09",
     "MBC Group (Shahid)": "2026-12-09",
     "MBZUAI": "2026-12-09",
     "Meesho": "2026-12-09",
     "Mensa Brands (BRND.ME)": "2026-12-09",
-    "Microsoft": "2026-12-08",
+    "Microsoft": "2026-12-09",
     "Mihup": "2026-12-09",
     "Mindtickle": "2026-12-09",
     "Mollie": "2026-12-09",
@@ -1960,7 +2024,7 @@
     "Wise": "2026-12-09",
     "Xendit": "2026-12-09",
     "Yubi": "2026-12-09",
-    "Zendesk": "2026-12-08",
+    "Zendesk": "2026-12-09",
     "Zenoti": "2026-12-09",
     "Zensar": "2026-12-09",
     "Zeta": "2026-12-09",

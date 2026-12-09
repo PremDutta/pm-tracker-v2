@@ -1,116 +1,6 @@
 {
   "jobs": [
     {
-      "id": "govt-notice-022e61d847dfc2ce",
-      "title": "Product Manager (AI) Delhi",
-      "company": "National e-Governance Division",
-      "location": "",
-      "url": "https://negd-media.digitalindiacorporation.in/wp-content/uploads/2026/10/Product-Manager-AI-Avertisement.pdf",
-      "source": "🏛️ Govt (NeGD careers page)",
-      "deadline": null,
-      "flags": [],
-      "queuedOn": "2026-10-22"
-    },
-    {
-      "id": "vc-accel-97751818",
-      "title": "Product Manager",
-      "company": "Pramaana Labs",
-      "location": "Palo Alto, CA, USA, Bengaluru, Karnataka, India",
-      "url": "https://jobs.ashbyhq.com/pramaana-labs/22da3a15-a52e-4efd-b890-bdb523e223a9",
-      "source": "VC board (Accel portfolio)",
-      "queuedOn": "2026-10-22"
-    },
-    {
-      "id": "vc-accel-89412924",
-      "title": "Senior Product Manager",
-      "company": "New Relic",
-      "location": "Hyderabad, Telangana, India",
-      "url": "https://boards.greenhouse.io/newrelic/jobs/5288154008",
-      "source": "VC board (Accel portfolio)",
-      "queuedOn": "2026-10-22"
-    },
-    {
-      "id": "vc-peakxv-f6d62a27-808f-4149-be29-7daf71ab019a",
-      "title": "Product Manager - Supply Chain (WMS)",
-      "company": "Purplle",
-      "location": "Vikhroli, Mumbai, Maharashtra, India",
-      "url": "https://purplle.turbohire.co/job/publicjobs/2hXsSj_5dBEf5eDVahduNE%2F01380WfH5rpg5LxdtjR1bqajeUQhicLF8xWyGOXd0",
-      "source": "VC board (Peak XV portfolio)",
-      "queuedOn": "2026-10-22"
-    },
-    {
-      "id": "vc-accel-97781396",
-      "title": "Principal Product Manager",
-      "company": "Swiftkey",
-      "location": "Hyderabad, Telangana, India",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557038797",
-      "source": "VC board (Accel portfolio)",
-      "queuedOn": "2026-10-23"
-    },
-    {
-      "id": "vc-peakxv-9a0780fa-d6c9-4bfc-9d2d-e701af84e518",
-      "title": "Associate Product Manager - Supply Chain (Logistics B2B)",
-      "company": "Purplle",
-      "location": "Vikhroli, Mumbai, Maharashtra, India",
-      "url": "https://purplle.turbohire.co/job/publicjobs/ofg8pmbsOMJVDrMltwnytv_Rl%2Fv5ci4CgWtrxOiZD9NvpWqILxEZQP1E14BCaCyu",
-      "source": "VC board (Peak XV portfolio)",
-      "queuedOn": "2026-10-23"
-    },
-    {
-      "id": "eightfold-microsoft.com-1970393557038797",
-      "title": "Principal Product Manager",
-      "company": "Microsoft",
-      "location": "India, Telangana, Hyderabad; India, Karnataka, Bangalore",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557038797",
-      "source": "Microsoft careers",
-      "queuedOn": "2026-10-23"
-    },
-    {
-      "id": "eightfold-qualcomm.com-446721534134",
-      "title": "Product Manager",
-      "company": "Qualcomm",
-      "location": "Bangalore, India",
-      "url": "https://careers.qualcomm.com/careers/job/446721534134",
-      "source": "Qualcomm careers",
-      "queuedOn": "2026-10-23"
-    },
-    {
-      "id": "workday-wf-/job/Bengaluru-India/Senior-Digital-Product-Manager---Platform-Product-Management_R-579303-1",
-      "title": "Senior Digital Product Manager - Platform Product Management",
-      "company": "Wells Fargo",
-      "location": "Bengaluru, India",
-      "url": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Bengaluru-India/Senior-Digital-Product-Manager---Platform-Product-Management_R-579303-1",
-      "source": "Workday (Wells Fargo)",
-      "queuedOn": "2026-10-23"
-    },
-    {
-      "id": "lever-spotify-9d1764a1-45fc-4e16-a823-7b7453b61d2e",
-      "title": "Principal Product Manager - Content Platform",
-      "company": "Spotify",
-      "location": "London",
-      "url": "https://jobs.lever.co/spotify/9d1764a1-45fc-4e16-a823-7b7453b61d2e",
-      "source": "Lever (Spotify)",
-      "queuedOn": "2026-10-23"
-    },
-    {
-      "id": "amazon-10587375",
-      "title": "Principal Product Manager - Tech, Agentic Shopping Experience",
-      "company": "Amazon",
-      "location": "Bengaluru, Karnataka, IND",
-      "url": "https://www.amazon.jobs/en/jobs/10587375/principal-product-manager-tech-agentic-shopping-experience",
-      "source": "Amazon careers",
-      "queuedOn": "2026-10-23"
-    },
-    {
-      "id": "smartrecruiters-swiggy-6000000001518589",
-      "title": "Director - Product Management",
-      "company": "Swiggy",
-      "location": "Bengaluru, KA, India",
-      "url": "https://jobs.smartrecruiters.com/SWIGGY/6000000001518589",
-      "source": "SmartRecruiters (Swiggy)",
-      "queuedOn": "2026-10-23"
-    },
-    {
       "id": "greenhouse-zenoti-7729931003",
       "title": " Lead Product Manager (Market + Billing)",
       "company": "Zenoti",
@@ -3619,33 +3509,117 @@
       "url": "https://ats.rippling.com/rippling/jobs/fc01dba6-a320-42f9-8a7f-60afa7556ad8",
       "source": "VC board (Lightspeed portfolio)",
       "queuedOn": "2026-12-09"
+    },
+    {
+      "id": "greenhouse-figma-6282558004",
+      "title": "Product Manager, Wayfinding",
+      "company": "Figma",
+      "location": "San Francisco, CA • New York, NY • United States",
+      "url": "https://boards.greenhouse.io/figma/jobs/6282558004?gh_jid=6282558004",
+      "source": "Greenhouse (Figma)",
+      "queuedOn": "2026-12-09"
+    },
+    {
+      "id": "amazon-10624248",
+      "title": "Senior Product Manager - Tech, WW Seller Economics and Fees",
+      "company": "Amazon",
+      "location": "Bengaluru, Karnataka, IND",
+      "url": "https://www.amazon.jobs/en/jobs/10624248/senior-product-manager-tech-ww-seller-economics-and-fees",
+      "source": "Amazon careers",
+      "queuedOn": "2026-12-09"
+    },
+    {
+      "id": "greenhouse-inmobi-8410783",
+      "title": "Group Product Manager – Ads Intelligence Platform (ML)",
+      "company": "InMobi",
+      "location": "Bengaluru",
+      "url": "https://job-boards.greenhouse.io/inmobi/jobs/8410783",
+      "source": "Greenhouse (InMobi)",
+      "queuedOn": "2026-12-09"
+    },
+    {
+      "id": "greenhouse-inmobi-8410796",
+      "title": "Product Manager – Ads Data Platform",
+      "company": "InMobi",
+      "location": "Bengaluru",
+      "url": "https://job-boards.greenhouse.io/inmobi/jobs/8410796",
+      "source": "Greenhouse (InMobi)",
+      "queuedOn": "2026-12-09"
+    },
+    {
+      "id": "greenhouse-inmobi-8410724",
+      "title": "Product Manager- Ad Supply Platform",
+      "company": "InMobi",
+      "location": "Bengaluru",
+      "url": "https://job-boards.greenhouse.io/inmobi/jobs/8410724",
+      "source": "Greenhouse (InMobi)",
+      "queuedOn": "2026-12-09"
+    },
+    {
+      "id": "greenhouse-inmobi-8410755",
+      "title": "Senior Product Manager- Ad Experiences Platform",
+      "company": "InMobi",
+      "location": "Bengaluru",
+      "url": "https://job-boards.greenhouse.io/inmobi/jobs/8410755",
+      "source": "Greenhouse (InMobi)",
+      "queuedOn": "2026-12-09"
+    },
+    {
+      "id": "eightfold-morganstanley.com-549801573854",
+      "title": "Direct, Workplace, and Tax Operations_Director_Product Support & Services WM",
+      "company": "Morgan Stanley",
+      "location": "Mumbai, Maharashtra, India",
+      "url": "https://morganstanley.eightfold.ai/careers/job/549801573854",
+      "source": "Morgan Stanley careers",
+      "queuedOn": "2026-12-09"
+    },
+    {
+      "id": "oracle-eeho.fa.us2.oraclecloud.com-339906",
+      "title": "Principal Product Manager",
+      "company": "Oracle",
+      "location": "HYDERABAD, TELANGANA, India",
+      "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/339906",
+      "source": "Oracle careers",
+      "queuedOn": "2026-12-09"
+    },
+    {
+      "id": "eightfold-paypal.com-274923792657",
+      "title": "Sr Product Manager",
+      "company": "PayPal",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://paypal.eightfold.ai/careers/job/274923792657",
+      "source": "PayPal careers",
+      "queuedOn": "2026-12-09"
+    },
+    {
+      "id": "lever-paytm-82d0e251-cf63-42dc-afd8-5bc26be330c7",
+      "title": "PPSL - Product Management - P4B (Experience : 6-9 yrs)",
+      "company": "Paytm",
+      "location": "Noida, Uttar Pradesh",
+      "url": "https://jobs.lever.co/paytm/82d0e251-cf63-42dc-afd8-5bc26be330c7",
+      "source": "Lever (Paytm)",
+      "queuedOn": "2026-12-09"
+    },
+    {
+      "id": "smartrecruiters-PHONEPELIMITED-1000000000008233",
+      "title": "Senior Product Manager",
+      "company": "PhonePe",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008233",
+      "source": "SmartRecruiters (PhonePe)",
+      "queuedOn": "2026-12-09"
+    },
+    {
+      "id": "vc-accel-102417035",
+      "title": "Senior Product Manager, GPay",
+      "company": "Google",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/81894831478973126-senior-product-manager-gpay?page=132",
+      "source": "VC board (Accel portfolio)",
+      "queuedOn": "2026-12-09"
     }
   ],
   "signals": [
-    {
-      "type": "eng_spike",
-      "company": "Skyroot Aerospace",
-      "date": "2026-11-12",
-      "detail": "10 engineering openings vs a usual 5"
-    },
-    {
-      "type": "reopened",
-      "company": "Wise",
-      "date": "2026-11-12",
-      "title": "Senior Product Manager, Wise Platform Fincrime",
-      "url": "https://jobs.smartrecruiters.com/Wise/744000161181429",
-      "id": "smartrecruiters-wise-744000161181429",
-      "detail": "closed 2026-11-03, reposted today"
-    },
-    {
-      "type": "reopened",
-      "company": "ServiceNow",
-      "date": "2026-11-12",
-      "title": "Sr Staff Product Manager (Armis/Veza)",
-      "url": "https://jobs.smartrecruiters.com/ServiceNow/744000161255939",
-      "id": "smartrecruiters-ServiceNow-744000161255939",
-      "detail": "closed 2026-10-12, reposted today"
-    },
     {
       "type": "eng_spike",
       "company": "Skyroot Aerospace",
@@ -4344,6 +4318,30 @@
       "company": "Nium",
       "date": "2026-12-09",
       "detail": "6 engineering openings vs a usual 1"
+    },
+    {
+      "type": "eng_spike",
+      "company": "Browserstack",
+      "date": "2026-12-09",
+      "detail": "11 engineering openings vs a usual 6"
+    },
+    {
+      "type": "reopened",
+      "company": "InMobi",
+      "date": "2026-12-09",
+      "title": "Director Product Management",
+      "url": "https://job-boards.greenhouse.io/inmobi/jobs/8418619",
+      "id": "greenhouse-inmobi-8418619",
+      "detail": "closed 2026-10-09, reposted today"
+    },
+    {
+      "type": "reopened",
+      "company": "PayPal",
+      "date": "2026-12-09",
+      "title": "Sr Product Manager",
+      "url": "https://paypal.eightfold.ai/careers/job/274923792657",
+      "id": "eightfold-paypal.com-274923792657",
+      "detail": "closed 2026-10-28, reposted today"
     }
   ],
   "reminders": {}
