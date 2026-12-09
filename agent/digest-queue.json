@@ -1,42 +1,6 @@
 {
   "jobs": [
     {
-      "id": "greenhouse-zenoti-7729931003",
-      "title": " Lead Product Manager (Market + Billing)",
-      "company": "Zenoti",
-      "location": "Hyderabad, Telangana, India",
-      "url": "https://job-boards.greenhouse.io/zenoti/jobs/7729931003",
-      "source": "Greenhouse (Zenoti)",
-      "queuedOn": "2026-10-23"
-    },
-    {
-      "id": "lever-spotify-22a796f2-2bfd-4f44-aab3-a0a20a7783fc",
-      "title": "Principal Product Manager - TV & Desktop",
-      "company": "Spotify",
-      "location": "London",
-      "url": "https://jobs.lever.co/spotify/22a796f2-2bfd-4f44-aab3-a0a20a7783fc",
-      "source": "Lever (Spotify)",
-      "queuedOn": "2026-10-23"
-    },
-    {
-      "id": "lever-spotify-8bd60a8c-d8bb-41ba-9ac0-69d0b643d63d",
-      "title": "Senior Product Manager - Spotify Connect",
-      "company": "Spotify",
-      "location": "London",
-      "url": "https://jobs.lever.co/spotify/8bd60a8c-d8bb-41ba-9ac0-69d0b643d63d",
-      "source": "Lever (Spotify)",
-      "queuedOn": "2026-10-23"
-    },
-    {
-      "id": "amazon-10555430",
-      "title": "Principal Product Manager- Technical, Amazon Finance Technology",
-      "company": "Amazon",
-      "location": "Bengaluru, Karnataka, IND",
-      "url": "https://www.amazon.jobs/en/jobs/10555430/principal-product-manager-technical-amazon-finance-technology",
-      "source": "Amazon careers",
-      "queuedOn": "2026-10-23"
-    },
-    {
       "id": "sf-careers.wipro.com-213303",
       "title": "Associate Product Manager - AI-Powered Wealth & Investment Management Platform",
       "company": "Wipro",
@@ -3617,6 +3581,42 @@
       "url": "https://www.google.com/about/careers/applications/jobs/results/81894831478973126-senior-product-manager-gpay?page=132",
       "source": "VC board (Accel portfolio)",
       "queuedOn": "2026-12-09"
+    },
+    {
+      "id": "ashby-deepgram-ea7228e9-02ec-4d6f-876c-17ad8ffec8bc",
+      "title": "Staff Product Manager, Billing, Identity & Marketplace",
+      "company": "Deepgram",
+      "location": "USA - Remote",
+      "url": "https://jobs.ashbyhq.com/Deepgram/ea7228e9-02ec-4d6f-876c-17ad8ffec8bc",
+      "source": "Ashby (Deepgram)",
+      "queuedOn": "2026-12-10"
+    },
+    {
+      "id": "greenhouse-figma-6283245004",
+      "title": "Director, Product Management - Design Systems",
+      "company": "Figma",
+      "location": "San Francisco, CA • New York, NY • United States",
+      "url": "https://boards.greenhouse.io/figma/jobs/6283245004?gh_jid=6283245004",
+      "source": "Greenhouse (Figma)",
+      "queuedOn": "2026-12-10"
+    },
+    {
+      "id": "workday-visa-/job/IN---Bengaluru-India/Manager--Product-Management---AI-ML---Generative-AI-Platforms_REF091152W-1",
+      "title": "Manager, Product Management | AI/ML & Generative AI Platforms",
+      "company": "Visa",
+      "location": "IN - Bengaluru, India",
+      "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Manager--Product-Management---AI-ML---Generative-AI-Platforms_REF091152W-1",
+      "source": "Workday (Visa)",
+      "queuedOn": "2026-12-10"
+    },
+    {
+      "id": "vc-accel-102452834",
+      "title": "Sr Product Manager",
+      "company": "Simility, a Paypal Service",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://paypal.eightfold.ai/careers/job/274923792657",
+      "source": "VC board (Accel portfolio)",
+      "queuedOn": "2026-12-10"
     }
   ],
   "signals": [

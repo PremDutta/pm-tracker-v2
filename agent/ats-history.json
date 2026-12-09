@@ -123,7 +123,7 @@
           "eng": 37
         },
         "2026-12-09": {
-          "total": 105,
+          "total": 109,
           "eng": 37
         }
       },
@@ -358,8 +358,8 @@
           "eng": 288
         },
         "2026-12-09": {
-          "total": 681,
-          "eng": 284
+          "total": 683,
+          "eng": 285
         }
       },
       "pm": {
@@ -643,7 +643,7 @@
         },
         "2026-12-09": {
           "total": 73,
-          "eng": 37
+          "eng": 39
         }
       },
       "pm": {
@@ -970,7 +970,7 @@
           "eng": 29
         },
         "2026-12-09": {
-          "total": 109,
+          "total": 110,
           "eng": 29
         }
       },
@@ -1527,7 +1527,7 @@
           "eng": 73
         },
         "2026-12-09": {
-          "total": 160,
+          "total": 161,
           "eng": 74
         }
       },
@@ -2063,7 +2063,7 @@
           "eng": 12
         },
         "2026-12-09": {
-          "total": 38,
+          "total": 40,
           "eng": 12
         }
       },
@@ -2098,6 +2098,12 @@
         "staff product manager ai applications": {
           "ids": [
             "ashby-deepgram-9762d2a1-3d07-4e65-a0bb-6ed8162ca7d5"
+          ],
+          "lastSeen": "2026-12-09"
+        },
+        "staff product manager billing identity marketplace": {
+          "ids": [
+            "ashby-deepgram-ea7228e9-02ec-4d6f-876c-17ad8ffec8bc"
           ],
           "lastSeen": "2026-12-09"
         }
@@ -2521,7 +2527,7 @@
           "eng": 34
         },
         "2026-12-09": {
-          "total": 144,
+          "total": 147,
           "eng": 35
         }
       },
@@ -2603,6 +2609,12 @@
         "product manager wayfinding": {
           "ids": [
             "greenhouse-figma-6282558004"
+          ],
+          "lastSeen": "2026-12-09"
+        },
+        "director product management design systems": {
+          "ids": [
+            "greenhouse-figma-6283245004"
           ],
           "lastSeen": "2026-12-09"
         }
@@ -2867,7 +2879,7 @@
           "eng": 58
         },
         "2026-12-09": {
-          "total": 171,
+          "total": 172,
           "eng": 58
         }
       },
@@ -3016,8 +3028,8 @@
           "eng": 444
         },
         "2026-12-09": {
-          "total": 882,
-          "eng": 436
+          "total": 878,
+          "eng": 434
         }
       },
       "pm": {
@@ -4142,7 +4154,7 @@
           "eng": 7
         },
         "2026-12-09": {
-          "total": 62,
+          "total": 63,
           "eng": 7
         }
       },
@@ -7779,7 +7791,7 @@
           "eng": 22
         },
         "2026-12-09": {
-          "total": 93,
+          "total": 86,
           "eng": 24
         }
       },
@@ -7902,6 +7914,12 @@
         "4884 associate director product management": {
           "ids": [
             "workable-innovaccer-analytics-100F644144"
+          ],
+          "lastSeen": "2026-12-09"
+        },
+        "4969 head of product public sector": {
+          "ids": [
+            "workable-innovaccer-analytics-43DD0CA467"
           ],
           "lastSeen": "2026-12-09"
         }
@@ -10205,7 +10223,7 @@
         },
         "2026-12-09": {
           "total": 100,
-          "eng": 67
+          "eng": 66
         }
       },
       "pm": {
@@ -11037,10 +11055,6 @@
     },
     "PwC India": {
       "daily": {
-        "2026-11-08": {
-          "total": 11,
-          "eng": 0
-        },
         "2026-11-09": {
           "total": 11,
           "eng": 0
@@ -11138,6 +11152,10 @@
           "eng": 0
         },
         "2026-12-08": {
+          "total": 11,
+          "eng": 0
+        },
+        "2026-12-09": {
           "total": 11,
           "eng": 0
         }
@@ -11384,7 +11402,7 @@
           "eng": 24
         },
         "2026-12-09": {
-          "total": 47,
+          "total": 48,
           "eng": 23
         }
       },
@@ -12100,8 +12118,8 @@
           "eng": 36
         },
         "2026-12-09": {
-          "total": 57,
-          "eng": 34
+          "total": 56,
+          "eng": 33
         }
       },
       "pm": {
@@ -13355,8 +13373,8 @@
           "eng": 34
         },
         "2026-12-09": {
-          "total": 111,
-          "eng": 35
+          "total": 109,
+          "eng": 34
         }
       },
       "pm": {
@@ -14166,18 +14184,6 @@
     },
     "Visa": {
       "daily": {
-        "2026-11-06": {
-          "total": 83,
-          "eng": 46
-        },
-        "2026-11-07": {
-          "total": 83,
-          "eng": 46
-        },
-        "2026-11-08": {
-          "total": 83,
-          "eng": 46
-        },
         "2026-11-09": {
           "total": 83,
           "eng": 46
@@ -14273,6 +14279,10 @@
         "2026-12-06": {
           "total": 75,
           "eng": 42
+        },
+        "2026-12-09": {
+          "total": 73,
+          "eng": 45
         }
       },
       "pm": {
@@ -14285,7 +14295,8 @@
             "workday-visa-/job/IN---Bengaluru-India/Product-Manager_REF090602W",
             "workday-visa-/job/IN---Bengaluru-India/Product-Manager_REF090601W-1"
           ],
-          "lastSeen": "2026-12-06"
+          "lastSeen": "2026-12-06",
+          "closedOn": "2026-12-09"
         },
         "senior product manager platform and gateway": {
           "ids": [
@@ -14300,7 +14311,7 @@
             "workday-visa-/job/IN---Bengaluru-India/Sr-Product-Manager_REF090064W-1",
             "workday-visa-/job/IN---Bengaluru-India/Sr-Product-Manager_REF090037W-1"
           ],
-          "lastSeen": "2026-12-06"
+          "lastSeen": "2026-12-09"
         },
         "technical product manager": {
           "ids": [
@@ -14313,19 +14324,26 @@
           "ids": [
             "workday-visa-/job/IN---Bengaluru-India/Director--Product-Development-Management_REF085045W"
           ],
-          "lastSeen": "2026-12-06"
+          "lastSeen": "2026-12-06",
+          "closedOn": "2026-12-09"
         },
         "senior product manager cyber product management": {
           "ids": [
             "workday-visa-/job/IN---Bengaluru-India/Senior-Product-Manager--Cyber-Product-Management_REF085004W"
           ],
-          "lastSeen": "2026-12-06"
+          "lastSeen": "2026-12-09"
         },
         "sr consultant technical product management": {
           "ids": [
             "workday-visa-/job/IN---Bengaluru-India/Sr-Consultant--Technical-Product-Management--8-to-12-years--Card-Issuance-_REF090961W"
           ],
-          "lastSeen": "2026-12-06"
+          "lastSeen": "2026-12-09"
+        },
+        "manager product management ai ml generative ai platforms": {
+          "ids": [
+            "workday-visa-/job/IN---Bengaluru-India/Manager--Product-Management---AI-ML---Generative-AI-Platforms_REF091152W-1"
+          ],
+          "lastSeen": "2026-12-09"
         }
       }
     },
@@ -14808,8 +14826,8 @@
           "eng": 22
         },
         "2026-12-09": {
-          "total": 80,
-          "eng": 25
+          "total": 81,
+          "eng": 23
         }
       },
       "pm": {
@@ -14886,7 +14904,8 @@
         "data product management consultant": {
           "ids": [
             "workday-wf-/job/Bengaluru-India/Data-Product-Management-Consultant_R-579868",
-            "workday-wf-/job/Bengaluru-India/Data-Product-Management-Consultant_R-589447"
+            "workday-wf-/job/Bengaluru-India/Data-Product-Management-Consultant_R-589447",
+            "workday-wf-/job/Bengaluru-India/Data-Product-Management-Consultant_R-590496"
           ],
           "lastSeen": "2026-12-09"
         },
@@ -14946,13 +14965,15 @@
             "workday-wf-/job/PARAMUS-NJ/Senior-Data-Product-Management-Consultant_R-586784",
             "workday-wf-/job/Bengaluru-India/Senior-Data-Product-Management-Consultant_R-589224"
           ],
-          "lastSeen": "2026-12-09"
+          "lastSeen": "2026-12-09",
+          "closedOn": "2026-12-09"
         },
         "lead data product management consultant": {
           "ids": [
             "workday-wf-/job/Bengaluru-India/Lead-Data-Product-Management-Consultant_R-589634"
           ],
-          "lastSeen": "2026-12-09"
+          "lastSeen": "2026-12-09",
+          "closedOn": "2026-12-09"
         }
       }
     },
@@ -15079,8 +15100,8 @@
           "eng": 46
         },
         "2026-12-09": {
-          "total": 93,
-          "eng": 48
+          "total": 91,
+          "eng": 47
         }
       },
       "pm": {
@@ -15945,7 +15966,7 @@
           "eng": 17
         },
         "2026-12-09": {
-          "total": 30,
+          "total": 28,
           "eng": 15
         }
       },
@@ -16239,7 +16260,7 @@
           "eng": 8
         },
         "2026-12-09": {
-          "total": 18,
+          "total": 19,
           "eng": 7
         }
       },
@@ -16390,7 +16411,7 @@
         },
         "2026-12-09": {
           "total": 820,
-          "eng": 513
+          "eng": 514
         }
       },
       "pm": {
@@ -16874,8 +16895,8 @@
           "eng": 46
         },
         "2026-12-09": {
-          "total": 113,
-          "eng": 45
+          "total": 112,
+          "eng": 44
         }
       },
       "pm": {
@@ -18508,8 +18529,8 @@
           "eng": 194
         },
         "2026-12-09": {
-          "total": 438,
-          "eng": 197
+          "total": 442,
+          "eng": 199
         }
       },
       "pm": {
@@ -19780,7 +19801,7 @@
         },
         "2026-12-09": {
           "total": 234,
-          "eng": 55
+          "eng": 54
         }
       },
       "pm": {
@@ -19992,8 +20013,8 @@
           "eng": 212
         },
         "2026-12-09": {
-          "total": 734,
-          "eng": 218
+          "total": 756,
+          "eng": 220
         }
       },
       "pm": {
@@ -20759,8 +20780,8 @@
           "eng": 214
         },
         "2026-12-09": {
-          "total": 417,
-          "eng": 232
+          "total": 413,
+          "eng": 230
         }
       },
       "pm": {
@@ -21168,8 +21189,8 @@
           "eng": 35
         },
         "2026-12-09": {
-          "total": 111,
-          "eng": 33
+          "total": 108,
+          "eng": 31
         }
       },
       "pm": {
@@ -21258,7 +21279,8 @@
           "ids": [
             "ashby-uipath-84fcafa0-6458-4fce-8a3f-97a92ace64fa"
           ],
-          "lastSeen": "2026-12-09"
+          "lastSeen": "2026-12-09",
+          "closedOn": "2026-12-09"
         }
       }
     },
@@ -21668,7 +21690,7 @@
           "eng": 18
         },
         "2026-12-09": {
-          "total": 412,
+          "total": 414,
           "eng": 18
         }
       },
@@ -22241,7 +22263,7 @@
           "eng": 125
         },
         "2026-12-09": {
-          "total": 520,
+          "total": 522,
           "eng": 126
         }
       },
@@ -22560,7 +22582,7 @@
           "eng": 15
         },
         "2026-12-09": {
-          "total": 104,
+          "total": 103,
           "eng": 15
         }
       },
@@ -24309,8 +24331,8 @@
           "eng": 7
         },
         "2026-12-09": {
-          "total": 39,
-          "eng": 7
+          "total": 41,
+          "eng": 8
         }
       },
       "pm": {
@@ -24970,7 +24992,8 @@
           "ids": [
             "greenhouse-adyen-8158755"
           ],
-          "lastSeen": "2026-12-09"
+          "lastSeen": "2026-12-09",
+          "closedOn": "2026-12-09"
         },
         "senior product manager banking networks global": {
           "ids": [
@@ -25367,6 +25390,12 @@
           ],
           "lastSeen": "2026-11-26",
           "closedOn": "2026-11-26"
+        },
+        "associate principal product manager process management": {
+          "ids": [
+            "greenhouse-celonis-8207126003"
+          ],
+          "lastSeen": "2026-12-09"
         }
       }
     },
@@ -25493,8 +25522,8 @@
           "eng": 105
         },
         "2026-12-09": {
-          "total": 231,
-          "eng": 108
+          "total": 236,
+          "eng": 114
         }
       },
       "pm": {
@@ -26119,8 +26148,8 @@
           "eng": 15
         },
         "2026-12-09": {
-          "total": 44,
-          "eng": 14
+          "total": 43,
+          "eng": 13
         }
       },
       "pm": {
@@ -26723,7 +26752,7 @@
         },
         "2026-12-09": {
           "total": 100,
-          "eng": 22
+          "eng": 23
         }
       },
       "pm": {
@@ -26830,6 +26859,12 @@
         "principal product manager agentic support automation": {
           "ids": [
             "smartrecruiters-wise-744000165235651"
+          ],
+          "lastSeen": "2026-12-09"
+        },
+        "principal product manager eu uk money movement": {
+          "ids": [
+            "smartrecruiters-wise-744000166271849"
           ],
           "lastSeen": "2026-12-09"
         }
