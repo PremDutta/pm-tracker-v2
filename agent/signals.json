@@ -2,6 +2,14 @@
   "signals": [
     {
       "type": "funding",
+      "company": "AgentPhone",
+      "title": "AgentPhone raises $4.5 Mn in seed round",
+      "url": "https://entrackr.com/snippets/agentphone-raises-45-mn-in-seed-round-12896753",
+      "date": "2026-12-10",
+      "detail": "via Entrackr"
+    },
+    {
+      "type": "funding",
       "company": "AtomCrest",
       "title": "AtomCrest raises Rs 10 Cr in pre-seed round led by Speciale Invest",
       "url": "https://entrackr.com/snippets/atomcrest-raises-rs-10-cr-in-pre-seed-round-led-by-speciale-invest-12888520",
@@ -15,6 +23,22 @@
       "url": "https://entrackr.com/snippets/curium-raises-9-mn-seed-round-led-by-general-catalyst-and-nexus-venture-partners-12882417",
       "date": "2026-12-10",
       "detail": "via Entrackr"
+    },
+    {
+      "type": "funding",
+      "company": "Frido",
+      "title": "Frido raises Rs 250 Cr from Claypond Capital and OrbiMed",
+      "url": "https://entrackr.com/snippets/frido-raises-rs-250-cr-from-claypond-capital-and-orbimed-12896818",
+      "date": "2026-12-10",
+      "detail": "via Entrackr"
+    },
+    {
+      "type": "funding",
+      "company": "Ninjacart",
+      "title": "Ninjacart Raises $6 Mn From Flipkart At $700 Mn Valuation",
+      "url": "https://inc42.com/buzz/ninjacart-raises-6-mn-from-flipkart-at-700-mn-valuation/",
+      "date": "2026-12-10",
+      "detail": "via Inc42"
     },
     {
       "type": "eng_spike",
