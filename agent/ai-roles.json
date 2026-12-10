@@ -1,6 +1,39 @@
 {
   "roles": [
     {
+      "id": "lever-meesho-b7a70580-e63c-4ea2-a6eb-d3a7053a86a6",
+      "title": "Product Manager II - Voice AI",
+      "company": "Meesho",
+      "location": "Bangalore, Karnataka",
+      "url": "https://jobs.lever.co/meesho/b7a70580-e63c-4ea2-a6eb-d3a7053a86a6",
+      "source": "Lever (Meesho)",
+      "level": "pm",
+      "aiMatch": "title",
+      "firstSeen": "2026-12-10"
+    },
+    {
+      "id": "workday-zendesk-/job/Pune-India/Senior-Product-Manager_R33982",
+      "title": "Senior Product Manager",
+      "company": "Zendesk",
+      "location": "Pune, India",
+      "url": "https://zendesk.wd1.myworkdayjobs.com/zendesk/job/Pune-India/Senior-Product-Manager_R33982",
+      "source": "Workday (Zendesk)",
+      "level": "senior",
+      "aiMatch": "company",
+      "firstSeen": "2026-12-10"
+    },
+    {
+      "id": "workday-zendesk-/job/Pune-India/Senior-Product-Manager_R34220",
+      "title": "Senior Product Manager",
+      "company": "Zendesk",
+      "location": "Pune, India",
+      "url": "https://zendesk.wd1.myworkdayjobs.com/zendesk/job/Pune-India/Senior-Product-Manager_R34220",
+      "source": "Workday (Zendesk)",
+      "level": "senior",
+      "aiMatch": "company",
+      "firstSeen": "2026-12-10"
+    },
+    {
       "id": "greenhouse-inmobi-8410783",
       "title": "Group Product Manager – Ads Intelligence Platform (ML)",
       "company": "InMobi",
@@ -53,17 +86,6 @@
       "source": "VC board (Lightspeed portfolio)",
       "level": "group",
       "aiMatch": "company",
-      "firstSeen": "2026-12-09"
-    },
-    {
-      "id": "workday-visa-/job/IN---Bengaluru-India/Manager--Product-Management---AI-ML---Generative-AI-Platforms_REF091152W-1",
-      "title": "Manager, Product Management | AI/ML & Generative AI Platforms",
-      "company": "Visa",
-      "location": "IN - Bengaluru, India",
-      "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Manager--Product-Management---AI-ML---Generative-AI-Platforms_REF091152W-1",
-      "source": "Workday (Visa)",
-      "level": "pm",
-      "aiMatch": "title",
       "firstSeen": "2026-12-09"
     },
     {
@@ -177,17 +199,6 @@
       "firstSeen": "2026-12-04"
     },
     {
-      "id": "vc-accel-100784292",
-      "title": "Lead/Principal Product Management - AI PDLC Coach",
-      "company": "Webroot",
-      "location": "Bengaluru, Karnataka, India, Hyderabad, Telangana, India",
-      "url": "https://careers.opentext.com/us/en/job/54383",
-      "source": "VC board (Accel portfolio)",
-      "level": "group",
-      "aiMatch": "title",
-      "firstSeen": "2026-12-04"
-    },
-    {
       "id": "amazon-10618753",
       "title": "Principal Product Manager - Tech, AI-First Tools, International Seller Growth",
       "company": "Amazon",
@@ -203,7 +214,7 @@
       "title": "Product Manager, Google One, AI Upgrades",
       "company": "Google",
       "location": "Bengaluru, Karnataka, India",
-      "url": "https://www.google.com/about/careers/applications/jobs/results/129588321587208902-product-manager-google-one-ai-upgrades?page=125",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/129588321587208902-product-manager-google-one-ai-upgrades?page=126",
       "source": "VC board (Accel portfolio)",
       "level": "pm",
       "aiMatch": "title",
@@ -296,17 +307,6 @@
       "level": "pm",
       "aiMatch": "company",
       "firstSeen": "2026-11-19"
-    },
-    {
-      "id": "vc-accel-100086770",
-      "title": "Principal Product Manager, Enterprise Governance",
-      "company": "UiPath",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://jobs.ashbyhq.com/uipath/2ca36395-0937-4a57-b502-ac5a6bfe388f",
-      "source": "VC board (Accel portfolio)",
-      "level": "group",
-      "aiMatch": "company",
-      "firstSeen": "2026-11-18"
     },
     {
       "id": "lever-hevodata-c665b22f-6336-4ec2-88d8-4165f51d5396",

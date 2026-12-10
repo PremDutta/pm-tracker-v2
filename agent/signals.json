@@ -2,6 +2,53 @@
   "signals": [
     {
       "type": "funding",
+      "company": "AtomCrest",
+      "title": "AtomCrest raises Rs 10 Cr in pre-seed round led by Speciale Invest",
+      "url": "https://entrackr.com/snippets/atomcrest-raises-rs-10-cr-in-pre-seed-round-led-by-speciale-invest-12888520",
+      "date": "2026-12-10",
+      "detail": "via Entrackr"
+    },
+    {
+      "type": "funding",
+      "company": "Curium",
+      "title": "Curium raises $9 Mn seed round led by General Catalyst and Nexus Venture Partners",
+      "url": "https://entrackr.com/snippets/curium-raises-9-mn-seed-round-led-by-general-catalyst-and-nexus-venture-partners-12882417",
+      "date": "2026-12-10",
+      "detail": "via Entrackr"
+    },
+    {
+      "type": "eng_spike",
+      "company": "Nium",
+      "date": "2026-12-10",
+      "detail": "6 engineering openings vs a usual 1"
+    },
+    {
+      "type": "funding",
+      "company": "Oolka",
+      "title": "Oolka raises $45 Mn in Series B round led by Bessemer",
+      "url": "https://entrackr.com/news/oolka-raises-45-mn-in-series-b-round-led-by-bessemer-12882364",
+      "date": "2026-12-10",
+      "detail": "via Entrackr"
+    },
+    {
+      "type": "reopened",
+      "company": "Talabat (Delivery Hero)",
+      "date": "2026-12-10",
+      "title": "Product Manager (Fintech)",
+      "url": "https://jobs.smartrecruiters.com/DeliveryHero/744000166383926",
+      "id": "smartrecruiters-DeliveryHero-744000166383926",
+      "detail": "closed 2026-11-24, reposted today"
+    },
+    {
+      "type": "funding",
+      "company": "The Healthy Binge",
+      "title": "The Healthy Binge raises Rs 7.5 Cr in seed round led by Avacado LLC",
+      "url": "https://entrackr.com/snippets/the-healthy-binge-raises-rs-75-cr-in-seed-round-led-by-avacado-llc-12882345",
+      "date": "2026-12-10",
+      "detail": "via Entrackr"
+    },
+    {
+      "type": "funding",
       "company": "Basil",
       "title": "D2C Lunchbox Brand Basil Raises ₹60 Cr To Expand Into New Categories",
       "url": "https://inc42.com/buzz/d2c-lunchbox-brand-basil-raises-%e2%82%b960-cr-to-expand-into-new-categories/",
@@ -229,6 +276,14 @@
       "url": "https://entrackr.com/news/z47-leads-8-mn-series-a-round-in-investment-platformtrackk-12871924",
       "date": "2026-12-07",
       "detail": "via Entrackr"
+    },
+    {
+      "type": "funding",
+      "company": "Trackk",
+      "title": "Gen Z investing platform Trackk raises $8M in Series A led by Z47",
+      "url": "https://yourstory.com/2026/12/gen-z-investing-platform-trackk-raises-series-a-led-by-z47",
+      "date": "2026-12-07",
+      "detail": "via YourStory"
     },
     {
       "type": "eng_spike",
@@ -1683,12 +1738,6 @@
       "url": "https://jobs.smartrecruiters.com/DeliveryHero/744000160897530",
       "id": "smartrecruiters-DeliveryHero-744000160897530",
       "detail": "closed 2026-11-04, reposted today"
-    },
-    {
-      "type": "eng_spike",
-      "company": "Netradyne",
-      "date": "2026-11-09",
-      "detail": "23 engineering openings vs a usual 14"
     }
   ]
 }
