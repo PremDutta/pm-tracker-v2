@@ -1,98 +1,6 @@
 {
   "jobs": [
     {
-      "id": "vc-accel-98022163",
-      "title": "Product Manager - Consumer Growth",
-      "company": "Rupeek",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/product-manager-consumer-growth-at-rupeek-4481363207",
-      "source": "VC board (Accel portfolio)",
-      "queuedOn": "2026-10-25"
-    },
-    {
-      "id": "vc-accel-98022165",
-      "title": "Product Manager - Consumer Platform",
-      "company": "Rupeek",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/product-manager-consumer-platform-at-rupeek-4481360367",
-      "source": "VC board (Accel portfolio)",
-      "queuedOn": "2026-10-25"
-    },
-    {
-      "id": "vc-accel-98022167",
-      "title": "Director/ Senior Director - Category (PnL / Product Lead)",
-      "company": "Rupeek",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/director-senior-director-category-pnl-product-lead-at-rupeek-4481314904",
-      "source": "VC board (Accel portfolio)",
-      "queuedOn": "2026-10-26"
-    },
-    {
-      "id": "amazon-10588360",
-      "title": "Sr. Product Manager, Progression Intelligence",
-      "company": "Amazon",
-      "location": "Bengaluru, Karnataka, IND",
-      "url": "https://www.amazon.jobs/en/jobs/10588360/sr-product-manager-progression-intelligence",
-      "source": "Amazon careers",
-      "queuedOn": "2026-10-26"
-    },
-    {
-      "id": "smartrecruiters-ServiceNow-744000157721999",
-      "title": "Sr Staff Inbound Product Manager",
-      "company": "ServiceNow",
-      "location": "Hyderabad, , India",
-      "url": "https://jobs.smartrecruiters.com/ServiceNow/744000157721999",
-      "source": "SmartRecruiters (ServiceNow)",
-      "queuedOn": "2026-10-26"
-    },
-    {
-      "id": "workday-mastercard-/job/Pune-India/Lead-Product-Manager--Technical_R-291502",
-      "title": "Lead Product Manager- Technical",
-      "company": "Mastercard",
-      "location": "Pune, India",
-      "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Lead-Product-Manager--Technical_R-291502",
-      "source": "Workday (Mastercard)",
-      "queuedOn": "2026-10-26"
-    },
-    {
-      "id": "govt-npci-190737000006110726",
-      "title": "Lead Product Management",
-      "company": "National Payments Corporation of India",
-      "location": "Mumbai",
-      "url": "https://careers.npci.org.in/jobs/Careers/190737000006110726/Lead-Product-Management?source=CareerSite",
-      "source": "🏛️ Govt (NPCI)",
-      "deadline": null,
-      "flags": [],
-      "queuedOn": "2026-10-26"
-    },
-    {
-      "id": "workable-apna-373A0BA7B9",
-      "title": "Associate Product Manager",
-      "company": "Apna",
-      "location": "Bengaluru, India",
-      "url": "https://apply.workable.com/j/373A0BA7B9",
-      "source": "Workable (Apna)",
-      "queuedOn": "2026-10-26"
-    },
-    {
-      "id": "greenhouse-celonis-7777102003",
-      "title": "Associate Principal Product Manager - Networks",
-      "company": "Celonis",
-      "location": "Bangalore, India",
-      "url": "https://job-boards.greenhouse.io/celonis/jobs/7777102003?gh_jid=7777102003",
-      "source": "Greenhouse (Celonis)",
-      "queuedOn": "2026-10-26"
-    },
-    {
-      "id": "ashby-photoroom-9bf0b49f-b54c-40fb-90d4-b568b7482c64",
-      "title": "Staff Product Manager, Agentic & AI Platform",
-      "company": "Photoroom",
-      "location": "Paris",
-      "url": "https://jobs.ashbyhq.com/photoroom/9bf0b49f-b54c-40fb-90d4-b568b7482c64",
-      "source": "Ashby (Photoroom)",
-      "queuedOn": "2026-10-27"
-    },
-    {
       "id": "ashby-photoroom-f3934b79-3cde-450d-b8bb-548aa7bfd43f",
       "title": "Senior Product Manager, SMB e-commerce Growth",
       "company": "Photoroom",
@@ -3617,24 +3525,99 @@
       "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobearch/jobs/339906",
       "source": "VC board (Accel portfolio)",
       "queuedOn": "2026-12-10"
+    },
+    {
+      "id": "greenhouse-asana-8154796",
+      "title": "Senior Director, Emerging Products",
+      "company": "Asana",
+      "location": "San Francisco",
+      "url": "https://www.asana.com/jobs/apply/8154796?gh_jid=8154796",
+      "source": "Greenhouse (Asana)",
+      "queuedOn": "2026-12-11"
+    },
+    {
+      "id": "amazon-10626664",
+      "title": "Sr. Product Manager - Tech, NCRC",
+      "company": "Amazon",
+      "location": "Bengaluru, Karnataka, IND",
+      "url": "https://www.amazon.jobs/en/jobs/10626664/sr-product-manager-tech-ncrc",
+      "source": "Amazon careers",
+      "queuedOn": "2026-12-11"
+    },
+    {
+      "id": "amazon-10626638",
+      "title": "Sr. Product Manager Tech, WW Vendor Experience",
+      "company": "Amazon",
+      "location": "Bengaluru, Karnataka, IND",
+      "url": "https://www.amazon.jobs/en/jobs/10626638/sr-product-manager-tech-ww-vendor-experience",
+      "source": "Amazon careers",
+      "queuedOn": "2026-12-11"
+    },
+    {
+      "id": "smartrecruiters-PHONEPELIMITED-1000000000008530",
+      "title": "Product Manager",
+      "company": "PhonePe",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008530",
+      "source": "SmartRecruiters (PhonePe)",
+      "queuedOn": "2026-12-11"
+    },
+    {
+      "id": "eightfold-qualcomm.com-446721309713",
+      "title": "Senior Android SW Product Manager",
+      "company": "Qualcomm",
+      "location": "Hyderabad, Telangāna, India",
+      "url": "https://careers.qualcomm.com/careers/job/446721309713",
+      "source": "Qualcomm careers",
+      "queuedOn": "2026-12-11"
+    },
+    {
+      "id": "vc-accel-102584436",
+      "title": "Manager, Product Management | AI/ML & Generative AI Platforms",
+      "company": "Pismo",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Manager--Product-Management---AI-ML---Generative-AI-Platforms_REF091152W-1",
+      "source": "VC board (Accel portfolio)",
+      "queuedOn": "2026-12-11"
+    },
+    {
+      "id": "vc-accel-102584554",
+      "title": "Sr. Consultant, Technical Product Management (8 to 12 years, Card)",
+      "company": "Pismo",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Sr-Consultant--Technical-Product-Management--8-to-12-years--Card-Issuance-_REF090961W",
+      "source": "VC board (Accel portfolio)",
+      "queuedOn": "2026-12-11"
+    },
+    {
+      "id": "vc-peakxv-b7a70580-e63c-4ea2-a6eb-d3a7053a86a6",
+      "title": "Product Manager II - Voice AI",
+      "company": "Meesho",
+      "location": "Bangalore, Karnataka",
+      "url": "https://jobs.lever.co/meesho/b7a70580-e63c-4ea2-a6eb-d3a7053a86a6",
+      "source": "VC board (Peak XV portfolio)",
+      "queuedOn": "2026-12-11"
+    },
+    {
+      "id": "vc-peakxv-4762435005",
+      "title": "Product Manager I",
+      "company": "Razorpay",
+      "location": "Bengaluru",
+      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4762435005",
+      "source": "VC board (Peak XV portfolio)",
+      "queuedOn": "2026-12-11"
+    },
+    {
+      "id": "vc-peakxv-4759463005",
+      "title": "Product Manager II",
+      "company": "Razorpay",
+      "location": "Bengaluru",
+      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4759463005",
+      "source": "VC board (Peak XV portfolio)",
+      "queuedOn": "2026-12-11"
     }
   ],
   "signals": [
-    {
-      "type": "eng_spike",
-      "company": "Skyroot Aerospace",
-      "date": "2026-11-14",
-      "detail": "10 engineering openings vs a usual 5"
-    },
-    {
-      "type": "reopened",
-      "company": "Wipro",
-      "date": "2026-11-14",
-      "title": "Product Management Consulting",
-      "url": "https://careers.wipro.com/job/Product-Management-Consulting/200048-en_US/",
-      "id": "sf-careers.wipro.com-200048",
-      "detail": "closed 2026-10-14, reposted today"
-    },
     {
       "type": "eng_spike",
       "company": "Skyroot Aerospace",
@@ -4342,6 +4325,21 @@
       "url": "https://jobs.smartrecruiters.com/DeliveryHero/744000166383926",
       "id": "smartrecruiters-DeliveryHero-744000166383926",
       "detail": "closed 2026-11-24, reposted today"
+    },
+    {
+      "type": "eng_spike",
+      "company": "Nium",
+      "date": "2026-12-11",
+      "detail": "6 engineering openings vs a usual 1"
+    },
+    {
+      "type": "reopened",
+      "company": "Qualcomm",
+      "date": "2026-12-11",
+      "title": "Senior Android SW Product Manager",
+      "url": "https://careers.qualcomm.com/careers/job/446721309713",
+      "id": "eightfold-qualcomm.com-446721309713",
+      "detail": "closed 2026-12-03, reposted today"
     }
   ],
   "reminders": {}

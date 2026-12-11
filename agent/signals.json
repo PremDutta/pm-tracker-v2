@@ -1,6 +1,37 @@
 {
   "signals": [
     {
+      "type": "eng_spike",
+      "company": "Nium",
+      "date": "2026-12-11",
+      "detail": "6 engineering openings vs a usual 1"
+    },
+    {
+      "type": "reopened",
+      "company": "Qualcomm",
+      "date": "2026-12-11",
+      "title": "Senior Android SW Product Manager",
+      "url": "https://careers.qualcomm.com/careers/job/446721309713",
+      "id": "eightfold-qualcomm.com-446721309713",
+      "detail": "closed 2026-12-03, reposted today"
+    },
+    {
+      "type": "funding",
+      "company": "TBX",
+      "title": "TBX (formerly TransBnk) raises $30 Mn in Series C round",
+      "url": "https://entrackr.com/news/tbx-formerly-transbnk-raises-30-mn-in-series-c-round-12897855",
+      "date": "2026-12-11",
+      "detail": "via Entrackr"
+    },
+    {
+      "type": "funding",
+      "company": "ZFunds",
+      "title": "Elevation Capital leads Rs 50 Cr Series A round in wealthtech startup ZFunds",
+      "url": "https://entrackr.com/snippets/elevation-capital-leads-rs-50-cr-series-a-round-in-wealthtech-startup-zfunds-12897819",
+      "date": "2026-12-11",
+      "detail": "via Entrackr"
+    },
+    {
       "type": "funding",
       "company": "AgentPhone",
       "title": "AgentPhone raises $4.5 Mn in seed round",
@@ -1685,83 +1716,6 @@
       "company": "Skyroot Aerospace",
       "date": "2026-11-11",
       "detail": "10 engineering openings vs a usual 5"
-    },
-    {
-      "type": "reopened",
-      "company": "Asana",
-      "date": "2026-11-10",
-      "title": "Product Manager",
-      "url": "https://www.asana.com/jobs/apply/7586966?gh_jid=7586966",
-      "id": "greenhouse-asana-7586966",
-      "detail": "closed 2026-10-09, reposted today"
-    },
-    {
-      "type": "funding",
-      "company": "Froncort.AI",
-      "title": "Froncort.AI Raises $2.3 Mn From Google.org To Expand AI-Based Disease Surveillance",
-      "url": "https://inc42.com/buzz/froncort-ai-raises-2-3-mn-from-google-org-to-expand-ai-based-disease-surveillance/",
-      "date": "2026-11-10",
-      "detail": "via Inc42"
-    },
-    {
-      "type": "reopened",
-      "company": "HCLTech",
-      "date": "2026-11-10",
-      "title": "AI Product Manager I",
-      "url": "https://careers.hcltech.com/job/AI-Product-Manager-I/157248-en_US/",
-      "id": "sf-careers.hcltech.com-157248",
-      "detail": "closed 2026-11-08, reposted today"
-    },
-    {
-      "type": "funding",
-      "company": "InMobi",
-      "title": "InMobi Secures Naming Rights For Bengaluru’s Ibbaluru Metro Station For ₹65 Cr",
-      "url": "https://inc42.com/buzz/inmobi-secures-naming-rights-for-bengalurus-ibbaluru-metro-station-for-%e2%82%b965-cr/",
-      "date": "2026-11-10",
-      "detail": "via Inc42",
-      "watched": true
-    },
-    {
-      "type": "eng_spike",
-      "company": "Netradyne",
-      "date": "2026-11-10",
-      "detail": "23 engineering openings vs a usual 14"
-    },
-    {
-      "type": "reopened",
-      "company": "Oracle",
-      "date": "2026-11-10",
-      "title": "Principal Product Manager",
-      "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/340054",
-      "id": "oracle-eeho.fa.us2.oraclecloud.com-340054",
-      "detail": "closed 2026-10-27, reposted today"
-    },
-    {
-      "type": "reopened",
-      "company": "Razorpay",
-      "date": "2026-11-10",
-      "title": "Product Manager II",
-      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4751768005",
-      "id": "greenhouse-razorpaysoftwareprivatelimited-4751768005",
-      "detail": "closed 2026-10-16, reposted today"
-    },
-    {
-      "type": "reopened",
-      "company": "ServiceNow",
-      "date": "2026-11-10",
-      "title": "Staff Inbound Product Manager - ServiceNow University",
-      "url": "https://jobs.smartrecruiters.com/ServiceNow/744000160740103",
-      "id": "smartrecruiters-ServiceNow-744000160740103",
-      "detail": "closed 2026-10-08, reposted today"
-    },
-    {
-      "type": "reopened",
-      "company": "Talabat (Delivery Hero)",
-      "date": "2026-11-10",
-      "title": "Product Manager - (Logistics, Service Automations)",
-      "url": "https://jobs.smartrecruiters.com/DeliveryHero/744000160897530",
-      "id": "smartrecruiters-DeliveryHero-744000160897530",
-      "detail": "closed 2026-11-04, reposted today"
     }
   ]
 }
