@@ -1,10 +1,27 @@
 {
   "signals": [
     {
+      "type": "reopened",
+      "company": "Microsoft",
+      "date": "2026-12-11",
+      "title": "Sr Product Manager",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557131477",
+      "id": "eightfold-microsoft.com-1970393557131477",
+      "detail": "closed 2026-11-05, reposted today"
+    },
+    {
       "type": "eng_spike",
       "company": "Nium",
       "date": "2026-12-11",
       "detail": "6 engineering openings vs a usual 1"
+    },
+    {
+      "type": "funding",
+      "company": "QpiAI",
+      "title": "Exclusive: QpiAI raises Rs 50 Cr from Pennives and other investors",
+      "url": "https://entrackr.com/exclusive/exclusive-qpiai-raises-rs-50-cr-from-pennives-and-other-investors-12898843",
+      "date": "2026-12-11",
+      "detail": "via Entrackr"
     },
     {
       "type": "reopened",
@@ -14,6 +31,14 @@
       "url": "https://careers.qualcomm.com/careers/job/446721309713",
       "id": "eightfold-qualcomm.com-446721309713",
       "detail": "closed 2026-12-03, reposted today"
+    },
+    {
+      "type": "funding",
+      "company": "Table Space",
+      "title": "Table Space gets SEBI nod for Rs 800 Cr fresh issue",
+      "url": "https://entrackr.com/news/table-space-gets-sebi-nod-for-rs-800-cr-fresh-issue-12900154",
+      "date": "2026-12-11",
+      "detail": "via Entrackr"
     },
     {
       "type": "funding",

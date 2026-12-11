@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-11T08:58:00.476Z",
+  "scannedAt": "2026-12-11T18:30:43.611Z",
   "roles": {
     "Amazon": [
       {
@@ -65,6 +65,14 @@
         "url": "https://www.amazon.jobs/en/jobs/10611189/product-manager-ii-smarthub-amazon-smart-commerce",
         "level": "pm",
         "firstSeen": "2026-11-25"
+      },
+      {
+        "id": "amazon-10626704",
+        "title": "Product Manager II, Rapid Local Fulfillment",
+        "location": "Bengaluru, Karnataka, IND",
+        "url": "https://www.amazon.jobs/en/jobs/10626704/product-manager-ii-rapid-local-fulfillment",
+        "level": "pm",
+        "firstSeen": "2026-12-11"
       },
       {
         "id": "amazon-10613910",
@@ -169,6 +177,14 @@
         "url": "https://www.amazon.jobs/en/jobs/10599321/senior-product-manager-technical-rbs-tech",
         "level": "senior",
         "firstSeen": "2026-11-11"
+      },
+      {
+        "id": "amazon-10626714",
+        "title": "Senior Product Manager - Technical, World Wide Operations Security Tech(WWOS Tech)",
+        "location": "Bengaluru, Karnataka, IND",
+        "url": "https://www.amazon.jobs/en/jobs/10626714/senior-product-manager-technical-world-wide-operations-security-tech-wwos-tech",
+        "level": "senior",
+        "firstSeen": "2026-12-11"
       },
       {
         "id": "amazon-10606850",
@@ -913,22 +929,6 @@
     ],
     "Microsoft": [
       {
-        "id": "eightfold-microsoft.com-1970393557040068",
-        "title": "Principal Product Manager",
-        "location": "India, Telangana, Hyderabad",
-        "url": "https://apply.careers.microsoft.com/careers/job/1970393557040068",
-        "level": "group",
-        "firstSeen": "2026-11-06"
-      },
-      {
-        "id": "eightfold-microsoft.com-1970393557076498",
-        "title": "Principal Product Manager",
-        "location": "India, Telangana, Hyderabad",
-        "url": "https://apply.careers.microsoft.com/careers/job/1970393557076498",
-        "level": "group",
-        "firstSeen": "2026-11-27"
-      },
-      {
         "id": "eightfold-microsoft.com-1970393557038797",
         "title": "Principal Product Manager",
         "location": "India, Telangana, Hyderabad; India, Karnataka, Bangalore",
@@ -945,12 +945,36 @@
         "firstSeen": "2026-11-20"
       },
       {
+        "id": "eightfold-microsoft.com-1970393557040068",
+        "title": "Principal Product Manager",
+        "location": "India, Telangana, Hyderabad",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557040068",
+        "level": "group",
+        "firstSeen": "2026-11-06"
+      },
+      {
+        "id": "eightfold-microsoft.com-1970393557076498",
+        "title": "Principal Product Manager",
+        "location": "India, Telangana, Hyderabad",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557076498",
+        "level": "group",
+        "firstSeen": "2026-11-27"
+      },
+      {
         "id": "eightfold-microsoft.com-1970393557040598",
         "title": "Senior Product Manager",
         "location": "India, Karnataka, Bangalore; India, Telangana, Hyderabad",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557040598",
         "level": "senior",
         "firstSeen": "2026-12-09"
+      },
+      {
+        "id": "eightfold-microsoft.com-1970393557075027",
+        "title": "Senior Product Manager",
+        "location": "India, Karnataka, Bangalore",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557075027",
+        "level": "senior",
+        "firstSeen": "2026-11-21"
       },
       {
         "id": "eightfold-microsoft.com-1970393557040071",
@@ -961,12 +985,12 @@
         "firstSeen": "2026-12-03"
       },
       {
-        "id": "eightfold-microsoft.com-1970393557075027",
-        "title": "Senior Product Manager",
-        "location": "India, Karnataka, Bangalore",
-        "url": "https://apply.careers.microsoft.com/careers/job/1970393557075027",
+        "id": "eightfold-microsoft.com-1970393557131477",
+        "title": "Sr Product Manager",
+        "location": "India, Telangana, Hyderabad",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557131477",
         "level": "senior",
-        "firstSeen": "2026-11-21"
+        "firstSeen": "2026-12-11"
       }
     ],
     "Mihup": [
@@ -1173,14 +1197,6 @@
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352817",
         "level": "group",
         "firstSeen": "2026-12-05"
-      },
-      {
-        "id": "oracle-eeho.fa.us2.oraclecloud.com-339906",
-        "title": "Principal Product Manager",
-        "location": "HYDERABAD, TELANGANA, India",
-        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/339906",
-        "level": "group",
-        "firstSeen": "2026-12-09"
       },
       {
         "id": "oracle-eeho.fa.us2.oraclecloud.com-353426",
@@ -1595,16 +1611,6 @@
         "firstSeen": "2026-11-25"
       }
     ],
-    "UiPath": [
-      {
-        "id": "ashby-uipath-d3ef8c17-984f-4138-a853-cca29eaa7133",
-        "title": "Principal Product Manager, Data Fabric & Ontology",
-        "location": "Bangalore",
-        "url": "https://jobs.ashbyhq.com/uipath/d3ef8c17-984f-4138-a853-cca29eaa7133",
-        "level": "group",
-        "firstSeen": "2026-11-14"
-      }
-    ],
     "Vedantu": [
       {
         "id": "zoho-vedantu-95146000003170110",
@@ -1881,7 +1887,7 @@
     "Emergent": "2026-12-11",
     "Figma": "2026-12-11",
     "Foodics": "2026-12-11",
-    "Fractal": "2026-12-10",
+    "Fractal": "2026-12-11",
     "Freshworks": "2026-12-11",
     "Funding Societies": "2026-12-11",
     "GitLab": "2026-12-11",
@@ -1916,7 +1922,7 @@
     "MBZUAI": "2026-12-11",
     "Meesho": "2026-12-11",
     "Mensa Brands (BRND.ME)": "2026-12-11",
-    "Microsoft": "2026-12-09",
+    "Microsoft": "2026-12-11",
     "Mihup": "2026-12-11",
     "Mindtickle": "2026-12-11",
     "Mollie": "2026-12-11",
@@ -1933,7 +1939,7 @@
     "Noise": "2026-12-11",
     "Notion": "2026-12-11",
     "Nurix AI": "2026-12-11",
-    "NVIDIA": "2026-12-01",
+    "NVIDIA": "2026-12-11",
     "Observe.AI": "2026-12-11",
     "OneTrust": "2026-12-11",
     "Open Financial Technologies": "2026-12-11",

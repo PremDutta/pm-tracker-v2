@@ -1,6 +1,17 @@
 {
   "roles": [
     {
+      "id": "workday-fractal-/job/Bengaluru/Senior-Product-Manager---Cogentiq-CX_SR-47842",
+      "title": "Senior Product Manager - Cogentiq CX",
+      "company": "Fractal",
+      "location": "Bengaluru",
+      "url": "https://fractal.wd1.myworkdayjobs.com/Careers/job/Bengaluru/Senior-Product-Manager---Cogentiq-CX_SR-47842",
+      "source": "Workday (Fractal)",
+      "level": "senior",
+      "aiMatch": "company",
+      "firstSeen": "2026-12-11"
+    },
+    {
       "id": "vc-peakxv-b7a70580-e63c-4ea2-a6eb-d3a7053a86a6",
       "title": "Product Manager II - Voice AI",
       "company": "Meesho",
@@ -42,28 +53,6 @@
       "source": "Lever (Meesho)",
       "level": "pm",
       "aiMatch": "title",
-      "firstSeen": "2026-12-10"
-    },
-    {
-      "id": "workday-zendesk-/job/Pune-India/Senior-Product-Manager_R33982",
-      "title": "Senior Product Manager",
-      "company": "Zendesk",
-      "location": "Pune, India",
-      "url": "https://zendesk.wd1.myworkdayjobs.com/zendesk/job/Pune-India/Senior-Product-Manager_R33982",
-      "source": "Workday (Zendesk)",
-      "level": "senior",
-      "aiMatch": "company",
-      "firstSeen": "2026-12-10"
-    },
-    {
-      "id": "workday-zendesk-/job/Pune-India/Senior-Product-Manager_R34220",
-      "title": "Senior Product Manager",
-      "company": "Zendesk",
-      "location": "Pune, India",
-      "url": "https://zendesk.wd1.myworkdayjobs.com/zendesk/job/Pune-India/Senior-Product-Manager_R34220",
-      "source": "Workday (Zendesk)",
-      "level": "senior",
-      "aiMatch": "company",
       "firstSeen": "2026-12-10"
     },
     {
@@ -247,7 +236,7 @@
       "title": "Product Manager, Google One, AI Upgrades",
       "company": "Google",
       "location": "Bengaluru, Karnataka, India",
-      "url": "https://www.google.com/about/careers/applications/jobs/results/129588321587208902-product-manager-google-one-ai-upgrades?page=126",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/129588321587208902-product-manager-google-one-ai-upgrades?page=125",
       "source": "VC board (Accel portfolio)",
       "level": "pm",
       "aiMatch": "title",
@@ -406,28 +395,6 @@
       "level": "pm",
       "aiMatch": "company",
       "firstSeen": "2026-11-17"
-    },
-    {
-      "id": "vc-accel-82636843",
-      "title": "Principal Product Manager, Data Fabric & Ontology",
-      "company": "UiPath",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://jobs.ashbyhq.com/uipath/d3ef8c17-984f-4138-a853-cca29eaa7133",
-      "source": "VC board (Accel portfolio)",
-      "level": "group",
-      "aiMatch": "company",
-      "firstSeen": "2026-11-15"
-    },
-    {
-      "id": "ashby-uipath-d3ef8c17-984f-4138-a853-cca29eaa7133",
-      "title": "Principal Product Manager, Data Fabric & Ontology",
-      "company": "UiPath",
-      "location": "Bangalore",
-      "url": "https://jobs.ashbyhq.com/uipath/d3ef8c17-984f-4138-a853-cca29eaa7133",
-      "source": "Ashby (UiPath)",
-      "level": "group",
-      "aiMatch": "company",
-      "firstSeen": "2026-11-14"
     },
     {
       "id": "greenhouse-rhythmx-ai-5478899008",
