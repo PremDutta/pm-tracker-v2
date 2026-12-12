@@ -982,7 +982,7 @@
           "eng": 30
         },
         "2026-12-12": {
-          "total": 116,
+          "total": 117,
           "eng": 30
         }
       },
@@ -7693,7 +7693,8 @@
         },
         "group product manager ctv": {
           "ids": [
-            "greenhouse-inmobi-8441685"
+            "greenhouse-inmobi-8441685",
+            "greenhouse-inmobi-8421333"
           ],
           "lastSeen": "2026-12-12"
         },
@@ -13385,8 +13386,8 @@
           "eng": 31
         },
         "2026-12-12": {
-          "total": 105,
-          "eng": 33
+          "total": 103,
+          "eng": 31
         }
       },
       "pm": {
@@ -14855,8 +14856,8 @@
           "eng": 17
         },
         "2026-12-12": {
-          "total": 56,
-          "eng": 16
+          "total": 53,
+          "eng": 15
         }
       },
       "pm": {
@@ -18742,7 +18743,8 @@
         },
         "senior product manager analytics engine": {
           "ids": [
-            "greenhouse-mongodb-8398699"
+            "greenhouse-mongodb-8398699",
+            "greenhouse-mongodb-8398697"
           ],
           "lastSeen": "2026-12-12"
         }

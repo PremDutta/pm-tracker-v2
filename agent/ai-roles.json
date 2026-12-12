@@ -1,6 +1,17 @@
 {
   "roles": [
     {
+      "id": "eightfold-qualcomm.com-446721996687",
+      "title": "Staff Product Manager - Smartphones and AI",
+      "company": "Qualcomm",
+      "location": "Hyderabad, Telangāna, India",
+      "url": "https://careers.qualcomm.com/careers/job/446721996687",
+      "source": "Qualcomm careers",
+      "level": "group",
+      "aiMatch": "title",
+      "firstSeen": "2026-12-12"
+    },
+    {
       "id": "sf-careers.wipro.com-225268",
       "title": "AI PRODUCT MANAGER L1",
       "company": "Wipro",
@@ -89,17 +100,6 @@
       "firstSeen": "2026-12-09"
     },
     {
-      "id": "vc-lightspeed-fc01dba6-a320-42f9-8a7f-60afa7556ad8",
-      "title": "Lead Product Manager",
-      "company": "Rippling",
-      "location": "Bangalore, India",
-      "url": "https://ats.rippling.com/rippling/jobs/fc01dba6-a320-42f9-8a7f-60afa7556ad8",
-      "source": "VC board (Lightspeed portfolio)",
-      "level": "group",
-      "aiMatch": "company",
-      "firstSeen": "2026-12-09"
-    },
-    {
       "id": "vc-peakxv-59397",
       "title": "Product Manager - AI and Agentic",
       "company": "Brightmoney",
@@ -175,28 +175,6 @@
       "level": "senior",
       "aiMatch": "company",
       "firstSeen": "2026-12-07"
-    },
-    {
-      "id": "vc-lightspeed-229de84f-34fb-45c2-9ec7-b3bb4abd0984",
-      "title": "Associate Product Manager",
-      "company": "Gushwork",
-      "location": "Bengaluru",
-      "url": "https://jobs.lever.co/gushwork/229de84f-34fb-45c2-9ec7-b3bb4abd0984",
-      "source": "VC board (Lightspeed portfolio)",
-      "level": "pm",
-      "aiMatch": "company",
-      "firstSeen": "2026-12-06"
-    },
-    {
-      "id": "vc-lightspeed-c4bb3b2c-7608-4d57-8761-650b4222ac13",
-      "title": "Product Manager",
-      "company": "Sarvam AI",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://jobs.ashbyhq.com/sarvam/c4bb3b2c-7608-4d57-8761-650b4222ac13",
-      "source": "VC board (Lightspeed portfolio)",
-      "level": "pm",
-      "aiMatch": "company",
-      "firstSeen": "2026-12-06"
     },
     {
       "id": "ashby-spotdraft-96761f6b-578d-4daa-9d02-25c47fd39590",
