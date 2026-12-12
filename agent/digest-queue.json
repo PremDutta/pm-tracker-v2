@@ -1,42 +1,6 @@
 {
   "jobs": [
     {
-      "id": "oracle-jpmc.fa.oraclecloud.com-210802870",
-      "title": "Product Manager - Commercial Card Product",
-      "company": "JPMorgan Chase",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210802870",
-      "source": "JPMorgan Chase careers",
-      "queuedOn": "2026-10-27"
-    },
-    {
-      "id": "oracle-eeho.fa.us2.oraclecloud.com-340889",
-      "title": "Principal Product Manager (Embedded Finance)",
-      "company": "Oracle",
-      "location": "BENGALURU, KARNATAKA, India",
-      "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/340889",
-      "source": "Oracle careers",
-      "queuedOn": "2026-10-27"
-    },
-    {
-      "id": "ashby-spotdraft-96761f6b-578d-4daa-9d02-25c47fd39590",
-      "title": "Product Manager",
-      "company": "SpotDraft",
-      "location": "SpotDraft HQ, Bengaluru",
-      "url": "https://jobs.ashbyhq.com/spotdraft/96761f6b-578d-4daa-9d02-25c47fd39590",
-      "source": "Ashby (SpotDraft)",
-      "queuedOn": "2026-10-27"
-    },
-    {
-      "id": "workday-visa-/job/IN---Bengaluru-India/Technical-Product-Manager_REF087589W",
-      "title": "Technical Product Manager",
-      "company": "Visa",
-      "location": "IN - Bengaluru, India",
-      "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Technical-Product-Manager_REF087589W",
-      "source": "Workday (Visa)",
-      "queuedOn": "2026-10-27"
-    },
-    {
       "id": "vc-accel-98133411",
       "title": "Principal Product Manager (Embedded Finance)",
       "company": "OPOWER",
@@ -3614,6 +3578,42 @@
       "location": "Bengaluru, Karnataka, India, Hyderabad, Telangana, India",
       "url": "https://www.google.com/about/careers/applications/jobs/results/131637270095504070-senior-product-manager-google-cloud-storage?page=117",
       "source": "VC board (Accel portfolio)",
+      "queuedOn": "2026-12-12"
+    },
+    {
+      "id": "greenhouse-anthropic-5504455008",
+      "title": "Product Manager, Compute",
+      "company": "Anthropic",
+      "location": "San Francisco, CA | New York City, NY",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5504455008",
+      "source": "Greenhouse (Anthropic)",
+      "queuedOn": "2026-12-12"
+    },
+    {
+      "id": "sf-careers.wipro.com-225268",
+      "title": "AI PRODUCT MANAGER L1",
+      "company": "Wipro",
+      "location": "Bengaluru, IND-29, IND, 560035<br/>",
+      "url": "https://careers.wipro.com/job/AI-PRODUCT-MANAGER-L1/225268-en_US/",
+      "source": "Wipro careers",
+      "queuedOn": "2026-12-12"
+    },
+    {
+      "id": "vc-accel-102729930",
+      "title": "Product Manager- Booking and Payments",
+      "company": "Zoca",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://app.pyjamahr.com/careers?company=ZOCAAI+Technologies+Private+Limited&job_id=441339&company_uuid=6FFECB46A0&utm_source=DIRECT&source=DIRECT&isHeaderVisible=true",
+      "source": "VC board (Accel portfolio)",
+      "queuedOn": "2026-12-12"
+    },
+    {
+      "id": "vc-peakxv-70725",
+      "title": "Senior Product Manager",
+      "company": "Plum HQ",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://careers.kula.ai/plumhq/70725",
+      "source": "VC board (Peak XV portfolio)",
       "queuedOn": "2026-12-12"
     }
   ],

@@ -1,6 +1,39 @@
 {
   "roles": [
     {
+      "id": "sf-careers.wipro.com-225268",
+      "title": "AI PRODUCT MANAGER L1",
+      "company": "Wipro",
+      "location": "Bengaluru, IND-29, IND, 560035<br/>",
+      "url": "https://careers.wipro.com/job/AI-PRODUCT-MANAGER-L1/225268-en_US/",
+      "source": "Wipro careers",
+      "level": "pm",
+      "aiMatch": "title",
+      "firstSeen": "2026-12-12"
+    },
+    {
+      "id": "workday-zendesk-/job/Pune-India/Senior-Product-Manager_R33982",
+      "title": "Senior Product Manager",
+      "company": "Zendesk",
+      "location": "Pune, India",
+      "url": "https://zendesk.wd1.myworkdayjobs.com/zendesk/job/Pune-India/Senior-Product-Manager_R33982",
+      "source": "Workday (Zendesk)",
+      "level": "senior",
+      "aiMatch": "company",
+      "firstSeen": "2026-12-12"
+    },
+    {
+      "id": "workday-zendesk-/job/Pune-India/Senior-Product-Manager_R34220",
+      "title": "Senior Product Manager",
+      "company": "Zendesk",
+      "location": "Pune, India",
+      "url": "https://zendesk.wd1.myworkdayjobs.com/zendesk/job/Pune-India/Senior-Product-Manager_R34220",
+      "source": "Workday (Zendesk)",
+      "level": "senior",
+      "aiMatch": "company",
+      "firstSeen": "2026-12-12"
+    },
+    {
       "id": "workday-fractal-/job/Bengaluru/Senior-Product-Manager---Cogentiq-CX_SR-47842",
       "title": "Senior Product Manager - Cogentiq CX",
       "company": "Fractal",
