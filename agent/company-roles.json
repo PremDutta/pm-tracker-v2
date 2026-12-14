@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-14T03:35:03.767Z",
+  "scannedAt": "2026-12-14T17:49:28.807Z",
   "roles": {
     "Amazon": [
       {
@@ -275,14 +275,6 @@
         "firstSeen": "2026-11-10"
       },
       {
-        "id": "amazon-10613805",
-        "title": "Sr Product Manager - Tech, Basket Building",
-        "location": "Bengaluru, Karnataka, IND",
-        "url": "https://www.amazon.jobs/en/jobs/10613805/sr-product-manager-tech-basket-building",
-        "level": "senior",
-        "firstSeen": "2026-12-04"
-      },
-      {
         "id": "amazon-10617534",
         "title": "Sr Product Manager - Tech, IES AFS",
         "location": "Bengaluru, Karnataka, IND",
@@ -419,6 +411,14 @@
         "firstSeen": "2026-10-30"
       },
       {
+        "id": "amazon-10627599",
+        "title": "Sr. Product Manager-Technical, Amazon Business, Amazon Business",
+        "location": "Hyderabad, Telangana, IND",
+        "url": "https://www.amazon.jobs/en/jobs/10627599/sr-product-manager-technical-amazon-business-amazon-business",
+        "level": "senior",
+        "firstSeen": "2026-12-14"
+      },
+      {
         "id": "amazon-10603030",
         "title": "Sr. Product Manager, IN Prime",
         "location": "Bengaluru, Karnataka, IND",
@@ -457,6 +457,14 @@
         "url": "https://www.amazon.jobs/en/jobs/10396813/sr-product-manager-tech-trustworthy-shopping-experience-ops",
         "level": "senior",
         "firstSeen": "2026-10-30"
+      },
+      {
+        "id": "amazon-10624132",
+        "title": "Sr.Product Manager - Tech, Trustworthy Shopping Experience - Ops",
+        "location": "Bengaluru, Karnataka, IND",
+        "url": "https://www.amazon.jobs/en/jobs/10624132/sr-product-manager-tech-trustworthy-shopping-experience-ops",
+        "level": "senior",
+        "firstSeen": "2026-12-14"
       }
     ],
     "Apna": [
@@ -615,14 +623,6 @@
         "url": "https://careers.hcltech.com/job/Product-Manager-Product-Lead/162176-en_US/",
         "level": "group",
         "firstSeen": "2026-09-30"
-      },
-      {
-        "id": "sf-careers.hcltech.com-178154",
-        "title": "Product Manager/ Product Lead",
-        "location": "Noida",
-        "url": "https://careers.hcltech.com/job/Product-Manager-Product-Lead/178154-en_US/",
-        "level": "group",
-        "firstSeen": "2026-10-08"
       },
       {
         "id": "sf-careers.hcltech.com-185071",
@@ -819,22 +819,6 @@
         "firstSeen": "2026-12-08"
       },
       {
-        "id": "workday-mastercard-/job/Pune-India/Lead-Product-Manager--Technical_R-291502",
-        "title": "Lead Product Manager- Technical",
-        "location": "Pune, India",
-        "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Lead-Product-Manager--Technical_R-291502",
-        "level": "group",
-        "firstSeen": "2026-12-07"
-      },
-      {
-        "id": "workday-mastercard-/job/Pune-India/Lead-Product-Manager--Technical_R-289419",
-        "title": "Lead Product Manager- Technical",
-        "location": "Pune, India",
-        "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Lead-Product-Manager--Technical_R-289419",
-        "level": "group",
-        "firstSeen": "2026-12-03"
-      },
-      {
         "id": "workday-mastercard-/job/Pune-India/Senior-Specialist-Product-Manager_R-290092",
         "title": "Senior Specialist Product Manager",
         "location": "Pune, India",
@@ -989,14 +973,6 @@
     ],
     "Morgan Stanley": [
       {
-        "id": "eightfold-morganstanley.com-549801752647",
-        "title": "Alternative Product Management, Investment Solutions, Analyst, Wealth Management",
-        "location": "Mumbai, Maharashtra, India",
-        "url": "https://morganstanley.eightfold.ai/careers/job/549801752647",
-        "level": "pm",
-        "firstSeen": "2026-12-08"
-      },
-      {
         "id": "eightfold-morganstanley.com-549801752568",
         "title": "Alternative Product Management, Investment Solutions, Associate, Wealth Management",
         "location": "Mumbai, Maharashtra, India",
@@ -1011,14 +987,6 @@
         "url": "https://morganstanley.eightfold.ai/careers/job/549801573854",
         "level": "pm",
         "firstSeen": "2026-12-09"
-      },
-      {
-        "id": "eightfold-morganstanley.com-549800817695",
-        "title": "Fund Accounting_Director_Product Support & Services IM",
-        "location": "Bengaluru, Karnataka, India",
-        "url": "https://morganstanley.eightfold.ai/careers/job/549800817695",
-        "level": "pm",
-        "firstSeen": "2026-11-13"
       },
       {
         "id": "eightfold-morganstanley.com-549783041795",
@@ -1165,6 +1133,14 @@
         "firstSeen": "2026-12-09"
       },
       {
+        "id": "oracle-eeho.fa.us2.oraclecloud.com-353510",
+        "title": "Principal Product Manager",
+        "location": "BENGALURU, KARNATAKA, India",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353510",
+        "level": "group",
+        "firstSeen": "2026-12-14"
+      },
+      {
         "id": "oracle-eeho.fa.us2.oraclecloud.com-352817",
         "title": "Principal Product Manager",
         "location": "BENGALURU, KARNATAKA, India",
@@ -1190,6 +1166,14 @@
       }
     ],
     "PayPal": [
+      {
+        "id": "eightfold-paypal.com-274923975760",
+        "title": "Lead Product Manager",
+        "location": "Bangalore, Karnataka, India",
+        "url": "https://paypal.eightfold.ai/careers/job/274923975760",
+        "level": "group",
+        "firstSeen": "2026-12-14"
+      },
       {
         "id": "eightfold-paypal.com-274923792657",
         "title": "Sr Product Manager",
@@ -1461,6 +1445,14 @@
         "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4749341005",
         "level": "senior",
         "firstSeen": "2026-12-08"
+      },
+      {
+        "id": "greenhouse-razorpaysoftwareprivatelimited-4749337005",
+        "title": "Senior Product Manager",
+        "location": "Bengaluru",
+        "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4749337005",
+        "level": "senior",
+        "firstSeen": "2026-12-14"
       }
     ],
     "Rippling": [
@@ -1542,7 +1534,7 @@
     "Salesforce": [
       {
         "id": "workday-salesforce-/job/India---Hyderabad/Product-Management-Director--Employee-Service-_JR369576",
-        "title": "Product Management Director (Employee Service)",
+        "title": "Product Management Director, AI SRE and Event Intelligence",
         "location": "India - Hyderabad",
         "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Product-Management-Director--Employee-Service-_JR369576",
         "level": "leadership",
@@ -1561,20 +1553,20 @@
     ],
     "SpotDraft": [
       {
-        "id": "ashby-spotdraft-96761f6b-578d-4daa-9d02-25c47fd39590",
-        "title": "Product Manager",
-        "location": "SpotDraft HQ, Bengaluru",
-        "url": "https://jobs.ashbyhq.com/spotdraft/96761f6b-578d-4daa-9d02-25c47fd39590",
-        "level": "pm",
-        "firstSeen": "2026-12-04"
-      },
-      {
         "id": "ashby-spotdraft-88fc1f00-e546-463a-8ba0-78bc89a95cc6",
         "title": "Product Manager - AI",
         "location": "SpotDraft HQ, Bengaluru",
         "url": "https://jobs.ashbyhq.com/spotdraft/88fc1f00-e546-463a-8ba0-78bc89a95cc6",
         "level": "pm",
         "firstSeen": "2026-10-05"
+      },
+      {
+        "id": "ashby-spotdraft-96761f6b-578d-4daa-9d02-25c47fd39590",
+        "title": "Product Manager - Platform & Integrations",
+        "location": "SpotDraft HQ, Bengaluru",
+        "url": "https://jobs.ashbyhq.com/spotdraft/96761f6b-578d-4daa-9d02-25c47fd39590",
+        "level": "pm",
+        "firstSeen": "2026-12-04"
       }
     ],
     "Vedantu": [
@@ -1891,7 +1883,7 @@
     "Linear": "2026-12-14",
     "Lowe's India": "2026-12-14",
     "Lyzr": "2026-10-22",
-    "Mastercard": "2026-12-13",
+    "Mastercard": "2026-12-14",
     "MBC Group (Shahid)": "2026-12-14",
     "MBZUAI": "2026-12-14",
     "Meesho": "2026-12-14",
@@ -1929,7 +1921,7 @@
     "Postman": "2026-12-14",
     "Presight": "2026-12-14",
     "PwC India": "2026-12-12",
-    "Qualcomm": "2026-12-13",
+    "Qualcomm": "2026-12-14",
     "Ramp": "2026-12-14",
     "Razorpay": "2026-12-14",
     "Rippling": "2026-12-14",

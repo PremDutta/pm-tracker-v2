@@ -1,69 +1,6 @@
 {
   "jobs": [
     {
-      "id": "vc-accel-98133411",
-      "title": "Principal Product Manager (Embedded Finance)",
-      "company": "OPOWER",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobearch/jobs/340889",
-      "source": "VC board (Accel portfolio)",
-      "queuedOn": "2026-10-27"
-    },
-    {
-      "id": "vc-lightspeed-52bce63d-8b58-4d1d-bae1-97b1e94bbb31",
-      "title": "Senior Product Manager – AspireBooks",
-      "company": "Aspire",
-      "location": "IN (Bengaluru), India",
-      "url": "https://revolutpeople.com/aspire/public/careers/position/52bce63d-8b58-4d1d-bae1-97b1e94bbb31/",
-      "source": "VC board (Lightspeed portfolio)",
-      "queuedOn": "2026-10-27"
-    },
-    {
-      "id": "vc-accel-98188572",
-      "title": "Technical Product Manager",
-      "company": "Pismo",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Technical-Product-Manager_REF087589W",
-      "source": "VC board (Accel portfolio)",
-      "queuedOn": "2026-10-28"
-    },
-    {
-      "id": "amazon-10590851",
-      "title": "Sr Product Manager, Listings, EM SX",
-      "company": "Amazon",
-      "location": "Bengaluru, Karnataka, IND",
-      "url": "https://www.amazon.jobs/en/jobs/10590851/sr-product-manager-listings-em-sx",
-      "source": "Amazon careers",
-      "queuedOn": "2026-10-28"
-    },
-    {
-      "id": "workday-mastercard-/job/Pune-India/Product-Manager---Technical-II_R-293237",
-      "title": "Product Manager - Technical II",
-      "company": "Mastercard",
-      "location": "Pune, India",
-      "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Product-Manager---Technical-II_R-293237",
-      "source": "Workday (Mastercard)",
-      "queuedOn": "2026-10-28"
-    },
-    {
-      "id": "smartrecruiters-swiggy-6000000001530123",
-      "title": "Director - Product Management",
-      "company": "Swiggy",
-      "location": "Bengaluru, KA, India",
-      "url": "https://jobs.smartrecruiters.com/SWIGGY/6000000001530123",
-      "source": "SmartRecruiters (Swiggy)",
-      "queuedOn": "2026-10-28"
-    },
-    {
-      "id": "workday-target-/job/L4-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Director-Product-Management---Enterprise-Data-Strategy_R0000478841",
-      "title": "Director Product Management - Enterprise Data Strategy",
-      "company": "Target India",
-      "location": "L4, Manyata Embassy Business Park, Racenahali & Nagawara Villages. Outer Ring Rd, Bangalore 540065",
-      "url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/L4-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Director-Product-Management---Enterprise-Data-Strategy_R0000478841",
-      "source": "Workday (Target India)",
-      "queuedOn": "2026-10-28"
-    },
-    {
       "id": "oracle-jpmc.fa.oraclecloud.com-210803744",
       "title": "Vice President- Account Management Services Product Owner",
       "company": "JPMorgan Chase",
@@ -3615,21 +3552,72 @@
       "url": "https://careers.kula.ai/plumhq/70725",
       "source": "VC board (Peak XV portfolio)",
       "queuedOn": "2026-12-12"
+    },
+    {
+      "id": "amazon-10627599",
+      "title": "Sr. Product Manager-Technical, Amazon Business, Amazon Business",
+      "company": "Amazon",
+      "location": "Hyderabad, Telangana, IND",
+      "url": "https://www.amazon.jobs/en/jobs/10627599/sr-product-manager-technical-amazon-business-amazon-business",
+      "source": "Amazon careers",
+      "queuedOn": "2026-12-14"
+    },
+    {
+      "id": "amazon-10624132",
+      "title": "Sr.Product Manager - Tech, Trustworthy Shopping Experience - Ops",
+      "company": "Amazon",
+      "location": "Bengaluru, Karnataka, IND",
+      "url": "https://www.amazon.jobs/en/jobs/10624132/sr-product-manager-tech-trustworthy-shopping-experience-ops",
+      "source": "Amazon careers",
+      "queuedOn": "2026-12-14"
+    },
+    {
+      "id": "oracle-eeho.fa.us2.oraclecloud.com-353510",
+      "title": "Principal Product Manager",
+      "company": "Oracle",
+      "location": "BENGALURU, KARNATAKA, India",
+      "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353510",
+      "source": "Oracle careers",
+      "queuedOn": "2026-12-14"
+    },
+    {
+      "id": "eightfold-paypal.com-274923975760",
+      "title": "Lead Product Manager",
+      "company": "PayPal",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://paypal.eightfold.ai/careers/job/274923975760",
+      "source": "PayPal careers",
+      "queuedOn": "2026-12-14"
+    },
+    {
+      "id": "vc-accel-102880531",
+      "title": "Principal Product Manager",
+      "company": "OPOWER",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobearch/jobs/353510",
+      "source": "VC board (Accel portfolio)",
+      "queuedOn": "2026-12-14"
+    },
+    {
+      "id": "vc-accel-102873183",
+      "title": "Lead Product Manager",
+      "company": "Simility, a Paypal Service",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://paypal.eightfold.ai/careers/job/274923975760",
+      "source": "VC board (Accel portfolio)",
+      "queuedOn": "2026-12-14"
+    },
+    {
+      "id": "vc-accel-102879730",
+      "title": "Product Management Director, AI SRE and Event Intelligence",
+      "company": "Airkit",
+      "location": "Hyderabad, Telangana, India",
+      "url": "https://www.salesforce.com/company/careers/jobs/JR369576/product-management-director-ai-sre-and-event-intelligence/",
+      "source": "VC board (Accel portfolio)",
+      "queuedOn": "2026-12-14"
     }
   ],
   "signals": [
-    {
-      "type": "eng_spike",
-      "company": "Skyroot Aerospace",
-      "date": "2026-11-16",
-      "detail": "10 engineering openings vs a usual 5"
-    },
-    {
-      "type": "eng_spike",
-      "company": "Skyroot Aerospace",
-      "date": "2026-11-17",
-      "detail": "10 engineering openings vs a usual 5"
-    },
     {
       "type": "reopened",
       "company": "JPMorgan Chase",
@@ -4343,6 +4331,24 @@
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557131477",
       "id": "eightfold-microsoft.com-1970393557131477",
       "detail": "closed 2026-11-05, reposted today"
+    },
+    {
+      "type": "reopened",
+      "company": "Grab",
+      "date": "2026-12-14",
+      "title": "Lead Product Manager, Data Platform",
+      "url": "https://jobs.smartrecruiters.com/Grab/744000166871779",
+      "id": "smartrecruiters-grab-744000166871779",
+      "detail": "closed 2026-11-18, reposted today"
+    },
+    {
+      "type": "reopened",
+      "company": "PayPal",
+      "date": "2026-12-14",
+      "title": "Lead Product Manager",
+      "url": "https://paypal.eightfold.ai/careers/job/274923975760",
+      "id": "eightfold-paypal.com-274923975760",
+      "detail": "closed 2026-11-20, reposted today"
     }
   ],
   "reminders": {}
