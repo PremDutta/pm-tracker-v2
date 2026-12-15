@@ -2,6 +2,30 @@
   "signals": [
     {
       "type": "funding",
+      "company": "ASTRM",
+      "title": "Defence Tech Startup ASTRM Raises $8.3 Mn To Build Battlefield AI Platform",
+      "url": "https://inc42.com/buzz/defence-tech-startup-astrm-raises-8-3-mn-to-build-battlefield-ai-platform/",
+      "date": "2026-12-15",
+      "detail": "via Inc42"
+    },
+    {
+      "type": "funding",
+      "company": "ASTRM Intelligence Labs",
+      "title": "ASTRM Intelligence Labs raises $8.3 Mn led by Elevation Capital",
+      "url": "https://entrackr.com/snippets/astrm-intelligence-labs-raises-83-mn-led-by-elevation-capital-12910817",
+      "date": "2026-12-15",
+      "detail": "via Entrackr"
+    },
+    {
+      "type": "funding",
+      "company": "Country Delight",
+      "title": "Country Delight raises $25 Mn from Temasek",
+      "url": "https://entrackr.com/news/country-delight-raises-25-mn-from-temasek-12910649",
+      "date": "2026-12-15",
+      "detail": "via Entrackr"
+    },
+    {
+      "type": "funding",
       "company": "Creme Castle",
       "title": "Sharrp Ventures leads $5 Mn Series A round in dessert brand Creme Castle",
       "url": "https://entrackr.com/snippets/sharrp-ventures-leads-5-mn-series-a-round-in-dessert-brand-creme-castle-12909512",
@@ -9,10 +33,91 @@
       "detail": "via Entrackr"
     },
     {
+      "type": "reopened",
+      "company": "HCLTech",
+      "date": "2026-12-15",
+      "title": "AI Product Manager I",
+      "url": "https://careers.hcltech.com/job/AI-Product-Manager-I/205439-en_US/",
+      "id": "sf-careers.hcltech.com-205439",
+      "detail": "closed 2026-11-29, reposted today"
+    },
+    {
+      "type": "reopened",
+      "company": "JPMorgan Chase",
+      "date": "2026-12-15",
+      "title": "Product Manager",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816523",
+      "id": "oracle-jpmc.fa.oraclecloud.com-210816523",
+      "detail": "closed 2026-11-20, reposted today"
+    },
+    {
       "type": "eng_spike",
       "company": "PayPal",
       "date": "2026-12-15",
       "detail": "6 engineering openings vs a usual 1"
+    },
+    {
+      "type": "eng_spike",
+      "company": "Presight",
+      "date": "2026-12-15",
+      "detail": "12 engineering openings vs a usual 1"
+    },
+    {
+      "type": "funding",
+      "company": "Probus",
+      "title": "Insurtech startup Probus raises Rs 65 Cr from Pentara Capital",
+      "url": "https://entrackr.com/snippets/insurtech-startup-probus-raises-rs-65-cr-from-pentara-capital-12910875",
+      "date": "2026-12-15",
+      "detail": "via Entrackr"
+    },
+    {
+      "type": "funding",
+      "company": "Solara",
+      "title": "D2C appliances brand Solara raises $27 Mn from Faering Capital",
+      "url": "https://entrackr.com/news/d2c-appliances-brand-solara-raises-27-mn-from-faering-capital-12910157",
+      "date": "2026-12-15",
+      "detail": "via Entrackr"
+    },
+    {
+      "type": "reopened",
+      "company": "Swiggy",
+      "date": "2026-12-15",
+      "title": "Principal Product Manager",
+      "url": "https://jobs.smartrecruiters.com/SWIGGY/6000000001651628",
+      "id": "smartrecruiters-swiggy-6000000001651628",
+      "detail": "closed 2026-11-25, reposted today"
+    },
+    {
+      "type": "funding",
+      "company": "The Severance Shortfall, Skillmatics",
+      "title": "The Severance Shortfall, Skillmatics Nets ₹600 Cr & More",
+      "url": "https://inc42.com/buzz/the-severance-shortfall-skillmatics-nets-%e2%82%b9600-cr-more/",
+      "date": "2026-12-15",
+      "detail": "via Inc42"
+    },
+    {
+      "type": "funding",
+      "company": "Unmannd",
+      "title": "Exclusive: Unmannd raises Rs 48 Cr in seed round at 6X valuation premium",
+      "url": "https://entrackr.com/exclusive/exclusive-unmannd-raises-rs-48-cr-in-seed-round-at-6x-valuation-premium-12911282",
+      "date": "2026-12-15",
+      "detail": "via Entrackr"
+    },
+    {
+      "type": "funding",
+      "company": "Y Combinator backed Kara",
+      "title": "Y Combinator backed Kara raises $8.2M in seed funding",
+      "url": "https://yourstory.com/2026/12/y-combinator-backed-kara-raises-seed-funding",
+      "date": "2026-12-15",
+      "detail": "via YourStory"
+    },
+    {
+      "type": "funding",
+      "company": "Y Combinator-backed Kara",
+      "title": "Y Combinator-backed Kara raises $8.2 Mn seed funding from Initialized Capital",
+      "url": "https://entrackr.com/snippets/y-combinator-backed-kara-raises-82-mn-seed-funding-from-initialized-capital-12910554",
+      "date": "2026-12-15",
+      "detail": "via Entrackr"
     },
     {
       "type": "funding",
@@ -214,6 +319,14 @@
       "url": "https://entrackr.com/news/kids-lifestyle-brand-basil-raises-rs-60-cr-led-by-vertex-ventures-12879174",
       "date": "2026-12-09",
       "detail": "via Entrackr"
+    },
+    {
+      "type": "funding",
+      "company": "Basil",
+      "title": "Basil raises Rs 60 Cr in Series A round led by Vertex Ventures",
+      "url": "https://yourstory.com/2026/12/funding-kids-lifestyle-brand-basil-rs-60-cr-series-a-vertex-ventures",
+      "date": "2026-12-09",
+      "detail": "via YourStory"
     },
     {
       "type": "eng_spike",
