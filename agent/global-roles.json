@@ -1,6 +1,110 @@
 {
-  "scannedAt": "2026-12-14T17:49:28.840Z",
+  "scannedAt": "2026-12-15T00:46:21.036Z",
   "roles": [
+    {
+      "id": "workday-motorolasolutions-/job/Irvine-CA/Director-of-Product-Management---Electronic-Warfare--EW-_R70522",
+      "title": "Director of Product Management - Electronic Warfare (EW)",
+      "company": "Motorola Solutions",
+      "location": "Irvine, CA, More...",
+      "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Irvine-CA/Director-of-Product-Management---Electronic-Warfare--EW-_R70522",
+      "source": "Workday (Motorola Solutions)",
+      "level": "leadership",
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "workday-motorolasolutions-/job/Irvine-CA/Director-of-Product-Management---Software---Spectrum-Dominance_R70527",
+      "title": "Director of Product Management - Software & Spectrum Dominance",
+      "company": "Motorola Solutions",
+      "location": "Irvine, CA, More...",
+      "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Irvine-CA/Director-of-Product-Management---Software---Spectrum-Dominance_R70527",
+      "source": "Workday (Motorola Solutions)",
+      "level": "leadership",
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "workday-motorolasolutions-/job/Irvine-CA/Director-of-Product-Management---Tactical-Communications---Integrated-Solutions_R70525",
+      "title": "Director of Product Management - Tactical Communications & Integrated Solutions",
+      "company": "Motorola Solutions",
+      "location": "Irvine, CA, More...",
+      "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Irvine-CA/Director-of-Product-Management---Tactical-Communications---Integrated-Solutions_R70525",
+      "source": "Workday (Motorola Solutions)",
+      "level": "leadership",
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "workday-motorolasolutions-/job/Irvine-CA/Technical-Product-Manager---Electronic-Warfare--EW----Sensing-Solutions_R70946",
+      "title": "Technical Product Manager - Electronic Warfare (EW) & Sensing Solutions",
+      "company": "Motorola Solutions",
+      "location": "Irvine, CA, More...",
+      "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Irvine-CA/Technical-Product-Manager---Electronic-Warfare--EW----Sensing-Solutions_R70946",
+      "source": "Workday (Motorola Solutions)",
+      "level": "pm",
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "workday-motorolasolutions-/job/Irvine-CA/Technical-Product-Manager---Integrated-Solutions_R71076",
+      "title": "Technical Product Manager - Integrated Solutions",
+      "company": "Motorola Solutions",
+      "location": "Irvine, CA, More...",
+      "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Irvine-CA/Technical-Product-Manager---Integrated-Solutions_R71076",
+      "source": "Workday (Motorola Solutions)",
+      "level": "pm",
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "workday-motorolasolutions-/job/Irvine-CA/Technical-Product-Manager---Sensing-Integrated-Solutions_R70947",
+      "title": "Technical Product Manager - Sensing Integrated Solutions",
+      "company": "Motorola Solutions",
+      "location": "Irvine, CA, More...",
+      "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Irvine-CA/Technical-Product-Manager---Sensing-Integrated-Solutions_R70947",
+      "source": "Workday (Motorola Solutions)",
+      "level": "pm",
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "workday-motorolasolutions-/job/Irvine-CA/Technical-Product-Manager---Spectrum-Dominance_R71078",
+      "title": "Technical Product Manager - Spectrum Dominance",
+      "company": "Motorola Solutions",
+      "location": "Irvine, CA, More...",
+      "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Irvine-CA/Technical-Product-Manager---Spectrum-Dominance_R71078",
+      "source": "Workday (Motorola Solutions)",
+      "level": "pm",
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "greenhouse-netradyne-4707506005",
+      "title": "Product Manager - Devices",
+      "company": "Netradyne",
+      "location": "San Diego, California, United States",
+      "url": "https://www.netradyne.com/company/careers?gh_jid=4707506005",
+      "source": "Greenhouse (Netradyne)",
+      "level": "pm",
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-15"
+    },
     {
       "id": "greenhouse-adyen-8476636",
       "title": "Senior Product Manager - Risk Capabilities Engine",
@@ -55,19 +159,6 @@
       "firstSeen": "2026-12-12"
     },
     {
-      "id": "greenhouse-mongodb-8398699",
-      "title": "Senior Product Manager, Analytics Engine",
-      "company": "MongoDB",
-      "location": "Montreal; Quebec; Toronto",
-      "url": "https://www.mongodb.com/careers/job/?gh_jid=8398699",
-      "source": "Greenhouse (MongoDB)",
-      "level": "senior",
-      "regions": [
-        "canada"
-      ],
-      "firstSeen": "2026-12-12"
-    },
-    {
       "id": "greenhouse-mongodb-8398697",
       "title": "Senior Product Manager, Analytics Engine",
       "company": "MongoDB",
@@ -77,6 +168,19 @@
       "level": "senior",
       "regions": [
         "us"
+      ],
+      "firstSeen": "2026-12-12"
+    },
+    {
+      "id": "greenhouse-mongodb-8398699",
+      "title": "Senior Product Manager, Analytics Engine",
+      "company": "MongoDB",
+      "location": "Montreal; Quebec; Toronto",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8398699",
+      "source": "Greenhouse (MongoDB)",
+      "level": "senior",
+      "regions": [
+        "canada"
       ],
       "firstSeen": "2026-12-12"
     },
@@ -97,7 +201,7 @@
       "id": "rippling-rippling-25d693f9-e47c-4138-9f21-b8c065d1187a",
       "title": "Product Lead, AI Growth & Monetization",
       "company": "Rippling",
-      "location": "San Francisco, CA",
+      "location": "New York, NY",
       "url": "https://ats.rippling.com/rippling/jobs/25d693f9-e47c-4138-9f21-b8c065d1187a",
       "source": "Rippling (Rippling)",
       "level": "group",
@@ -1181,19 +1285,6 @@
       "firstSeen": "2026-11-12"
     },
     {
-      "id": "ashby-ramp-a84ae1e2-8c88-4e05-9cb6-fa3e11b55aeb",
-      "title": "Product Manager | Bill Pay",
-      "company": "Ramp",
-      "location": "New York, NY (HQ)",
-      "url": "https://jobs.ashbyhq.com/ramp/a84ae1e2-8c88-4e05-9cb6-fa3e11b55aeb",
-      "source": "Ashby (Ramp)",
-      "level": "pm",
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-12"
-    },
-    {
       "id": "ashby-snowflake-44a8bfd1-593c-4024-8745-a01cca587cb6",
       "title": "Enterprise Product Manager – Order-to-Cash & Agentic AI",
       "company": "Snowflake",
@@ -1344,7 +1435,7 @@
       "id": "rippling-rippling-c2045722-3cee-4987-9a3a-1aac03c98c99",
       "title": "Product Manager, Growth Platform (Cross-Sell Marketing)",
       "company": "Rippling",
-      "location": "Hybrid (San Francisco, California, US)",
+      "location": "Hybrid (New York, New York, US)",
       "url": "https://ats.rippling.com/rippling/jobs/c2045722-3cee-4987-9a3a-1aac03c98c99",
       "source": "Rippling (Rippling)",
       "level": "pm",
@@ -2025,11 +2116,11 @@
       "firstSeen": "2026-10-21"
     },
     {
-      "id": "greenhouse-databricks-8200462002",
+      "id": "greenhouse-databricks-8200284002",
       "title": "Sr. Product Manager, Compute Platform",
       "company": "Databricks",
-      "location": "San Francisco, California",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8200462002",
+      "location": "Seattle, Washington",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8200284002",
       "source": "Greenhouse (Databricks)",
       "level": "senior",
       "regions": [
@@ -2038,11 +2129,11 @@
       "firstSeen": "2026-10-21"
     },
     {
-      "id": "greenhouse-databricks-8200284002",
+      "id": "greenhouse-databricks-8200462002",
       "title": "Sr. Product Manager, Compute Platform",
       "company": "Databricks",
-      "location": "Seattle, Washington",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8200284002",
+      "location": "San Francisco, California",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8200462002",
       "source": "Greenhouse (Databricks)",
       "level": "senior",
       "regions": [
@@ -2064,11 +2155,11 @@
       "firstSeen": "2026-10-21"
     },
     {
-      "id": "greenhouse-databricks-7863522002",
+      "id": "greenhouse-databricks-7863365002",
       "title": "Sr. Product Manager, Data Governance",
       "company": "Databricks",
-      "location": "Seattle, Washington",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7863522002",
+      "location": "San Francisco, California",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7863365002",
       "source": "Greenhouse (Databricks)",
       "level": "senior",
       "regions": [
@@ -2077,11 +2168,11 @@
       "firstSeen": "2026-10-21"
     },
     {
-      "id": "greenhouse-databricks-7863365002",
+      "id": "greenhouse-databricks-7863522002",
       "title": "Sr. Product Manager, Data Governance",
       "company": "Databricks",
-      "location": "San Francisco, California",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7863365002",
+      "location": "Seattle, Washington",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7863522002",
       "source": "Greenhouse (Databricks)",
       "level": "senior",
       "regions": [
@@ -2168,11 +2259,11 @@
       "firstSeen": "2026-10-21"
     },
     {
-      "id": "greenhouse-databricks-8876675002",
+      "id": "greenhouse-databricks-8811265002",
       "title": "Sr. Product Manager, Lakebase/Lakehouse",
       "company": "Databricks",
-      "location": "Seattle, Washington",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8876675002",
+      "location": "San Francisco, California",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8811265002",
       "source": "Greenhouse (Databricks)",
       "level": "senior",
       "regions": [
@@ -2181,11 +2272,11 @@
       "firstSeen": "2026-10-21"
     },
     {
-      "id": "greenhouse-databricks-8811265002",
+      "id": "greenhouse-databricks-8876675002",
       "title": "Sr. Product Manager, Lakebase/Lakehouse",
       "company": "Databricks",
-      "location": "San Francisco, California",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8811265002",
+      "location": "Seattle, Washington",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8876675002",
       "source": "Greenhouse (Databricks)",
       "level": "senior",
       "regions": [
@@ -2208,20 +2299,6 @@
       "firstSeen": "2026-10-21"
     },
     {
-      "id": "greenhouse-databricks-7649409002",
-      "title": "Staff Product Manager",
-      "company": "Databricks",
-      "location": "Amsterdam, Netherlands",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7649409002",
-      "source": "Greenhouse (Databricks)",
-      "level": "group",
-      "regions": [
-        "netherlands",
-        "europe"
-      ],
-      "firstSeen": "2026-10-21"
-    },
-    {
       "id": "greenhouse-databricks-7649411002",
       "title": "Staff Product Manager",
       "company": "Databricks",
@@ -2231,6 +2308,20 @@
       "level": "group",
       "regions": [
         "germany",
+        "europe"
+      ],
+      "firstSeen": "2026-10-21"
+    },
+    {
+      "id": "greenhouse-databricks-7649409002",
+      "title": "Staff Product Manager",
+      "company": "Databricks",
+      "location": "Amsterdam, Netherlands",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7649409002",
+      "source": "Greenhouse (Databricks)",
+      "level": "group",
+      "regions": [
+        "netherlands",
         "europe"
       ],
       "firstSeen": "2026-10-21"
@@ -2682,19 +2773,6 @@
       "firstSeen": "2026-10-21"
     },
     {
-      "id": "ashby-openai-a8210588-a178-4afe-91e7-1fa2d269d2e8",
-      "title": "Product Manager, Financial Services",
-      "company": "OpenAI",
-      "location": "San Francisco",
-      "url": "https://jobs.ashbyhq.com/openai/a8210588-a178-4afe-91e7-1fa2d269d2e8",
-      "source": "Ashby (OpenAI)",
-      "level": "pm",
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-10-21"
-    },
-    {
       "id": "ashby-openai-05a8cae8-81bd-4f7b-bc48-41ef1bd67e5d",
       "title": "Product Manager, Integrity",
       "company": "OpenAI",
@@ -2880,7 +2958,7 @@
       "id": "rippling-rippling-a5b9d8bf-f3e4-4f6d-812f-0b85af42e5b0",
       "title": "Product Lead, Payments",
       "company": "Rippling",
-      "location": "San Francisco, CA",
+      "location": "Seattle, WA",
       "url": "https://ats.rippling.com/rippling/jobs/a5b9d8bf-f3e4-4f6d-812f-0b85af42e5b0",
       "source": "Rippling (Rippling)",
       "level": "group",
@@ -2893,7 +2971,7 @@
       "id": "rippling-rippling-34d2abc5-206c-4472-803a-6b8713382bc6",
       "title": "Product Lead, Reporting and Analytics",
       "company": "Rippling",
-      "location": "Seattle, WA",
+      "location": "San Francisco, CA",
       "url": "https://ats.rippling.com/rippling/jobs/34d2abc5-206c-4472-803a-6b8713382bc6",
       "source": "Rippling (Rippling)",
       "level": "group",
@@ -2906,7 +2984,7 @@
       "id": "rippling-rippling-0889e2ac-a30c-43b7-8c8c-5312264416db",
       "title": "Product Lead, Talent Products",
       "company": "Rippling",
-      "location": "New York, NY",
+      "location": "San Francisco, CA",
       "url": "https://ats.rippling.com/rippling/jobs/0889e2ac-a30c-43b7-8c8c-5312264416db",
       "source": "Rippling (Rippling)",
       "level": "group",
@@ -2919,7 +2997,7 @@
       "id": "rippling-rippling-ea9eda50-a3a8-40e9-b6d3-a525f420eece",
       "title": "Senior Director of Product, App Platform",
       "company": "Rippling",
-      "location": "New York, NY",
+      "location": "San Francisco, CA",
       "url": "https://ats.rippling.com/rippling/jobs/ea9eda50-a3a8-40e9-b6d3-a525f420eece",
       "source": "Rippling (Rippling)",
       "level": "leadership",

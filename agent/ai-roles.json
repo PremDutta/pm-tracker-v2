@@ -1,6 +1,28 @@
 {
   "roles": [
     {
+      "id": "workday-motorolasolutions-/job/Bangalore-offsite-India/Oracle-Incentive-Compensation-Product-Owner_R70485-1",
+      "title": "Oracle Incentive Compensation Product Owner",
+      "company": "Motorola Solutions",
+      "location": "Bangalore offsite, India",
+      "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-offsite-India/Oracle-Incentive-Compensation-Product-Owner_R70485-1",
+      "source": "Workday (Motorola Solutions)",
+      "level": "pm",
+      "aiMatch": "company",
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "workday-motorolasolutions-/job/Bangalore-India/Technical-Product-Manager_R68278",
+      "title": "Technical Product Manager",
+      "company": "Motorola Solutions",
+      "location": "Bangalore, India",
+      "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-India/Technical-Product-Manager_R68278",
+      "source": "Workday (Motorola Solutions)",
+      "level": "pm",
+      "aiMatch": "company",
+      "firstSeen": "2026-12-15"
+    },
+    {
       "id": "vc-accel-102879730",
       "title": "Product Management Director, AI SRE and Event Intelligence",
       "company": "Airkit",
@@ -8,17 +30,6 @@
       "url": "https://www.salesforce.com/company/careers/jobs/JR369576/product-management-director-ai-sre-and-event-intelligence/",
       "source": "VC board (Accel portfolio)",
       "level": "leadership",
-      "aiMatch": "title",
-      "firstSeen": "2026-12-14"
-    },
-    {
-      "id": "eightfold-qualcomm.com-446721996687",
-      "title": "Staff Product Manager - Smartphones and AI",
-      "company": "Qualcomm",
-      "location": "Hyderabad, Telangāna, India",
-      "url": "https://careers.qualcomm.com/careers/job/446721996687",
-      "source": "Qualcomm careers",
-      "level": "group",
       "aiMatch": "title",
       "firstSeen": "2026-12-14"
     },

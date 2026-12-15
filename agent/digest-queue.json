@@ -3620,15 +3620,6 @@
   "signals": [
     {
       "type": "reopened",
-      "company": "JPMorgan Chase",
-      "date": "2026-11-17",
-      "title": "Product Manager",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210808168",
-      "id": "oracle-jpmc.fa.oraclecloud.com-210808168",
-      "detail": "closed 2026-11-05, reposted today"
-    },
-    {
-      "type": "reopened",
       "company": "ServiceNow",
       "date": "2026-11-17",
       "title": "Staff Inbound Product Manager",
@@ -4349,6 +4340,12 @@
       "url": "https://paypal.eightfold.ai/careers/job/274923975760",
       "id": "eightfold-paypal.com-274923975760",
       "detail": "closed 2026-11-20, reposted today"
+    },
+    {
+      "type": "eng_spike",
+      "company": "PayPal",
+      "date": "2026-12-15",
+      "detail": "6 engineering openings vs a usual 1"
     }
   ],
   "reminders": {}
