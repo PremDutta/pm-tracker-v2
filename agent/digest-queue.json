@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "vc-accel-98446541",
-      "title": "Lead Product Manager",
-      "company": "Venmo",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://paypal.eightfold.ai/careers/job/274922819061",
-      "source": "VC board (Accel portfolio)",
-      "queuedOn": "2026-10-30"
-    },
-    {
       "id": "keka-gokwik-167636",
       "title": "Associate Product Manager",
       "company": "GoKwik",
@@ -3616,6 +3607,15 @@
       "flags": [
         "contract"
       ],
+      "queuedOn": "2026-12-16"
+    },
+    {
+      "id": "vc-accel-103164161",
+      "title": "Product Manager",
+      "company": "Origin",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://apply.workable.com/j/143609825F",
+      "source": "VC board (Accel portfolio)",
       "queuedOn": "2026-12-16"
     }
   ],
