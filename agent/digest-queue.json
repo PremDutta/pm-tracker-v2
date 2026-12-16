@@ -1,42 +1,6 @@
 {
   "jobs": [
     {
-      "id": "vc-accel-98438329",
-      "title": "Group Product Manager",
-      "company": "Swiftkey",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557047351",
-      "source": "VC board (Accel portfolio)",
-      "queuedOn": "2026-10-30"
-    },
-    {
-      "id": "vc-accel-98428654",
-      "title": "Product Manager Senior Specialist",
-      "company": "Airkit",
-      "location": "Bengaluru, Karnataka, India, Hyderabad, Telangana, India",
-      "url": "https://www.salesforce.com/company/careers/jobs/JR365929/product-manager-senior-specialist/",
-      "source": "VC board (Accel portfolio)",
-      "queuedOn": "2026-10-30"
-    },
-    {
-      "id": "vc-accel-98394679",
-      "title": "Associate Product Manager, University Graduate, 2027 Start",
-      "company": "Google",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://www.google.com/about/careers/applications/jobs/results/101007950268506822-associate-product-manager-university-graduate-2027-start?page=92",
-      "source": "VC board (Accel portfolio)",
-      "queuedOn": "2026-10-30"
-    },
-    {
-      "id": "vc-accel-98377400",
-      "title": "Product Manager- Booking and Payments",
-      "company": "Zoca",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://app.pyjamahr.com/careers?company=ZOCAAI+Technologies+Private+Limited&job_id=422349&company_uuid=6FFECB46A0&utm_source=DIRECT&source=DIRECT&isHeaderVisible=true",
-      "source": "VC board (Accel portfolio)",
-      "queuedOn": "2026-10-30"
-    },
-    {
       "id": "vc-accel-98446541",
       "title": "Lead Product Manager",
       "company": "Venmo",
@@ -3612,6 +3576,46 @@
       "location": "Bengaluru",
       "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4759463005",
       "source": "VC board (Lightspeed portfolio)",
+      "queuedOn": "2026-12-16"
+    },
+    {
+      "id": "eightfold-morganstanley.com-549801550333",
+      "title": "Global Cash Equity - Director - Product Support & Services",
+      "company": "Morgan Stanley",
+      "location": "Mumbai, Maharashtra, India",
+      "url": "https://morganstanley.eightfold.ai/careers/job/549801550333",
+      "source": "Morgan Stanley careers",
+      "queuedOn": "2026-12-16"
+    },
+    {
+      "id": "eightfold-morganstanley.com-549801721719",
+      "title": "Trade Support Liquidity (Night Shift)_Director_Product Support & Service",
+      "company": "Morgan Stanley",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://morganstanley.eightfold.ai/careers/job/549801721719",
+      "source": "Morgan Stanley careers",
+      "queuedOn": "2026-12-16"
+    },
+    {
+      "id": "greenhouse-razorpaysoftwareprivatelimited-4759465005",
+      "title": "Product Manager II ",
+      "company": "Razorpay",
+      "location": "Bengaluru",
+      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4759465005",
+      "source": "Greenhouse (Razorpay)",
+      "queuedOn": "2026-12-16"
+    },
+    {
+      "id": "govt-dic-ora-1558",
+      "title": "Technical Product Manager – FHIR, SNOMED CT",
+      "company": "National E-Governance Division(NeGD)",
+      "location": "Delhi",
+      "url": "https://ora.digitalindiacorporation.in/?job=1558",
+      "source": "🏛️ Govt (DIC ORA)",
+      "deadline": "2026-12-23",
+      "flags": [
+        "contract"
+      ],
       "queuedOn": "2026-12-16"
     }
   ],

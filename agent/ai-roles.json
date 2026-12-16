@@ -1,14 +1,69 @@
 {
   "roles": [
     {
-      "id": "vc-lightspeed-4750360005",
+      "id": "vc-peakxv-59397",
+      "title": "Product Manager - AI and Agentic",
+      "company": "Brightmoney",
+      "location": "Bangalore Division, Karnataka, India",
+      "url": "https://careers.kula.ai/brightmoney/59397",
+      "source": "VC board (Peak XV portfolio)",
+      "level": "pm",
+      "aiMatch": "title",
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "id": "vc-peakxv-b7a70580-e63c-4ea2-a6eb-d3a7053a86a6",
+      "title": "Product Manager II - Voice AI",
+      "company": "Meesho",
+      "location": "Bangalore, Karnataka",
+      "url": "https://jobs.lever.co/meesho/b7a70580-e63c-4ea2-a6eb-d3a7053a86a6",
+      "source": "VC board (Peak XV portfolio)",
+      "level": "pm",
+      "aiMatch": "title",
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "id": "vc-peakxv-70725",
+      "title": "Senior Product Manager -Agentic Claims",
+      "company": "Plum HQ",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://careers.kula.ai/plumhq/70725",
+      "source": "VC board (Peak XV portfolio)",
+      "level": "senior",
+      "aiMatch": "title",
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "id": "vc-peakxv-4750360005",
       "title": "Product Manager II - AI",
       "company": "Razorpay",
       "location": "Bengaluru",
       "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4750360005",
-      "source": "VC board (Lightspeed portfolio)",
+      "source": "VC board (Peak XV portfolio)",
       "level": "pm",
       "aiMatch": "title",
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "id": "workday-zendesk-/job/Pune-India/Senior-Product-Manager_R33982",
+      "title": "Senior Product Manager",
+      "company": "Zendesk",
+      "location": "Pune, India",
+      "url": "https://zendesk.wd1.myworkdayjobs.com/zendesk/job/Pune-India/Senior-Product-Manager_R33982",
+      "source": "Workday (Zendesk)",
+      "level": "senior",
+      "aiMatch": "company",
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "id": "workday-zendesk-/job/Pune-India/Senior-Product-Manager_R34220",
+      "title": "Senior Product Manager",
+      "company": "Zendesk",
+      "location": "Pune, India",
+      "url": "https://zendesk.wd1.myworkdayjobs.com/zendesk/job/Pune-India/Senior-Product-Manager_R34220",
+      "source": "Workday (Zendesk)",
+      "level": "senior",
+      "aiMatch": "company",
       "firstSeen": "2026-12-16"
     },
     {
@@ -247,7 +302,7 @@
       "title": "Product Manager, Google One, AI Upgrades",
       "company": "Google",
       "location": "Bengaluru, Karnataka, India",
-      "url": "https://www.google.com/about/careers/applications/jobs/results/129588321587208902-product-manager-google-one-ai-upgrades?page=118",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/129588321587208902-product-manager-google-one-ai-upgrades?page=122",
       "source": "VC board (Accel portfolio)",
       "level": "pm",
       "aiMatch": "title",
@@ -406,17 +461,6 @@
       "level": "pm",
       "aiMatch": "company",
       "firstSeen": "2026-11-17"
-    },
-    {
-      "id": "greenhouse-rhythmx-ai-5478899008",
-      "title": "Technical Product Manager – AI Platform, Interoperability & & Revenue Cycle Data",
-      "company": "GW RhythmX",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://job-boards.greenhouse.io/rhythmx-ai/jobs/5478899008",
-      "source": "Greenhouse (GW RhythmX)",
-      "level": "pm",
-      "aiMatch": "title",
-      "firstSeen": "2026-11-11"
     },
     {
       "id": "greenhouse-glance-8337703",

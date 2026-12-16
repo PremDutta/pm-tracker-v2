@@ -1,10 +1,50 @@
 {
   "signals": [
     {
+      "type": "funding",
+      "company": "Aktoria Robotics",
+      "title": "Aktoria Robotics raises $6 Mn seed round led by Accel",
+      "url": "https://entrackr.com/snippets/aktoria-robotics-raises-6-mn-seed-round-led-by-accel-12913627",
+      "date": "2026-12-16",
+      "detail": "via Entrackr"
+    },
+    {
+      "type": "funding",
+      "company": "Dynolt",
+      "title": "Dynolt raises $5 Mn in pre-Series A round led by Transition VC",
+      "url": "https://entrackr.com/snippets/dynolt-raises-5-mn-in-pre-series-a-round-led-by-transition-vc-12914131",
+      "date": "2026-12-16",
+      "detail": "via Entrackr"
+    },
+    {
+      "type": "funding",
+      "company": "GenWorks Health",
+      "title": "GenWorks Health raises Rs 65 Cr from existing investors and Wipro GE Healthcare",
+      "url": "https://entrackr.com/snippets/genworks-health-raises-rs-65-cr-from-existing-investors-and-wipro-ge-healthcare-12914853",
+      "date": "2026-12-16",
+      "detail": "via Entrackr"
+    },
+    {
+      "type": "funding",
+      "company": "Kello",
+      "title": "Peak XV leads $3.71 Mn seed round in AI recruiting startup Kello",
+      "url": "https://entrackr.com/snippets/peak-xv-leads-371-mn-seed-round-in-ai-recruiting-startup-kello-12913511",
+      "date": "2026-12-16",
+      "detail": "via Entrackr"
+    },
+    {
       "type": "eng_spike",
       "company": "Presight",
       "date": "2026-12-16",
       "detail": "12 engineering openings vs a usual 1"
+    },
+    {
+      "type": "funding",
+      "company": "VyomIC",
+      "title": "Satellite navigation startup VyomIC bags $11.5M in funding round led by Rainmatter",
+      "url": "https://yourstory.com/2026/12/vyomic-bags-115m-to-develop-independent-satellite-navigation-network",
+      "date": "2026-12-16",
+      "detail": "via YourStory"
     },
     {
       "type": "funding",
@@ -61,6 +101,14 @@
       "company": "PayPal",
       "date": "2026-12-15",
       "detail": "6 engineering openings vs a usual 1"
+    },
+    {
+      "type": "funding",
+      "company": "Plush Miles",
+      "title": "Plush Miles raises seed round led by Climate Angels",
+      "url": "https://entrackr.com/snippets/plush-miles-raises-seed-round-led-by-climate-angels-12913426",
+      "date": "2026-12-15",
+      "detail": "via Entrackr"
     },
     {
       "type": "eng_spike",
@@ -292,6 +340,14 @@
       "url": "https://entrackr.com/news/oolka-raises-45-mn-in-series-b-round-led-by-bessemer-12882364",
       "date": "2026-12-10",
       "detail": "via Entrackr"
+    },
+    {
+      "type": "funding",
+      "company": "Oolka",
+      "title": "Oolka raises $45M in Series B led by Bessemer Venture Partners",
+      "url": "https://yourstory.com/2026/12/oolka-raises-45-million-series-b-led-by-bessemer-venture-partners",
+      "date": "2026-12-10",
+      "detail": "via YourStory"
     },
     {
       "type": "reopened",
