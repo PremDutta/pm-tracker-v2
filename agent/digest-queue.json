@@ -1,60 +1,6 @@
 {
   "jobs": [
     {
-      "id": "keka-gokwik-167636",
-      "title": "Associate Product Manager",
-      "company": "GoKwik",
-      "location": "Bangalore, Gurugram",
-      "url": "https://gokwik.keka.com/careers/jobdetails/167636",
-      "source": "Keka (GoKwik)",
-      "queuedOn": "2026-10-30"
-    },
-    {
-      "id": "amazon-10593786",
-      "title": "Sr. Product Manager-Technical, Amazon Business",
-      "company": "Amazon",
-      "location": "Hyderabad, Telangana, IND",
-      "url": "https://www.amazon.jobs/en/jobs/10593786/sr-product-manager-technical-amazon-business",
-      "source": "Amazon careers",
-      "queuedOn": "2026-10-31"
-    },
-    {
-      "id": "amazon-10396813",
-      "title": "Sr.Product Manager - Tech, Trustworthy Shopping Experience - Ops",
-      "company": "Amazon",
-      "location": "Bengaluru, Karnataka, IND",
-      "url": "https://www.amazon.jobs/en/jobs/10396813/sr-product-manager-tech-trustworthy-shopping-experience-ops",
-      "source": "Amazon careers",
-      "queuedOn": "2026-10-31"
-    },
-    {
-      "id": "greenhouse-harnessinc-5278997007",
-      "title": "Staff Product Manager – Agentic Application Security Testing",
-      "company": "Harness",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://www.harness.io/company/jobs/apply?gh_jid=5278997007&gh_jid=5278997007",
-      "source": "Greenhouse (Harness)",
-      "queuedOn": "2026-10-31"
-    },
-    {
-      "id": "vc-accel-98554117",
-      "title": "Senior Product Manager AI - Bangalore",
-      "company": "Wibmo",
-      "location": "Indiranagar, Bengaluru, Karnataka, India",
-      "url": "https://careers.payu.in/PayU/job/Bengaluru-Senior-Product-Manager-AI-Bangalore/54314880/",
-      "source": "VC board (Accel portfolio)",
-      "queuedOn": "2026-10-31"
-    },
-    {
-      "id": "vc-accel-98554113",
-      "title": "Product Manager II - AI - Bangalore",
-      "company": "Wibmo",
-      "location": "Indiranagar, Bengaluru, Karnataka, India",
-      "url": "https://careers.payu.in/PayU/job/Bengaluru-Product-Manager-II-AI-Bangalore/54314980/",
-      "source": "VC board (Accel portfolio)",
-      "queuedOn": "2026-10-31"
-    },
-    {
       "id": "vc-accel-96522104",
       "title": "Member of Product Staff - Product Lead at Anuvaya",
       "company": "Vaya",
@@ -3617,15 +3563,63 @@
       "url": "https://apply.workable.com/j/143609825F",
       "source": "VC board (Accel portfolio)",
       "queuedOn": "2026-12-16"
+    },
+    {
+      "id": "eightfold-microsoft.com-1970393557138472",
+      "title": "Senior Product Manager",
+      "company": "Microsoft",
+      "location": "India, Telangana, Hyderabad",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557138472",
+      "source": "Microsoft careers",
+      "queuedOn": "2026-12-17"
+    },
+    {
+      "id": "oracle-eeho.fa.us2.oraclecloud.com-353682",
+      "title": "Senior Product Manager",
+      "company": "Oracle",
+      "location": "HYDERABAD, TELANGANA, India",
+      "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353682",
+      "source": "Oracle careers",
+      "queuedOn": "2026-12-17"
+    },
+    {
+      "id": "oracle-eeho.fa.us2.oraclecloud.com-353681",
+      "title": "Principal Product Manager",
+      "company": "Oracle",
+      "location": "HYDERABAD, TELANGANA, India",
+      "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353681",
+      "source": "Oracle careers",
+      "queuedOn": "2026-12-17"
+    },
+    {
+      "id": "oracle-eeho.fa.us2.oraclecloud.com-353734",
+      "title": "Senior Product Manager",
+      "company": "Oracle",
+      "location": "BENGALURU, KARNATAKA, India",
+      "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353734",
+      "source": "Oracle careers",
+      "queuedOn": "2026-12-17"
+    },
+    {
+      "id": "vc-accel-102945590",
+      "title": "Product Manager",
+      "company": "trailhq",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://jobs.ashbyhq.com/trailhq/1a897401-b7ed-42c9-83da-fc442f993bf7",
+      "source": "VC board (Accel portfolio)",
+      "queuedOn": "2026-12-17"
+    },
+    {
+      "id": "vc-peakxv-4759465005",
+      "title": "Product Manager II",
+      "company": "Razorpay",
+      "location": "Bengaluru",
+      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4759465005",
+      "source": "VC board (Peak XV portfolio)",
+      "queuedOn": "2026-12-17"
     }
   ],
   "signals": [
-    {
-      "type": "eng_spike",
-      "company": "Skyroot Aerospace",
-      "date": "2026-11-18",
-      "detail": "17 engineering openings vs a usual 5"
-    },
     {
       "type": "reopened",
       "company": "ServiceNow",
@@ -4342,6 +4336,15 @@
       "company": "Presight",
       "date": "2026-12-16",
       "detail": "12 engineering openings vs a usual 1"
+    },
+    {
+      "type": "reopened",
+      "company": "Oracle",
+      "date": "2026-12-16",
+      "title": "Senior Product Manager",
+      "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353682",
+      "id": "oracle-eeho.fa.us2.oraclecloud.com-353682",
+      "detail": "closed 2026-12-11, reposted today"
     }
   ],
   "reminders": {}
