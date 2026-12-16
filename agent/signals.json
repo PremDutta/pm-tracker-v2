@@ -1,6 +1,12 @@
 {
   "signals": [
     {
+      "type": "eng_spike",
+      "company": "Presight",
+      "date": "2026-12-16",
+      "detail": "12 engineering openings vs a usual 1"
+    },
+    {
       "type": "funding",
       "company": "ASTRM",
       "title": "Defence Tech Startup ASTRM Raises $8.3 Mn To Build Battlefield AI Platform",
@@ -1790,12 +1796,6 @@
       "url": "https://entrackr.com/exclusive/exclusive-xpressbees-raises-rs-100-cr-debt-from-blacksoil-12813197",
       "date": "2026-11-16",
       "detail": "via Entrackr"
-    },
-    {
-      "type": "eng_spike",
-      "company": "Skyroot Aerospace",
-      "date": "2026-11-15",
-      "detail": "10 engineering openings vs a usual 5"
     }
   ]
 }

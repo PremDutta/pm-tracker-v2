@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "vc-accel-98438360",
-      "title": "Senior Product Manager",
-      "company": "Swiftkey",
-      "location": "Hyderabad, Telangana, India",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557040071",
-      "source": "VC board (Accel portfolio)",
-      "queuedOn": "2026-10-30"
-    },
-    {
       "id": "vc-accel-98438329",
       "title": "Group Product Manager",
       "company": "Swiftkey",
@@ -3613,18 +3604,18 @@
       "url": "https://pwhr.darwinbox.in/ms/candidatev2/a62d7a6e288992/careers/jobDetails/a65671c10534bc",
       "source": "VC board (Lightspeed portfolio)",
       "queuedOn": "2026-12-16"
+    },
+    {
+      "id": "vc-lightspeed-4759463005",
+      "title": "Product Manager II",
+      "company": "Razorpay",
+      "location": "Bengaluru",
+      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4759463005",
+      "source": "VC board (Lightspeed portfolio)",
+      "queuedOn": "2026-12-16"
     }
   ],
   "signals": [
-    {
-      "type": "reopened",
-      "company": "ServiceNow",
-      "date": "2026-11-18",
-      "title": "Technical Product Manager, Legal AI and Platforms ",
-      "url": "https://jobs.smartrecruiters.com/ServiceNow/744000162182430",
-      "id": "smartrecruiters-ServiceNow-744000162182430",
-      "detail": "closed 2026-11-06, reposted today"
-    },
     {
       "type": "eng_spike",
       "company": "Skyroot Aerospace",
@@ -4341,6 +4332,12 @@
       "url": "https://jobs.smartrecruiters.com/SWIGGY/6000000001651628",
       "id": "smartrecruiters-swiggy-6000000001651628",
       "detail": "closed 2026-11-25, reposted today"
+    },
+    {
+      "type": "eng_spike",
+      "company": "Presight",
+      "date": "2026-12-16",
+      "detail": "12 engineering openings vs a usual 1"
     }
   ],
   "reminders": {}
