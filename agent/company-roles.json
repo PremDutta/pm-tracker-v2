@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-17T12:31:11.584Z",
+  "scannedAt": "2026-12-17T21:51:09.604Z",
   "roles": {
     "Amazon": [
       {
@@ -329,6 +329,14 @@
         "url": "https://www.amazon.jobs/en/jobs/10608493/sr-product-manager-tech-buyer-abuse",
         "level": "senior",
         "firstSeen": "2026-11-19"
+      },
+      {
+        "id": "amazon-10630714",
+        "title": "Sr. Product Manager - Tech, Global Payroll Product",
+        "location": "Hyderabad, Telangana, IND",
+        "url": "https://www.amazon.jobs/en/jobs/10630714/sr-product-manager-tech-global-payroll-product",
+        "level": "senior",
+        "firstSeen": "2026-12-17"
       },
       {
         "id": "amazon-10531006",
@@ -1127,14 +1135,6 @@
         "firstSeen": "2026-12-09"
       },
       {
-        "id": "oracle-eeho.fa.us2.oraclecloud.com-353510",
-        "title": "Principal Product Manager",
-        "location": "BENGALURU, KARNATAKA, India",
-        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353510",
-        "level": "group",
-        "firstSeen": "2026-12-14"
-      },
-      {
         "id": "oracle-eeho.fa.us2.oraclecloud.com-353426",
         "title": "Principal Product Manager - Financial Consolidation and Close",
         "location": "BENGALURU, KARNATAKA, India",
@@ -1149,14 +1149,6 @@
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/340054",
         "level": "group",
         "firstSeen": "2026-12-03"
-      },
-      {
-        "id": "oracle-eeho.fa.us2.oraclecloud.com-353734",
-        "title": "Senior Product Manager",
-        "location": "BENGALURU, KARNATAKA, India",
-        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353734",
-        "level": "senior",
-        "firstSeen": "2026-12-16"
       }
     ],
     "PayPal": [
@@ -1549,16 +1541,6 @@
         "firstSeen": "2026-10-05"
       }
     ],
-    "Salesforce": [
-      {
-        "id": "workday-salesforce-/job/India---Hyderabad/Product-Management-Director--Employee-Service-_JR369576",
-        "title": "Product Management Director, AI SRE and Event Intelligence",
-        "location": "India - Hyderabad",
-        "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Product-Management-Director--Employee-Service-_JR369576",
-        "level": "leadership",
-        "firstSeen": "2026-12-12"
-      }
-    ],
     "Sarvam AI": [
       {
         "id": "ashby-sarvam-c4bb3b2c-7608-4d57-8761-650b4222ac13",
@@ -1830,7 +1812,7 @@
   },
   "lastRead": {
     "Accenture": "2026-12-01",
-    "Adobe": "2026-12-14",
+    "Adobe": "2026-12-17",
     "Adyen": "2026-12-17",
     "AI71": "2026-12-17",
     "Airwallex": "2026-12-17",
@@ -1841,7 +1823,7 @@
     "Ashby": "2026-12-17",
     "Atlan": "2026-12-17",
     "Autodesk": "2026-12-16",
-    "Browserstack": "2026-12-09",
+    "Browserstack": "2026-12-17",
     "Careem": "2026-12-17",
     "Carousell": "2026-12-17",
     "Celonis": "2026-12-17",
@@ -1865,7 +1847,7 @@
     "Emergent": "2026-12-17",
     "Figma": "2026-12-17",
     "Foodics": "2026-12-17",
-    "Fractal": "2026-12-16",
+    "Fractal": "2026-12-17",
     "Freshworks": "2026-12-17",
     "Funding Societies": "2026-12-17",
     "GitLab": "2026-12-17",

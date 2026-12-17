@@ -1,42 +1,6 @@
 {
   "jobs": [
     {
-      "id": "smartrecruiters-PHONEPELIMITED-1000000000005427",
-      "title": "Product Manager",
-      "company": "PhonePe",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000005427",
-      "source": "SmartRecruiters (PhonePe)",
-      "queuedOn": "2026-11-03"
-    },
-    {
-      "id": "workday-target-/job/BangaloreIndia/Sr-Product-Manager---Marketplace_R0000439637",
-      "title": "Sr Product Manager - Marketplace",
-      "company": "Target India",
-      "location": "Bangalore,India",
-      "url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/BangaloreIndia/Sr-Product-Manager---Marketplace_R0000439637",
-      "source": "Workday (Target India)",
-      "queuedOn": "2026-11-03"
-    },
-    {
-      "id": "workday-wf-/job/Hyderabad-India/Senior-Product-Manager_R-574835",
-      "title": "Senior Product Manager",
-      "company": "Wells Fargo",
-      "location": "Hyderabad, India",
-      "url": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Hyderabad-India/Senior-Product-Manager_R-574835",
-      "source": "Workday (Wells Fargo)",
-      "queuedOn": "2026-11-03"
-    },
-    {
-      "id": "workday-wf-/job/Bengaluru-India/Product-Owner--Equities-Cash---Derivatives-VP-_R-583223",
-      "title": "Product Owner: Equities Cash & Derivatives(VP)",
-      "company": "Wells Fargo",
-      "location": "Bengaluru, India",
-      "url": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Bengaluru-India/Product-Owner--Equities-Cash---Derivatives-VP-_R-583223",
-      "source": "Workday (Wells Fargo)",
-      "queuedOn": "2026-11-03"
-    },
-    {
       "id": "greenhouse-asana-8331605",
       "title": "Product Owner - Netsuite",
       "company": "Asana",
@@ -3617,15 +3581,45 @@
       "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobearch/jobs/353681",
       "source": "VC board (Accel portfolio)",
       "queuedOn": "2026-12-17"
+    },
+    {
+      "id": "amazon-10630714",
+      "title": "Sr. Product Manager - Tech, Global Payroll Product",
+      "company": "Amazon",
+      "location": "Hyderabad, Telangana, IND",
+      "url": "https://www.amazon.jobs/en/jobs/10630714/sr-product-manager-tech-global-payroll-product",
+      "source": "Amazon careers",
+      "queuedOn": "2026-12-18"
+    },
+    {
+      "id": "vc-accel-103318960",
+      "title": "Senior Product Manager",
+      "company": "Swiftkey",
+      "location": "Hyderabad, Telangana, India",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557138472",
+      "source": "VC board (Accel portfolio)",
+      "queuedOn": "2026-12-18"
+    },
+    {
+      "id": "vc-peakxv-e184b67a-5aad-4a55-b27d-9d9c1ee4f83b",
+      "title": "Product Manager II",
+      "company": "Meesho",
+      "location": "Bangalore, Karnataka",
+      "url": "https://jobs.lever.co/meesho/e184b67a-5aad-4a55-b27d-9d9c1ee4f83b",
+      "source": "VC board (Peak XV portfolio)",
+      "queuedOn": "2026-12-18"
+    },
+    {
+      "id": "vc-peakxv-53005159-4003-4df0-b8ae-9b4455eaf41f",
+      "title": "Product Manager I",
+      "company": "Meesho",
+      "location": "Bangalore, Karnataka",
+      "url": "https://jobs.lever.co/meesho/53005159-4003-4df0-b8ae-9b4455eaf41f",
+      "source": "VC board (Peak XV portfolio)",
+      "queuedOn": "2026-12-18"
     }
   ],
   "signals": [
-    {
-      "type": "eng_spike",
-      "company": "Skyroot Aerospace",
-      "date": "2026-11-19",
-      "detail": "17 engineering openings vs a usual 5"
-    },
     {
       "type": "reopened",
       "company": "Sarvam AI",
@@ -4342,6 +4336,15 @@
       "url": "https://jobs.smartrecruiters.com/DeliveryHero/744000167601773",
       "id": "smartrecruiters-DeliveryHero-744000167601773",
       "detail": "closed 2026-12-08, reposted today"
+    },
+    {
+      "type": "reopened",
+      "company": "Talabat (Delivery Hero)",
+      "date": "2026-12-17",
+      "title": "Product Manager",
+      "url": "https://jobs.smartrecruiters.com/DeliveryHero/744000167664609",
+      "id": "smartrecruiters-DeliveryHero-744000167664609",
+      "detail": "closed 2026-12-17, reposted today"
     }
   ],
   "reminders": {}

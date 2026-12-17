@@ -12,17 +12,6 @@
       "firstSeen": "2026-12-17"
     },
     {
-      "id": "vc-peakxv-b7a70580-e63c-4ea2-a6eb-d3a7053a86a6",
-      "title": "Product Manager II - Voice AI",
-      "company": "Meesho",
-      "location": "Bangalore, Karnataka",
-      "url": "https://jobs.lever.co/meesho/b7a70580-e63c-4ea2-a6eb-d3a7053a86a6",
-      "source": "VC board (Peak XV portfolio)",
-      "level": "pm",
-      "aiMatch": "title",
-      "firstSeen": "2026-12-17"
-    },
-    {
       "id": "vc-peakxv-70725",
       "title": "Senior Product Manager -Agentic Claims",
       "company": "Plum HQ",
@@ -30,6 +19,17 @@
       "url": "https://careers.kula.ai/plumhq/70725",
       "source": "VC board (Peak XV portfolio)",
       "level": "senior",
+      "aiMatch": "title",
+      "firstSeen": "2026-12-17"
+    },
+    {
+      "id": "eightfold-qualcomm.com-446721996687",
+      "title": "Staff Product Manager - Smartphones and AI",
+      "company": "Qualcomm",
+      "location": "Hyderabad, Telangāna, India",
+      "url": "https://careers.qualcomm.com/careers/job/446721996687",
+      "source": "Qualcomm careers",
+      "level": "group",
       "aiMatch": "title",
       "firstSeen": "2026-12-17"
     },
@@ -51,6 +51,17 @@
       "location": "Bangalore",
       "url": "https://jobs.ashbyhq.com/uipath/2ca36395-0937-4a57-b502-ac5a6bfe388f",
       "source": "Ashby (UiPath)",
+      "level": "group",
+      "aiMatch": "company",
+      "firstSeen": "2026-12-17"
+    },
+    {
+      "id": "vc-accel-100086770",
+      "title": "Principal Product Manager, Enterprise Governance",
+      "company": "UiPath",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://jobs.ashbyhq.com/uipath/2ca36395-0937-4a57-b502-ac5a6bfe388f",
+      "source": "VC board (Accel portfolio)",
       "level": "group",
       "aiMatch": "company",
       "firstSeen": "2026-12-17"
@@ -106,17 +117,6 @@
       "location": "Hyderabad, Telangana, India",
       "url": "https://www.salesforce.com/company/careers/jobs/JR369576/product-management-director-ai-sre-and-event-intelligence/",
       "source": "VC board (Accel portfolio)",
-      "level": "leadership",
-      "aiMatch": "title",
-      "firstSeen": "2026-12-14"
-    },
-    {
-      "id": "workday-salesforce-/job/India---Hyderabad/Product-Management-Director--Employee-Service-_JR369576",
-      "title": "Product Management Director, AI SRE and Event Intelligence",
-      "company": "Salesforce",
-      "location": "India - Hyderabad",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Product-Management-Director--Employee-Service-_JR369576",
-      "source": "Workday (Salesforce)",
       "level": "leadership",
       "aiMatch": "title",
       "firstSeen": "2026-12-14"
@@ -269,7 +269,7 @@
       "title": "Product Manager, Google One, AI Upgrades",
       "company": "Google",
       "location": "Bengaluru, Karnataka, India",
-      "url": "https://www.google.com/about/careers/applications/jobs/results/129588321587208902-product-manager-google-one-ai-upgrades?page=122",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/129588321587208902-product-manager-google-one-ai-upgrades?page=124",
       "source": "VC board (Accel portfolio)",
       "level": "pm",
       "aiMatch": "title",
