@@ -365,7 +365,7 @@
           "eng": 286
         },
         "2026-12-17": {
-          "total": 719,
+          "total": 718,
           "eng": 286
         }
       },
@@ -1542,8 +1542,8 @@
           "eng": 77
         },
         "2026-12-17": {
-          "total": 162,
-          "eng": 76
+          "total": 161,
+          "eng": 75
         }
       },
       "pm": {
@@ -3051,7 +3051,7 @@
           "eng": 442
         },
         "2026-12-17": {
-          "total": 898,
+          "total": 896,
           "eng": 442
         }
       },
@@ -3509,7 +3509,7 @@
           "eng": 0
         },
         "2026-12-17": {
-          "total": 10,
+          "total": 11,
           "eng": 0
         }
       },
@@ -3774,7 +3774,7 @@
           "eng": 1
         },
         "2026-12-17": {
-          "total": 9,
+          "total": 13,
           "eng": 1
         }
       },
@@ -5268,7 +5268,7 @@
           "eng": 6
         },
         "2026-12-17": {
-          "total": 19,
+          "total": 20,
           "eng": 6
         }
       },
@@ -5818,8 +5818,8 @@
           "eng": 9
         },
         "2026-12-17": {
-          "total": 143,
-          "eng": 9
+          "total": 79,
+          "eng": 8
         }
       },
       "pm": {
@@ -6214,7 +6214,7 @@
           "eng": 4
         },
         "2026-12-17": {
-          "total": 75,
+          "total": 73,
           "eng": 3
         }
       },
@@ -6255,7 +6255,8 @@
           "ids": [
             "amazon-10456178"
           ],
-          "lastSeen": "2026-12-17"
+          "lastSeen": "2026-12-17",
+          "closedOn": "2026-12-17"
         },
         "senior product manager amazon now": {
           "ids": [
@@ -6793,7 +6794,8 @@
           "ids": [
             "amazon-10586021"
           ],
-          "lastSeen": "2026-12-17"
+          "lastSeen": "2026-12-17",
+          "closedOn": "2026-12-17"
         },
         "sr product manager tech amazon business onsite buying experience": {
           "ids": [
@@ -7386,7 +7388,7 @@
           "eng": 20
         },
         "2026-12-17": {
-          "total": 62,
+          "total": 61,
           "eng": 19
         }
       },
@@ -7646,8 +7648,8 @@
           "eng": 10
         },
         "2026-12-17": {
-          "total": 59,
-          "eng": 11
+          "total": 58,
+          "eng": 10
         }
       },
       "pm": {
@@ -7873,7 +7875,7 @@
           "eng": 24
         },
         "2026-12-17": {
-          "total": 86,
+          "total": 87,
           "eng": 25
         }
       },
@@ -8002,6 +8004,12 @@
         "4969 head of product public sector": {
           "ids": [
             "workable-innovaccer-analytics-43DD0CA467"
+          ],
+          "lastSeen": "2026-12-17"
+        },
+        "4266 senior product manager risk and quality": {
+          "ids": [
+            "workable-innovaccer-analytics-51C5A41A4C"
           ],
           "lastSeen": "2026-12-17"
         }
@@ -8813,7 +8821,8 @@
         "data product manager": {
           "ids": [
             "sf-careers.hcltech.com-168347",
-            "sf-careers.hcltech.com-169138"
+            "sf-careers.hcltech.com-169138",
+            "sf-careers.hcltech.com-206700"
           ],
           "lastSeen": "2026-12-17"
         },
@@ -9878,7 +9887,7 @@
         },
         "2026-12-17": {
           "total": 100,
-          "eng": 14
+          "eng": 13
         }
       },
       "pm": {
@@ -10150,8 +10159,8 @@
           "eng": 4
         },
         "2026-12-17": {
-          "total": 16,
-          "eng": 4
+          "total": 18,
+          "eng": 6
         }
       },
       "pm": {
@@ -10297,7 +10306,7 @@
         },
         "2026-12-17": {
           "total": 100,
-          "eng": 67
+          "eng": 68
         }
       },
       "pm": {
@@ -10344,7 +10353,8 @@
         "senior product manager": {
           "ids": [
             "oracle-eeho.fa.us2.oraclecloud.com-350877",
-            "oracle-eeho.fa.us2.oraclecloud.com-353682"
+            "oracle-eeho.fa.us2.oraclecloud.com-353682",
+            "oracle-eeho.fa.us2.oraclecloud.com-353734"
           ],
           "lastSeen": "2026-12-17"
         },
@@ -10911,7 +10921,7 @@
         },
         "2026-12-17": {
           "total": 100,
-          "eng": 27
+          "eng": 29
         }
       },
       "pm": {
@@ -11102,7 +11112,7 @@
           "eng": 3
         },
         "2026-12-17": {
-          "total": 24,
+          "total": 25,
           "eng": 3
         }
       },
@@ -11471,7 +11481,7 @@
           "eng": 22
         },
         "2026-12-17": {
-          "total": 45,
+          "total": 46,
           "eng": 22
         }
       },
@@ -12494,7 +12504,7 @@
         },
         "2026-12-17": {
           "total": 8,
-          "eng": 3
+          "eng": 2
         }
       },
       "pm": {}
@@ -13597,7 +13607,7 @@
           "eng": 2
         },
         "2026-12-17": {
-          "total": 26,
+          "total": 25,
           "eng": 2
         }
       },
@@ -13831,7 +13841,7 @@
           "eng": 6
         },
         "2026-12-17": {
-          "total": 50,
+          "total": 51,
           "eng": 7
         }
       },
@@ -14877,8 +14887,8 @@
           "eng": 16
         },
         "2026-12-17": {
-          "total": 57,
-          "eng": 16
+          "total": 65,
+          "eng": 17
         }
       },
       "pm": {
@@ -15159,7 +15169,7 @@
           "eng": 53
         },
         "2026-12-17": {
-          "total": 94,
+          "total": 95,
           "eng": 55
         }
       },
@@ -16462,8 +16472,8 @@
           "eng": 478
         },
         "2026-12-17": {
-          "total": 771,
-          "eng": 478
+          "total": 775,
+          "eng": 482
         }
       },
       "pm": {
@@ -19823,7 +19833,7 @@
           "eng": 62
         },
         "2026-12-17": {
-          "total": 234,
+          "total": 235,
           "eng": 61
         }
       },
@@ -20042,7 +20052,7 @@
           "eng": 227
         },
         "2026-12-17": {
-          "total": 778,
+          "total": 772,
           "eng": 230
         }
       },
@@ -20379,7 +20389,7 @@
           "eng": 16
         },
         "2026-12-17": {
-          "total": 61,
+          "total": 62,
           "eng": 16
         }
       },
@@ -21232,7 +21242,7 @@
           "eng": 31
         },
         "2026-12-17": {
-          "total": 108,
+          "total": 109,
           "eng": 31
         }
       },
@@ -21734,7 +21744,7 @@
           "eng": 18
         },
         "2026-12-17": {
-          "total": 409,
+          "total": 410,
           "eng": 18
         }
       },
@@ -22299,7 +22309,7 @@
           "eng": 129
         },
         "2026-12-17": {
-          "total": 528,
+          "total": 529,
           "eng": 127
         }
       },
@@ -23403,8 +23413,8 @@
           "eng": 4
         },
         "2026-12-17": {
-          "total": 6,
-          "eng": 4
+          "total": 5,
+          "eng": 3
         }
       },
       "pm": {
@@ -23419,54 +23429,6 @@
     },
     "DBS Bank": {
       "daily": {
-        "2026-11-05": {
-          "total": 117,
-          "eng": 5
-        },
-        "2026-11-06": {
-          "total": 117,
-          "eng": 5
-        },
-        "2026-11-07": {
-          "total": 117,
-          "eng": 5
-        },
-        "2026-11-08": {
-          "total": 117,
-          "eng": 5
-        },
-        "2026-11-09": {
-          "total": 117,
-          "eng": 5
-        },
-        "2026-11-10": {
-          "total": 117,
-          "eng": 5
-        },
-        "2026-11-11": {
-          "total": 116,
-          "eng": 5
-        },
-        "2026-11-12": {
-          "total": 121,
-          "eng": 5
-        },
-        "2026-11-13": {
-          "total": 120,
-          "eng": 5
-        },
-        "2026-11-14": {
-          "total": 121,
-          "eng": 5
-        },
-        "2026-11-15": {
-          "total": 121,
-          "eng": 5
-        },
-        "2026-11-16": {
-          "total": 118,
-          "eng": 4
-        },
         "2026-11-17": {
           "total": 121,
           "eng": 7
@@ -23530,6 +23492,10 @@
         "2026-12-05": {
           "total": 125,
           "eng": 7
+        },
+        "2026-12-17": {
+          "total": 118,
+          "eng": 7
         }
       },
       "pm": {
@@ -23552,7 +23518,7 @@
             "workday-dbs-/job/Singapore---Central/SVP--Wealth-Lending-Product-Manager---Private-Banking--Consumer-Banking-Group_WD88673",
             "workday-dbs-/job/Singapore---Central/SVP--Wealth-Lending-Product-Manager---Private-Banking--Consumer-Banking-Group_WD90692"
           ],
-          "lastSeen": "2026-12-05"
+          "lastSeen": "2026-12-17"
         },
         "avp product manager consumer banking group": {
           "ids": [
@@ -23579,7 +23545,7 @@
           "ids": [
             "workday-dbs-/job/Singapore---Central/VP---AVP--Regional-Product-Manager---Funds--Consumer-Banking-Group_WD86061"
           ],
-          "lastSeen": "2026-12-05"
+          "lastSeen": "2026-12-17"
         },
         "vp product manager consumer banking group": {
           "ids": [
@@ -23593,7 +23559,7 @@
             "workday-dbs-/job/Singapore---Central/VP--Product-Manager--Managed-Solutions--Private-Banking--Consumer-Banking-Group_WD90036",
             "workday-dbs-/job/Singapore---Central/VP--Product-Manager--Managed-Solutions--Private-Banking--Consumer-Banking-Group_WD90864"
           ],
-          "lastSeen": "2026-12-05"
+          "lastSeen": "2026-12-17"
         },
         "vice president regional product manager wealth lending consumer banking group": {
           "ids": [
@@ -23606,7 +23572,7 @@
           "ids": [
             "workday-dbs-/job/Singapore---Central/AVP-Senior-Associate--Product-Manager--Consumer-Deposits---Consumer-Banking-Group_WD90129-1"
           ],
-          "lastSeen": "2026-12-05"
+          "lastSeen": "2026-12-17"
         },
         "vp product owner cum business lead global financial markets operations group operations group coo": {
           "ids": [
@@ -23626,7 +23592,7 @@
           "ids": [
             "workday-dbs-/job/Singapore---Central/AVP--Sr-Associate---Specialist--Consumer-Banking-Group--Mortgage-Acquisition-Product-Manager_WD90080"
           ],
-          "lastSeen": "2026-12-05"
+          "lastSeen": "2026-12-17"
         }
       }
     },
@@ -24222,7 +24188,7 @@
           "eng": 2
         },
         "2026-12-17": {
-          "total": 44,
+          "total": 43,
           "eng": 2
         }
       },
@@ -24592,6 +24558,12 @@
           ],
           "lastSeen": "2026-12-16",
           "closedOn": "2026-12-16"
+        },
+        "sr product manager": {
+          "ids": [
+            "smartrecruiters-DeliveryHero-744000167657930"
+          ],
+          "lastSeen": "2026-12-17"
         }
       }
     },
@@ -25015,7 +24987,7 @@
           "eng": 56
         },
         "2026-12-17": {
-          "total": 227,
+          "total": 228,
           "eng": 55
         }
       },
@@ -25438,8 +25410,8 @@
           "eng": 127
         },
         "2026-12-17": {
-          "total": 248,
-          "eng": 127
+          "total": 253,
+          "eng": 132
         }
       },
       "pm": {
@@ -26693,7 +26665,7 @@
           "eng": 4
         },
         "2026-12-17": {
-          "total": 16,
+          "total": 15,
           "eng": 4
         }
       },

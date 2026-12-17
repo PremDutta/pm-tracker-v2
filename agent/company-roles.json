@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-17T08:42:45.580Z",
+  "scannedAt": "2026-12-17T12:31:11.584Z",
   "roles": {
     "Amazon": [
       {
@@ -119,14 +119,6 @@
         "title": "Product Manager, Amazon Now, Amazon Now",
         "location": "Bengaluru, Karnataka, IND",
         "url": "https://www.amazon.jobs/en/jobs/10558784/product-manager-amazon-now-amazon-now",
-        "level": "pm",
-        "firstSeen": "2026-09-30"
-      },
-      {
-        "id": "amazon-10456178",
-        "title": "Product Manager, Amazon Payment Services",
-        "location": "Chennai, Tamil Nadu, IND",
-        "url": "https://www.amazon.jobs/en/jobs/10456178/product-manager-amazon-payment-services",
         "level": "pm",
         "firstSeen": "2026-09-30"
       },
@@ -395,14 +387,6 @@
         "firstSeen": "2026-12-11"
       },
       {
-        "id": "amazon-10586021",
-        "title": "Sr. Product Manager- Tech, Amazon Compliance Safety Services ",
-        "location": "Bengaluru, Karnataka, IND",
-        "url": "https://www.amazon.jobs/en/jobs/10586021/sr-product-manager-tech-amazon-compliance-safety-services",
-        "level": "senior",
-        "firstSeen": "2026-11-16"
-      },
-      {
         "id": "amazon-10611660",
         "title": "Sr. Product Manager-Tech, Amazon Supply Chain Services",
         "location": "Bengaluru, Karnataka, IND",
@@ -579,6 +563,14 @@
         "firstSeen": "2026-12-15"
       },
       {
+        "id": "sf-careers.hcltech.com-206700",
+        "title": "Data Product Manager",
+        "location": "Bengaluru",
+        "url": "https://careers.hcltech.com/job/Data-Product-Manager/206700-en_US/",
+        "level": "pm",
+        "firstSeen": "2026-12-17"
+      },
+      {
         "id": "sf-careers.hcltech.com-168347",
         "title": "Data Product Manager",
         "location": "Noida",
@@ -698,6 +690,14 @@
       }
     ],
     "Innovaccer": [
+      {
+        "id": "workable-innovaccer-analytics-51C5A41A4C",
+        "title": "4266- Senior Product Manager-Risk and Quality",
+        "location": "Noida, India",
+        "url": "https://apply.workable.com/j/51C5A41A4C",
+        "level": "senior",
+        "firstSeen": "2026-12-17"
+      },
       {
         "id": "workable-innovaccer-analytics-A9A35765A4",
         "title": "4483- Senior Product Manager, AI",
@@ -1151,14 +1151,6 @@
         "firstSeen": "2026-12-03"
       },
       {
-        "id": "oracle-eeho.fa.us2.oraclecloud.com-353682",
-        "title": "Senior Product Manager",
-        "location": "HYDERABAD, TELANGANA, India",
-        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353682",
-        "level": "senior",
-        "firstSeen": "2026-12-16"
-      },
-      {
         "id": "oracle-eeho.fa.us2.oraclecloud.com-353734",
         "title": "Senior Product Manager",
         "location": "BENGALURU, KARNATAKA, India",
@@ -1381,14 +1373,6 @@
         "firstSeen": "2026-12-11"
       },
       {
-        "id": "smartrecruiters-PHONEPELIMITED-1000000000005427",
-        "title": "Product Manager",
-        "location": "Bengaluru, Karnataka, India",
-        "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000005427",
-        "level": "pm",
-        "firstSeen": "2026-11-03"
-      },
-      {
         "id": "smartrecruiters-PHONEPELIMITED-1000000000008233",
         "title": "Senior Product Manager",
         "location": "Bengaluru, Karnataka, India",
@@ -1473,20 +1457,20 @@
         "firstSeen": "2026-12-16"
       },
       {
-        "id": "greenhouse-razorpaysoftwareprivatelimited-4749341005",
-        "title": "Senior Product Manager",
-        "location": "Bengaluru",
-        "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4749341005",
-        "level": "senior",
-        "firstSeen": "2026-12-08"
-      },
-      {
         "id": "greenhouse-razorpaysoftwareprivatelimited-4749337005",
         "title": "Senior Product Manager",
         "location": "Bengaluru",
         "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4749337005",
         "level": "senior",
         "firstSeen": "2026-12-14"
+      },
+      {
+        "id": "greenhouse-razorpaysoftwareprivatelimited-4749341005",
+        "title": "Senior Product Manager",
+        "location": "Bengaluru",
+        "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4749341005",
+        "level": "senior",
+        "firstSeen": "2026-12-08"
       }
     ],
     "Rippling": [
@@ -1619,6 +1603,16 @@
         "url": "https://jobs.smartrecruiters.com/SWIGGY/6000000001651674",
         "level": "pm",
         "firstSeen": "2026-12-15"
+      }
+    ],
+    "UiPath": [
+      {
+        "id": "ashby-uipath-2ca36395-0937-4a57-b502-ac5a6bfe388f",
+        "title": "Principal Product Manager, Enterprise Governance",
+        "location": "Bangalore",
+        "url": "https://jobs.ashbyhq.com/uipath/2ca36395-0937-4a57-b502-ac5a6bfe388f",
+        "level": "group",
+        "firstSeen": "2026-12-17"
       }
     ],
     "Vedantu": [
@@ -1859,7 +1853,7 @@
     "CRED": "2026-12-17",
     "Crypto.com": "2026-12-17",
     "Databricks": "2026-12-17",
-    "DBS Bank": "2026-12-05",
+    "DBS Bank": "2026-12-17",
     "Deepgram": "2026-12-17",
     "Descript": "2026-12-17",
     "Dhan": "2026-10-28",

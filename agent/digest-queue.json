@@ -1,51 +1,6 @@
 {
   "jobs": [
     {
-      "id": "oracle-ejgk.fa.em2.oraclecloud.com-30051525",
-      "title": "Director - AI Product Architect",
-      "company": "KPMG India",
-      "location": "Bangalore, Karnataka, India",
-      "url": "https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30051525",
-      "source": "KPMG India careers",
-      "queuedOn": "2026-11-02"
-    },
-    {
-      "id": "greenhouse-figma-6134770004",
-      "title": "Product Manager, Collaboration Tools",
-      "company": "Figma",
-      "location": "San Francisco, CA • New York, NY • United States",
-      "url": "https://boards.greenhouse.io/figma/jobs/6134770004?gh_jid=6134770004",
-      "source": "Greenhouse (Figma)",
-      "queuedOn": "2026-11-03"
-    },
-    {
-      "id": "greenhouse-gitlab-8905040002",
-      "title": "Senior Product Manager - Data Integrations",
-      "company": "GitLab",
-      "location": "Bangalore, India",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8905040002",
-      "source": "Greenhouse (GitLab)",
-      "queuedOn": "2026-11-03"
-    },
-    {
-      "id": "keka-gokwik-168890",
-      "title": "Senior Product Manager",
-      "company": "GoKwik",
-      "location": "Bangalore",
-      "url": "https://gokwik.keka.com/careers/jobdetails/168890",
-      "source": "Keka (GoKwik)",
-      "queuedOn": "2026-11-03"
-    },
-    {
-      "id": "oracle-jpmc.fa.oraclecloud.com-210776755",
-      "title": "Product Director - Debit Product",
-      "company": "JPMorgan Chase",
-      "location": "Hyderabad, Telangana, India",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210776755",
-      "source": "JPMorgan Chase careers",
-      "queuedOn": "2026-11-03"
-    },
-    {
       "id": "smartrecruiters-PHONEPELIMITED-1000000000005427",
       "title": "Product Manager",
       "company": "PhonePe",
@@ -3616,6 +3571,51 @@
       "location": "Bengaluru",
       "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4759465005",
       "source": "VC board (Lightspeed portfolio)",
+      "queuedOn": "2026-12-17"
+    },
+    {
+      "id": "sf-careers.hcltech.com-206700",
+      "title": "Data Product Manager",
+      "company": "HCLTech",
+      "location": "Bengaluru",
+      "url": "https://careers.hcltech.com/job/Data-Product-Manager/206700-en_US/",
+      "source": "HCLTech careers",
+      "queuedOn": "2026-12-17"
+    },
+    {
+      "id": "workable-innovaccer-analytics-51C5A41A4C",
+      "title": "4266- Senior Product Manager-Risk and Quality",
+      "company": "Innovaccer",
+      "location": "Noida, India",
+      "url": "https://apply.workable.com/j/51C5A41A4C",
+      "source": "Workable (Innovaccer)",
+      "queuedOn": "2026-12-17"
+    },
+    {
+      "id": "vc-accel-103212899",
+      "title": "Senior Product Manager",
+      "company": "OPOWER",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobearch/jobs/353734",
+      "source": "VC board (Accel portfolio)",
+      "queuedOn": "2026-12-17"
+    },
+    {
+      "id": "vc-accel-103212888",
+      "title": "Senior Product Manager",
+      "company": "OPOWER",
+      "location": "Bengaluru, Karnataka, India, Hyderabad, Telangana, India",
+      "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobearch/jobs/353682",
+      "source": "VC board (Accel portfolio)",
+      "queuedOn": "2026-12-17"
+    },
+    {
+      "id": "vc-accel-103212890",
+      "title": "Principal Product Manager",
+      "company": "OPOWER",
+      "location": "Bengaluru, Karnataka, India, Hyderabad, Telangana, India",
+      "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobearch/jobs/353681",
+      "source": "VC board (Accel portfolio)",
       "queuedOn": "2026-12-17"
     }
   ],

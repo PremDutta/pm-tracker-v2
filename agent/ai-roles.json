@@ -1,14 +1,58 @@
 {
   "roles": [
     {
-      "id": "vc-lightspeed-4750360005",
+      "id": "vc-peakxv-59397",
+      "title": "Product Manager - AI and Agentic",
+      "company": "Brightmoney",
+      "location": "Bangalore Division, Karnataka, India",
+      "url": "https://careers.kula.ai/brightmoney/59397",
+      "source": "VC board (Peak XV portfolio)",
+      "level": "pm",
+      "aiMatch": "title",
+      "firstSeen": "2026-12-17"
+    },
+    {
+      "id": "vc-peakxv-b7a70580-e63c-4ea2-a6eb-d3a7053a86a6",
+      "title": "Product Manager II - Voice AI",
+      "company": "Meesho",
+      "location": "Bangalore, Karnataka",
+      "url": "https://jobs.lever.co/meesho/b7a70580-e63c-4ea2-a6eb-d3a7053a86a6",
+      "source": "VC board (Peak XV portfolio)",
+      "level": "pm",
+      "aiMatch": "title",
+      "firstSeen": "2026-12-17"
+    },
+    {
+      "id": "vc-peakxv-70725",
+      "title": "Senior Product Manager -Agentic Claims",
+      "company": "Plum HQ",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://careers.kula.ai/plumhq/70725",
+      "source": "VC board (Peak XV portfolio)",
+      "level": "senior",
+      "aiMatch": "title",
+      "firstSeen": "2026-12-17"
+    },
+    {
+      "id": "vc-peakxv-4750360005",
       "title": "Product Manager II - AI",
       "company": "Razorpay",
       "location": "Bengaluru",
       "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4750360005",
-      "source": "VC board (Lightspeed portfolio)",
+      "source": "VC board (Peak XV portfolio)",
       "level": "pm",
       "aiMatch": "title",
+      "firstSeen": "2026-12-17"
+    },
+    {
+      "id": "ashby-uipath-2ca36395-0937-4a57-b502-ac5a6bfe388f",
+      "title": "Principal Product Manager, Enterprise Governance",
+      "company": "UiPath",
+      "location": "Bangalore",
+      "url": "https://jobs.ashbyhq.com/uipath/2ca36395-0937-4a57-b502-ac5a6bfe388f",
+      "source": "Ashby (UiPath)",
+      "level": "group",
+      "aiMatch": "company",
       "firstSeen": "2026-12-17"
     },
     {
