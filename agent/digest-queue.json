@@ -3622,15 +3622,6 @@
   "signals": [
     {
       "type": "reopened",
-      "company": "ServiceNow",
-      "date": "2026-11-18",
-      "title": "Senior Staff Inbound Product Manager",
-      "url": "https://jobs.smartrecruiters.com/ServiceNow/744000162408099",
-      "id": "smartrecruiters-ServiceNow-744000162408099",
-      "detail": "closed 2026-10-23, reposted today"
-    },
-    {
-      "type": "reopened",
       "company": "HCLTech",
       "date": "2026-11-19",
       "title": "AI Product Manager I",
@@ -4345,6 +4336,12 @@
       "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353682",
       "id": "oracle-eeho.fa.us2.oraclecloud.com-353682",
       "detail": "closed 2026-12-11, reposted today"
+    },
+    {
+      "type": "eng_spike",
+      "company": "Presight",
+      "date": "2026-12-17",
+      "detail": "12 engineering openings vs a usual 1"
     }
   ],
   "reminders": {}

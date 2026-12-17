@@ -2,6 +2,20 @@
   "signals": [
     {
       "type": "funding",
+      "company": "Jewelbox",
+      "title": "Physis Capital leads $3.9 Mn Series A round in jewellery brand Jewelbox",
+      "url": "https://entrackr.com/snippets/physis-capital-leads-39-mn-series-a-round-in-jewellery-brand-jewelbox-12916504",
+      "date": "2026-12-17",
+      "detail": "via Entrackr"
+    },
+    {
+      "type": "eng_spike",
+      "company": "Presight",
+      "date": "2026-12-17",
+      "detail": "12 engineering openings vs a usual 1"
+    },
+    {
+      "type": "funding",
       "company": "Aktoria Robotics",
       "title": "Aktoria Robotics raises $6 Mn seed round led by Accel",
       "url": "https://entrackr.com/snippets/aktoria-robotics-raises-6-mn-seed-round-led-by-accel-12913627",
@@ -1815,52 +1829,6 @@
       "url": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Bengaluru-India/Lead-Digital-Product-Manager_R-569054-1",
       "id": "workday-wf-/job/Bengaluru-India/Lead-Digital-Product-Manager_R-569054-1",
       "detail": "closed 2026-10-19, reposted today"
-    },
-    {
-      "type": "funding",
-      "company": "Bharat Semi",
-      "title": "Bharat Semi raises $24 Mn in seed round from Info Edge, South Park Common, others",
-      "url": "https://entrackr.com/news/bharat-semi-raises-24-mn-in-seed-round-from-info-edge-south-park-common-others-12812801",
-      "date": "2026-11-16",
-      "detail": "via Entrackr"
-    },
-    {
-      "type": "funding",
-      "company": "Dreamteam",
-      "title": "AI CRM startup Dreamteam raises $53 Mn from Accel, Premji Invest, others",
-      "url": "https://entrackr.com/news/ai-crm-startup-dreamteam-raises-53-mn-from-accel-premji-invest-others-12814853",
-      "date": "2026-11-16",
-      "detail": "via Entrackr"
-    },
-    {
-      "type": "funding",
-      "company": "Dreamteam",
-      "title": "Former Freshworks executives-founded AI startup Dreamteam raises $53M",
-      "url": "https://yourstory.com/2026/11/ex-freshworks-executives-founded-ai-native-crm-startup-dreamteam-raises-53-million-in-funding",
-      "date": "2026-11-16",
-      "detail": "via YourStory"
-    },
-    {
-      "type": "funding",
-      "company": "Olyv",
-      "title": "Credit-led fintech startup Olyv raises $6M",
-      "url": "https://yourstory.com/2026/11/credit-led-fintech-startup-olyv-raises-usd-6m",
-      "date": "2026-11-16",
-      "detail": "via YourStory"
-    },
-    {
-      "type": "eng_spike",
-      "company": "Skyroot Aerospace",
-      "date": "2026-11-16",
-      "detail": "10 engineering openings vs a usual 5"
-    },
-    {
-      "type": "funding",
-      "company": "Xpressbees",
-      "title": "Exclusive: Xpressbees raises Rs 100 Cr debt from BlackSoil",
-      "url": "https://entrackr.com/exclusive/exclusive-xpressbees-raises-rs-100-cr-debt-from-blacksoil-12813197",
-      "date": "2026-11-16",
-      "detail": "via Entrackr"
     }
   ]
 }
