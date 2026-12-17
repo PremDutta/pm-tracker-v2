@@ -1,42 +1,6 @@
 {
   "jobs": [
     {
-      "id": "vc-accel-96522104",
-      "title": "Member of Product Staff - Product Lead at Anuvaya",
-      "company": "Vaya",
-      "location": "Delhi, India",
-      "url": "https://in.linkedin.com/jobs/view/member-of-product-staff-product-lead-at-anuvaya-at-vaya-4372717540",
-      "source": "VC board (Accel portfolio)",
-      "queuedOn": "2026-10-31"
-    },
-    {
-      "id": "vc-peakxv-4485338534",
-      "title": "Product Manager",
-      "company": "NAT HABIT",
-      "location": "Gurugram, IN",
-      "url": "https://in.linkedin.com/jobs/view/product-manager-at-nat-habit-4485338534",
-      "source": "VC board (Peak XV portfolio)",
-      "queuedOn": "2026-10-31"
-    },
-    {
-      "id": "vc-accel-98635395",
-      "title": "Staff Product Manager - Agentic Application Security Testing",
-      "company": "Split Software",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://boards.greenhouse.io/harnessinc/jobs/5278997007",
-      "source": "VC board (Accel portfolio)",
-      "queuedOn": "2026-10-31"
-    },
-    {
-      "id": "oracle-jpmc.fa.oraclecloud.com-210805373",
-      "title": "Product Manager - Travel",
-      "company": "JPMorgan Chase",
-      "location": "Pune, Maharashtra, India",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210805373",
-      "source": "JPMorgan Chase careers",
-      "queuedOn": "2026-11-02"
-    },
-    {
       "id": "oracle-ejgk.fa.em2.oraclecloud.com-30051525",
       "title": "Director - AI Product Architect",
       "company": "KPMG India",
@@ -3617,18 +3581,45 @@
       "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4759465005",
       "source": "VC board (Peak XV portfolio)",
       "queuedOn": "2026-12-17"
+    },
+    {
+      "id": "lever-meesho-53005159-4003-4df0-b8ae-9b4455eaf41f",
+      "title": "Product Manager I",
+      "company": "Meesho",
+      "location": "Bangalore, Karnataka",
+      "url": "https://jobs.lever.co/meesho/53005159-4003-4df0-b8ae-9b4455eaf41f",
+      "source": "Lever (Meesho)",
+      "queuedOn": "2026-12-17"
+    },
+    {
+      "id": "lever-meesho-e184b67a-5aad-4a55-b27d-9d9c1ee4f83b",
+      "title": "Product Manager II",
+      "company": "Meesho",
+      "location": "Bangalore, Karnataka",
+      "url": "https://jobs.lever.co/meesho/e184b67a-5aad-4a55-b27d-9d9c1ee4f83b",
+      "source": "Lever (Meesho)",
+      "queuedOn": "2026-12-17"
+    },
+    {
+      "id": "lever-paytm-d472ed24-43e2-4ca5-99b4-bbe919f006e8",
+      "title": "Product Management - Lending Product. | Experience : 4 -7 yrs",
+      "company": "Paytm",
+      "location": "Bangalore, Karnataka",
+      "url": "https://jobs.lever.co/paytm/d472ed24-43e2-4ca5-99b4-bbe919f006e8",
+      "source": "Lever (Paytm)",
+      "queuedOn": "2026-12-17"
+    },
+    {
+      "id": "vc-lightspeed-4759465005",
+      "title": "Product Manager II",
+      "company": "Razorpay",
+      "location": "Bengaluru",
+      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4759465005",
+      "source": "VC board (Lightspeed portfolio)",
+      "queuedOn": "2026-12-17"
     }
   ],
   "signals": [
-    {
-      "type": "reopened",
-      "company": "HCLTech",
-      "date": "2026-11-19",
-      "title": "AI Product Manager I",
-      "url": "https://careers.hcltech.com/job/AI-Product-Manager-I/144729-en_US/",
-      "id": "sf-careers.hcltech.com-144729",
-      "detail": "closed 2026-11-18, reposted today"
-    },
     {
       "type": "eng_spike",
       "company": "Skyroot Aerospace",
@@ -4342,6 +4333,15 @@
       "company": "Presight",
       "date": "2026-12-17",
       "detail": "12 engineering openings vs a usual 1"
+    },
+    {
+      "type": "reopened",
+      "company": "Talabat (Delivery Hero)",
+      "date": "2026-12-17",
+      "title": "Principal Product Manager - Network & Supply Chain",
+      "url": "https://jobs.smartrecruiters.com/DeliveryHero/744000167601773",
+      "id": "smartrecruiters-DeliveryHero-744000167601773",
+      "detail": "closed 2026-12-08, reposted today"
     }
   ],
   "reminders": {}

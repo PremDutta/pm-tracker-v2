@@ -2,6 +2,30 @@
   "signals": [
     {
       "type": "funding",
+      "company": "FincFriends",
+      "title": "FincFriends raises Rs 393 Cr in debt",
+      "url": "https://yourstory.com/2026/12/fincfriends-raises-rs-393-cr-in-debt",
+      "date": "2026-12-17",
+      "detail": "via YourStory"
+    },
+    {
+      "type": "funding",
+      "company": "Hylan Power One",
+      "title": "YourNest VC leads Rs 10 Cr round in clean energy startup Hylan Power One",
+      "url": "https://entrackr.com/snippets/yournest-vc-leads-rs-10-cr-round-in-clean-energy-startup-hylan-power-one-12918053",
+      "date": "2026-12-17",
+      "detail": "via Entrackr"
+    },
+    {
+      "type": "funding",
+      "company": "InCore Semiconductors",
+      "title": "InCore Semiconductors raises Series A round from ENRISSION INDIA CAPITAL, Peak XV",
+      "url": "https://entrackr.com/snippets/incore-semiconductors-raises-series-a-round-from-enrission-india-capital-peak-xv-12917399",
+      "date": "2026-12-17",
+      "detail": "via Entrackr"
+    },
+    {
+      "type": "funding",
       "company": "Jewelbox",
       "title": "Physis Capital leads $3.9 Mn Series A round in jewellery brand Jewelbox",
       "url": "https://entrackr.com/snippets/physis-capital-leads-39-mn-series-a-round-in-jewellery-brand-jewelbox-12916504",
@@ -13,6 +37,15 @@
       "company": "Presight",
       "date": "2026-12-17",
       "detail": "12 engineering openings vs a usual 1"
+    },
+    {
+      "type": "reopened",
+      "company": "Talabat (Delivery Hero)",
+      "date": "2026-12-17",
+      "title": "Principal Product Manager - Network & Supply Chain",
+      "url": "https://jobs.smartrecruiters.com/DeliveryHero/744000167601773",
+      "id": "smartrecruiters-DeliveryHero-744000167601773",
+      "detail": "closed 2026-12-08, reposted today"
     },
     {
       "type": "funding",
@@ -252,6 +285,14 @@
       "title": "Toys and games brand Skillmatics raises Rs 600 Cr in funding round led by Premji Invest",
       "url": "https://yourstory.com/2026/12/toys-games-brand-skillmatics-raises-rs-600-cr-funding-premji-invest",
       "date": "2026-12-14",
+      "detail": "via YourStory"
+    },
+    {
+      "type": "funding",
+      "company": "Frido",
+      "title": "Consumer health brand Frido raises Rs 250 Cr from Claypond Capital, OrbiMed",
+      "url": "https://yourstory.com/2026/12/consumer-health-brand-frido-raises-rs-250-crore-claypond-capital-orbimed",
+      "date": "2026-12-11",
       "detail": "via YourStory"
     },
     {

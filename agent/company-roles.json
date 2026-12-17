@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-17T04:53:18.763Z",
+  "scannedAt": "2026-12-17T08:42:45.580Z",
   "roles": {
     "Amazon": [
       {
@@ -323,14 +323,6 @@
         "firstSeen": "2026-09-30"
       },
       {
-        "id": "amazon-10596616",
-        "title": "Sr. Product Manager - Tech, Alexa AI Developer Tech",
-        "location": "Pune, Maharashtra, IND",
-        "url": "https://www.amazon.jobs/en/jobs/10596616/sr-product-manager-tech-alexa-ai-developer-tech",
-        "level": "senior",
-        "firstSeen": "2026-11-04"
-      },
-      {
         "id": "amazon-10601872",
         "title": "Sr. Product Manager - Tech, Amazon Business Onsite Buying Experience",
         "location": "Hyderabad, Telangana, IND",
@@ -355,18 +347,18 @@
         "firstSeen": "2026-09-30"
       },
       {
-        "id": "amazon-10531340",
-        "title": "Sr. Product Manager - Tech, India Ads ",
-        "location": "Bengaluru, Karnataka, IND",
-        "url": "https://www.amazon.jobs/en/jobs/10531340/sr-product-manager-tech-india-ads",
-        "level": "senior",
-        "firstSeen": "2026-09-30"
-      },
-      {
         "id": "amazon-10521530",
         "title": "Sr. Product Manager - Tech, India Ads ",
         "location": "Bengaluru, Karnataka, IND",
         "url": "https://www.amazon.jobs/en/jobs/10521530/sr-product-manager-tech-india-ads",
+        "level": "senior",
+        "firstSeen": "2026-09-30"
+      },
+      {
+        "id": "amazon-10531340",
+        "title": "Sr. Product Manager - Tech, India Ads ",
+        "location": "Bengaluru, Karnataka, IND",
+        "url": "https://www.amazon.jobs/en/jobs/10531340/sr-product-manager-tech-india-ads",
         "level": "senior",
         "firstSeen": "2026-09-30"
       },
@@ -823,20 +815,20 @@
     ],
     "Meesho": [
       {
-        "id": "lever-meesho-1c0052a9-6664-4602-9aad-0e250d9c0980",
+        "id": "lever-meesho-53005159-4003-4df0-b8ae-9b4455eaf41f",
         "title": "Product Manager I",
         "location": "Bangalore, Karnataka",
-        "url": "https://jobs.lever.co/meesho/1c0052a9-6664-4602-9aad-0e250d9c0980",
+        "url": "https://jobs.lever.co/meesho/53005159-4003-4df0-b8ae-9b4455eaf41f",
         "level": "pm",
-        "firstSeen": "2026-11-17"
+        "firstSeen": "2026-12-17"
       },
       {
-        "id": "lever-meesho-5dca8c71-9993-438f-ad51-da3c7f4be692",
+        "id": "lever-meesho-e184b67a-5aad-4a55-b27d-9d9c1ee4f83b",
         "title": "Product Manager II",
         "location": "Bangalore, Karnataka",
-        "url": "https://jobs.lever.co/meesho/5dca8c71-9993-438f-ad51-da3c7f4be692",
+        "url": "https://jobs.lever.co/meesho/e184b67a-5aad-4a55-b27d-9d9c1ee4f83b",
         "level": "pm",
-        "firstSeen": "2026-10-22"
+        "firstSeen": "2026-12-17"
       },
       {
         "id": "lever-meesho-bb950ba6-dd50-4caf-9c52-00d5168a59a5",
@@ -845,14 +837,6 @@
         "url": "https://jobs.lever.co/meesho/bb950ba6-dd50-4caf-9c52-00d5168a59a5",
         "level": "pm",
         "firstSeen": "2026-11-26"
-      },
-      {
-        "id": "lever-meesho-b7a70580-e63c-4ea2-a6eb-d3a7053a86a6",
-        "title": "Product Manager II - Voice AI",
-        "location": "Bangalore, Karnataka",
-        "url": "https://jobs.lever.co/meesho/b7a70580-e63c-4ea2-a6eb-d3a7053a86a6",
-        "level": "pm",
-        "firstSeen": "2026-12-10"
       },
       {
         "id": "lever-meesho-97ce9e5a-a8bb-446d-a8db-9078603b106f",
@@ -865,12 +849,12 @@
     ],
     "Microsoft": [
       {
-        "id": "eightfold-microsoft.com-1970393557038797",
+        "id": "eightfold-microsoft.com-1970393557073389",
         "title": "Principal Product Manager",
-        "location": "India, Telangana, Hyderabad; India, Karnataka, Bangalore",
-        "url": "https://apply.careers.microsoft.com/careers/job/1970393557038797",
+        "location": "India, Karnataka, Bangalore",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557073389",
         "level": "group",
-        "firstSeen": "2026-11-18"
+        "firstSeen": "2026-11-20"
       },
       {
         "id": "eightfold-microsoft.com-1970393557040068",
@@ -881,20 +865,20 @@
         "firstSeen": "2026-11-06"
       },
       {
+        "id": "eightfold-microsoft.com-1970393557038797",
+        "title": "Principal Product Manager",
+        "location": "India, Telangana, Hyderabad; India, Karnataka, Bangalore",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557038797",
+        "level": "group",
+        "firstSeen": "2026-11-18"
+      },
+      {
         "id": "eightfold-microsoft.com-1970393557076498",
         "title": "Principal Product Manager",
         "location": "India, Telangana, Hyderabad",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557076498",
         "level": "group",
         "firstSeen": "2026-11-27"
-      },
-      {
-        "id": "eightfold-microsoft.com-1970393557073389",
-        "title": "Principal Product Manager",
-        "location": "India, Karnataka, Bangalore",
-        "url": "https://apply.careers.microsoft.com/careers/job/1970393557073389",
-        "level": "group",
-        "firstSeen": "2026-11-20"
       },
       {
         "id": "eightfold-microsoft.com-1970393557138472",
@@ -913,6 +897,14 @@
         "firstSeen": "2026-11-21"
       },
       {
+        "id": "eightfold-microsoft.com-1970393557131477",
+        "title": "Senior Product Manager",
+        "location": "India, Telangana, Hyderabad",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557131477",
+        "level": "senior",
+        "firstSeen": "2026-12-11"
+      },
+      {
         "id": "eightfold-microsoft.com-1970393557040071",
         "title": "Senior Product Manager",
         "location": "India, Telangana, Hyderabad",
@@ -927,14 +919,6 @@
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557040598",
         "level": "senior",
         "firstSeen": "2026-12-09"
-      },
-      {
-        "id": "eightfold-microsoft.com-1970393557131477",
-        "title": "Sr Product Manager",
-        "location": "India, Telangana, Hyderabad",
-        "url": "https://apply.careers.microsoft.com/careers/job/1970393557131477",
-        "level": "senior",
-        "firstSeen": "2026-12-11"
       }
     ],
     "Mihup": [
@@ -1267,6 +1251,14 @@
         "firstSeen": "2026-09-30"
       },
       {
+        "id": "lever-paytm-d472ed24-43e2-4ca5-99b4-bbe919f006e8",
+        "title": "Product Management - Lending Product. | Experience : 4 -7 yrs",
+        "location": "Bangalore, Karnataka",
+        "url": "https://jobs.lever.co/paytm/d472ed24-43e2-4ca5-99b4-bbe919f006e8",
+        "level": "pm",
+        "firstSeen": "2026-12-17"
+      },
+      {
         "id": "lever-paytm-dcc0e5d5-79c9-4021-84be-a435f54c71d3",
         "title": "Product Management - Payment Product | Experience : 5-8 yrs",
         "location": "Noida, Uttar Pradesh",
@@ -1433,6 +1425,14 @@
     ],
     "Razorpay": [
       {
+        "id": "greenhouse-razorpaysoftwareprivatelimited-4762435005",
+        "title": "Product Manager I ",
+        "location": "Bengaluru",
+        "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4762435005",
+        "level": "pm",
+        "firstSeen": "2026-12-17"
+      },
+      {
         "id": "greenhouse-razorpaysoftwareprivatelimited-4759463005",
         "title": "Product Manager II",
         "location": "Bengaluru",
@@ -1473,20 +1473,20 @@
         "firstSeen": "2026-12-16"
       },
       {
-        "id": "greenhouse-razorpaysoftwareprivatelimited-4749337005",
-        "title": "Senior Product Manager",
-        "location": "Bengaluru",
-        "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4749337005",
-        "level": "senior",
-        "firstSeen": "2026-12-14"
-      },
-      {
         "id": "greenhouse-razorpaysoftwareprivatelimited-4749341005",
         "title": "Senior Product Manager",
         "location": "Bengaluru",
         "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4749341005",
         "level": "senior",
         "firstSeen": "2026-12-08"
+      },
+      {
+        "id": "greenhouse-razorpaysoftwareprivatelimited-4749337005",
+        "title": "Senior Product Manager",
+        "location": "Bengaluru",
+        "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4749337005",
+        "level": "senior",
+        "firstSeen": "2026-12-14"
       }
     ],
     "Rippling": [
@@ -1851,7 +1851,7 @@
     "Careem": "2026-12-17",
     "Carousell": "2026-12-17",
     "Celonis": "2026-12-17",
-    "Cisco": "2026-12-16",
+    "Cisco": "2026-12-17",
     "Cohere": "2026-12-17",
     "Composio": "2026-12-17",
     "Confluent": "2026-12-17",
@@ -1899,7 +1899,7 @@
     "Lean Technologies": "2026-12-17",
     "LetsTransport": "2026-12-17",
     "Linear": "2026-12-17",
-    "Lowe's India": "2026-12-16",
+    "Lowe's India": "2026-12-17",
     "Lyzr": "2026-10-22",
     "Mastercard": "2026-12-16",
     "MBC Group (Shahid)": "2026-12-17",
@@ -1938,7 +1938,7 @@
     "Polygon Labs": "2026-12-17",
     "Postman": "2026-12-17",
     "Presight": "2026-12-17",
-    "PwC India": "2026-12-12",
+    "PwC India": "2026-12-17",
     "Qualcomm": "2026-12-17",
     "Ramp": "2026-12-17",
     "Razorpay": "2026-12-17",
@@ -1952,7 +1952,7 @@
     "Saviynt": "2026-12-17",
     "Scale AI": "2026-12-17",
     "ServiceNow": "2026-12-17",
-    "Shopflo": "2026-12-16",
+    "Shopflo": "2026-12-17",
     "Sigmoid": "2026-12-17",
     "Simpplr": "2026-12-17",
     "Skyroot Aerospace": "2026-12-17",
@@ -1960,7 +1960,7 @@
     "Snowflake": "2026-12-17",
     "SpotDraft": "2026-12-17",
     "Spotify": "2026-12-17",
-    "Sprinklr": "2026-12-16",
+    "Sprinklr": "2026-12-17",
     "Spyne": "2026-12-17",
     "Stability AI": "2026-12-17",
     "Swiggy": "2026-12-17",
