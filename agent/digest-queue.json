@@ -1,24 +1,6 @@
 {
   "jobs": [
     {
-      "id": "greenhouse-asana-8331605",
-      "title": "Product Owner - Netsuite",
-      "company": "Asana",
-      "location": "Vancouver, BC",
-      "url": "https://www.asana.com/jobs/apply/8331605?gh_jid=8331605",
-      "source": "Greenhouse (Asana)",
-      "queuedOn": "2026-11-04"
-    },
-    {
-      "id": "smartrecruiters-wise-744000159404925",
-      "title": "Principal Product Manager - APAC Onboarding & KYC",
-      "company": "Wise",
-      "location": "Hyderabad, , India",
-      "url": "https://jobs.smartrecruiters.com/Wise/744000159404925",
-      "source": "SmartRecruiters (Wise)",
-      "queuedOn": "2026-11-04"
-    },
-    {
       "id": "vc-accel-98824062",
       "title": "Product Manager",
       "company": "Zoca",
@@ -3616,6 +3598,24 @@
       "location": "Bangalore, Karnataka",
       "url": "https://jobs.lever.co/meesho/53005159-4003-4df0-b8ae-9b4455eaf41f",
       "source": "VC board (Peak XV portfolio)",
+      "queuedOn": "2026-12-18"
+    },
+    {
+      "id": "greenhouse-gitlab-8982507002",
+      "title": "Staff Product Manager - Continuous Deployment ",
+      "company": "GitLab",
+      "location": "Bangalore, India",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8982507002",
+      "source": "Greenhouse (GitLab)",
+      "queuedOn": "2026-12-18"
+    },
+    {
+      "id": "greenhouse-deliveroo-8485059",
+      "title": "Principal Product Manager",
+      "company": "Deliveroo",
+      "location": "Hyderabad, India",
+      "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8485059",
+      "source": "Greenhouse (Deliveroo)",
       "queuedOn": "2026-12-18"
     }
   ],

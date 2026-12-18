@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-18T04:13:31.187Z",
+  "scannedAt": "2026-12-18T05:12:18.452Z",
   "roles": {
     "Amazon": [
       {
@@ -495,6 +495,16 @@
         "firstSeen": "2026-11-25"
       }
     ],
+    "Deliveroo": [
+      {
+        "id": "greenhouse-deliveroo-8485059",
+        "title": "Principal Product Manager",
+        "location": "Hyderabad, India",
+        "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8485059",
+        "level": "group",
+        "firstSeen": "2026-12-18"
+      }
+    ],
     "Ema": [
       {
         "id": "ashby-ema-74540ab2-9782-476f-ad0d-78cc2e7717ed",
@@ -529,6 +539,16 @@
         "url": "https://jobs.smartrecruiters.com/Freshworks/744000161428139",
         "level": "group",
         "firstSeen": "2026-11-13"
+      }
+    ],
+    "GitLab": [
+      {
+        "id": "greenhouse-gitlab-8982507002",
+        "title": "Staff Product Manager - Continuous Deployment ",
+        "location": "Bangalore, India",
+        "url": "https://job-boards.greenhouse.io/gitlab/jobs/8982507002",
+        "level": "group",
+        "firstSeen": "2026-12-18"
       }
     ],
     "Glance": [
@@ -950,6 +970,14 @@
       }
     ],
     "Morgan Stanley": [
+      {
+        "id": "eightfold-morganstanley.com-549801752647",
+        "title": "Alternative Product Management, Investment Solutions, Analyst, Wealth Management",
+        "location": "Mumbai, Maharashtra, India",
+        "url": "https://morganstanley.eightfold.ai/careers/job/549801752647",
+        "level": "pm",
+        "firstSeen": "2026-12-18"
+      },
       {
         "id": "eightfold-morganstanley.com-549801752568",
         "title": "Alternative Product Management, Investment Solutions, Associate, Wealth Management",
@@ -1822,10 +1850,12 @@
   },
   "lastRead": {
     "Accenture": "2026-12-01",
-    "Adobe": "2026-12-17",
+    "Adobe": "2026-12-18",
     "Adyen": "2026-12-18",
+    "Agoda": "2026-12-18",
     "AI71": "2026-12-18",
     "Airwallex": "2026-12-18",
+    "Alan": "2026-12-18",
     "Amazon": "2026-12-18",
     "Anthropic": "2026-12-18",
     "Apna": "2026-12-18",
@@ -1833,12 +1863,17 @@
     "Ashby": "2026-12-18",
     "Atlan": "2026-12-18",
     "Autodesk": "2026-12-16",
+    "Back Market": "2026-12-18",
+    "Binance": "2026-12-18",
     "Browserstack": "2026-12-17",
+    "Bybit": "2026-12-18",
+    "Canonical": "2026-12-18",
     "Careem": "2026-12-18",
     "Carousell": "2026-12-18",
     "Celonis": "2026-12-18",
-    "Cisco": "2026-12-17",
+    "Cisco": "2026-12-18",
     "Cohere": "2026-12-18",
+    "Coins.ph": "2026-12-18",
     "Composio": "2026-12-18",
     "Confluent": "2026-12-18",
     "Couchbase": "2026-12-18",
@@ -1847,9 +1882,12 @@
     "Databricks": "2026-12-18",
     "DBS Bank": "2026-12-17",
     "Deepgram": "2026-12-18",
+    "Deliveroo": "2026-12-18",
+    "Delivery Hero / talabat": "2026-12-18",
     "Descript": "2026-12-18",
     "Dhan": "2026-10-28",
     "Discord": "2026-12-18",
+    "Doctolib": "2026-12-18",
     "Druva": "2026-12-18",
     "e& (etisalat)": "2026-12-18",
     "ElevenLabs": "2026-12-18",
@@ -1860,6 +1898,7 @@
     "Fractal": "2026-12-17",
     "Freshworks": "2026-12-18",
     "Funding Societies": "2026-12-18",
+    "GetYourGuide": "2026-12-18",
     "GitLab": "2026-12-18",
     "Glance": "2026-12-18",
     "Glean": "2026-12-18",
@@ -1883,9 +1922,10 @@
     "Karat": "2026-12-18",
     "KPMG India": "2026-12-18",
     "Lean Technologies": "2026-12-18",
+    "Ledger": "2026-12-18",
     "LetsTransport": "2026-12-18",
     "Linear": "2026-12-18",
-    "Lowe's India": "2026-12-17",
+    "Lowe's India": "2026-12-18",
     "Lyzr": "2026-10-22",
     "Mastercard": "2026-12-16",
     "MBC Group (Shahid)": "2026-12-18",
@@ -1895,8 +1935,10 @@
     "Microsoft": "2026-12-18",
     "Mihup": "2026-12-18",
     "Mindtickle": "2026-12-18",
+    "Miro": "2026-12-18",
     "Mollie": "2026-12-18",
     "MongoDB": "2026-12-18",
+    "Monzo": "2026-12-18",
     "Morgan Stanley": "2026-12-18",
     "Motorola Solutions": "2026-12-15",
     "MyOperator": "2026-12-18",
@@ -1911,6 +1953,7 @@
     "Nurix AI": "2026-12-18",
     "NVIDIA": "2026-12-11",
     "Observe.AI": "2026-12-18",
+    "OKX": "2026-12-18",
     "OneTrust": "2026-12-18",
     "Open Financial Technologies": "2026-12-18",
     "OpenAI": "2026-12-18",
@@ -1925,7 +1968,9 @@
     "Postman": "2026-12-18",
     "Presight": "2026-12-18",
     "PwC India": "2026-12-17",
+    "Qonto": "2026-12-18",
     "Qualcomm": "2026-12-18",
+    "Rain": "2026-12-18",
     "Ramp": "2026-12-18",
     "Razorpay": "2026-12-18",
     "Rippling": "2026-12-18",
@@ -1946,7 +1991,7 @@
     "Snowflake": "2026-12-18",
     "SpotDraft": "2026-12-18",
     "Spotify": "2026-12-18",
-    "Sprinklr": "2026-12-17",
+    "Sprinklr": "2026-12-18",
     "Spyne": "2026-12-18",
     "Stability AI": "2026-12-18",
     "Swiggy": "2026-12-18",
@@ -1961,14 +2006,15 @@
     "Vedantu": "2026-12-18",
     "Verse Innovation (Dailyhunt/Josh)": "2026-12-18",
     "Visa": "2026-12-09",
-    "VMware/Broadcom": "2026-12-16",
+    "VMware/Broadcom": "2026-12-18",
     "Wells Fargo": "2026-12-18",
     "Wing Assistant (M32 AI)": "2026-12-18",
     "Wipro": "2026-12-18",
     "Wise": "2026-12-18",
+    "Wolt": "2026-12-18",
     "Xendit": "2026-12-18",
     "Yubi": "2026-12-18",
-    "Zendesk": "2026-12-16",
+    "Zendesk": "2026-12-18",
     "Zenoti": "2026-12-18",
     "Zensar": "2026-12-18",
     "Zeta": "2026-12-18",
