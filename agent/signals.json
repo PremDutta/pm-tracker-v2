@@ -1,6 +1,18 @@
 {
   "signals": [
     {
+      "type": "eng_spike",
+      "company": "PayPal",
+      "date": "2026-12-18",
+      "detail": "8 engineering openings vs a usual 3"
+    },
+    {
+      "type": "eng_spike",
+      "company": "Presight",
+      "date": "2026-12-18",
+      "detail": "12 engineering openings vs a usual 1"
+    },
+    {
       "type": "funding",
       "company": "Drip Club",
       "title": "Men’s Fashion Startup Drip Club Raises $9 Mn At $30 Mn Valuation",
@@ -1796,105 +1808,6 @@
       "url": "https://inc42.com/buzz/soket-ai-raises-4-mn-from-bajaj-finserv-to-expand-its-ai-model-horizon/",
       "date": "2026-11-18",
       "detail": "via Inc42"
-    },
-    {
-      "type": "funding",
-      "company": "D2C Price Hike, Bharat Semi",
-      "title": "D2C Price Hike, Bharat Semi Bags $24 Mn & More",
-      "url": "https://inc42.com/buzz/d2c-price-hike-bharat-semi-bags-24-mn-more/",
-      "date": "2026-11-17",
-      "detail": "via Inc42"
-    },
-    {
-      "type": "funding",
-      "company": "finny.club",
-      "title": "Wealthtech startup finny.club raises Rs 5.3 Cr in angel round",
-      "url": "https://entrackr.com/snippets/wealthtech-startup-finnyclub-raises-rs-53-cr-in-angel-round-12814337",
-      "date": "2026-11-17",
-      "detail": "via Entrackr"
-    },
-    {
-      "type": "funding",
-      "company": "JohnAIC",
-      "title": "AI infra startup JohnAIC raises $1.9 Mn in pre-seed round",
-      "url": "https://entrackr.com/snippets/ai-infra-startup-johnaic-raises-19-mn-in-pre-seed-round-12815778",
-      "date": "2026-11-17",
-      "detail": "via Entrackr"
-    },
-    {
-      "type": "reopened",
-      "company": "JPMorgan Chase",
-      "date": "2026-11-17",
-      "title": "Product Manager",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210808168",
-      "id": "oracle-jpmc.fa.oraclecloud.com-210808168",
-      "detail": "closed 2026-11-05, reposted today"
-    },
-    {
-      "type": "funding",
-      "company": "Lemonpeel",
-      "title": "AI video production startup Lemonpeel raises $1 Mn in pre-seed round led by Shastra VC",
-      "url": "https://entrackr.com/snippets/ai-video-production-startup-lemonpeel-raises-1-mn-in-pre-seed-round-led-by-shastra-vc-12816726",
-      "date": "2026-11-17",
-      "detail": "via Entrackr"
-    },
-    {
-      "type": "reopened",
-      "company": "Meesho",
-      "date": "2026-11-17",
-      "title": "Product Manager I",
-      "url": "https://jobs.lever.co/meesho/1c0052a9-6664-4602-9aad-0e250d9c0980",
-      "id": "lever-meesho-1c0052a9-6664-4602-9aad-0e250d9c0980",
-      "detail": "closed 2026-11-13, reposted today"
-    },
-    {
-      "type": "reopened",
-      "company": "Meesho",
-      "date": "2026-11-17",
-      "title": "Senior Product Manager",
-      "url": "https://jobs.lever.co/meesho/19954b1f-3bbc-44b6-b836-65c0f854953b",
-      "id": "lever-meesho-19954b1f-3bbc-44b6-b836-65c0f854953b",
-      "detail": "closed 2026-10-14, reposted today"
-    },
-    {
-      "type": "funding",
-      "company": "Redbrick Offices",
-      "title": "Redbrick Offices raises Rs 630 Cr in equity led by India SME Investments and Abakkus",
-      "url": "https://yourstory.com/2026/11/redbrick-offices-rs-630-crore-india-sme-investments-abakkus",
-      "date": "2026-11-17",
-      "detail": "via YourStory"
-    },
-    {
-      "type": "reopened",
-      "company": "ServiceNow",
-      "date": "2026-11-17",
-      "title": "Staff Inbound Product Manager",
-      "url": "https://jobs.smartrecruiters.com/ServiceNow/744000161990071",
-      "id": "smartrecruiters-ServiceNow-744000161990071",
-      "detail": "closed 2026-10-21, reposted today"
-    },
-    {
-      "type": "funding",
-      "company": "Shree Anandhaas",
-      "title": "Exclusive: Shree Anandhaas raises Rs 110 Cr, valuation jumps to Rs 1,900 Cr",
-      "url": "https://entrackr.com/exclusive/exclusive-shree-anandhaas-raises-rs-110-cr-valuation-jumps-to-rs-1900-cr-12817177",
-      "date": "2026-11-17",
-      "detail": "via Entrackr"
-    },
-    {
-      "type": "eng_spike",
-      "company": "Skyroot Aerospace",
-      "date": "2026-11-17",
-      "detail": "10 engineering openings vs a usual 5"
-    },
-    {
-      "type": "reopened",
-      "company": "Wells Fargo",
-      "date": "2026-11-17",
-      "title": "Lead Digital Product Manager",
-      "url": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Bengaluru-India/Lead-Digital-Product-Manager_R-569054-1",
-      "id": "workday-wf-/job/Bengaluru-India/Lead-Digital-Product-Manager_R-569054-1",
-      "detail": "closed 2026-10-19, reposted today"
     }
   ]
 }
