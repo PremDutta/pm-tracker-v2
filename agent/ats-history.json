@@ -372,8 +372,8 @@
           "eng": 290
         },
         "2026-12-18": {
-          "total": 721,
-          "eng": 290
+          "total": 719,
+          "eng": 289
         }
       },
       "pm": {
@@ -813,7 +813,7 @@
           "eng": 62
         },
         "2026-12-18": {
-          "total": 151,
+          "total": 152,
           "eng": 62
         }
       },
@@ -1788,7 +1788,7 @@
           "eng": 2
         },
         "2026-12-18": {
-          "total": 8,
+          "total": 7,
           "eng": 2
         }
       },
@@ -3059,8 +3059,8 @@
           "eng": 444
         },
         "2026-12-18": {
-          "total": 890,
-          "eng": 447
+          "total": 891,
+          "eng": 448
         }
       },
       "pm": {
@@ -5827,8 +5827,8 @@
           "eng": 8
         },
         "2026-12-18": {
-          "total": 80,
-          "eng": 8
+          "total": 77,
+          "eng": 7
         }
       },
       "pm": {
@@ -9227,7 +9227,7 @@
           "eng": 15
         },
         "2026-12-18": {
-          "total": 26,
+          "total": 27,
           "eng": 15
         }
       },
@@ -9873,7 +9873,7 @@
         },
         "2026-12-18": {
           "total": 100,
-          "eng": 14
+          "eng": 13
         }
       },
       "pm": {
@@ -10145,7 +10145,7 @@
           "eng": 7
         },
         "2026-12-18": {
-          "total": 22,
+          "total": 19,
           "eng": 8,
           "spike": true
         }
@@ -10158,7 +10158,8 @@
             "eightfold-paypal.com-274923792657",
             "eightfold-paypal.com-274923821797"
           ],
-          "lastSeen": "2026-12-18"
+          "lastSeen": "2026-12-18",
+          "closedOn": "2026-12-18"
         },
         "lead product manager": {
           "ids": [
@@ -10612,7 +10613,7 @@
           "eng": 11
         },
         "2026-12-18": {
-          "total": 187,
+          "total": 188,
           "eng": 11
         }
       },
@@ -10781,6 +10782,12 @@
             "lever-paytm-d472ed24-43e2-4ca5-99b4-bbe919f006e8"
           ],
           "lastSeen": "2026-12-18"
+        },
+        "product management ai product": {
+          "ids": [
+            "lever-paytm-a1579930-8f2d-4046-bc7c-067a97ca8d11"
+          ],
+          "lastSeen": "2026-12-18"
         }
       }
     },
@@ -10908,7 +10915,7 @@
         },
         "2026-12-18": {
           "total": 100,
-          "eng": 29
+          "eng": 30
         }
       },
       "pm": {
@@ -10960,7 +10967,8 @@
             "smartrecruiters-PHONEPELIMITED-1000000000005427",
             "smartrecruiters-PHONEPELIMITED-1000000000008530"
           ],
-          "lastSeen": "2026-12-18"
+          "lastSeen": "2026-12-18",
+          "closedOn": "2026-12-18"
         },
         "head of product merchant payments": {
           "ids": [
@@ -12071,14 +12079,6 @@
     },
     "Mastercard": {
       "daily": {
-        "2026-11-16": {
-          "total": 116,
-          "eng": 63
-        },
-        "2026-11-17": {
-          "total": 115,
-          "eng": 62
-        },
         "2026-11-18": {
           "total": 98,
           "eng": 56
@@ -12178,6 +12178,10 @@
         "2026-12-16": {
           "total": 48,
           "eng": 27
+        },
+        "2026-12-18": {
+          "total": 46,
+          "eng": 25
         }
       },
       "pm": {
@@ -12234,13 +12238,14 @@
           "ids": [
             "workday-mastercard-/job/Shanghai-China/Director--Product-Management_R-291279"
           ],
-          "lastSeen": "2026-12-16"
+          "lastSeen": "2026-12-16",
+          "closedOn": "2026-12-18"
         },
         "specialist product manager": {
           "ids": [
             "workday-mastercard-/job/Pune-India/Specialist-Product-Manager_R-290356"
           ],
-          "lastSeen": "2026-12-16"
+          "lastSeen": "2026-12-18"
         },
         "director product management technical ai transformation": {
           "ids": [
@@ -12299,10 +12304,10 @@
         },
         "lead product manager": {
           "ids": [
-            "workday-mastercard-/job/Gurgaon-India/Lead-Product-Manager_R-292425-1"
+            "workday-mastercard-/job/Gurgaon-India/Lead-Product-Manager_R-292425-1",
+            "workday-mastercard-/job/Pune-India/Lead-Product-Manager_R-292350"
           ],
-          "lastSeen": "2026-11-18",
-          "closedOn": "2026-11-18"
+          "lastSeen": "2026-12-18"
         },
         "consumer credit analytics global product manager specialist": {
           "ids": [
@@ -12322,7 +12327,7 @@
           "ids": [
             "workday-mastercard-/job/Pune-India/Senior-Specialist-Product-Manager_R-290092"
           ],
-          "lastSeen": "2026-12-16"
+          "lastSeen": "2026-12-18"
         },
         "lead product manager 2": {
           "ids": [
@@ -12363,7 +12368,13 @@
           "ids": [
             "workday-mastercard-/job/Pune-India/Director--Product-Management_R-296398"
           ],
-          "lastSeen": "2026-12-16"
+          "lastSeen": "2026-12-18"
+        },
+        "director product management technical": {
+          "ids": [
+            "workday-mastercard-/job/Pune-India/Director---Agentic-AI-and-API--Product-Management-Technical_R-287016"
+          ],
+          "lastSeen": "2026-12-18"
         }
       }
     },
@@ -14869,7 +14880,7 @@
           "eng": 15
         },
         "2026-12-18": {
-          "total": 64,
+          "total": 65,
           "eng": 17
         }
       },
@@ -15151,8 +15162,8 @@
           "eng": 54
         },
         "2026-12-18": {
-          "total": 94,
-          "eng": 57
+          "total": 97,
+          "eng": 56
         }
       },
       "pm": {
@@ -15565,8 +15576,8 @@
           "eng": 44
         },
         "2026-12-18": {
-          "total": 74,
-          "eng": 44
+          "total": 73,
+          "eng": 43
         }
       },
       "pm": {
@@ -16304,7 +16315,7 @@
           "eng": 9
         },
         "2026-12-18": {
-          "total": 21,
+          "total": 20,
           "eng": 9
         }
       },
@@ -16454,7 +16465,7 @@
           "eng": 478
         },
         "2026-12-18": {
-          "total": 752,
+          "total": 751,
           "eng": 460
         }
       },
@@ -16939,7 +16950,7 @@
           "eng": 43
         },
         "2026-12-18": {
-          "total": 113,
+          "total": 114,
           "eng": 43
         }
       },
@@ -19477,7 +19488,7 @@
         },
         "2026-12-18": {
           "total": 110,
-          "eng": 43
+          "eng": 42
         }
       },
       "pm": {
@@ -19817,7 +19828,7 @@
         },
         "2026-12-18": {
           "total": 232,
-          "eng": 63
+          "eng": 64
         }
       },
       "pm": {
@@ -20036,7 +20047,7 @@
           "eng": 230
         },
         "2026-12-18": {
-          "total": 761,
+          "total": 762,
           "eng": 228
         }
       },
@@ -20379,7 +20390,7 @@
           "eng": 16
         },
         "2026-12-18": {
-          "total": 61,
+          "total": 62,
           "eng": 16
         }
       },
@@ -20815,8 +20826,8 @@
           "eng": 226
         },
         "2026-12-18": {
-          "total": 403,
-          "eng": 225
+          "total": 401,
+          "eng": 223
         }
       },
       "pm": {
@@ -21734,8 +21745,8 @@
           "eng": 18
         },
         "2026-12-18": {
-          "total": 410,
-          "eng": 18
+          "total": 411,
+          "eng": 19
         }
       },
       "pm": {
@@ -22296,8 +22307,8 @@
           "eng": 127
         },
         "2026-12-18": {
-          "total": 523,
-          "eng": 125
+          "total": 522,
+          "eng": 124
         }
       },
       "pm": {
@@ -23227,7 +23238,7 @@
         },
         "2026-12-18": {
           "total": 100,
-          "eng": 22
+          "eng": 21
         }
       },
       "pm": {
@@ -24324,7 +24335,7 @@
           "eng": 7
         },
         "2026-12-18": {
-          "total": 37,
+          "total": 39,
           "eng": 7
         }
       },
@@ -24549,6 +24560,18 @@
         "sr product manager": {
           "ids": [
             "smartrecruiters-DeliveryHero-744000167657930"
+          ],
+          "lastSeen": "2026-12-18"
+        },
+        "product manager talabat pro": {
+          "ids": [
+            "smartrecruiters-DeliveryHero-744000167862719"
+          ],
+          "lastSeen": "2026-12-18"
+        },
+        "sr product manager payments": {
+          "ids": [
+            "smartrecruiters-DeliveryHero-744000167847555"
           ],
           "lastSeen": "2026-12-18"
         }
@@ -24974,8 +24997,8 @@
           "eng": 52
         },
         "2026-12-18": {
-          "total": 219,
-          "eng": 52
+          "total": 217,
+          "eng": 51
         }
       },
       "pm": {
@@ -25399,7 +25422,7 @@
           "eng": 133
         },
         "2026-12-18": {
-          "total": 252,
+          "total": 251,
           "eng": 132
         }
       },
@@ -26209,7 +26232,7 @@
           "eng": 11
         },
         "2026-12-18": {
-          "total": 39,
+          "total": 40,
           "eng": 11
         }
       },
@@ -26233,8 +26256,7 @@
           "ids": [
             "ashby-mollie-653ca035-863c-487c-bb78-0178c0061862"
           ],
-          "lastSeen": "2026-12-15",
-          "closedOn": "2026-12-15"
+          "lastSeen": "2026-12-18"
         }
       }
     },
@@ -26361,7 +26383,7 @@
           "eng": 0
         },
         "2026-12-18": {
-          "total": 24,
+          "total": 21,
           "eng": 0
         }
       },
@@ -26958,7 +26980,7 @@
     "Binance": {
       "daily": {
         "2026-12-18": {
-          "total": 235,
+          "total": 233,
           "eng": 48
         }
       },
@@ -27128,8 +27150,8 @@
     "OKX": {
       "daily": {
         "2026-12-18": {
-          "total": 409,
-          "eng": 114
+          "total": 410,
+          "eng": 115
         }
       },
       "pm": {
@@ -27172,7 +27194,8 @@
         },
         "principal senior product manager ai and agent": {
           "ids": [
-            "greenhouse-okx-7531920003"
+            "greenhouse-okx-7531920003",
+            "greenhouse-okx-7531921003"
           ],
           "lastSeen": "2026-12-18"
         },
@@ -27270,7 +27293,8 @@
         },
         "product manager director institutional product": {
           "ids": [
-            "greenhouse-okx-7996698003"
+            "greenhouse-okx-7996698003",
+            "greenhouse-okx-7996697003"
           ],
           "lastSeen": "2026-12-18"
         },
@@ -27311,7 +27335,8 @@
         },
         "product manager director tradingview": {
           "ids": [
-            "greenhouse-okx-8026445003"
+            "greenhouse-okx-8026445003",
+            "greenhouse-okx-8026446003"
           ],
           "lastSeen": "2026-12-18"
         },
@@ -27324,7 +27349,8 @@
         },
         "product manager product director copy trading trading bot": {
           "ids": [
-            "greenhouse-okx-6679537003"
+            "greenhouse-okx-6679537003",
+            "greenhouse-okx-6679538003"
           ],
           "lastSeen": "2026-12-18"
         },
@@ -27361,7 +27387,8 @@
         },
         "senior product manager advanced trading": {
           "ids": [
-            "greenhouse-okx-7800112003"
+            "greenhouse-okx-7800112003",
+            "greenhouse-okx-7800111003"
           ],
           "lastSeen": "2026-12-18"
         },
@@ -27458,7 +27485,7 @@
     "Agoda": {
       "daily": {
         "2026-12-18": {
-          "total": 300,
+          "total": 302,
           "eng": 37
         }
       },
@@ -27596,7 +27623,7 @@
     "Deliveroo": {
       "daily": {
         "2026-12-18": {
-          "total": 189,
+          "total": 190,
           "eng": 43
         }
       },
@@ -27672,7 +27699,7 @@
     "Monzo": {
       "daily": {
         "2026-12-18": {
-          "total": 63,
+          "total": 62,
           "eng": 18
         }
       },
@@ -27701,6 +27728,18 @@
         "principal product manager network supply chain": {
           "ids": [
             "smartrecruiters-deliveryhero-744000167601773"
+          ],
+          "lastSeen": "2026-12-18"
+        },
+        "product manager talabat pro": {
+          "ids": [
+            "smartrecruiters-deliveryhero-744000167862719"
+          ],
+          "lastSeen": "2026-12-18"
+        },
+        "sr product manager payments": {
+          "ids": [
+            "smartrecruiters-deliveryhero-744000167847555"
           ],
           "lastSeen": "2026-12-18"
         }
@@ -27773,8 +27812,8 @@
     "Wolt": {
       "daily": {
         "2026-12-18": {
-          "total": 196,
-          "eng": 13
+          "total": 190,
+          "eng": 10
         }
       },
       "pm": {
@@ -27922,8 +27961,8 @@
     "Ledger": {
       "daily": {
         "2026-12-18": {
-          "total": 15,
-          "eng": 7
+          "total": 14,
+          "eng": 6
         }
       },
       "pm": {

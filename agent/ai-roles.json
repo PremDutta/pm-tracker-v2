@@ -1,6 +1,28 @@
 {
   "roles": [
     {
+      "id": "lever-paytm-a1579930-8f2d-4046-bc7c-067a97ca8d11",
+      "title": "Product Management - AI Product",
+      "company": "Paytm",
+      "location": "Noida, Uttar Pradesh",
+      "url": "https://jobs.lever.co/paytm/a1579930-8f2d-4046-bc7c-067a97ca8d11",
+      "source": "Lever (Paytm)",
+      "level": "pm",
+      "aiMatch": "title",
+      "firstSeen": "2026-12-18"
+    },
+    {
+      "id": "eightfold-qualcomm.com-446721996687",
+      "title": "Staff Product Manager - Smartphones and AI",
+      "company": "Qualcomm",
+      "location": "Hyderabad, Telangāna, India",
+      "url": "https://careers.qualcomm.com/careers/job/446721996687",
+      "source": "Qualcomm careers",
+      "level": "group",
+      "aiMatch": "title",
+      "firstSeen": "2026-12-18"
+    },
+    {
       "id": "workday-salesforce-/job/India---Hyderabad/Product-Management-Director--Employee-Service-_JR369576",
       "title": "Product Management Director, AI SRE and Event Intelligence",
       "company": "Salesforce",
@@ -269,7 +291,7 @@
       "title": "Product Manager, Google One, AI Upgrades",
       "company": "Google",
       "location": "Bengaluru, Karnataka, India",
-      "url": "https://www.google.com/about/careers/applications/jobs/results/129588321587208902-product-manager-google-one-ai-upgrades?page=124",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/129588321587208902-product-manager-google-one-ai-upgrades?page=120",
       "source": "VC board (Accel portfolio)",
       "level": "pm",
       "aiMatch": "title",

@@ -1,53 +1,6 @@
 {
   "jobs": [
     {
-      "id": "workday-target-/job/L4-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Product-Manager_R0000475834",
-      "title": "Product Manager",
-      "company": "Target India",
-      "location": "L4, Manyata Embassy Business Park, Racenahali & Nagawara Villages. Outer Ring Rd, Bangalore 540065",
-      "url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/L4-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Product-Manager_R0000475834",
-      "source": "Workday (Target India)",
-      "queuedOn": "2026-11-04"
-    },
-    {
-      "id": "govt-notice-e9acfd0fbe7cce52",
-      "title": "Product Manager Delhi-NCR",
-      "company": "National e-Governance Division",
-      "location": "",
-      "url": "https://negd-media.digitalindiacorporation.in/wp-content/uploads/2026/11/Product-Manager.pdf",
-      "source": "🏛️ Govt (NeGD careers page)",
-      "deadline": null,
-      "flags": [],
-      "queuedOn": "2026-11-04"
-    },
-    {
-      "id": "vc-lightspeed-68764232879",
-      "title": "Product Manager II",
-      "company": "Eightfold.ai",
-      "location": "Bengaluru, KA,IN, IN",
-      "url": "https://app.eightfold.ai/careers/job/68764232879",
-      "source": "VC board (Lightspeed portfolio)",
-      "queuedOn": "2026-11-04"
-    },
-    {
-      "id": "keka-gokwik-168878",
-      "title": "Senior Product Manager",
-      "company": "GoKwik",
-      "location": "Bangalore",
-      "url": "https://gokwik.keka.com/careers/jobdetails/168878",
-      "source": "Keka (GoKwik)",
-      "queuedOn": "2026-11-04"
-    },
-    {
-      "id": "amazon-10593783",
-      "title": "Sr. Product Manager-Technical, Amazon Business",
-      "company": "Amazon",
-      "location": "Hyderabad, Telangana, IND",
-      "url": "https://www.amazon.jobs/en/jobs/10593783/sr-product-manager-technical-amazon-business",
-      "source": "Amazon careers",
-      "queuedOn": "2026-11-04"
-    },
-    {
       "id": "smartrecruiters-PHONEPELIMITED-1000000000005504",
       "title": "Senior Product Manager",
       "company": "PhonePe",
@@ -3617,15 +3570,54 @@
       "url": "https://www.amazon.jobs/en/jobs/10629187/senior-product-manager-tech-verification-services",
       "source": "Amazon careers",
       "queuedOn": "2026-12-18"
+    },
+    {
+      "id": "workday-mastercard-/job/Pune-India/Lead-Product-Manager_R-292350",
+      "title": "Lead Product Manager",
+      "company": "Mastercard",
+      "location": "Pune, India",
+      "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Lead-Product-Manager_R-292350",
+      "source": "Workday (Mastercard)",
+      "queuedOn": "2026-12-18"
+    },
+    {
+      "id": "workday-mastercard-/job/Pune-India/Director---Agentic-AI-and-API--Product-Management-Technical_R-287016",
+      "title": "Director, Product Management - Technical",
+      "company": "Mastercard",
+      "location": "Pune, India",
+      "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Director---Agentic-AI-and-API--Product-Management-Technical_R-287016",
+      "source": "Workday (Mastercard)",
+      "queuedOn": "2026-12-18"
+    },
+    {
+      "id": "lever-paytm-a1579930-8f2d-4046-bc7c-067a97ca8d11",
+      "title": "Product Management - AI Product",
+      "company": "Paytm",
+      "location": "Noida, Uttar Pradesh",
+      "url": "https://jobs.lever.co/paytm/a1579930-8f2d-4046-bc7c-067a97ca8d11",
+      "source": "Lever (Paytm)",
+      "queuedOn": "2026-12-18"
+    },
+    {
+      "id": "vc-accel-103354852",
+      "title": "Sr Product Manager",
+      "company": "Swiftkey",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557135771",
+      "source": "VC board (Accel portfolio)",
+      "queuedOn": "2026-12-18"
+    },
+    {
+      "id": "vc-accel-103353479",
+      "title": "Associate Product Manager",
+      "company": "Haber",
+      "location": "Pune, Maharashtra, India",
+      "url": "https://in.linkedin.com/jobs/view/associate-product-manager-at-haber-4503948229",
+      "source": "VC board (Accel portfolio)",
+      "queuedOn": "2026-12-18"
     }
   ],
   "signals": [
-    {
-      "type": "eng_spike",
-      "company": "Talabat (Delivery Hero)",
-      "date": "2026-11-19",
-      "detail": "11 engineering openings vs a usual 6"
-    },
     {
       "type": "eng_spike",
       "company": "Skyroot Aerospace",
@@ -4339,6 +4331,15 @@
       "company": "PayPal",
       "date": "2026-12-18",
       "detail": "8 engineering openings vs a usual 3"
+    },
+    {
+      "type": "reopened",
+      "company": "Mastercard",
+      "date": "2026-12-18",
+      "title": "Lead Product Manager",
+      "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Lead-Product-Manager_R-292350",
+      "id": "workday-mastercard-/job/Pune-India/Lead-Product-Manager_R-292350",
+      "detail": "closed 2026-11-18, reposted today"
     }
   ],
   "reminders": {}

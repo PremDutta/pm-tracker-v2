@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-18T08:36:38.363Z",
+  "scannedAt": "2026-12-18T12:05:43.096Z",
   "roles": {
     "Amazon": [
       {
@@ -487,20 +487,20 @@
         "firstSeen": "2026-10-05"
       },
       {
-        "id": "greenhouse-couchbaseinc-4730330006",
-        "title": "Sr Product Manager",
-        "location": "Bangalore, India",
-        "url": "https://job-boards.greenhouse.io/couchbaseinc/jobs/4730330006",
-        "level": "senior",
-        "firstSeen": "2026-12-07"
-      },
-      {
         "id": "greenhouse-couchbaseinc-4730220006",
         "title": "Sr Product Manager",
         "location": "Bangalore, India",
         "url": "https://job-boards.greenhouse.io/couchbaseinc/jobs/4730220006",
         "level": "senior",
         "firstSeen": "2026-11-25"
+      },
+      {
+        "id": "greenhouse-couchbaseinc-4730330006",
+        "title": "Sr Product Manager",
+        "location": "Bangalore, India",
+        "url": "https://job-boards.greenhouse.io/couchbaseinc/jobs/4730330006",
+        "level": "senior",
+        "firstSeen": "2026-12-07"
       }
     ],
     "Deliveroo": [
@@ -831,6 +831,22 @@
         "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Director--Product-Management_R-296398",
         "level": "leadership",
         "firstSeen": "2026-12-08"
+      },
+      {
+        "id": "workday-mastercard-/job/Pune-India/Director---Agentic-AI-and-API--Product-Management-Technical_R-287016",
+        "title": "Director, Product Management - Technical",
+        "location": "Pune, India",
+        "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Director---Agentic-AI-and-API--Product-Management-Technical_R-287016",
+        "level": "leadership",
+        "firstSeen": "2026-12-18"
+      },
+      {
+        "id": "workday-mastercard-/job/Pune-India/Lead-Product-Manager_R-292350",
+        "title": "Lead Product Manager",
+        "location": "Pune, India",
+        "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Lead-Product-Manager_R-292350",
+        "level": "group",
+        "firstSeen": "2026-12-18"
       },
       {
         "id": "workday-mastercard-/job/Pune-India/Senior-Specialist-Product-Manager_R-290092",
@@ -1211,14 +1227,6 @@
         "url": "https://paypal.eightfold.ai/careers/job/274923975760",
         "level": "group",
         "firstSeen": "2026-12-14"
-      },
-      {
-        "id": "eightfold-paypal.com-274923821797",
-        "title": "Sr Product Manager",
-        "location": "Bangalore, Karnataka, India",
-        "url": "https://paypal.eightfold.ai/careers/job/274923821797",
-        "level": "senior",
-        "firstSeen": "2026-12-15"
       }
     ],
     "Paytm": [
@@ -1253,6 +1261,14 @@
         "url": "https://jobs.lever.co/paytm/e09a1fc4-47e2-4c49-b17e-6993b958d6ef",
         "level": "pm",
         "firstSeen": "2026-10-21"
+      },
+      {
+        "id": "lever-paytm-a1579930-8f2d-4046-bc7c-067a97ca8d11",
+        "title": "Product Management - AI Product",
+        "location": "Noida, Uttar Pradesh",
+        "url": "https://jobs.lever.co/paytm/a1579930-8f2d-4046-bc7c-067a97ca8d11",
+        "level": "pm",
+        "firstSeen": "2026-12-18"
       },
       {
         "id": "lever-paytm-26a6a342-55db-4262-8e75-648bd8338fd0",
@@ -1409,28 +1425,12 @@
         "firstSeen": "2026-11-18"
       },
       {
-        "id": "smartrecruiters-PHONEPELIMITED-1000000000008530",
-        "title": "Product Manager",
-        "location": "Bengaluru, Karnataka, India",
-        "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008530",
-        "level": "pm",
-        "firstSeen": "2026-12-11"
-      },
-      {
         "id": "smartrecruiters-PHONEPELIMITED-1000000000008233",
         "title": "Senior Product Manager",
         "location": "Bengaluru, Karnataka, India",
         "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008233",
         "level": "senior",
         "firstSeen": "2026-12-09"
-      },
-      {
-        "id": "smartrecruiters-PHONEPELIMITED-1000000000005504",
-        "title": "Senior Product Manager",
-        "location": "Bengaluru, Karnataka, India",
-        "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000005504",
-        "level": "senior",
-        "firstSeen": "2026-11-04"
       }
     ],
     "Qualcomm": [
@@ -1951,7 +1951,7 @@
     "Linear": "2026-12-18",
     "Lowe's India": "2026-12-18",
     "Lyzr": "2026-10-22",
-    "Mastercard": "2026-12-16",
+    "Mastercard": "2026-12-18",
     "MBC Group (Shahid)": "2026-12-18",
     "MBZUAI": "2026-12-18",
     "Meesho": "2026-12-18",
