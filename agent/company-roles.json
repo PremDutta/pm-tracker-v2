@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-18T12:05:43.096Z",
+  "scannedAt": "2026-12-18T21:40:05.242Z",
   "roles": {
     "Amazon": [
       {
@@ -1179,20 +1179,20 @@
         "firstSeen": "2026-12-16"
       },
       {
+        "id": "oracle-eeho.fa.us2.oraclecloud.com-354469",
+        "title": "Principal Product Manager",
+        "location": "HYDERABAD, TELANGANA, India",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354469",
+        "level": "group",
+        "firstSeen": "2026-12-18"
+      },
+      {
         "id": "oracle-eeho.fa.us2.oraclecloud.com-352461",
         "title": "Principal Product Manager",
         "location": "BENGALURU, KARNATAKA, India",
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352461",
         "level": "group",
         "firstSeen": "2026-12-09"
-      },
-      {
-        "id": "oracle-eeho.fa.us2.oraclecloud.com-353426",
-        "title": "Principal Product Manager - Financial Consolidation and Close",
-        "location": "BENGALURU, KARNATAKA, India",
-        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353426",
-        "level": "group",
-        "firstSeen": "2026-12-10"
       },
       {
         "id": "oracle-eeho.fa.us2.oraclecloud.com-340054",
@@ -1217,16 +1217,6 @@
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353734",
         "level": "senior",
         "firstSeen": "2026-12-18"
-      }
-    ],
-    "PayPal": [
-      {
-        "id": "eightfold-paypal.com-274923975760",
-        "title": "Lead Product Manager",
-        "location": "Bangalore, Karnataka, India",
-        "url": "https://paypal.eightfold.ai/careers/job/274923975760",
-        "level": "group",
-        "firstSeen": "2026-12-14"
       }
     ],
     "Paytm": [
@@ -1501,20 +1491,20 @@
         "firstSeen": "2026-12-16"
       },
       {
-        "id": "greenhouse-razorpaysoftwareprivatelimited-4749337005",
-        "title": "Senior Product Manager",
-        "location": "Bengaluru",
-        "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4749337005",
-        "level": "senior",
-        "firstSeen": "2026-12-14"
-      },
-      {
         "id": "greenhouse-razorpaysoftwareprivatelimited-4749341005",
         "title": "Senior Product Manager",
         "location": "Bengaluru",
         "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4749341005",
         "level": "senior",
         "firstSeen": "2026-12-08"
+      },
+      {
+        "id": "greenhouse-razorpaysoftwareprivatelimited-4749337005",
+        "title": "Senior Product Manager",
+        "location": "Bengaluru",
+        "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4749337005",
+        "level": "senior",
+        "firstSeen": "2026-12-14"
       }
     ],
     "Rippling": [
@@ -1647,6 +1637,14 @@
         "url": "https://jobs.smartrecruiters.com/SWIGGY/6000000001651674",
         "level": "pm",
         "firstSeen": "2026-12-15"
+      },
+      {
+        "id": "smartrecruiters-swiggy-6000000001662744",
+        "title": "Senior Product Manager",
+        "location": "Bengaluru, KA, India",
+        "url": "https://jobs.smartrecruiters.com/SWIGGY/6000000001662744",
+        "level": "senior",
+        "firstSeen": "2026-12-18"
       }
     ],
     "UiPath": [
@@ -1886,7 +1884,7 @@
     "Asana": "2026-12-18",
     "Ashby": "2026-12-18",
     "Atlan": "2026-12-18",
-    "Autodesk": "2026-12-16",
+    "Autodesk": "2026-12-18",
     "Back Market": "2026-12-18",
     "Binance": "2026-12-18",
     "Browserstack": "2026-12-18",
@@ -1919,7 +1917,7 @@
     "Emergent": "2026-12-18",
     "Figma": "2026-12-18",
     "Foodics": "2026-12-18",
-    "Fractal": "2026-12-17",
+    "Fractal": "2026-12-18",
     "Freshworks": "2026-12-18",
     "Funding Societies": "2026-12-18",
     "GetYourGuide": "2026-12-18",

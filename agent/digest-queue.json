@@ -1,60 +1,6 @@
 {
   "jobs": [
     {
-      "id": "smartrecruiters-PHONEPELIMITED-1000000000005504",
-      "title": "Senior Product Manager",
-      "company": "PhonePe",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000005504",
-      "source": "SmartRecruiters (PhonePe)",
-      "queuedOn": "2026-11-04"
-    },
-    {
-      "id": "greenhouse-razorpaysoftwareprivatelimited-4727236005",
-      "title": "Staff Product Manager",
-      "company": "Razorpay",
-      "location": "Bengaluru",
-      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4727236005",
-      "source": "Greenhouse (Razorpay)",
-      "queuedOn": "2026-11-04"
-    },
-    {
-      "id": "workday-wf-/job/Bengaluru-India/Product-Manager_R-575589",
-      "title": "Product Manager",
-      "company": "Wells Fargo",
-      "location": "Bengaluru, India",
-      "url": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Bengaluru-India/Product-Manager_R-575589",
-      "source": "Workday (Wells Fargo)",
-      "queuedOn": "2026-11-04"
-    },
-    {
-      "id": "vc-accel-98935600",
-      "title": "Senior Product Manager - KYC Platform",
-      "company": "Wibmo",
-      "location": "Mumbai, Maharashtra, India",
-      "url": "https://careers.payu.in/PayU/job/Mumbai-Senior-Product-Manager-KYC-Platform/54344480/",
-      "source": "VC board (Accel portfolio)",
-      "queuedOn": "2026-11-04"
-    },
-    {
-      "id": "lever-spotify-e0ba7aee-1a0a-43ab-a4c0-d8856c6c2ce3",
-      "title": "Senior Product Manager - Core Experience",
-      "company": "Spotify",
-      "location": "London",
-      "url": "https://jobs.lever.co/spotify/e0ba7aee-1a0a-43ab-a4c0-d8856c6c2ce3",
-      "source": "Lever (Spotify)",
-      "queuedOn": "2026-11-05"
-    },
-    {
-      "id": "amazon-10596616",
-      "title": "Sr. Product Manager - Tech, Alexa AI Developer Tech",
-      "company": "Amazon",
-      "location": "Pune, Maharashtra, IND",
-      "url": "https://www.amazon.jobs/en/jobs/10596616/sr-product-manager-tech-alexa-ai-developer-tech",
-      "source": "Amazon careers",
-      "queuedOn": "2026-11-05"
-    },
-    {
       "id": "workday-target-/job/BangaloreIndia/Product-Manager---Customer-Data-Platform_R0000479703",
       "title": "Product Manager - Customer Data Platform",
       "company": "Target India",
@@ -3615,15 +3561,63 @@
       "url": "https://in.linkedin.com/jobs/view/associate-product-manager-at-haber-4503948229",
       "source": "VC board (Accel portfolio)",
       "queuedOn": "2026-12-18"
+    },
+    {
+      "id": "ashby-openai-bbf8d3b8-2f8f-49f8-9f35-73c7847647f7",
+      "title": "Head of Product Engagement, User Ops",
+      "company": "OpenAI",
+      "location": "San Francisco",
+      "url": "https://jobs.ashbyhq.com/openai/bbf8d3b8-2f8f-49f8-9f35-73c7847647f7",
+      "source": "Ashby (OpenAI)",
+      "queuedOn": "2026-12-19"
+    },
+    {
+      "id": "oracle-eeho.fa.us2.oraclecloud.com-354469",
+      "title": "Principal Product Manager",
+      "company": "Oracle",
+      "location": "HYDERABAD, TELANGANA, India",
+      "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354469",
+      "source": "Oracle careers",
+      "queuedOn": "2026-12-19"
+    },
+    {
+      "id": "smartrecruiters-swiggy-6000000001662744",
+      "title": "Senior Product Manager",
+      "company": "Swiggy",
+      "location": "Bengaluru, KA, India",
+      "url": "https://jobs.smartrecruiters.com/SWIGGY/6000000001662744",
+      "source": "SmartRecruiters (Swiggy)",
+      "queuedOn": "2026-12-19"
+    },
+    {
+      "id": "vc-accel-103404095",
+      "title": "Senior Product Manager",
+      "company": "Swiggy",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://jobs.smartrecruiters.com/SWIGGY/6000000001662744",
+      "source": "VC board (Accel portfolio)",
+      "queuedOn": "2026-12-19"
+    },
+    {
+      "id": "vc-accel-103401844",
+      "title": "Senior Product Manager",
+      "company": "Pismo",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Senior-Product-Manager_REF091694W",
+      "source": "VC board (Accel portfolio)",
+      "queuedOn": "2026-12-19"
+    },
+    {
+      "id": "vc-lightspeed-4762435005",
+      "title": "Product Manager I",
+      "company": "Razorpay",
+      "location": "Bengaluru",
+      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4762435005",
+      "source": "VC board (Lightspeed portfolio)",
+      "queuedOn": "2026-12-19"
     }
   ],
   "signals": [
-    {
-      "type": "eng_spike",
-      "company": "Skyroot Aerospace",
-      "date": "2026-11-20",
-      "detail": "17 engineering openings vs a usual 5"
-    },
     {
       "type": "eng_spike",
       "company": "Talabat (Delivery Hero)",
@@ -4340,6 +4334,15 @@
       "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Lead-Product-Manager_R-292350",
       "id": "workday-mastercard-/job/Pune-India/Lead-Product-Manager_R-292350",
       "detail": "closed 2026-11-18, reposted today"
+    },
+    {
+      "type": "reopened",
+      "company": "Swiggy",
+      "date": "2026-12-18",
+      "title": "Senior Product Manager",
+      "url": "https://jobs.smartrecruiters.com/SWIGGY/6000000001662744",
+      "id": "smartrecruiters-swiggy-6000000001662744",
+      "detail": "closed 2026-12-03, reposted today"
     }
   ],
   "reminders": {}
