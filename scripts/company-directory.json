@@ -2546,6 +2546,168 @@
       "ats": "custom",
       "sector": "saas",
       "readable": false
+    },
+    {
+      "name": "Binance",
+      "group": "global",
+      "sector": "singapore",
+      "careersUrl": "https://www.binance.com/en/careers",
+      "ats": "greenhouse",
+      "slug": "binance",
+      "readable": true
+    },
+    {
+      "name": "Bybit",
+      "group": "global",
+      "sector": "uae",
+      "careersUrl": "https://www.bybit.com/en/careers",
+      "ats": "greenhouse",
+      "slug": "bybit",
+      "readable": true
+    },
+    {
+      "name": "OKX",
+      "group": "global",
+      "sector": "singapore",
+      "careersUrl": "https://www.okx.com/careers",
+      "ats": "greenhouse",
+      "slug": "okx",
+      "readable": true
+    },
+    {
+      "name": "Coins.ph",
+      "group": "global",
+      "sector": "singapore",
+      "careersUrl": "https://coins.ph/careers/",
+      "ats": "lever",
+      "slug": "coins",
+      "readable": true
+    },
+    {
+      "name": "Agoda",
+      "group": "global",
+      "sector": "singapore",
+      "careersUrl": "https://careers.agoda.com/",
+      "ats": "greenhouse",
+      "slug": "agoda",
+      "readable": true
+    },
+    {
+      "name": "Delivery Hero / talabat",
+      "group": "global",
+      "sector": "uae",
+      "careersUrl": "https://careers.deliveryhero.com/",
+      "ats": "smartrecruiters",
+      "slug": "deliveryhero",
+      "readable": true
+    },
+    {
+      "name": "Rain",
+      "group": "global",
+      "sector": "uae",
+      "careersUrl": "https://www.rain.com/careers",
+      "ats": "ashby",
+      "slug": "rain",
+      "readable": true
+    },
+    {
+      "name": "Deliveroo",
+      "group": "global",
+      "sector": "uk",
+      "careersUrl": "https://careers.deliveroo.co.uk/",
+      "ats": "greenhouse",
+      "slug": "deliveroo",
+      "readable": true
+    },
+    {
+      "name": "Monzo",
+      "group": "global",
+      "sector": "uk",
+      "careersUrl": "https://monzo.com/careers/",
+      "ats": "greenhouse",
+      "slug": "monzo",
+      "readable": true
+    },
+    {
+      "name": "Canonical",
+      "group": "global",
+      "sector": "uk",
+      "careersUrl": "https://canonical.com/careers",
+      "ats": "greenhouse",
+      "slug": "canonical",
+      "readable": true
+    },
+    {
+      "name": "Wolt",
+      "group": "global",
+      "sector": "nordics",
+      "careersUrl": "https://careers.wolt.com/en/",
+      "ats": "greenhouse",
+      "slug": "wolt",
+      "readable": true
+    },
+    {
+      "name": "GetYourGuide",
+      "group": "global",
+      "sector": "germany",
+      "careersUrl": "https://careers.getyourguide.com/",
+      "ats": "ashby",
+      "slug": "getyourguide",
+      "readable": true
+    },
+    {
+      "name": "Miro",
+      "group": "global",
+      "sector": "netherlands",
+      "careersUrl": "https://miro.com/careers/",
+      "ats": "ashby",
+      "slug": "miro",
+      "readable": true
+    },
+    {
+      "name": "Qonto",
+      "group": "global",
+      "sector": "europe",
+      "careersUrl": "https://qonto.com/en/careers",
+      "ats": "ashby",
+      "slug": "qonto",
+      "readable": true
+    },
+    {
+      "name": "Doctolib",
+      "group": "global",
+      "sector": "europe",
+      "careersUrl": "https://careers.doctolib.com/",
+      "ats": "ashby",
+      "slug": "doctolib",
+      "readable": true
+    },
+    {
+      "name": "Back Market",
+      "group": "global",
+      "sector": "europe",
+      "careersUrl": "https://jobs.backmarket.com/",
+      "ats": "ashby",
+      "slug": "backmarket",
+      "readable": true
+    },
+    {
+      "name": "Alan",
+      "group": "global",
+      "sector": "europe",
+      "careersUrl": "https://alan.com/careers",
+      "ats": "ashby",
+      "slug": "alan",
+      "readable": true
+    },
+    {
+      "name": "Ledger",
+      "group": "global",
+      "sector": "europe",
+      "careersUrl": "https://www.ledger.com/careers",
+      "ats": "ashby",
+      "slug": "ledger",
+      "readable": true
     }
   ]
 }

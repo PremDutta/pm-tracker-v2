@@ -871,5 +871,113 @@
     "ats": "ashby",
     "slug": "ziina",
     "sector": "gulf"
+  },
+  {
+    "name": "Binance",
+    "ats": "greenhouse",
+    "slug": "binance",
+    "sector": "singapore"
+  },
+  {
+    "name": "Bybit",
+    "ats": "greenhouse",
+    "slug": "bybit",
+    "sector": "uae"
+  },
+  {
+    "name": "OKX",
+    "ats": "greenhouse",
+    "slug": "okx",
+    "sector": "singapore"
+  },
+  {
+    "name": "Coins.ph",
+    "ats": "lever",
+    "slug": "coins",
+    "sector": "singapore"
+  },
+  {
+    "name": "Agoda",
+    "ats": "greenhouse",
+    "slug": "agoda",
+    "sector": "singapore"
+  },
+  {
+    "name": "Delivery Hero / talabat",
+    "ats": "smartrecruiters",
+    "slug": "deliveryhero",
+    "sector": "uae"
+  },
+  {
+    "name": "Rain",
+    "ats": "ashby",
+    "slug": "rain",
+    "sector": "uae"
+  },
+  {
+    "name": "Deliveroo",
+    "ats": "greenhouse",
+    "slug": "deliveroo",
+    "sector": "uk"
+  },
+  {
+    "name": "Monzo",
+    "ats": "greenhouse",
+    "slug": "monzo",
+    "sector": "uk"
+  },
+  {
+    "name": "Canonical",
+    "ats": "greenhouse",
+    "slug": "canonical",
+    "sector": "uk"
+  },
+  {
+    "name": "Wolt",
+    "ats": "greenhouse",
+    "slug": "wolt",
+    "sector": "nordics"
+  },
+  {
+    "name": "GetYourGuide",
+    "ats": "ashby",
+    "slug": "getyourguide",
+    "sector": "germany"
+  },
+  {
+    "name": "Miro",
+    "ats": "ashby",
+    "slug": "miro",
+    "sector": "netherlands"
+  },
+  {
+    "name": "Qonto",
+    "ats": "ashby",
+    "slug": "qonto",
+    "sector": "europe"
+  },
+  {
+    "name": "Doctolib",
+    "ats": "ashby",
+    "slug": "doctolib",
+    "sector": "europe"
+  },
+  {
+    "name": "Back Market",
+    "ats": "ashby",
+    "slug": "backmarket",
+    "sector": "europe"
+  },
+  {
+    "name": "Alan",
+    "ats": "ashby",
+    "slug": "alan",
+    "sector": "europe"
+  },
+  {
+    "name": "Ledger",
+    "ats": "ashby",
+    "slug": "ledger",
+    "sector": "europe"
   }
 ]
