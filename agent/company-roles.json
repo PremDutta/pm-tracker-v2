@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-18T05:12:18.452Z",
+  "scannedAt": "2026-12-18T08:36:38.363Z",
   "roles": {
     "Amazon": [
       {
@@ -153,6 +153,14 @@
         "url": "https://www.amazon.jobs/en/jobs/10569078/senior-product-manager-tech-amazon-finance-technology",
         "level": "senior",
         "firstSeen": "2026-10-12"
+      },
+      {
+        "id": "amazon-10629187",
+        "title": "Senior Product Manager - Tech, Verification Services",
+        "location": "Bengaluru, Karnataka, IND",
+        "url": "https://www.amazon.jobs/en/jobs/10629187/senior-product-manager-tech-verification-services",
+        "level": "senior",
+        "firstSeen": "2026-12-18"
       },
       {
         "id": "amazon-10624248",
@@ -1177,6 +1185,22 @@
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/340054",
         "level": "group",
         "firstSeen": "2026-12-03"
+      },
+      {
+        "id": "oracle-eeho.fa.us2.oraclecloud.com-353682",
+        "title": "Senior Product Manager",
+        "location": "HYDERABAD, TELANGANA, India",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353682",
+        "level": "senior",
+        "firstSeen": "2026-12-18"
+      },
+      {
+        "id": "oracle-eeho.fa.us2.oraclecloud.com-353734",
+        "title": "Senior Product Manager",
+        "location": "BENGALURU, KARNATAKA, India",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353734",
+        "level": "senior",
+        "firstSeen": "2026-12-18"
       }
     ],
     "PayPal": [
@@ -1477,20 +1501,20 @@
         "firstSeen": "2026-12-16"
       },
       {
-        "id": "greenhouse-razorpaysoftwareprivatelimited-4749341005",
-        "title": "Senior Product Manager",
-        "location": "Bengaluru",
-        "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4749341005",
-        "level": "senior",
-        "firstSeen": "2026-12-08"
-      },
-      {
         "id": "greenhouse-razorpaysoftwareprivatelimited-4749337005",
         "title": "Senior Product Manager",
         "location": "Bengaluru",
         "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4749337005",
         "level": "senior",
         "firstSeen": "2026-12-14"
+      },
+      {
+        "id": "greenhouse-razorpaysoftwareprivatelimited-4749341005",
+        "title": "Senior Product Manager",
+        "location": "Bengaluru",
+        "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4749341005",
+        "level": "senior",
+        "firstSeen": "2026-12-08"
       }
     ],
     "Rippling": [
@@ -1865,7 +1889,7 @@
     "Autodesk": "2026-12-16",
     "Back Market": "2026-12-18",
     "Binance": "2026-12-18",
-    "Browserstack": "2026-12-17",
+    "Browserstack": "2026-12-18",
     "Bybit": "2026-12-18",
     "Canonical": "2026-12-18",
     "Careem": "2026-12-18",

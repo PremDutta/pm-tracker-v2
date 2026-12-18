@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "vc-accel-98824062",
-      "title": "Product Manager",
-      "company": "Zoca",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://app.pyjamahr.com/careers?company=ZOCAAI+Technologies+Private+Limited&job_id=424467&company_uuid=6FFECB46A0&utm_source=DIRECT&source=DIRECT&isHeaderVisible=true",
-      "source": "VC board (Accel portfolio)",
-      "queuedOn": "2026-11-04"
-    },
-    {
       "id": "workday-target-/job/L4-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Product-Manager_R0000475834",
       "title": "Product Manager",
       "company": "Target India",
@@ -3616,6 +3607,15 @@
       "location": "Hyderabad, India",
       "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8485059",
       "source": "Greenhouse (Deliveroo)",
+      "queuedOn": "2026-12-18"
+    },
+    {
+      "id": "amazon-10629187",
+      "title": "Senior Product Manager - Tech, Verification Services",
+      "company": "Amazon",
+      "location": "Bengaluru, Karnataka, IND",
+      "url": "https://www.amazon.jobs/en/jobs/10629187/senior-product-manager-tech-verification-services",
+      "source": "Amazon careers",
       "queuedOn": "2026-12-18"
     }
   ],
