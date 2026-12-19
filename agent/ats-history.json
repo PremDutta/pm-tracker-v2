@@ -3060,7 +3060,7 @@
           "eng": 452
         },
         "2026-12-19": {
-          "total": 908,
+          "total": 907,
           "eng": 457
         }
       },
@@ -6000,10 +6000,6 @@
     },
     "Cisco": {
       "daily": {
-        "2026-11-18": {
-          "total": 9,
-          "eng": 5
-        },
         "2026-11-19": {
           "total": 10,
           "eng": 5
@@ -6101,6 +6097,10 @@
           "eng": 6
         },
         "2026-12-18": {
+          "total": 14,
+          "eng": 6
+        },
+        "2026-12-19": {
           "total": 14,
           "eng": 6
         }
@@ -8268,10 +8268,6 @@
     },
     "Lowe's India": {
       "daily": {
-        "2026-11-18": {
-          "total": 11,
-          "eng": 2
-        },
         "2026-11-19": {
           "total": 12,
           "eng": 2
@@ -8377,6 +8373,10 @@
           "eng": 4
         },
         "2026-12-18": {
+          "total": 7,
+          "eng": 2
+        },
+        "2026-12-19": {
           "total": 7,
           "eng": 2
         }
@@ -8532,10 +8532,6 @@
     },
     "Adobe": {
       "daily": {
-        "2026-11-18": {
-          "total": 43,
-          "eng": 14
-        },
         "2026-11-19": {
           "total": 44,
           "eng": 14
@@ -8640,6 +8636,10 @@
           "eng": 22
         },
         "2026-12-18": {
+          "total": 58,
+          "eng": 22
+        },
+        "2026-12-19": {
           "total": 58,
           "eng": 22
         }
@@ -14234,46 +14234,6 @@
     },
     "Visa": {
       "daily": {
-        "2026-11-09": {
-          "total": 83,
-          "eng": 46
-        },
-        "2026-11-10": {
-          "total": 82,
-          "eng": 46
-        },
-        "2026-11-11": {
-          "total": 76,
-          "eng": 44
-        },
-        "2026-11-12": {
-          "total": 78,
-          "eng": 47
-        },
-        "2026-11-13": {
-          "total": 77,
-          "eng": 45
-        },
-        "2026-11-14": {
-          "total": 77,
-          "eng": 44
-        },
-        "2026-11-15": {
-          "total": 77,
-          "eng": 44
-        },
-        "2026-11-16": {
-          "total": 79,
-          "eng": 46
-        },
-        "2026-11-17": {
-          "total": 78,
-          "eng": 44
-        },
-        "2026-11-18": {
-          "total": 77,
-          "eng": 42
-        },
         "2026-11-19": {
           "total": 79,
           "eng": 43
@@ -14333,6 +14293,10 @@
         "2026-12-09": {
           "total": 73,
           "eng": 45
+        },
+        "2026-12-19": {
+          "total": 76,
+          "eng": 45
         }
       },
       "pm": {
@@ -14361,7 +14325,7 @@
             "workday-visa-/job/IN---Bengaluru-India/Sr-Product-Manager_REF090064W-1",
             "workday-visa-/job/IN---Bengaluru-India/Sr-Product-Manager_REF090037W-1"
           ],
-          "lastSeen": "2026-12-09"
+          "lastSeen": "2026-12-19"
         },
         "technical product manager": {
           "ids": [
@@ -14381,19 +14345,25 @@
           "ids": [
             "workday-visa-/job/IN---Bengaluru-India/Senior-Product-Manager--Cyber-Product-Management_REF085004W"
           ],
-          "lastSeen": "2026-12-09"
+          "lastSeen": "2026-12-19"
         },
         "sr consultant technical product management": {
           "ids": [
             "workday-visa-/job/IN---Bengaluru-India/Sr-Consultant--Technical-Product-Management--8-to-12-years--Card-Issuance-_REF090961W"
           ],
-          "lastSeen": "2026-12-09"
+          "lastSeen": "2026-12-19"
         },
         "manager product management ai ml generative ai platforms": {
           "ids": [
             "workday-visa-/job/IN---Bengaluru-India/Manager--Product-Management---AI-ML---Generative-AI-Platforms_REF091152W-1"
           ],
-          "lastSeen": "2026-12-09"
+          "lastSeen": "2026-12-19"
+        },
+        "senior product manager": {
+          "ids": [
+            "workday-visa-/job/IN---Bengaluru-India/Senior-Product-Manager_REF091694W"
+          ],
+          "lastSeen": "2026-12-19"
         }
       }
     },
@@ -17242,10 +17212,6 @@
     },
     "Autodesk": {
       "daily": {
-        "2026-11-18": {
-          "total": 1,
-          "eng": 1
-        },
         "2026-11-19": {
           "total": 0,
           "eng": 0
@@ -17347,6 +17313,10 @@
           "eng": 0
         },
         "2026-12-18": {
+          "total": 0,
+          "eng": 0
+        },
+        "2026-12-19": {
           "total": 0,
           "eng": 0
         }
@@ -18796,22 +18766,6 @@
     },
     "Motorola Solutions": {
       "daily": {
-        "2026-11-15": {
-          "total": 66,
-          "eng": 29
-        },
-        "2026-11-16": {
-          "total": 70,
-          "eng": 31
-        },
-        "2026-11-17": {
-          "total": 70,
-          "eng": 30
-        },
-        "2026-11-18": {
-          "total": 69,
-          "eng": 30
-        },
         "2026-11-19": {
           "total": 69,
           "eng": 30
@@ -18879,6 +18833,10 @@
         "2026-12-15": {
           "total": 62,
           "eng": 35
+        },
+        "2026-12-19": {
+          "total": 66,
+          "eng": 38
         }
       },
       "pm": {
@@ -18914,7 +18872,7 @@
           "ids": [
             "workday-motorolasolutions-/job/Bangalore-India/Technical-Product-Manager_R68278"
           ],
-          "lastSeen": "2026-12-15"
+          "lastSeen": "2026-12-19"
         },
         "technical product manager sensing solutions": {
           "ids": [
@@ -18928,49 +18886,49 @@
             "workday-motorolasolutions-/job/Bangalore-offsite-India/Oracle-Incentive-Compensation-Product-Owner_R69610",
             "workday-motorolasolutions-/job/Bangalore-offsite-India/Oracle-Incentive-Compensation-Product-Owner_R70485-1"
           ],
-          "lastSeen": "2026-12-15"
+          "lastSeen": "2026-12-19"
         },
         "director of product management electronic warfare": {
           "ids": [
             "workday-motorolasolutions-/job/Irvine-CA/Director-of-Product-Management---Electronic-Warfare--EW-_R70522"
           ],
-          "lastSeen": "2026-12-15"
+          "lastSeen": "2026-12-19"
         },
         "director of product management software spectrum dominance": {
           "ids": [
             "workday-motorolasolutions-/job/Irvine-CA/Director-of-Product-Management---Software---Spectrum-Dominance_R70527"
           ],
-          "lastSeen": "2026-12-15"
+          "lastSeen": "2026-12-19"
         },
         "director of product management tactical communications integrated solutions": {
           "ids": [
             "workday-motorolasolutions-/job/Irvine-CA/Director-of-Product-Management---Tactical-Communications---Integrated-Solutions_R70525"
           ],
-          "lastSeen": "2026-12-15"
+          "lastSeen": "2026-12-19"
         },
         "technical product manager sensing integrated solutions": {
           "ids": [
             "workday-motorolasolutions-/job/Irvine-CA/Technical-Product-Manager---Sensing-Integrated-Solutions_R70947"
           ],
-          "lastSeen": "2026-12-15"
+          "lastSeen": "2026-12-19"
         },
         "technical product manager electronic warfare sensing solutions": {
           "ids": [
             "workday-motorolasolutions-/job/Irvine-CA/Technical-Product-Manager---Electronic-Warfare--EW----Sensing-Solutions_R70946"
           ],
-          "lastSeen": "2026-12-15"
+          "lastSeen": "2026-12-19"
         },
         "technical product manager integrated solutions": {
           "ids": [
             "workday-motorolasolutions-/job/Irvine-CA/Technical-Product-Manager---Integrated-Solutions_R71076"
           ],
-          "lastSeen": "2026-12-15"
+          "lastSeen": "2026-12-19"
         },
         "technical product manager spectrum dominance": {
           "ids": [
             "workday-motorolasolutions-/job/Irvine-CA/Technical-Product-Manager---Spectrum-Dominance_R71078"
           ],
-          "lastSeen": "2026-12-15"
+          "lastSeen": "2026-12-19"
         }
       }
     },
@@ -21815,10 +21773,6 @@
     },
     "Zendesk": {
       "daily": {
-        "2026-11-18": {
-          "total": 19,
-          "eng": 7
-        },
         "2026-11-19": {
           "total": 19,
           "eng": 7
@@ -21918,6 +21872,10 @@
         "2026-12-18": {
           "total": 13,
           "eng": 3
+        },
+        "2026-12-19": {
+          "total": 14,
+          "eng": 4
         }
       },
       "pm": {
@@ -21925,7 +21883,7 @@
           "ids": [
             "workday-zendesk-/job/Pune-India/Senior-Product-Manager_R33982"
           ],
-          "lastSeen": "2026-12-18"
+          "lastSeen": "2026-12-19"
         }
       }
     },
@@ -22650,7 +22608,7 @@
           "eng": 17
         },
         "2026-12-19": {
-          "total": 102,
+          "total": 105,
           "eng": 17
         }
       },
@@ -24210,7 +24168,7 @@
           "eng": 2
         },
         "2026-12-19": {
-          "total": 42,
+          "total": 41,
           "eng": 2
         }
       },
@@ -27525,7 +27483,8 @@
         },
         "product manager web3 security and risk control": {
           "ids": [
-            "greenhouse-okx-8233840003"
+            "greenhouse-okx-8233840003",
+            "greenhouse-okx-8200181003"
           ],
           "lastSeen": "2026-12-19"
         },
@@ -27544,7 +27503,7 @@
           "eng": 37
         },
         "2026-12-19": {
-          "total": 301,
+          "total": 299,
           "eng": 37
         }
       },
