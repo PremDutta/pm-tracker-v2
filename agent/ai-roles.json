@@ -1,34 +1,12 @@
 {
   "roles": [
     {
-      "id": "vc-peakxv-59397",
-      "title": "Product Manager - AI and Agentic",
-      "company": "Brightmoney",
-      "location": "Bangalore Division, Karnataka, India",
-      "url": "https://careers.kula.ai/brightmoney/59397",
-      "source": "VC board (Peak XV portfolio)",
-      "level": "pm",
-      "aiMatch": "title",
-      "firstSeen": "2026-12-19"
-    },
-    {
-      "id": "vc-peakxv-70725",
-      "title": "Senior Product Manager -Agentic Claims",
-      "company": "Plum HQ",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://careers.kula.ai/plumhq/70725",
-      "source": "VC board (Peak XV portfolio)",
-      "level": "senior",
-      "aiMatch": "title",
-      "firstSeen": "2026-12-19"
-    },
-    {
-      "id": "vc-peakxv-4750360005",
+      "id": "vc-lightspeed-4750360005",
       "title": "Product Manager II - AI",
       "company": "Razorpay",
       "location": "Bengaluru",
       "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4750360005",
-      "source": "VC board (Peak XV portfolio)",
+      "source": "VC board (Lightspeed portfolio)",
       "level": "pm",
       "aiMatch": "title",
       "firstSeen": "2026-12-19"
@@ -41,17 +19,6 @@
       "url": "https://jobs.lever.co/paytm/a1579930-8f2d-4046-bc7c-067a97ca8d11",
       "source": "Lever (Paytm)",
       "level": "pm",
-      "aiMatch": "title",
-      "firstSeen": "2026-12-18"
-    },
-    {
-      "id": "eightfold-qualcomm.com-446721996687",
-      "title": "Staff Product Manager - Smartphones and AI",
-      "company": "Qualcomm",
-      "location": "Hyderabad, Telangāna, India",
-      "url": "https://careers.qualcomm.com/careers/job/446721996687",
-      "source": "Qualcomm careers",
-      "level": "group",
       "aiMatch": "title",
       "firstSeen": "2026-12-18"
     },
@@ -497,12 +464,12 @@
     },
     {
       "id": "rippling-rippling-1b2bd0fa-cfd3-4774-8c8f-7c00685f3476",
-      "title": "Product Manager(Analytics Team)",
+      "title": "Lead Product Manager(Data Cloud Team)",
       "company": "Rippling",
       "location": "Bangalore, India",
       "url": "https://ats.rippling.com/rippling/jobs/1b2bd0fa-cfd3-4774-8c8f-7c00685f3476",
       "source": "Rippling (Rippling)",
-      "level": "pm",
+      "level": "group",
       "aiMatch": "company",
       "firstSeen": "2026-10-15"
     },

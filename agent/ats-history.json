@@ -372,7 +372,7 @@
           "eng": 291
         },
         "2026-12-19": {
-          "total": 727,
+          "total": 726,
           "eng": 292
         }
       },
@@ -993,7 +993,7 @@
           "eng": 40
         },
         "2026-12-19": {
-          "total": 134,
+          "total": 135,
           "eng": 42
         }
       },
@@ -2256,7 +2256,7 @@
           "eng": 34
         },
         "2026-12-19": {
-          "total": 88,
+          "total": 87,
           "eng": 34
         }
       },
@@ -3346,7 +3346,7 @@
           "eng": 38
         },
         "2026-12-19": {
-          "total": 179,
+          "total": 183,
           "eng": 38
         }
       },
@@ -9264,18 +9264,6 @@
     },
     "JPMorgan Chase": {
       "daily": {
-        "2026-11-16": {
-          "total": 100,
-          "eng": 30
-        },
-        "2026-11-17": {
-          "total": 100,
-          "eng": 35
-        },
-        "2026-11-18": {
-          "total": 100,
-          "eng": 38
-        },
         "2026-11-19": {
           "total": 100,
           "eng": 36
@@ -9387,6 +9375,10 @@
         "2026-12-16": {
           "total": 100,
           "eng": 36
+        },
+        "2026-12-19": {
+          "total": 100,
+          "eng": 38
         }
       },
       "pm": {
@@ -9469,7 +9461,7 @@
             "oracle-jpmc.fa.oraclecloud.com-210808168",
             "oracle-jpmc.fa.oraclecloud.com-210816523"
           ],
-          "lastSeen": "2026-12-16"
+          "lastSeen": "2026-12-19"
         },
         "technical product manager etl data reporting sql": {
           "ids": [
@@ -9531,7 +9523,7 @@
           "ids": [
             "oracle-jpmc.fa.oraclecloud.com-210800065"
           ],
-          "lastSeen": "2026-12-16"
+          "lastSeen": "2026-12-19"
         },
         "product manager commercial card product": {
           "ids": [
@@ -13065,10 +13057,6 @@
     },
     "Uniphore": {
       "daily": {
-        "2026-11-18": {
-          "total": 2,
-          "eng": 1
-        },
         "2026-11-19": {
           "total": 2,
           "eng": 1
@@ -13184,6 +13172,10 @@
         "2026-12-18": {
           "total": 3,
           "eng": 2
+        },
+        "2026-12-19": {
+          "total": 3,
+          "eng": 2
         }
       },
       "pm": {
@@ -13191,7 +13183,7 @@
           "ids": [
             "workday-uniphore-/job/India---Bangalore/VP--Product-Engineering_JR101126"
           ],
-          "lastSeen": "2026-12-18"
+          "lastSeen": "2026-12-19"
         }
       }
     },
@@ -13391,7 +13383,7 @@
           "eng": 28
         },
         "2026-12-19": {
-          "total": 90,
+          "total": 89,
           "eng": 28
         }
       },
@@ -16475,7 +16467,7 @@
           "eng": 459
         },
         "2026-12-19": {
-          "total": 746,
+          "total": 745,
           "eng": 458
         }
       },
@@ -20258,7 +20250,8 @@
           "ids": [
             "rippling-rippling-1b2bd0fa-cfd3-4774-8c8f-7c00685f3476"
           ],
-          "lastSeen": "2026-12-19"
+          "lastSeen": "2026-12-19",
+          "closedOn": "2026-12-19"
         },
         "lead product manager": {
           "ids": [

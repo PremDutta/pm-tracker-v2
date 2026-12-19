@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "vc-peakxv-4727236005",
-      "title": "Staff Product Manager",
-      "company": "Razorpay",
-      "location": "Bengaluru",
-      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4727236005",
-      "source": "VC board (Peak XV portfolio)",
-      "queuedOn": "2026-11-05"
-    },
-    {
       "id": "greenhouse-glance-8337703",
       "title": "Senior Product Manager - Glance TV - GTM",
       "company": "Glance",
@@ -3614,6 +3605,15 @@
       "location": "India, Karnataka, Bangalore",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557135771",
       "source": "Microsoft careers",
+      "queuedOn": "2026-12-19"
+    },
+    {
+      "id": "greenhouse-xendit-7992374003",
+      "title": "Product Manager - Developer Experience",
+      "company": "Xendit",
+      "location": "Bangkok, Thailand; India; Kuala Lumpur, Malaysia; Manila, Philippines; Singapore, Singapore",
+      "url": "https://job-boards.greenhouse.io/xendit/jobs/7992374003",
+      "source": "Greenhouse (Xendit)",
       "queuedOn": "2026-12-19"
     }
   ],

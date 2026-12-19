@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-19T04:07:32.953Z",
+  "scannedAt": "2026-12-19T08:17:33.081Z",
   "roles": {
     "Amazon": [
       {
@@ -901,22 +901,6 @@
     ],
     "Microsoft": [
       {
-        "id": "eightfold-microsoft.com-1970393557073389",
-        "title": "Principal Product Manager",
-        "location": "India, Karnataka, Bangalore",
-        "url": "https://apply.careers.microsoft.com/careers/job/1970393557073389",
-        "level": "group",
-        "firstSeen": "2026-11-20"
-      },
-      {
-        "id": "eightfold-microsoft.com-1970393557038797",
-        "title": "Principal Product Manager",
-        "location": "India, Telangana, Hyderabad; India, Karnataka, Bangalore",
-        "url": "https://apply.careers.microsoft.com/careers/job/1970393557038797",
-        "level": "group",
-        "firstSeen": "2026-11-18"
-      },
-      {
         "id": "eightfold-microsoft.com-1970393557040068",
         "title": "Principal Product Manager",
         "location": "India, Telangana, Hyderabad",
@@ -933,12 +917,36 @@
         "firstSeen": "2026-11-27"
       },
       {
+        "id": "eightfold-microsoft.com-1970393557073389",
+        "title": "Principal Product Manager",
+        "location": "India, Karnataka, Bangalore",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557073389",
+        "level": "group",
+        "firstSeen": "2026-11-20"
+      },
+      {
+        "id": "eightfold-microsoft.com-1970393557038797",
+        "title": "Principal Product Manager",
+        "location": "India, Telangana, Hyderabad; India, Karnataka, Bangalore",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557038797",
+        "level": "group",
+        "firstSeen": "2026-11-18"
+      },
+      {
         "id": "eightfold-microsoft.com-1970393557131477",
         "title": "Senior Product Manager",
         "location": "India, Telangana, Hyderabad",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557131477",
         "level": "senior",
         "firstSeen": "2026-12-11"
+      },
+      {
+        "id": "eightfold-microsoft.com-1970393557138472",
+        "title": "Senior Product Manager",
+        "location": "India, Telangana, Hyderabad",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557138472",
+        "level": "senior",
+        "firstSeen": "2026-12-16"
       },
       {
         "id": "eightfold-microsoft.com-1970393557075027",
@@ -955,14 +963,6 @@
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557040071",
         "level": "senior",
         "firstSeen": "2026-12-03"
-      },
-      {
-        "id": "eightfold-microsoft.com-1970393557138472",
-        "title": "Senior Product Manager",
-        "location": "India, Telangana, Hyderabad",
-        "url": "https://apply.careers.microsoft.com/careers/job/1970393557138472",
-        "level": "senior",
-        "firstSeen": "2026-12-16"
       },
       {
         "id": "eightfold-microsoft.com-1970393557135771",
@@ -1525,6 +1525,14 @@
         "firstSeen": "2026-12-08"
       },
       {
+        "id": "rippling-rippling-1b2bd0fa-cfd3-4774-8c8f-7c00685f3476",
+        "title": "Lead Product Manager(Data Cloud Team)",
+        "location": "Bangalore, India",
+        "url": "https://ats.rippling.com/rippling/jobs/1b2bd0fa-cfd3-4774-8c8f-7c00685f3476",
+        "level": "group",
+        "firstSeen": "2026-10-15"
+      },
+      {
         "id": "rippling-rippling-70d801ae-7d24-4f88-9987-d7702ec0c674",
         "title": "Product Lead, Benefits Marketplace",
         "location": "Bangalore, India",
@@ -1563,14 +1571,6 @@
         "url": "https://ats.rippling.com/rippling/jobs/76af5c78-5db5-4104-8916-f3f216f1a607",
         "level": "group",
         "firstSeen": "2026-10-10"
-      },
-      {
-        "id": "rippling-rippling-1b2bd0fa-cfd3-4774-8c8f-7c00685f3476",
-        "title": "Product Manager(Analytics Team)",
-        "location": "Bangalore, India",
-        "url": "https://ats.rippling.com/rippling/jobs/1b2bd0fa-cfd3-4774-8c8f-7c00685f3476",
-        "level": "pm",
-        "firstSeen": "2026-10-15"
       }
     ],
     "Rubrik": [
@@ -1714,6 +1714,14 @@
       }
     ],
     "Xendit": [
+      {
+        "id": "greenhouse-xendit-7992374003",
+        "title": "Product Manager - Developer Experience",
+        "location": "Bangkok, Thailand; India; Kuala Lumpur, Malaysia; Manila, Philippines; Singapore, Singapore",
+        "url": "https://job-boards.greenhouse.io/xendit/jobs/7992374003",
+        "level": "pm",
+        "firstSeen": "2026-12-19"
+      },
       {
         "id": "greenhouse-xendit-8204620003",
         "title": "Senior Product Manager - Cards",
@@ -1940,7 +1948,7 @@
     "Icertis": "2026-12-19",
     "InMobi": "2026-12-19",
     "Innovaccer": "2026-12-19",
-    "JPMorgan Chase": "2026-12-16",
+    "JPMorgan Chase": "2026-12-19",
     "Karat": "2026-12-19",
     "KPMG India": "2026-12-19",
     "Lean Technologies": "2026-12-19",
@@ -2024,7 +2032,7 @@
     "Thunes": "2026-12-19",
     "TravClan": "2026-12-19",
     "UiPath": "2026-12-19",
-    "Uniphore": "2026-12-18",
+    "Uniphore": "2026-12-19",
     "Vedantu": "2026-12-19",
     "Verse Innovation (Dailyhunt/Josh)": "2026-12-19",
     "Visa": "2026-12-09",
