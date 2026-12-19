@@ -1,6 +1,39 @@
 {
   "roles": [
     {
+      "id": "vc-peakxv-59397",
+      "title": "Product Manager - AI and Agentic",
+      "company": "Brightmoney",
+      "location": "Bangalore Division, Karnataka, India",
+      "url": "https://careers.kula.ai/brightmoney/59397",
+      "source": "VC board (Peak XV portfolio)",
+      "level": "pm",
+      "aiMatch": "title",
+      "firstSeen": "2026-12-19"
+    },
+    {
+      "id": "vc-peakxv-70725",
+      "title": "Senior Product Manager -Agentic Claims",
+      "company": "Plum HQ",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://careers.kula.ai/plumhq/70725",
+      "source": "VC board (Peak XV portfolio)",
+      "level": "senior",
+      "aiMatch": "title",
+      "firstSeen": "2026-12-19"
+    },
+    {
+      "id": "vc-peakxv-4750360005",
+      "title": "Product Manager II - AI",
+      "company": "Razorpay",
+      "location": "Bengaluru",
+      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4750360005",
+      "source": "VC board (Peak XV portfolio)",
+      "level": "pm",
+      "aiMatch": "title",
+      "firstSeen": "2026-12-19"
+    },
+    {
       "id": "lever-paytm-a1579930-8f2d-4046-bc7c-067a97ca8d11",
       "title": "Product Management - AI Product",
       "company": "Paytm",
@@ -19,17 +52,6 @@
       "url": "https://careers.qualcomm.com/careers/job/446721996687",
       "source": "Qualcomm careers",
       "level": "group",
-      "aiMatch": "title",
-      "firstSeen": "2026-12-18"
-    },
-    {
-      "id": "vc-lightspeed-4750360005",
-      "title": "Product Manager II - AI",
-      "company": "Razorpay",
-      "location": "Bengaluru",
-      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4750360005",
-      "source": "VC board (Lightspeed portfolio)",
-      "level": "pm",
       "aiMatch": "title",
       "firstSeen": "2026-12-18"
     },

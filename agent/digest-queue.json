@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "workday-target-/job/BangaloreIndia/Product-Manager---Customer-Data-Platform_R0000479703",
-      "title": "Product Manager - Customer Data Platform",
-      "company": "Target India",
-      "location": "Bangalore,India",
-      "url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/BangaloreIndia/Product-Manager---Customer-Data-Platform_R0000479703",
-      "source": "Workday (Target India)",
-      "queuedOn": "2026-11-05"
-    },
-    {
       "id": "vc-peakxv-4727236005",
       "title": "Staff Product Manager",
       "company": "Razorpay",
@@ -3615,33 +3606,18 @@
       "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4762435005",
       "source": "VC board (Lightspeed portfolio)",
       "queuedOn": "2026-12-19"
+    },
+    {
+      "id": "eightfold-microsoft.com-1970393557135771",
+      "title": "Sr Product Manager",
+      "company": "Microsoft",
+      "location": "India, Karnataka, Bangalore",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557135771",
+      "source": "Microsoft careers",
+      "queuedOn": "2026-12-19"
     }
   ],
   "signals": [
-    {
-      "type": "eng_spike",
-      "company": "Talabat (Delivery Hero)",
-      "date": "2026-11-20",
-      "detail": "11 engineering openings vs a usual 6"
-    },
-    {
-      "type": "reopened",
-      "company": "Adyen",
-      "date": "2026-11-20",
-      "title": "Senior Product Manager, Capital",
-      "url": "https://job-boards.greenhouse.io/adyen/jobs/8303418",
-      "id": "greenhouse-adyen-8303418",
-      "detail": "closed 2026-10-30, reposted today"
-    },
-    {
-      "type": "reopened",
-      "company": "ServiceNow",
-      "date": "2026-11-20",
-      "title": "Inbound Product Manager",
-      "url": "https://jobs.smartrecruiters.com/ServiceNow/744000162818530",
-      "id": "smartrecruiters-ServiceNow-744000162818530",
-      "detail": "closed 2026-11-18, reposted today"
-    },
     {
       "type": "eng_spike",
       "company": "Skyroot Aerospace",
@@ -4343,6 +4319,27 @@
       "url": "https://jobs.smartrecruiters.com/SWIGGY/6000000001662744",
       "id": "smartrecruiters-swiggy-6000000001662744",
       "detail": "closed 2026-12-03, reposted today"
+    },
+    {
+      "type": "eng_spike",
+      "company": "Presight",
+      "date": "2026-12-19",
+      "detail": "12 engineering openings vs a usual 1"
+    },
+    {
+      "type": "eng_spike",
+      "company": "PayPal",
+      "date": "2026-12-19",
+      "detail": "9 engineering openings vs a usual 3"
+    },
+    {
+      "type": "reopened",
+      "company": "Microsoft",
+      "date": "2026-12-19",
+      "title": "Sr Product Manager",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557135771",
+      "id": "eightfold-microsoft.com-1970393557135771",
+      "detail": "closed 2026-12-17, reposted today"
     }
   ],
   "reminders": {}

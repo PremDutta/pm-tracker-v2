@@ -1,6 +1,27 @@
 {
   "signals": [
     {
+      "type": "reopened",
+      "company": "Microsoft",
+      "date": "2026-12-19",
+      "title": "Sr Product Manager",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557135771",
+      "id": "eightfold-microsoft.com-1970393557135771",
+      "detail": "closed 2026-12-17, reposted today"
+    },
+    {
+      "type": "eng_spike",
+      "company": "PayPal",
+      "date": "2026-12-19",
+      "detail": "9 engineering openings vs a usual 3"
+    },
+    {
+      "type": "eng_spike",
+      "company": "Presight",
+      "date": "2026-12-19",
+      "detail": "12 engineering openings vs a usual 1"
+    },
+    {
       "type": "funding",
       "company": "logistics co Prozo",
       "title": "L Catterton leads Rs 330 Cr funding round in logistics co Prozo",
@@ -1802,86 +1823,6 @@
       "url": "https://entrackr.com/snippets/dialysis-care-provider-vituscare-raises-3-mn-in-series-b-round-12822578",
       "date": "2026-11-19",
       "detail": "via Entrackr"
-    },
-    {
-      "type": "funding",
-      "company": "Botsync",
-      "title": "IvyCap Ventures leads $11 Mn Series B round in robotics company Botsync",
-      "url": "https://entrackr.com/news/ivycap-ventures-leads-11-mn-series-b-round-in-robotics-company-botsync-12819998",
-      "date": "2026-11-18",
-      "detail": "via Entrackr"
-    },
-    {
-      "type": "funding",
-      "company": "Fatehpuria Hygiene",
-      "title": "Fatehpuria Hygiene raises Rs 100 Cr in maiden equity round led by Madhu Kela",
-      "url": "https://entrackr.com/news/fatehpuria-hygiene-raises-rs-100-cr-in-maiden-equity-round-led-by-madhu-kela-12819616",
-      "date": "2026-11-18",
-      "detail": "via Entrackr"
-    },
-    {
-      "type": "funding",
-      "company": "Henfruit",
-      "title": "Egg brand Henfruit raises $15 Mn from Lok Capital, DSG and RPSG Capital",
-      "url": "https://entrackr.com/news/egg-brand-henfruit-raises-15-mn-from-lok-capital-dsg-and-rpsg-capital-12818932",
-      "date": "2026-11-18",
-      "detail": "via Entrackr"
-    },
-    {
-      "type": "funding",
-      "company": "Humyn Labs",
-      "title": "Physical AI startup Humyn Labs raises $47 Mn in equity and debt",
-      "url": "https://entrackr.com/news/physical-ai-startup-humyn-labs-raises-47-mn-in-equity-and-debt-12820886",
-      "date": "2026-11-18",
-      "detail": "via Entrackr"
-    },
-    {
-      "type": "funding",
-      "company": "Recove Ventures",
-      "title": "Circular economy startup Recove Ventures raises Rs 56.25 Cr through equity and debt",
-      "url": "https://entrackr.com/snippets/circular-economy-startup-recove-ventures-raises-rs-5625-cr-through-equity-and-debt-12818941",
-      "date": "2026-11-18",
-      "detail": "via Entrackr"
-    },
-    {
-      "type": "funding",
-      "company": "Recove Ventures",
-      "title": "Circular economy company Recove Ventures raises Rs 56.25 Cr",
-      "url": "https://yourstory.com/2026/11/circular-economy-company-recove-ventures-raises-rs-56-crore",
-      "date": "2026-11-18",
-      "detail": "via YourStory"
-    },
-    {
-      "type": "reopened",
-      "company": "ServiceNow",
-      "date": "2026-11-18",
-      "title": "Technical Product Manager, Legal AI and Platforms ",
-      "url": "https://jobs.smartrecruiters.com/ServiceNow/744000162182430",
-      "id": "smartrecruiters-ServiceNow-744000162182430",
-      "detail": "closed 2026-11-06, reposted today"
-    },
-    {
-      "type": "reopened",
-      "company": "ServiceNow",
-      "date": "2026-11-18",
-      "title": "Senior Staff Inbound Product Manager",
-      "url": "https://jobs.smartrecruiters.com/ServiceNow/744000162408099",
-      "id": "smartrecruiters-ServiceNow-744000162408099",
-      "detail": "closed 2026-10-23, reposted today"
-    },
-    {
-      "type": "eng_spike",
-      "company": "Skyroot Aerospace",
-      "date": "2026-11-18",
-      "detail": "17 engineering openings vs a usual 5"
-    },
-    {
-      "type": "funding",
-      "company": "Soket AI",
-      "title": "Soket AI Raises $4 Mn From Bajaj Finserv To Expand Its AI Model Horizon",
-      "url": "https://inc42.com/buzz/soket-ai-raises-4-mn-from-bajaj-finserv-to-expand-its-ai-model-horizon/",
-      "date": "2026-11-18",
-      "detail": "via Inc42"
     }
   ]
 }
