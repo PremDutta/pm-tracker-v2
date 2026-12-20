@@ -3621,18 +3621,6 @@
     {
       "type": "eng_spike",
       "company": "Skyroot Aerospace",
-      "date": "2026-11-21",
-      "detail": "17 engineering openings vs a usual 5"
-    },
-    {
-      "type": "eng_spike",
-      "company": "Skyroot Aerospace",
-      "date": "2026-11-22",
-      "detail": "17 engineering openings vs a usual 5"
-    },
-    {
-      "type": "eng_spike",
-      "company": "Skyroot Aerospace",
       "date": "2026-11-23",
       "detail": "17 engineering openings vs a usual 5"
     },
@@ -4340,6 +4328,18 @@
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557135771",
       "id": "eightfold-microsoft.com-1970393557135771",
       "detail": "closed 2026-12-17, reposted today"
+    },
+    {
+      "type": "eng_spike",
+      "company": "Presight",
+      "date": "2026-12-20",
+      "detail": "12 engineering openings vs a usual 1"
+    },
+    {
+      "type": "eng_spike",
+      "company": "PayPal",
+      "date": "2026-12-20",
+      "detail": "9 engineering openings vs a usual 3"
     }
   ],
   "reminders": {}
