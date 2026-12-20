@@ -372,7 +372,7 @@
           "eng": 292
         },
         "2026-12-20": {
-          "total": 727,
+          "total": 725,
           "eng": 293
         }
       },
@@ -6230,7 +6230,7 @@
           "eng": 4
         },
         "2026-12-20": {
-          "total": 77,
+          "total": 76,
           "eng": 4
         }
       },
@@ -6321,7 +6321,8 @@
           "ids": [
             "amazon-10498328"
           ],
-          "lastSeen": "2026-12-20"
+          "lastSeen": "2026-12-20",
+          "closedOn": "2026-12-20"
         },
         "principal product manager rbs growth": {
           "ids": [
@@ -8268,10 +8269,6 @@
     },
     "Lowe's India": {
       "daily": {
-        "2026-11-19": {
-          "total": 12,
-          "eng": 2
-        },
         "2026-11-20": {
           "total": 12,
           "eng": 2
@@ -8379,6 +8376,10 @@
         "2026-12-19": {
           "total": 7,
           "eng": 2
+        },
+        "2026-12-20": {
+          "total": 7,
+          "eng": 2
         }
       },
       "pm": {
@@ -8400,14 +8401,6 @@
     },
     "Fractal": {
       "daily": {
-        "2026-11-18": {
-          "total": 38,
-          "eng": 29
-        },
-        "2026-11-19": {
-          "total": 41,
-          "eng": 31
-        },
         "2026-11-20": {
           "total": 41,
           "eng": 31
@@ -8509,6 +8502,10 @@
           "eng": 32
         },
         "2026-12-18": {
+          "total": 47,
+          "eng": 32
+        },
+        "2026-12-20": {
           "total": 47,
           "eng": 32
         }
@@ -12083,14 +12080,6 @@
     },
     "Mastercard": {
       "daily": {
-        "2026-11-18": {
-          "total": 98,
-          "eng": 56
-        },
-        "2026-11-19": {
-          "total": 86,
-          "eng": 51
-        },
         "2026-11-20": {
           "total": 85,
           "eng": 51
@@ -12186,6 +12175,10 @@
         "2026-12-18": {
           "total": 46,
           "eng": 25
+        },
+        "2026-12-20": {
+          "total": 46,
+          "eng": 25
         }
       },
       "pm": {
@@ -12249,7 +12242,7 @@
           "ids": [
             "workday-mastercard-/job/Pune-India/Specialist-Product-Manager_R-290356"
           ],
-          "lastSeen": "2026-12-18"
+          "lastSeen": "2026-12-20"
         },
         "director product management technical ai transformation": {
           "ids": [
@@ -12311,7 +12304,7 @@
             "workday-mastercard-/job/Gurgaon-India/Lead-Product-Manager_R-292425-1",
             "workday-mastercard-/job/Pune-India/Lead-Product-Manager_R-292350"
           ],
-          "lastSeen": "2026-12-18"
+          "lastSeen": "2026-12-20"
         },
         "consumer credit analytics global product manager specialist": {
           "ids": [
@@ -12331,7 +12324,7 @@
           "ids": [
             "workday-mastercard-/job/Pune-India/Senior-Specialist-Product-Manager_R-290092"
           ],
-          "lastSeen": "2026-12-18"
+          "lastSeen": "2026-12-20"
         },
         "lead product manager 2": {
           "ids": [
@@ -12372,13 +12365,13 @@
           "ids": [
             "workday-mastercard-/job/Pune-India/Director--Product-Management_R-296398"
           ],
-          "lastSeen": "2026-12-18"
+          "lastSeen": "2026-12-20"
         },
         "director product management technical": {
           "ids": [
             "workday-mastercard-/job/Pune-India/Director---Agentic-AI-and-API--Product-Management-Technical_R-287016"
           ],
-          "lastSeen": "2026-12-18"
+          "lastSeen": "2026-12-20"
         }
       }
     },
@@ -17216,10 +17209,6 @@
     },
     "Autodesk": {
       "daily": {
-        "2026-11-19": {
-          "total": 0,
-          "eng": 0
-        },
         "2026-11-20": {
           "total": 0,
           "eng": 0
@@ -17321,6 +17310,10 @@
           "eng": 0
         },
         "2026-12-19": {
+          "total": 0,
+          "eng": 0
+        },
+        "2026-12-20": {
           "total": 0,
           "eng": 0
         }
@@ -21339,10 +21332,6 @@
     },
     "Sprinklr": {
       "daily": {
-        "2026-11-19": {
-          "total": 15,
-          "eng": 2
-        },
         "2026-11-20": {
           "total": 16,
           "eng": 2
@@ -21436,6 +21425,10 @@
           "eng": 2
         },
         "2026-12-19": {
+          "total": 17,
+          "eng": 2
+        },
+        "2026-12-20": {
           "total": 17,
           "eng": 2
         }
@@ -23997,7 +23990,7 @@
           "eng": 2
         },
         "2026-12-20": {
-          "total": 28,
+          "total": 26,
           "eng": 2
         }
       },
@@ -26845,7 +26838,7 @@
         },
         "2026-12-20": {
           "total": 100,
-          "eng": 21
+          "eng": 20
         }
       },
       "pm": {
@@ -27091,8 +27084,8 @@
           "eng": 63
         },
         "2026-12-20": {
-          "total": 171,
-          "eng": 63
+          "total": 170,
+          "eng": 62
         }
       },
       "pm": {
