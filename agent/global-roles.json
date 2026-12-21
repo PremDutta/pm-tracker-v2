@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-21T04:18:04.176Z",
+  "scannedAt": "2026-12-21T09:22:48.082Z",
   "roles": [
     {
       "id": "smartrecruiters-grab-744000168116878",
@@ -22,6 +22,32 @@
       "url": "https://jobs.smartrecruiters.com/Grab/744000168116309",
       "source": "SmartRecruiters (Grab)",
       "level": "group",
+      "regions": [
+        "apac"
+      ],
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "id": "greenhouse-okx-8239897003",
+      "title": "(Senior) Product Manager, Wallet as a Service (WaaS) - Enterprise Wallet",
+      "company": "OKX",
+      "location": "Singapore, Singapore",
+      "url": "https://job-boards.greenhouse.io/okx/jobs/8239897003",
+      "source": "Greenhouse (OKX)",
+      "level": "senior",
+      "regions": [
+        "singapore"
+      ],
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "id": "greenhouse-okx-8239882003",
+      "title": "(Senior) Product Manager, Wallet as a Service (WaaS) - Enterprise Wallet",
+      "company": "OKX",
+      "location": "Hong Kong, Hong Kong SAR",
+      "url": "https://job-boards.greenhouse.io/okx/jobs/8239882003",
+      "source": "Greenhouse (OKX)",
+      "level": "senior",
       "regions": [
         "apac"
       ],
@@ -1076,19 +1102,6 @@
       "firstSeen": "2026-12-18"
     },
     {
-      "id": "greenhouse-okx-8233831003",
-      "title": "(Senior) Product Manager, DEX Institution Trading",
-      "company": "OKX",
-      "location": "Hong Kong, Hong Kong SAR",
-      "url": "https://job-boards.greenhouse.io/okx/jobs/8233831003",
-      "source": "Greenhouse (OKX)",
-      "level": "senior",
-      "regions": [
-        "apac"
-      ],
-      "firstSeen": "2026-12-18"
-    },
-    {
       "id": "greenhouse-okx-8233835003",
       "title": "(Senior) Product Manager, DEX Institution Trading",
       "company": "OKX",
@@ -1098,6 +1111,19 @@
       "level": "senior",
       "regions": [
         "singapore"
+      ],
+      "firstSeen": "2026-12-18"
+    },
+    {
+      "id": "greenhouse-okx-8233831003",
+      "title": "(Senior) Product Manager, DEX Institution Trading",
+      "company": "OKX",
+      "location": "Hong Kong, Hong Kong SAR",
+      "url": "https://job-boards.greenhouse.io/okx/jobs/8233831003",
+      "source": "Greenhouse (OKX)",
+      "level": "senior",
+      "regions": [
+        "apac"
       ],
       "firstSeen": "2026-12-18"
     },
@@ -1128,19 +1154,6 @@
       "firstSeen": "2026-12-18"
     },
     {
-      "id": "greenhouse-okx-8234292003",
-      "title": "(Senior/Principal) Product Manager, Perp DEX Trading & API",
-      "company": "OKX",
-      "location": "Singapore, Singapore",
-      "url": "https://job-boards.greenhouse.io/okx/jobs/8234292003",
-      "source": "Greenhouse (OKX)",
-      "level": "group",
-      "regions": [
-        "singapore"
-      ],
-      "firstSeen": "2026-12-18"
-    },
-    {
       "id": "greenhouse-okx-8025867003",
       "title": "(Senior/Principal) Product Manager, Perp DEX Trading & API",
       "company": "OKX",
@@ -1150,6 +1163,19 @@
       "level": "group",
       "regions": [
         "apac"
+      ],
+      "firstSeen": "2026-12-18"
+    },
+    {
+      "id": "greenhouse-okx-8234292003",
+      "title": "(Senior/Principal) Product Manager, Perp DEX Trading & API",
+      "company": "OKX",
+      "location": "Singapore, Singapore",
+      "url": "https://job-boards.greenhouse.io/okx/jobs/8234292003",
+      "source": "Greenhouse (OKX)",
+      "level": "group",
+      "regions": [
+        "singapore"
       ],
       "firstSeen": "2026-12-18"
     },
@@ -1167,19 +1193,6 @@
       "firstSeen": "2026-12-18"
     },
     {
-      "id": "greenhouse-okx-7821266003",
-      "title": "Growth Product Manager, Listing Campaign",
-      "company": "OKX",
-      "location": "Hong Kong, Hong Kong SAR",
-      "url": "https://job-boards.greenhouse.io/okx/jobs/7821266003",
-      "source": "Greenhouse (OKX)",
-      "level": "pm",
-      "regions": [
-        "apac"
-      ],
-      "firstSeen": "2026-12-18"
-    },
-    {
       "id": "greenhouse-okx-7821265003",
       "title": "Growth Product Manager, Listing Campaign",
       "company": "OKX",
@@ -1189,6 +1202,19 @@
       "level": "pm",
       "regions": [
         "singapore"
+      ],
+      "firstSeen": "2026-12-18"
+    },
+    {
+      "id": "greenhouse-okx-7821266003",
+      "title": "Growth Product Manager, Listing Campaign",
+      "company": "OKX",
+      "location": "Hong Kong, Hong Kong SAR",
+      "url": "https://job-boards.greenhouse.io/okx/jobs/7821266003",
+      "source": "Greenhouse (OKX)",
+      "level": "pm",
+      "regions": [
+        "apac"
       ],
       "firstSeen": "2026-12-18"
     },
@@ -1403,19 +1429,6 @@
       "firstSeen": "2026-12-18"
     },
     {
-      "id": "greenhouse-okx-6656276003",
-      "title": "Product Director, VIP Products",
-      "company": "OKX",
-      "location": "Singapore, Singapore",
-      "url": "https://job-boards.greenhouse.io/okx/jobs/6656276003",
-      "source": "Greenhouse (OKX)",
-      "level": "leadership",
-      "regions": [
-        "singapore"
-      ],
-      "firstSeen": "2026-12-18"
-    },
-    {
       "id": "greenhouse-okx-6656277003",
       "title": "Product Director, VIP Products",
       "company": "OKX",
@@ -1429,15 +1442,15 @@
       "firstSeen": "2026-12-18"
     },
     {
-      "id": "greenhouse-okx-8009075003",
-      "title": "Product Lead, Growth Platform",
+      "id": "greenhouse-okx-6656276003",
+      "title": "Product Director, VIP Products",
       "company": "OKX",
-      "location": "Hong Kong, Hong Kong SAR",
-      "url": "https://job-boards.greenhouse.io/okx/jobs/8009075003",
+      "location": "Singapore, Singapore",
+      "url": "https://job-boards.greenhouse.io/okx/jobs/6656276003",
       "source": "Greenhouse (OKX)",
-      "level": "group",
+      "level": "leadership",
       "regions": [
-        "apac"
+        "singapore"
       ],
       "firstSeen": "2026-12-18"
     },
@@ -1451,6 +1464,19 @@
       "level": "group",
       "regions": [
         "singapore"
+      ],
+      "firstSeen": "2026-12-18"
+    },
+    {
+      "id": "greenhouse-okx-8009075003",
+      "title": "Product Lead, Growth Platform",
+      "company": "OKX",
+      "location": "Hong Kong, Hong Kong SAR",
+      "url": "https://job-boards.greenhouse.io/okx/jobs/8009075003",
+      "source": "Greenhouse (OKX)",
+      "level": "group",
+      "regions": [
+        "apac"
       ],
       "firstSeen": "2026-12-18"
     },
@@ -1559,19 +1585,6 @@
       "firstSeen": "2026-12-18"
     },
     {
-      "id": "greenhouse-okx-7738699003",
-      "title": "Product Manager / Director, Institutional Liquidity & Growth",
-      "company": "OKX",
-      "location": "Hong Kong, Hong Kong SAR",
-      "url": "https://job-boards.greenhouse.io/okx/jobs/7738699003",
-      "source": "Greenhouse (OKX)",
-      "level": "leadership",
-      "regions": [
-        "apac"
-      ],
-      "firstSeen": "2026-12-18"
-    },
-    {
       "id": "greenhouse-okx-7738698003",
       "title": "Product Manager / Director, Institutional Liquidity & Growth",
       "company": "OKX",
@@ -1581,6 +1594,19 @@
       "level": "leadership",
       "regions": [
         "singapore"
+      ],
+      "firstSeen": "2026-12-18"
+    },
+    {
+      "id": "greenhouse-okx-7738699003",
+      "title": "Product Manager / Director, Institutional Liquidity & Growth",
+      "company": "OKX",
+      "location": "Hong Kong, Hong Kong SAR",
+      "url": "https://job-boards.greenhouse.io/okx/jobs/7738699003",
+      "source": "Greenhouse (OKX)",
+      "level": "leadership",
+      "regions": [
+        "apac"
       ],
       "firstSeen": "2026-12-18"
     },
@@ -1899,19 +1925,6 @@
       "firstSeen": "2026-12-18"
     },
     {
-      "id": "greenhouse-okx-8010273003",
-      "title": "Senior Product Manager / Director, Trading Products",
-      "company": "OKX",
-      "location": "Singapore, Singapore",
-      "url": "https://job-boards.greenhouse.io/okx/jobs/8010273003",
-      "source": "Greenhouse (OKX)",
-      "level": "leadership",
-      "regions": [
-        "singapore"
-      ],
-      "firstSeen": "2026-12-18"
-    },
-    {
       "id": "greenhouse-okx-8010274003",
       "title": "Senior Product Manager / Director, Trading Products",
       "company": "OKX",
@@ -1921,6 +1934,19 @@
       "level": "leadership",
       "regions": [
         "apac"
+      ],
+      "firstSeen": "2026-12-18"
+    },
+    {
+      "id": "greenhouse-okx-8010273003",
+      "title": "Senior Product Manager / Director, Trading Products",
+      "company": "OKX",
+      "location": "Singapore, Singapore",
+      "url": "https://job-boards.greenhouse.io/okx/jobs/8010273003",
+      "source": "Greenhouse (OKX)",
+      "level": "leadership",
+      "regions": [
+        "singapore"
       ],
       "firstSeen": "2026-12-18"
     },
@@ -1964,19 +1990,6 @@
       "firstSeen": "2026-12-18"
     },
     {
-      "id": "greenhouse-okx-7985107003",
-      "title": "Senior Product Manager, Asset (Fund Movement, Deposit & Withdrawal)",
-      "company": "OKX",
-      "location": "Hong Kong, Hong Kong SAR",
-      "url": "https://job-boards.greenhouse.io/okx/jobs/7985107003",
-      "source": "Greenhouse (OKX)",
-      "level": "senior",
-      "regions": [
-        "apac"
-      ],
-      "firstSeen": "2026-12-18"
-    },
-    {
       "id": "greenhouse-okx-7985109003",
       "title": "Senior Product Manager, Asset (Fund Movement, Deposit & Withdrawal)",
       "company": "OKX",
@@ -1986,6 +1999,19 @@
       "level": "senior",
       "regions": [
         "singapore"
+      ],
+      "firstSeen": "2026-12-18"
+    },
+    {
+      "id": "greenhouse-okx-7985107003",
+      "title": "Senior Product Manager, Asset (Fund Movement, Deposit & Withdrawal)",
+      "company": "OKX",
+      "location": "Hong Kong, Hong Kong SAR",
+      "url": "https://job-boards.greenhouse.io/okx/jobs/7985107003",
+      "source": "Greenhouse (OKX)",
+      "level": "senior",
+      "regions": [
+        "apac"
       ],
       "firstSeen": "2026-12-18"
     },
@@ -2070,19 +2096,6 @@
       "firstSeen": "2026-12-18"
     },
     {
-      "id": "greenhouse-okx-7768054003",
-      "title": "Senior Product Manager, User Growth",
-      "company": "OKX",
-      "location": "Hong Kong, Hong Kong SAR",
-      "url": "https://job-boards.greenhouse.io/okx/jobs/7768054003",
-      "source": "Greenhouse (OKX)",
-      "level": "senior",
-      "regions": [
-        "apac"
-      ],
-      "firstSeen": "2026-12-18"
-    },
-    {
       "id": "greenhouse-okx-7768053003",
       "title": "Senior Product Manager, User Growth",
       "company": "OKX",
@@ -2092,6 +2105,19 @@
       "level": "senior",
       "regions": [
         "singapore"
+      ],
+      "firstSeen": "2026-12-18"
+    },
+    {
+      "id": "greenhouse-okx-7768054003",
+      "title": "Senior Product Manager, User Growth",
+      "company": "OKX",
+      "location": "Hong Kong, Hong Kong SAR",
+      "url": "https://job-boards.greenhouse.io/okx/jobs/7768054003",
+      "source": "Greenhouse (OKX)",
+      "level": "senior",
+      "regions": [
+        "apac"
       ],
       "firstSeen": "2026-12-18"
     },
@@ -2398,20 +2424,6 @@
       "firstSeen": "2026-12-15"
     },
     {
-      "id": "greenhouse-adyen-8476636",
-      "title": "Senior Product Manager - Risk Capabilities Engine",
-      "company": "Adyen",
-      "location": "Amsterdam",
-      "url": "https://job-boards.greenhouse.io/adyen/jobs/8476636",
-      "source": "Greenhouse (Adyen)",
-      "level": "senior",
-      "regions": [
-        "netherlands",
-        "europe"
-      ],
-      "firstSeen": "2026-12-14"
-    },
-    {
       "id": "greenhouse-anthropic-5504455008",
       "title": "Product Manager, Compute",
       "company": "Anthropic",
@@ -2419,19 +2431,6 @@
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5504455008",
       "source": "Greenhouse (Anthropic)",
       "level": "pm",
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-12-12"
-    },
-    {
-      "id": "greenhouse-mongodb-8398697",
-      "title": "Senior Product Manager, Analytics Engine",
-      "company": "MongoDB",
-      "location": "New York City; United States",
-      "url": "https://www.mongodb.com/careers/job/?gh_jid=8398697",
-      "source": "Greenhouse (MongoDB)",
-      "level": "senior",
       "regions": [
         "us"
       ],
@@ -2451,10 +2450,23 @@
       "firstSeen": "2026-12-12"
     },
     {
+      "id": "greenhouse-mongodb-8398697",
+      "title": "Senior Product Manager, Analytics Engine",
+      "company": "MongoDB",
+      "location": "New York City; United States",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8398697",
+      "source": "Greenhouse (MongoDB)",
+      "level": "senior",
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-12-12"
+    },
+    {
       "id": "rippling-rippling-25d693f9-e47c-4138-9f21-b8c065d1187a",
       "title": "Product Lead, AI Growth & Monetization",
       "company": "Rippling",
-      "location": "New York, NY",
+      "location": "San Francisco, CA",
       "url": "https://ats.rippling.com/rippling/jobs/25d693f9-e47c-4138-9f21-b8c065d1187a",
       "source": "Rippling (Rippling)",
       "level": "group",
@@ -2633,20 +2645,6 @@
         "us"
       ],
       "firstSeen": "2026-12-05"
-    },
-    {
-      "id": "greenhouse-adyen-8396282",
-      "title": "Principal Product Manager -  Data Foundations",
-      "company": "Adyen",
-      "location": "Amsterdam",
-      "url": "https://job-boards.greenhouse.io/adyen/jobs/8396282",
-      "source": "Greenhouse (Adyen)",
-      "level": "group",
-      "regions": [
-        "netherlands",
-        "europe"
-      ],
-      "firstSeen": "2026-12-04"
     },
     {
       "id": "greenhouse-gleanwork-4651950005",
@@ -3342,19 +3340,6 @@
       "firstSeen": "2026-11-12"
     },
     {
-      "id": "greenhouse-anthropic-5477601008",
-      "title": "Product Manager, Seller Experience ",
-      "company": "Anthropic",
-      "location": "San Francisco, CA | New York City, NY",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5477601008",
-      "source": "Greenhouse (Anthropic)",
-      "level": "pm",
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-11-10"
-    },
-    {
       "id": "greenhouse-asana-7586966",
       "title": "Product Manager, Command",
       "company": "Asana",
@@ -3477,7 +3462,7 @@
       "id": "rippling-rippling-c2045722-3cee-4987-9a3a-1aac03c98c99",
       "title": "Product Manager, Growth Platform (Cross-Sell Marketing)",
       "company": "Rippling",
-      "location": "Hybrid (San Francisco, California, US)",
+      "location": "Hybrid (New York, New York, US)",
       "url": "https://ats.rippling.com/rippling/jobs/c2045722-3cee-4987-9a3a-1aac03c98c99",
       "source": "Rippling (Rippling)",
       "level": "pm",
@@ -3593,20 +3578,6 @@
       "firstSeen": "2026-10-26"
     },
     {
-      "id": "greenhouse-adyen-8281712",
-      "title": "Senior Product Manager, AML",
-      "company": "Adyen",
-      "location": "Amsterdam",
-      "url": "https://job-boards.greenhouse.io/adyen/jobs/8281712",
-      "source": "Greenhouse (Adyen)",
-      "level": "senior",
-      "regions": [
-        "netherlands",
-        "europe"
-      ],
-      "firstSeen": "2026-10-26"
-    },
-    {
       "id": "greenhouse-adyen-8018202",
       "title": "Senior Product Manager, Issuing",
       "company": "Adyen",
@@ -3699,19 +3670,6 @@
       "firstSeen": "2026-10-26"
     },
     {
-      "id": "greenhouse-gleanwork-4694761005",
-      "title": "Product Manager, Agent Security & Governance",
-      "company": "Glean",
-      "location": "San Francisco, CA",
-      "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4694761005",
-      "source": "Greenhouse (Glean)",
-      "level": "pm",
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-10-23"
-    },
-    {
       "id": "greenhouse-gleanwork-4579657005",
       "title": "Product Manager, Agent Security & Governance",
       "company": "Glean",
@@ -3725,11 +3683,11 @@
       "firstSeen": "2026-10-23"
     },
     {
-      "id": "greenhouse-gleanwork-4694764005",
-      "title": "Product Manager, AI",
+      "id": "greenhouse-gleanwork-4694761005",
+      "title": "Product Manager, Agent Security & Governance",
       "company": "Glean",
-      "location": "Mountain View, CA",
-      "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4694764005",
+      "location": "San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4694761005",
       "source": "Greenhouse (Glean)",
       "level": "pm",
       "regions": [
@@ -3751,6 +3709,19 @@
       "firstSeen": "2026-10-23"
     },
     {
+      "id": "greenhouse-gleanwork-4694764005",
+      "title": "Product Manager, AI",
+      "company": "Glean",
+      "location": "Mountain View, CA",
+      "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4694764005",
+      "source": "Greenhouse (Glean)",
+      "level": "pm",
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-10-23"
+    },
+    {
       "id": "greenhouse-gleanwork-4701913005",
       "title": "Product Manager, Enterprise Intelligence",
       "company": "Glean",
@@ -3764,11 +3735,11 @@
       "firstSeen": "2026-10-23"
     },
     {
-      "id": "greenhouse-gleanwork-4702151005",
+      "id": "greenhouse-gleanwork-4702367005",
       "title": "Product Manager, Growth",
       "company": "Glean",
-      "location": "San Francisco, CA",
-      "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4702151005",
+      "location": "Mountain View, CA",
+      "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4702367005",
       "source": "Greenhouse (Glean)",
       "level": "pm",
       "regions": [
@@ -3777,11 +3748,11 @@
       "firstSeen": "2026-10-23"
     },
     {
-      "id": "greenhouse-gleanwork-4702367005",
+      "id": "greenhouse-gleanwork-4702151005",
       "title": "Product Manager, Growth",
       "company": "Glean",
-      "location": "Mountain View, CA",
-      "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4702367005",
+      "location": "San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4702151005",
       "source": "Greenhouse (Glean)",
       "level": "pm",
       "regions": [
@@ -4091,11 +4062,11 @@
       "firstSeen": "2026-10-21"
     },
     {
-      "id": "greenhouse-databricks-8200284002",
+      "id": "greenhouse-databricks-8200462002",
       "title": "Sr. Product Manager, Compute Platform",
       "company": "Databricks",
-      "location": "Seattle, Washington",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8200284002",
+      "location": "San Francisco, California",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8200462002",
       "source": "Greenhouse (Databricks)",
       "level": "senior",
       "regions": [
@@ -4104,11 +4075,11 @@
       "firstSeen": "2026-10-21"
     },
     {
-      "id": "greenhouse-databricks-8200462002",
+      "id": "greenhouse-databricks-8200284002",
       "title": "Sr. Product Manager, Compute Platform",
       "company": "Databricks",
-      "location": "San Francisco, California",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8200462002",
+      "location": "Seattle, Washington",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8200284002",
       "source": "Greenhouse (Databricks)",
       "level": "senior",
       "regions": [
@@ -4182,11 +4153,11 @@
       "firstSeen": "2026-10-21"
     },
     {
-      "id": "greenhouse-databricks-8235785002",
+      "id": "greenhouse-databricks-7680573002",
       "title": "Sr. Product Manager, Databricks Free Edition",
       "company": "Databricks",
-      "location": "Seattle, Washington",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8235785002",
+      "location": "San Francisco, California",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7680573002",
       "source": "Greenhouse (Databricks)",
       "level": "senior",
       "regions": [
@@ -4195,11 +4166,11 @@
       "firstSeen": "2026-10-21"
     },
     {
-      "id": "greenhouse-databricks-7680573002",
+      "id": "greenhouse-databricks-8235785002",
       "title": "Sr. Product Manager, Databricks Free Edition",
       "company": "Databricks",
-      "location": "San Francisco, California",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7680573002",
+      "location": "Seattle, Washington",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8235785002",
       "source": "Greenhouse (Databricks)",
       "level": "senior",
       "regions": [
@@ -4274,20 +4245,6 @@
       "firstSeen": "2026-10-21"
     },
     {
-      "id": "greenhouse-databricks-7649409002",
-      "title": "Staff Product Manager",
-      "company": "Databricks",
-      "location": "Amsterdam, Netherlands",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7649409002",
-      "source": "Greenhouse (Databricks)",
-      "level": "group",
-      "regions": [
-        "netherlands",
-        "europe"
-      ],
-      "firstSeen": "2026-10-21"
-    },
-    {
       "id": "greenhouse-databricks-7649411002",
       "title": "Staff Product Manager",
       "company": "Databricks",
@@ -4297,6 +4254,20 @@
       "level": "group",
       "regions": [
         "germany",
+        "europe"
+      ],
+      "firstSeen": "2026-10-21"
+    },
+    {
+      "id": "greenhouse-databricks-7649409002",
+      "title": "Staff Product Manager",
+      "company": "Databricks",
+      "location": "Amsterdam, Netherlands",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7649409002",
+      "source": "Greenhouse (Databricks)",
+      "level": "group",
+      "regions": [
+        "netherlands",
         "europe"
       ],
       "firstSeen": "2026-10-21"
@@ -4328,19 +4299,6 @@
       "firstSeen": "2026-10-21"
     },
     {
-      "id": "greenhouse-databricks-7110509002",
-      "title": "Staff Product Manager, Security",
-      "company": "Databricks",
-      "location": "Seattle, Washington",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7110509002",
-      "source": "Greenhouse (Databricks)",
-      "level": "group",
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-10-21"
-    },
-    {
       "id": "greenhouse-databricks-7110499002",
       "title": "Staff Product Manager, Security",
       "company": "Databricks",
@@ -4354,11 +4312,11 @@
       "firstSeen": "2026-10-21"
     },
     {
-      "id": "greenhouse-databricks-8427954002",
-      "title": "Staff Product Manager, Serverless Workspaces",
+      "id": "greenhouse-databricks-7110509002",
+      "title": "Staff Product Manager, Security",
       "company": "Databricks",
       "location": "Seattle, Washington",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8427954002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7110509002",
       "source": "Greenhouse (Databricks)",
       "level": "group",
       "regions": [
@@ -4372,6 +4330,19 @@
       "company": "Databricks",
       "location": "San Francisco, California",
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8420607002",
+      "source": "Greenhouse (Databricks)",
+      "level": "group",
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-10-21"
+    },
+    {
+      "id": "greenhouse-databricks-8427954002",
+      "title": "Staff Product Manager, Serverless Workspaces",
+      "company": "Databricks",
+      "location": "Seattle, Washington",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8427954002",
       "source": "Greenhouse (Databricks)",
       "level": "group",
       "regions": [
@@ -4855,7 +4826,7 @@
       "id": "rippling-rippling-74d11f76-3bdc-4ce3-809c-75f95eff3225",
       "title": "Director, Product Marketing (Hybrid in NYC, SF, or Seattle)",
       "company": "Rippling",
-      "location": "Seattle, WA",
+      "location": "New York, NY",
       "url": "https://ats.rippling.com/rippling/jobs/74d11f76-3bdc-4ce3-809c-75f95eff3225",
       "source": "Rippling (Rippling)",
       "level": "leadership",
@@ -4894,7 +4865,7 @@
       "id": "rippling-rippling-a5b9d8bf-f3e4-4f6d-812f-0b85af42e5b0",
       "title": "Product Lead, Payments",
       "company": "Rippling",
-      "location": "San Francisco, CA",
+      "location": "Seattle, WA",
       "url": "https://ats.rippling.com/rippling/jobs/a5b9d8bf-f3e4-4f6d-812f-0b85af42e5b0",
       "source": "Rippling (Rippling)",
       "level": "group",
@@ -4907,7 +4878,7 @@
       "id": "rippling-rippling-34d2abc5-206c-4472-803a-6b8713382bc6",
       "title": "Product Lead, Reporting and Analytics",
       "company": "Rippling",
-      "location": "Seattle, WA",
+      "location": "San Francisco, CA",
       "url": "https://ats.rippling.com/rippling/jobs/34d2abc5-206c-4472-803a-6b8713382bc6",
       "source": "Rippling (Rippling)",
       "level": "group",
@@ -4920,7 +4891,7 @@
       "id": "rippling-rippling-ea9eda50-a3a8-40e9-b6d3-a525f420eece",
       "title": "Senior Director of Product, App Platform",
       "company": "Rippling",
-      "location": "New York, NY",
+      "location": "San Francisco, CA",
       "url": "https://ats.rippling.com/rippling/jobs/ea9eda50-a3a8-40e9-b6d3-a525f420eece",
       "source": "Rippling (Rippling)",
       "level": "leadership",

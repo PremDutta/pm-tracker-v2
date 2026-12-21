@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "workday-target-/job/BangaloreIndia/Director-Product-Management---Customer-Data-Platform_R0000479549",
-      "title": "Director Product Management - Customer Data Platform",
-      "company": "Target India",
-      "location": "Bangalore,India",
-      "url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/BangaloreIndia/Director-Product-Management---Customer-Data-Platform_R0000479549",
-      "source": "Workday (Target India)",
-      "queuedOn": "2026-11-05"
-    },
-    {
       "id": "workday-wf-/job/Bengaluru-India/Product-Manager_R-581330",
       "title": "Product Manager",
       "company": "Wells Fargo",
@@ -3615,6 +3606,15 @@
       "url": "https://boards.greenhouse.io/xendit/jobs/7992374003",
       "source": "VC board (Accel portfolio)",
       "queuedOn": "2026-12-19"
+    },
+    {
+      "id": "oracle-jpmc.fa.oraclecloud.com-210818667",
+      "title": "Credit Monitoring - Product Owner - Senior Associate",
+      "company": "JPMorgan Chase",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818667",
+      "source": "JPMorgan Chase careers",
+      "queuedOn": "2026-12-21"
     }
   ],
   "signals": [
