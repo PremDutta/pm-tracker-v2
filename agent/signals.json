@@ -1,6 +1,26 @@
 {
   "signals": [
     {
+      "type": "funding",
+      "company": "Nootie",
+      "title": "Pet care brand Nootie raises Rs 11.3 Cr led by Kairon Capital",
+      "url": "https://entrackr.com/snippets/pet-care-brand-nootie-raises-rs-113-cr-led-by-kairon-capital-12931691",
+      "date": "2026-12-21",
+      "detail": "via Entrackr"
+    },
+    {
+      "type": "eng_spike",
+      "company": "PayPal",
+      "date": "2026-12-21",
+      "detail": "9 engineering openings vs a usual 4"
+    },
+    {
+      "type": "eng_spike",
+      "company": "Presight",
+      "date": "2026-12-21",
+      "detail": "12 engineering openings vs a usual 1"
+    },
+    {
       "type": "eng_spike",
       "company": "PayPal",
       "date": "2026-12-20",
@@ -1678,52 +1698,6 @@
       "company": "Skyroot Aerospace",
       "date": "2026-11-21",
       "detail": "17 engineering openings vs a usual 5"
-    },
-    {
-      "type": "reopened",
-      "company": "Adyen",
-      "date": "2026-11-20",
-      "title": "Senior Product Manager, Capital",
-      "url": "https://job-boards.greenhouse.io/adyen/jobs/8303418",
-      "id": "greenhouse-adyen-8303418",
-      "detail": "closed 2026-10-30, reposted today"
-    },
-    {
-      "type": "reopened",
-      "company": "ServiceNow",
-      "date": "2026-11-20",
-      "title": "Inbound Product Manager",
-      "url": "https://jobs.smartrecruiters.com/ServiceNow/744000162818530",
-      "id": "smartrecruiters-ServiceNow-744000162818530",
-      "detail": "closed 2026-11-18, reposted today"
-    },
-    {
-      "type": "eng_spike",
-      "company": "Skyroot Aerospace",
-      "date": "2026-11-20",
-      "detail": "17 engineering openings vs a usual 5"
-    },
-    {
-      "type": "eng_spike",
-      "company": "Talabat (Delivery Hero)",
-      "date": "2026-11-20",
-      "detail": "11 engineering openings vs a usual 6"
-    },
-    {
-      "type": "funding",
-      "company": "Urban Company",
-      "title": "Urban Company Raises ₹2,500 Cr Via QIP, Draws Bids Worth Over ₹15,000 Cr",
-      "url": "https://inc42.com/buzz/urban-company-raises-%e2%82%b92500-cr-via-qip-draws-bids-worth-over-%e2%82%b915000-cr/",
-      "date": "2026-11-20",
-      "detail": "via Inc42"
-    },
-    {
-      "type": "funding",
-      "company": "Urban Company",
-      "title": "Urban Company raises Rs 2,500 Cr through QIP",
-      "url": "https://yourstory.com/2026/11/urban-company-raises-rs-2500-cr-through-qip",
-      "date": "2026-11-20",
-      "detail": "via YourStory"
     }
   ]
 }

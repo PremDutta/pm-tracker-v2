@@ -3619,21 +3619,6 @@
   ],
   "signals": [
     {
-      "type": "eng_spike",
-      "company": "Skyroot Aerospace",
-      "date": "2026-11-23",
-      "detail": "17 engineering openings vs a usual 5"
-    },
-    {
-      "type": "reopened",
-      "company": "Wells Fargo",
-      "date": "2026-11-23",
-      "title": "Digital Product Manager",
-      "url": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Hyderabad-India/Digital-Product-Manager_R-535136",
-      "id": "workday-wf-/job/Hyderabad-India/Digital-Product-Manager_R-535136",
-      "detail": "closed 2026-10-22, reposted today"
-    },
-    {
       "type": "reopened",
       "company": "Talabat (Delivery Hero)",
       "date": "2026-11-23",
@@ -4340,6 +4325,18 @@
       "company": "PayPal",
       "date": "2026-12-20",
       "detail": "9 engineering openings vs a usual 3"
+    },
+    {
+      "type": "eng_spike",
+      "company": "Presight",
+      "date": "2026-12-21",
+      "detail": "12 engineering openings vs a usual 1"
+    },
+    {
+      "type": "eng_spike",
+      "company": "PayPal",
+      "date": "2026-12-21",
+      "detail": "9 engineering openings vs a usual 4"
     }
   ],
   "reminders": {}
