@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { Briefcase, Target, Lightbulb, MessageSquare, Sun, Moon, Sparkles, FileSearch, Landmark, Radar, Building, Bot } from 'lucide-react';
+import { Briefcase, Target, Lightbulb, MessageSquare, Sun, Moon, Sparkles, Users, FileSearch, Landmark, Radar, Building, Bot } from 'lucide-react';
 import { getProfile, getTheme, setTheme as saveTheme, getHackLocation, setHackLocation } from './storage';
 import { DEFAULT_LOCATION } from './data/location';
 import { tabForPath, pathForTab } from './routes';
@@ -7,6 +7,7 @@ import ResumeMatch from './components/ResumeMatch';
 import IntlTab from './tabs/IntlTab';
 import HacksTab from './tabs/HacksTab';
 import TemplatesTab from './tabs/TemplatesTab';
+import ReferralTab from './tabs/ReferralTab';
 import HomeTab from './tabs/HomeTab';
 import JobsTab from './tabs/JobsTab';
 import GovtTab from './tabs/GovtTab';
@@ -136,6 +137,7 @@ export default function App() {
               { id:'hacks',      icon:<Lightbulb size={14}/>, label:'Hacks' },
             ] },
             { label:'Apply', tabs: [
+              { id:'referral',   icon:<Users size={14}/>,       label:'Referral' },
               { id:'resumematch', icon:<FileSearch size={14}/>,    label:'Resume Match' },
               { id:'templates',   icon:<MessageSquare size={14}/>, label:'Templates' },
             ] },
@@ -197,6 +199,8 @@ export default function App() {
         {activeTab==='signals' && <SignalsTab t={t} card={card} btnSecondary={btnSecondary} badge={badge} role={role} setActiveTab={setActiveTab} />}
 
         {/* ── RESUME MATCH ── */}
+        {activeTab==='referral' && <ReferralTab t={t} card={card} btnPrimary={btnPrimary} btnSecondary={btnSecondary} badge={badge} />}
+
         {activeTab==='resumematch' && <ResumeMatch t={t} card={card} btnPrimary={btnPrimary} btnSecondary={btnSecondary} />}
 
         {/* ── HACKS ── */}

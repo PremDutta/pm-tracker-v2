@@ -26,7 +26,7 @@ It's a static React app (no backend, no database) plus a scheduled Node scanner 
 - **55 Google search hacks** in 9 categories: Be First, Hidden Jobs (founder posts, Notion, Google Sheets), **ATS Direct** (Ashby, Greenhouse, Lever, Workday, Workable, SmartRecruiters and 12 more, India-filtered), Senior PM, Referrals, Remote, **AI PM** and **Hiring Signals** (funding, new CPOs, govt PMU contract awards). Every query stays within Google's 32-word limit for all three roles.
 
 ### Applying
-- **My network (Companies tab):** list your ex-colleagues once, and every company where you know someone is flagged across the app so you ask for a referral first.
+- **Find a referral:** paste a job link or description, get free LinkedIn and Google searches for the PMs, hiring manager and recruiters at that company, plus the message to send once a connect request is accepted.
 - **Resume ↔ JD Match:** resume parsed in the browser (PDF / DOCX / TXT), stemmed keyword and phrase matching, requirement and experience-years checks, saved versions, and a "copy gap summary for AI" handoff.
 - **LinkedIn outreach templates** for referrals, recruiters and follow-ups.
 

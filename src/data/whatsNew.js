@@ -79,6 +79,7 @@ export const WHATS_NEW = [
   { id:'roles:age', target:'global-roles', date:'2026-12-07', tab:'companies', title:'Role age + hide stale', desc:'Every live role now shows how long it has been open, lists sort newest first, and one chip hides anything 30 days or older (today that is 135 of 259 roles)' },
   { id:'hacks:freshness', target:'hack-freshness', date:'2026-12-07', tab:'hacks', title:'Posted within: dated search strings', desc:'Pick 24 hours, week or month and every search string gets a real cutoff date (after:2026-11-30), so a copied string still means the same thing tomorrow' },
   { id:'intl:employers2', target:'global-roles', date:'2026-12-18', tab:'intl', title:'18 more employers abroad', desc:'Singapore, Gulf, UK and EU employers now scanned for the Global tab: Binance, OKX, Bybit, Agoda, Deliveroo, Monzo, Canonical, Wolt, GetYourGuide, Miro, talabat and more' },
+  { id:'tab:referral', date:'2026-12-21', tab:'referral', title:'Find a referral', desc:'Paste a job link or description and get the people worth contacting at that company, as free LinkedIn and Google searches, plus the message to send once they accept' },
 ];
 
 const byId = new Map(WHATS_NEW.map(f => [f.id, f]));

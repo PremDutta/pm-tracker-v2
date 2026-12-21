@@ -12,6 +12,7 @@ export const TAB_PATHS = {
   signals: '/signals',
   jobs: '/jobs',
   hacks: '/hacks',
+  referral: '/referral',
   resumematch: '/resume-match',
   templates: '/templates',
 };
