@@ -1,33 +1,6 @@
 {
   "jobs": [
     {
-      "id": "workday-wf-/job/Bengaluru-India/Product-Manager_R-581330",
-      "title": "Product Manager",
-      "company": "Wells Fargo",
-      "location": "Bengaluru, India",
-      "url": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Bengaluru-India/Product-Manager_R-581330",
-      "source": "Workday (Wells Fargo)",
-      "queuedOn": "2026-11-05"
-    },
-    {
-      "id": "workday-wf-/job/Bengaluru-India/Senior-Product-Manager_R-581858-1",
-      "title": "Senior Product Manager",
-      "company": "Wells Fargo",
-      "location": "Bengaluru, India",
-      "url": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Bengaluru-India/Senior-Product-Manager_R-581858-1",
-      "source": "Workday (Wells Fargo)",
-      "queuedOn": "2026-11-05"
-    },
-    {
-      "id": "greenhouse-asana-8338202",
-      "title": "Lead Product Manager, APIs and MCP",
-      "company": "Asana",
-      "location": "Vancouver, BC",
-      "url": "https://www.asana.com/jobs/apply/8338202?gh_jid=8338202",
-      "source": "Greenhouse (Asana)",
-      "queuedOn": "2026-11-06"
-    },
-    {
       "id": "oracle-jpmc.fa.oraclecloud.com-210806709",
       "title": "Vice President - Lending Product Owner",
       "company": "JPMorgan Chase",
@@ -3614,6 +3587,33 @@
       "location": "Bengaluru, Karnataka, India",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818667",
       "source": "JPMorgan Chase careers",
+      "queuedOn": "2026-12-21"
+    },
+    {
+      "id": "greenhouse-harnessinc-5324184007",
+      "title": "Staff Product Manager – Runtime Protection",
+      "company": "Harness",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://www.harness.io/company/jobs/apply?gh_jid=5324184007&gh_jid=5324184007",
+      "source": "Greenhouse (Harness)",
+      "queuedOn": "2026-12-21"
+    },
+    {
+      "id": "workday-mastercard-/job/Pune-India/Lead-Product-Manager--AI--1_R-292456",
+      "title": "Lead Product Manager (AI)-1",
+      "company": "Mastercard",
+      "location": "Pune, India",
+      "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Lead-Product-Manager--AI--1_R-292456",
+      "source": "Workday (Mastercard)",
+      "queuedOn": "2026-12-21"
+    },
+    {
+      "id": "vc-lightspeed-353c7789-e669-4b5f-8e9d-d00a8bcfc6e8",
+      "title": "Product Manager - StableCoin",
+      "company": "Aspire",
+      "location": "IN (Bengaluru), India, IN (Gurgaon), India, SG (Singapore), Singapore",
+      "url": "https://revolutpeople.com/aspire/public/careers/position/353c7789-e669-4b5f-8e9d-d00a8bcfc6e8/",
+      "source": "VC board (Lightspeed portfolio)",
       "queuedOn": "2026-12-21"
     }
   ],

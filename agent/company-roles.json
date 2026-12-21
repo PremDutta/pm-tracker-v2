@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-21T09:22:48.013Z",
+  "scannedAt": "2026-12-21T14:27:12.276Z",
   "roles": {
     "Amazon": [
       {
@@ -273,6 +273,14 @@
         "url": "https://www.amazon.jobs/en/jobs/10601871/senior-product-manager-technical-amazon-business-analytics",
         "level": "senior",
         "firstSeen": "2026-11-10"
+      },
+      {
+        "id": "amazon-10613805",
+        "title": "Sr Product Manager - Tech, Basket Building",
+        "location": "Bengaluru, Karnataka, IND",
+        "url": "https://www.amazon.jobs/en/jobs/10613805/sr-product-manager-tech-basket-building",
+        "level": "senior",
+        "firstSeen": "2026-12-21"
       },
       {
         "id": "amazon-10617534",
@@ -571,6 +579,14 @@
         "url": "https://www.harness.io/company/jobs/apply?gh_jid=5278997007&gh_jid=5278997007",
         "level": "group",
         "firstSeen": "2026-10-30"
+      },
+      {
+        "id": "greenhouse-harnessinc-5324184007",
+        "title": "Staff Product Manager – Runtime Protection",
+        "location": "Bengaluru, Karnataka, India",
+        "url": "https://www.harness.io/company/jobs/apply?gh_jid=5324184007&gh_jid=5324184007",
+        "level": "group",
+        "firstSeen": "2026-12-21"
       }
     ],
     "HCLTech": [
@@ -841,6 +857,14 @@
         "firstSeen": "2026-12-18"
       },
       {
+        "id": "workday-mastercard-/job/Pune-India/Lead-Product-Manager--AI--1_R-292456",
+        "title": "Lead Product Manager (AI)-1",
+        "location": "Pune, India",
+        "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Lead-Product-Manager--AI--1_R-292456",
+        "level": "group",
+        "firstSeen": "2026-12-21"
+      },
+      {
         "id": "workday-mastercard-/job/Pune-India/Senior-Specialist-Product-Manager_R-290092",
         "title": "Senior Specialist Product Manager",
         "location": "Pune, India",
@@ -986,6 +1010,14 @@
       }
     ],
     "Morgan Stanley": [
+      {
+        "id": "eightfold-morganstanley.com-549801752647",
+        "title": "Alternative Product Management, Investment Solutions, Analyst, Wealth Management",
+        "location": "Mumbai, Maharashtra, India",
+        "url": "https://morganstanley.eightfold.ai/careers/job/549801752647",
+        "level": "pm",
+        "firstSeen": "2026-12-21"
+      },
       {
         "id": "eightfold-morganstanley.com-549801752568",
         "title": "Alternative Product Management, Investment Solutions, Associate, Wealth Management",
@@ -1459,12 +1491,12 @@
         "firstSeen": "2026-12-16"
       },
       {
-        "id": "greenhouse-razorpaysoftwareprivatelimited-4749337005",
-        "title": "Senior Product Manager",
+        "id": "greenhouse-razorpaysoftwareprivatelimited-4715389005",
+        "title": "Product Manager II - POS ",
         "location": "Bengaluru",
-        "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4749337005",
-        "level": "senior",
-        "firstSeen": "2026-12-14"
+        "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4715389005",
+        "level": "pm",
+        "firstSeen": "2026-12-21"
       },
       {
         "id": "greenhouse-razorpaysoftwareprivatelimited-4749341005",
@@ -1473,6 +1505,14 @@
         "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4749341005",
         "level": "senior",
         "firstSeen": "2026-12-08"
+      },
+      {
+        "id": "greenhouse-razorpaysoftwareprivatelimited-4749337005",
+        "title": "Senior Product Manager",
+        "location": "Bengaluru",
+        "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4749337005",
+        "level": "senior",
+        "firstSeen": "2026-12-14"
       }
     ],
     "Rippling": [
@@ -1587,24 +1627,6 @@
         "url": "https://jobs.ashbyhq.com/spotdraft/96761f6b-578d-4daa-9d02-25c47fd39590",
         "level": "pm",
         "firstSeen": "2026-12-04"
-      }
-    ],
-    "Swiggy": [
-      {
-        "id": "smartrecruiters-swiggy-6000000001651674",
-        "title": "Product Manager II",
-        "location": "Bengaluru, KA, India",
-        "url": "https://jobs.smartrecruiters.com/SWIGGY/6000000001651674",
-        "level": "pm",
-        "firstSeen": "2026-12-15"
-      },
-      {
-        "id": "smartrecruiters-swiggy-6000000001662744",
-        "title": "Senior Product Manager",
-        "location": "Bengaluru, KA, India",
-        "url": "https://jobs.smartrecruiters.com/SWIGGY/6000000001662744",
-        "level": "senior",
-        "firstSeen": "2026-12-18"
       }
     ],
     "UiPath": [
@@ -1912,7 +1934,7 @@
     "CRED": "2026-12-21",
     "Crypto.com": "2026-12-21",
     "Databricks": "2026-12-21",
-    "DBS Bank": "2026-12-17",
+    "DBS Bank": "2026-12-21",
     "Deepgram": "2026-12-21",
     "Deliveroo": "2026-12-21",
     "Delivery Hero / talabat": "2026-12-21",
@@ -1927,7 +1949,7 @@
     "Emergent": "2026-12-21",
     "Figma": "2026-12-21",
     "Foodics": "2026-12-21",
-    "Fractal": "2026-12-20",
+    "Fractal": "2026-12-21",
     "Freshworks": "2026-12-21",
     "Funding Societies": "2026-12-21",
     "GetYourGuide": "2026-12-21",
@@ -1959,7 +1981,7 @@
     "Linear": "2026-12-21",
     "Lowe's India": "2026-12-20",
     "Lyzr": "2026-10-22",
-    "Mastercard": "2026-12-20",
+    "Mastercard": "2026-12-21",
     "MBC Group (Shahid)": "2026-12-21",
     "MBZUAI": "2026-12-21",
     "Meesho": "2026-12-21",
@@ -2010,7 +2032,7 @@
     "Runway": "2026-12-21",
     "Salesforce": "2026-12-21",
     "Salla": "2026-12-21",
-    "Samsung R&D India": "2026-12-17",
+    "Samsung R&D India": "2026-12-21",
     "Sarvam AI": "2026-12-21",
     "Saviynt": "2026-12-21",
     "Scale AI": "2026-12-21",
@@ -2023,7 +2045,7 @@
     "Snowflake": "2026-12-21",
     "SpotDraft": "2026-12-21",
     "Spotify": "2026-12-21",
-    "Sprinklr": "2026-12-20",
+    "Sprinklr": "2026-12-21",
     "Spyne": "2026-12-21",
     "Stability AI": "2026-12-21",
     "Swiggy": "2026-12-21",
@@ -2038,7 +2060,7 @@
     "Vedantu": "2026-12-21",
     "Verse Innovation (Dailyhunt/Josh)": "2026-12-21",
     "Visa": "2026-12-19",
-    "VMware/Broadcom": "2026-12-20",
+    "VMware/Broadcom": "2026-12-21",
     "Wells Fargo": "2026-12-21",
     "Wing Assistant (M32 AI)": "2026-12-21",
     "Wipro": "2026-12-21",
@@ -2046,7 +2068,7 @@
     "Wolt": "2026-12-21",
     "Xendit": "2026-12-21",
     "Yubi": "2026-12-21",
-    "Zendesk": "2026-12-19",
+    "Zendesk": "2026-12-21",
     "Zenoti": "2026-12-21",
     "Zensar": "2026-12-21",
     "Zeta": "2026-12-21",
