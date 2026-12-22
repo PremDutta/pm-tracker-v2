@@ -6098,7 +6098,7 @@
           "eng": 6
         },
         "2026-12-22": {
-          "total": 15,
+          "total": 14,
           "eng": 7
         }
       },
@@ -7443,22 +7443,6 @@
     },
     "Browserstack": {
       "daily": {
-        "2026-11-18": {
-          "total": 32,
-          "eng": 6
-        },
-        "2026-11-19": {
-          "total": 33,
-          "eng": 6
-        },
-        "2026-11-20": {
-          "total": 33,
-          "eng": 6
-        },
-        "2026-11-21": {
-          "total": 33,
-          "eng": 6
-        },
         "2026-11-22": {
           "total": 33,
           "eng": 6
@@ -7519,6 +7503,10 @@
         "2026-12-18": {
           "total": 27,
           "eng": 9
+        },
+        "2026-12-22": {
+          "total": 16,
+          "eng": 5
         }
       },
       "pm": {}
@@ -8632,7 +8620,7 @@
           "eng": 22
         },
         "2026-12-22": {
-          "total": 60,
+          "total": 59,
           "eng": 22
         }
       },
@@ -11275,10 +11263,6 @@
     },
     "Samsung R&D India": {
       "daily": {
-        "2026-11-21": {
-          "total": 15,
-          "eng": 12
-        },
         "2026-11-22": {
           "total": 15,
           "eng": 12
@@ -11337,6 +11321,10 @@
         },
         "2026-12-21": {
           "total": 15,
+          "eng": 7
+        },
+        "2026-12-22": {
+          "total": 16,
           "eng": 7
         }
       },
@@ -12508,50 +12496,6 @@
     },
     "NVIDIA": {
       "daily": {
-        "2026-11-11": {
-          "total": 88,
-          "eng": 73
-        },
-        "2026-11-12": {
-          "total": 89,
-          "eng": 74
-        },
-        "2026-11-13": {
-          "total": 90,
-          "eng": 75
-        },
-        "2026-11-14": {
-          "total": 89,
-          "eng": 74
-        },
-        "2026-11-15": {
-          "total": 89,
-          "eng": 74
-        },
-        "2026-11-16": {
-          "total": 89,
-          "eng": 74
-        },
-        "2026-11-17": {
-          "total": 89,
-          "eng": 74
-        },
-        "2026-11-18": {
-          "total": 92,
-          "eng": 75
-        },
-        "2026-11-19": {
-          "total": 90,
-          "eng": 73
-        },
-        "2026-11-20": {
-          "total": 91,
-          "eng": 73
-        },
-        "2026-11-21": {
-          "total": 91,
-          "eng": 73
-        },
         "2026-11-22": {
           "total": 90,
           "eng": 72
@@ -12595,6 +12539,10 @@
         "2026-12-11": {
           "total": 94,
           "eng": 76
+        },
+        "2026-12-22": {
+          "total": 97,
+          "eng": 78
         }
       },
       "pm": {}
@@ -13833,7 +13781,7 @@
           "eng": 7
         },
         "2026-12-22": {
-          "total": 50,
+          "total": 49,
           "eng": 7
         }
       },
@@ -13868,74 +13816,6 @@
     },
     "Target India": {
       "daily": {
-        "2026-11-04": {
-          "total": 29,
-          "eng": 9
-        },
-        "2026-11-05": {
-          "total": 32,
-          "eng": 10
-        },
-        "2026-11-06": {
-          "total": 33,
-          "eng": 10
-        },
-        "2026-11-07": {
-          "total": 33,
-          "eng": 10
-        },
-        "2026-11-08": {
-          "total": 33,
-          "eng": 10
-        },
-        "2026-11-09": {
-          "total": 33,
-          "eng": 9
-        },
-        "2026-11-10": {
-          "total": 33,
-          "eng": 9
-        },
-        "2026-11-11": {
-          "total": 34,
-          "eng": 8
-        },
-        "2026-11-12": {
-          "total": 28,
-          "eng": 7
-        },
-        "2026-11-13": {
-          "total": 28,
-          "eng": 6
-        },
-        "2026-11-15": {
-          "total": 28,
-          "eng": 6
-        },
-        "2026-11-16": {
-          "total": 27,
-          "eng": 6
-        },
-        "2026-11-17": {
-          "total": 28,
-          "eng": 6
-        },
-        "2026-11-18": {
-          "total": 28,
-          "eng": 8
-        },
-        "2026-11-19": {
-          "total": 29,
-          "eng": 11
-        },
-        "2026-11-20": {
-          "total": 29,
-          "eng": 10
-        },
-        "2026-11-21": {
-          "total": 29,
-          "eng": 10
-        },
         "2026-11-22": {
           "total": 29,
           "eng": 10
@@ -13980,6 +13860,10 @@
           "total": 37,
           "eng": 15,
           "spike": true
+        },
+        "2026-12-22": {
+          "total": 31,
+          "eng": 11
         }
       },
       "pm": {
@@ -14063,13 +13947,19 @@
             "workday-target-/job/L4-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Sr-Product-manager_R0000480930",
             "workday-target-/job/L4-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Sr-Product-Manager_R0000481212"
           ],
-          "lastSeen": "2026-12-04"
+          "lastSeen": "2026-12-22"
         },
         "product manager organic social": {
           "ids": [
             "workday-target-/job/BangaloreIndia/Product-Manager---Organic-Social_R0000481753"
           ],
-          "lastSeen": "2026-12-04"
+          "lastSeen": "2026-12-22"
+        },
+        "director product management enterprise data platform": {
+          "ids": [
+            "workday-target-/job/L4-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Director--Product-Management---Enterprise-Data-Platform_R0000479728"
+          ],
+          "lastSeen": "2026-12-22"
         }
       }
     },
@@ -14231,18 +14121,6 @@
     },
     "Visa": {
       "daily": {
-        "2026-11-19": {
-          "total": 79,
-          "eng": 43
-        },
-        "2026-11-20": {
-          "total": 82,
-          "eng": 42
-        },
-        "2026-11-21": {
-          "total": 82,
-          "eng": 42
-        },
         "2026-11-22": {
           "total": 81,
           "eng": 42
@@ -14294,6 +14172,10 @@
         "2026-12-19": {
           "total": 76,
           "eng": 45
+        },
+        "2026-12-22": {
+          "total": 77,
+          "eng": 44
         }
       },
       "pm": {
@@ -14322,7 +14204,7 @@
             "workday-visa-/job/IN---Bengaluru-India/Sr-Product-Manager_REF090064W-1",
             "workday-visa-/job/IN---Bengaluru-India/Sr-Product-Manager_REF090037W-1"
           ],
-          "lastSeen": "2026-12-19"
+          "lastSeen": "2026-12-22"
         },
         "technical product manager": {
           "ids": [
@@ -14342,25 +14224,31 @@
           "ids": [
             "workday-visa-/job/IN---Bengaluru-India/Senior-Product-Manager--Cyber-Product-Management_REF085004W"
           ],
-          "lastSeen": "2026-12-19"
+          "lastSeen": "2026-12-22"
         },
         "sr consultant technical product management": {
           "ids": [
             "workday-visa-/job/IN---Bengaluru-India/Sr-Consultant--Technical-Product-Management--8-to-12-years--Card-Issuance-_REF090961W"
           ],
-          "lastSeen": "2026-12-19"
+          "lastSeen": "2026-12-22"
         },
         "manager product management ai ml generative ai platforms": {
           "ids": [
             "workday-visa-/job/IN---Bengaluru-India/Manager--Product-Management---AI-ML---Generative-AI-Platforms_REF091152W-1"
           ],
-          "lastSeen": "2026-12-19"
+          "lastSeen": "2026-12-22"
         },
         "senior product manager": {
           "ids": [
             "workday-visa-/job/IN---Bengaluru-India/Senior-Product-Manager_REF091694W"
           ],
-          "lastSeen": "2026-12-19"
+          "lastSeen": "2026-12-22"
+        },
+        "finance systems manager": {
+          "ids": [
+            "workday-visa-/job/IN---Bengaluru-India/Finance-Systems-Manager--Data-Product-Management--Databricks-Lakehouse--Finance-Data-Platform---8-12-years-_REF091607W"
+          ],
+          "lastSeen": "2026-12-22"
         }
       }
     },
@@ -19519,78 +19407,6 @@
     },
     "HPE": {
       "daily": {
-        "2026-11-04": {
-          "total": 200,
-          "eng": 126
-        },
-        "2026-11-05": {
-          "total": 200,
-          "eng": 123
-        },
-        "2026-11-06": {
-          "total": 200,
-          "eng": 123
-        },
-        "2026-11-07": {
-          "total": 200,
-          "eng": 109
-        },
-        "2026-11-08": {
-          "total": 200,
-          "eng": 109
-        },
-        "2026-11-09": {
-          "total": 200,
-          "eng": 110
-        },
-        "2026-11-10": {
-          "total": 200,
-          "eng": 120
-        },
-        "2026-11-11": {
-          "total": 199,
-          "eng": 120
-        },
-        "2026-11-12": {
-          "total": 200,
-          "eng": 120
-        },
-        "2026-11-13": {
-          "total": 200,
-          "eng": 126
-        },
-        "2026-11-14": {
-          "total": 200,
-          "eng": 109
-        },
-        "2026-11-15": {
-          "total": 200,
-          "eng": 108
-        },
-        "2026-11-16": {
-          "total": 200,
-          "eng": 111
-        },
-        "2026-11-17": {
-          "total": 200,
-          "eng": 128
-        },
-        "2026-11-18": {
-          "total": 200,
-          "eng": 129
-        },
-        "2026-11-19": {
-          "total": 200,
-          "eng": 131
-        },
-        "2026-11-20": {
-          "total": 200,
-          "eng": 130
-        },
-        "2026-11-21": {
-          "total": 200,
-          "eng": 115
-        },
         "2026-11-22": {
           "total": 200,
           "eng": 115
@@ -19634,6 +19450,10 @@
         "2026-12-04": {
           "total": 200,
           "eng": 135
+        },
+        "2026-12-22": {
+          "total": 200,
+          "eng": 113
         }
       },
       "pm": {
@@ -19648,7 +19468,7 @@
           "ids": [
             "workday-hpe-/job/Bengaluru-Karntaka-India/Principal-Product-Manager---Switching_1209920-3"
           ],
-          "lastSeen": "2026-12-04"
+          "lastSeen": "2026-12-22"
         },
         "product manager support insights": {
           "ids": [
@@ -19689,7 +19509,7 @@
           "ids": [
             "workday-hpe-/job/Bengaluru-Karntaka-India/Principal-Product-Manager--Networking-Services_1215298-2"
           ],
-          "lastSeen": "2026-12-04"
+          "lastSeen": "2026-12-22"
         }
       }
     },

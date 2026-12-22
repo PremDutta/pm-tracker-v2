@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-22T06:31:56.670Z",
+  "scannedAt": "2026-12-22T06:47:08.557Z",
   "roles": {
     "Amazon": [
       {
@@ -479,20 +479,20 @@
         "firstSeen": "2026-10-05"
       },
       {
-        "id": "greenhouse-couchbaseinc-4730220006",
-        "title": "Sr Product Manager",
-        "location": "Bangalore, India",
-        "url": "https://job-boards.greenhouse.io/couchbaseinc/jobs/4730220006",
-        "level": "senior",
-        "firstSeen": "2026-11-25"
-      },
-      {
         "id": "greenhouse-couchbaseinc-4730330006",
         "title": "Sr Product Manager",
         "location": "Bangalore, India",
         "url": "https://job-boards.greenhouse.io/couchbaseinc/jobs/4730330006",
         "level": "senior",
         "firstSeen": "2026-12-07"
+      },
+      {
+        "id": "greenhouse-couchbaseinc-4730220006",
+        "title": "Sr Product Manager",
+        "location": "Bangalore, India",
+        "url": "https://job-boards.greenhouse.io/couchbaseinc/jobs/4730220006",
+        "level": "senior",
+        "firstSeen": "2026-11-25"
       }
     ],
     "Deliveroo": [
@@ -665,6 +665,24 @@
         "url": "https://www.highradius.com/about/careers-list/?gh_jid=7611197003",
         "level": "leadership",
         "firstSeen": "2026-09-30"
+      }
+    ],
+    "HPE": [
+      {
+        "id": "workday-hpe-/job/Bengaluru-Karntaka-India/Principal-Product-Manager---Switching_1209920-3",
+        "title": "Principal Product Manager - Switching",
+        "location": "Bengaluru, Karnātaka, India",
+        "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/Principal-Product-Manager---Switching_1209920-3",
+        "level": "group",
+        "firstSeen": "2026-12-22"
+      },
+      {
+        "id": "workday-hpe-/job/Bengaluru-Karntaka-India/Principal-Product-Manager--Networking-Services_1215298-2",
+        "title": "Principal Product Manager, Networking Services",
+        "location": "Bengaluru, Karnātaka, India",
+        "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/Principal-Product-Manager--Networking-Services_1215298-2",
+        "level": "group",
+        "firstSeen": "2026-12-22"
       }
     ],
     "InMobi": [
@@ -1499,20 +1517,20 @@
         "firstSeen": "2026-12-21"
       },
       {
-        "id": "greenhouse-razorpaysoftwareprivatelimited-4749341005",
-        "title": "Senior Product Manager",
-        "location": "Bengaluru",
-        "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4749341005",
-        "level": "senior",
-        "firstSeen": "2026-12-08"
-      },
-      {
         "id": "greenhouse-razorpaysoftwareprivatelimited-4749337005",
         "title": "Senior Product Manager",
         "location": "Bengaluru",
         "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4749337005",
         "level": "senior",
         "firstSeen": "2026-12-14"
+      },
+      {
+        "id": "greenhouse-razorpaysoftwareprivatelimited-4749341005",
+        "title": "Senior Product Manager",
+        "location": "Bengaluru",
+        "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4749341005",
+        "level": "senior",
+        "firstSeen": "2026-12-08"
       }
     ],
     "Rippling": [
@@ -1629,6 +1647,32 @@
         "firstSeen": "2026-12-04"
       }
     ],
+    "Target India": [
+      {
+        "id": "workday-target-/job/L4-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Director--Product-Management---Enterprise-Data-Platform_R0000479728",
+        "title": "Director, Product Management – Enterprise Data Platform",
+        "location": "L4, Manyata Embassy Business Park, Racenahali & Nagawara Villages. Outer Ring Rd, Bangalore 540065",
+        "url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/L4-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Director--Product-Management---Enterprise-Data-Platform_R0000479728",
+        "level": "leadership",
+        "firstSeen": "2026-12-22"
+      },
+      {
+        "id": "workday-target-/job/BangaloreIndia/Product-Manager---Organic-Social_R0000481753",
+        "title": "Product Manager - Organic Social",
+        "location": "Bangalore,India",
+        "url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/BangaloreIndia/Product-Manager---Organic-Social_R0000481753",
+        "level": "pm",
+        "firstSeen": "2026-12-22"
+      },
+      {
+        "id": "workday-target-/job/L4-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Sr-Product-manager_R0000480930",
+        "title": "Sr Product manager",
+        "location": "L4, Manyata Embassy Business Park, Racenahali & Nagawara Villages. Outer Ring Rd, Bangalore 540065",
+        "url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/L4-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Sr-Product-manager_R0000480930",
+        "level": "senior",
+        "firstSeen": "2026-12-22"
+      }
+    ],
     "UiPath": [
       {
         "id": "ashby-uipath-2ca36395-0937-4a57-b502-ac5a6bfe388f",
@@ -1650,6 +1694,14 @@
       }
     ],
     "Visa": [
+      {
+        "id": "workday-visa-/job/IN---Bengaluru-India/Finance-Systems-Manager--Data-Product-Management--Databricks-Lakehouse--Finance-Data-Platform---8-12-years-_REF091607W",
+        "title": "Finance Systems Manager (Data Product Management, Databricks Lakehouse, Finance Data Platform) (8-12 years)",
+        "location": "IN - Bengaluru, India",
+        "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Finance-Systems-Manager--Data-Product-Management--Databricks-Lakehouse--Finance-Data-Platform---8-12-years-_REF091607W",
+        "level": "pm",
+        "firstSeen": "2026-12-22"
+      },
       {
         "id": "workday-visa-/job/IN---Bengaluru-India/Manager--Product-Management---AI-ML---Generative-AI-Platforms_REF091152W-1",
         "title": "Manager, Product Management | AI/ML & Generative AI Platforms",
@@ -1909,7 +1961,7 @@
     "Autodesk": "2026-12-22",
     "Back Market": "2026-12-22",
     "Binance": "2026-12-22",
-    "Browserstack": "2026-12-18",
+    "Browserstack": "2026-12-22",
     "Bybit": "2026-12-22",
     "Canonical": "2026-12-22",
     "Careem": "2026-12-22",
@@ -1958,7 +2010,7 @@
     "HCLTech": "2026-12-22",
     "Hevo Data": "2026-12-22",
     "HighRadius": "2026-12-22",
-    "HPE": "2026-12-04",
+    "HPE": "2026-12-22",
     "Icertis": "2026-12-22",
     "InMobi": "2026-12-22",
     "Innovaccer": "2026-12-22",
@@ -1995,7 +2047,7 @@
     "Noise": "2026-12-22",
     "Notion": "2026-12-22",
     "Nurix AI": "2026-12-22",
-    "NVIDIA": "2026-12-11",
+    "NVIDIA": "2026-12-22",
     "Observe.AI": "2026-12-22",
     "OKX": "2026-12-22",
     "OneTrust": "2026-12-22",
@@ -2022,7 +2074,7 @@
     "Runway": "2026-12-22",
     "Salesforce": "2026-12-22",
     "Salla": "2026-12-22",
-    "Samsung R&D India": "2026-12-21",
+    "Samsung R&D India": "2026-12-22",
     "Sarvam AI": "2026-12-22",
     "Saviynt": "2026-12-22",
     "Scale AI": "2026-12-22",
@@ -2042,14 +2094,14 @@
     "Synthesia": "2026-12-22",
     "Talabat (Delivery Hero)": "2026-12-22",
     "Tamara": "2026-12-22",
-    "Target India": "2026-12-04",
+    "Target India": "2026-12-22",
     "Thunes": "2026-12-22",
     "TravClan": "2026-12-20",
     "UiPath": "2026-12-22",
     "Uniphore": "2026-12-22",
     "Vedantu": "2026-12-22",
     "Verse Innovation (Dailyhunt/Josh)": "2026-12-22",
-    "Visa": "2026-12-19",
+    "Visa": "2026-12-22",
     "VMware/Broadcom": "2026-12-22",
     "Wells Fargo": "2026-12-22",
     "Wing Assistant (M32 AI)": "2026-12-22",
