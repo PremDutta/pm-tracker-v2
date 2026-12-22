@@ -44,7 +44,7 @@ New features pop up once with a **Go to feature** button, and the megaphone in t
 
 | Source | Reader | Output |
 |---|---|---|
-| Your target companies + the 97-company directory | Greenhouse, Lever, Ashby, SmartRecruiters, Workable, Recruitee, Zoho Recruit, Keka, Freshteam, Rippling, Workday, Eightfold, Oracle Recruiting Cloud, SuccessFactors, amazon.jobs | `company-roles.json` |
+| Your target companies + the company directory | Greenhouse, Lever, Ashby, SmartRecruiters, Workable, Recruitee, Zoho Recruit, Keka, Rippling, Workday, Eightfold, Oracle Recruiting Cloud, SuccessFactors, amazon.jobs | `company-roles.json` |
 | 143 govt / PSU sources | JSON feeds, embedded JSON and careers-page notice links (`govt.mjs`, `govt-notices.mjs`) | `govt-openings.json` |
 | YC startups | `yc.mjs` | `yc-roles.json` |
 | AI roles across all of the above | `snapshots.mjs` | `ai-roles.json` |

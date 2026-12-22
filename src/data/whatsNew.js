@@ -80,6 +80,8 @@ export const WHATS_NEW = [
   { id:'hacks:freshness', target:'hack-freshness', date:'2026-12-07', tab:'hacks', title:'Posted within: dated search strings', desc:'Pick 24 hours, week or month and every search string gets a real cutoff date (after:2026-11-30), so a copied string still means the same thing tomorrow' },
   { id:'intl:employers2', target:'global-roles', date:'2026-12-18', tab:'intl', title:'18 more employers abroad', desc:'Singapore, Gulf, UK and EU employers now scanned for the Global tab: Binance, OKX, Bybit, Agoda, Deliveroo, Monzo, Canonical, Wolt, GetYourGuide, Miro, talabat and more' },
   { id:'tab:referral', date:'2026-12-21', tab:'referral', title:'Find a referral', desc:'Paste a job link or description and get the people worth contacting at that company, as free LinkedIn and Google searches, plus the message to send once they accept' },
+  { id:'scan:workday-retry', date:'2026-12-22', tab:'companies', title:'Big employers stopped dropping out', desc:'Workday was rate-limiting the scanner, so NVIDIA, Accenture, Visa, DBS, HPE and 5 more silently showed no roles. The scanner now paces itself and retries' },
+  { id:'hacks:deadsites', hackCategory:'ats', date:'2026-12-22', tab:'hacks', title:'Dead job sites swapped out', desc:'Freshteam shut down and Oracle is retiring Taleo, so those searches were finding nothing. Replaced with Avature and peopleHum, and the X and Hirist searches now use their current domains' },
 ];
 
 const byId = new Map(WHATS_NEW.map(f => [f.id, f]));

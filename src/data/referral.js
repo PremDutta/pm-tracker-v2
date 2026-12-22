@@ -14,7 +14,6 @@ const ATS_URL_PATTERNS = [
   /([a-z0-9_-]+)\.recruitee\.com/i,
   /([a-z0-9_-]+)\.(?:wd\d+\.)?myworkdayjobs\.com/i,
   /([a-z0-9_-]+)\.zohorecruit\.(?:com|in)/i,
-  /([a-z0-9_-]+)\.freshteam\.com/i,
   /([a-z0-9_-]+)\.keka\.com/i,
 ];
 

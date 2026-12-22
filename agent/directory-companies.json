@@ -149,12 +149,6 @@
     "sector": "singapore"
   },
   {
-    "name": "Dhan",
-    "ats": "keka",
-    "slug": "dhan",
-    "sector": "fintech"
-  },
-  {
     "name": "Druva",
     "ats": "greenhouse",
     "slug": "druva",
@@ -258,12 +252,6 @@
     "sector": "ai"
   },
   {
-    "name": "Haptik",
-    "ats": "freshteam",
-    "slug": "haptik",
-    "sector": "ai"
-  },
-  {
     "name": "Harness",
     "ats": "greenhouse",
     "slug": "harnessinc",
@@ -358,12 +346,6 @@
       "wd": 5,
       "site": "LWS_External_CS"
     }
-  },
-  {
-    "name": "Lyzr",
-    "ats": "keka",
-    "slug": "lyzr",
-    "sector": "ai"
   },
   {
     "name": "Mastercard",
@@ -859,12 +841,6 @@
     "ats": "lever",
     "slug": "zeta",
     "sector": "fintech"
-  },
-  {
-    "name": "Zetwerk",
-    "ats": "freshteam",
-    "slug": "zetwerk",
-    "sector": "ecommerce"
   },
   {
     "name": "Ziina",

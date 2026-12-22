@@ -525,10 +525,11 @@
       "name": "Dhan",
       "group": "unicorn",
       "careersUrl": "https://dhan.co/career/",
-      "ats": "keka",
+      "ats": "custom",
       "sector": "fintech",
       "slug": "dhan",
-      "readable": true
+      "readable": false,
+      "note": "Keka job feed no longer served: check their careers page directly."
     },
     {
       "name": "Digit Insurance",
@@ -855,9 +856,10 @@
       "group": "ai",
       "sector": "ai",
       "careersUrl": "https://www.haptik.ai/careers",
-      "ats": "freshteam",
+      "ats": "custom",
       "slug": "haptik",
-      "readable": true
+      "readable": false,
+      "note": "Freshteam shut down: check their careers page directly."
     },
     {
       "name": "Harness",
@@ -1201,9 +1203,10 @@
       "group": "ai",
       "sector": "ai",
       "careersUrl": "https://www.lyzr.ai/careers/",
-      "ats": "keka",
+      "ats": "custom",
       "slug": "lyzr",
-      "readable": true
+      "readable": false,
+      "note": "Keka job feed no longer served: check their careers page directly."
     },
     {
       "name": "MakeMyTrip",
@@ -2525,10 +2528,11 @@
       "name": "Zetwerk",
       "group": "unicorn",
       "careersUrl": "https://www.zetwerk.com/careers/",
-      "ats": "freshteam",
+      "ats": "custom",
       "sector": "ecommerce",
       "slug": "zetwerk",
-      "readable": true
+      "readable": false,
+      "note": "Freshteam shut down: check their careers page directly."
     },
     {
       "name": "Ziina",

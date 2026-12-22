@@ -268,23 +268,6 @@ async function fetchKeka(company) {
   }));
 }
 
-// Freshteam: GET https://{slug}.freshteam.com/hire/widgets/jobs.json
-// -> { jobs: [{ id, title, url, branch_id, status, deleted }], branches: [{ id, location }] }
-async function fetchFreshteam(company) {
-  const res = await fetch(`https://${company.slug}.freshteam.com/hire/widgets/jobs.json`);
-  if (!res.ok) throw new Error(`HTTP ${res.status}`);
-  const data = await res.json();
-  const branches = new Map((data.branches || []).map(b => [b.id, b.location]));
-  return (data.jobs || []).filter(j => j.status === 2 && !j.deleted).map(j => ({
-    id: `freshteam-${company.slug}-${j.id}`,
-    title: (j.title || '').trim(),
-    company: company.name,
-    location: branches.get(j.branch_id) || (j.remote ? 'Remote' : ''),
-    url: j.url,
-    source: `Freshteam (${company.name})`,
-  }));
-}
-
 // ─── Workday (large enterprises, GCCs, big tech) ─────────────────────────────
 // Verified live 2026-09-30: POST https://{tenant}.wd{N}.myworkdayjobs.com/wday/cxs/{tenant}/{site}/jobs
 // -> { total, jobPostings: [{ title, externalPath, locationsText, postedOn }] }
@@ -292,7 +275,44 @@ async function fetchFreshteam(company) {
 // company), so the query adds "India" (which matches the location) and titles
 // are filtered afterwards. slug: { tenant, wd, site }, plus host for tenants on
 // the shared myworkdaysite.com domain (Wells Fargo: wd1.myworkdaysite.com).
+// Workday throttles bursts across its whole estate, not per tenant: 10 of our
+// companies came back 429 in one run. Cap how many Workday reads happen at
+// once, and wait when it says no.
+function createGate(limit) {
+  let active = 0;
+  const queue = [];
+  const next = () => {
+    if (active >= limit || !queue.length) return;
+    active++;
+    const { fn, resolve, reject } = queue.shift();
+    fn().then(resolve, reject).finally(() => { active--; next(); });
+  };
+  return (fn) => new Promise((resolve, reject) => { queue.push({ fn, resolve, reject }); next(); });
+}
+const workdayGate = createGate(3);
+const sleep = (ms) => new Promise(r => setTimeout(r, ms));
+
+async function workdayPost(url, body) {
+  for (let attempt = 0; ; attempt++) {
+    const res = await fetch(url, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+      body: JSON.stringify(body),
+      signal: AbortSignal.timeout(30000),
+    });
+    if (res.ok) return res.json();
+    const retryable = res.status === 429 || res.status >= 500;
+    if (!retryable || attempt >= 2) throw new Error(`HTTP ${res.status}`);
+    const after = Number(res.headers.get('retry-after'));
+    await sleep(Number.isFinite(after) && after > 0 ? Math.min(after, 60) * 1000 : [15000, 40000][attempt]);
+  }
+}
+
 async function fetchWorkday(company) {
+  return workdayGate(() => fetchWorkdayBoard(company));
+}
+
+async function fetchWorkdayBoard(company) {
   // searchLocation: where to look (default India; "Singapore" / "Dubai" for global employers).
   const { tenant, wd, site, host, searchLocation = 'India' } = company.slug;
   const base = `https://${host || `${tenant}.wd${wd}.myworkdayjobs.com`}`;
@@ -300,18 +320,13 @@ async function fetchWorkday(company) {
   const jobs = [];
   let total = 0; // Workday only reports the total on the first page (later pages say 0)
   for (let offset = 0; offset < 200; offset += 20) {
-    const res = await fetch(`${base}/wday/cxs/${tenant}/${site}/jobs`, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-      body: JSON.stringify({ appliedFacets: {}, limit: 20, offset, searchText: `product manager ${searchLocation}` }),
-      signal: AbortSignal.timeout(30000),
-    });
-    if (!res.ok) throw new Error(`HTTP ${res.status}`);
-    const data = await res.json();
+    const data = await workdayPost(`${base}/wday/cxs/${tenant}/${site}/jobs`,
+      { appliedFacets: {}, limit: 20, offset, searchText: `product manager ${searchLocation}` });
     const page = data.jobPostings || [];
     if (offset === 0) total = data.total ?? 0;
     jobs.push(...page);
     if (page.length < 20 || jobs.length >= total) break;
+    await sleep(500);   // pace the pages: bursts are what triggers the 429
   }
   return jobs.map(j => ({
     id: `workday-${tenant}-${j.externalPath}`,
@@ -348,7 +363,6 @@ const ATS_FETCHERS = {
   recruitee: fetchRecruitee,
   zoho: fetchZoho,
   keka: fetchKeka,
-  freshteam: fetchFreshteam,
   workday: fetchWorkday,
   eightfold: fetchEightfold,
   oracle: fetchOracle,
