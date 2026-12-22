@@ -1,6 +1,30 @@
 {
   "signals": [
     {
+      "type": "funding",
+      "company": "[Update] Exclusive: Traya",
+      "title": "[Update] Exclusive: Traya Raises ₹500 Cr From Verlinvest",
+      "url": "https://inc42.com/buzz/update-exclusive-traya-raises-%e2%82%b9500-cr-from-verlinvest/",
+      "date": "2026-12-22",
+      "detail": "via Inc42"
+    },
+    {
+      "type": "funding",
+      "company": "Acko",
+      "title": "Acko Raised ₹550 Cr Ahead Of DRHP Filing, General Atlantic Invested ₹285 Cr",
+      "url": "https://inc42.com/buzz/acko-raised-%e2%82%b9550-cr-ahead-of-drhp-filing-general-atlantic-invested-%e2%82%b9285-cr/",
+      "date": "2026-12-22",
+      "detail": "via Inc42"
+    },
+    {
+      "type": "funding",
+      "company": "Bergner India",
+      "title": "Bergner India raises Rs 250 Cr from A91 Partners",
+      "url": "https://yourstory.com/2026/12/bergner-india-raises-rs-250-crore-from-a91-partners",
+      "date": "2026-12-22",
+      "detail": "via YourStory"
+    },
+    {
       "type": "reopened",
       "company": "GitLab",
       "date": "2026-12-22",
@@ -16,6 +40,14 @@
       "detail": "17 engineering openings vs a usual 11"
     },
     {
+      "type": "funding",
+      "company": "Metafin",
+      "title": "Metafin raises Rs 150 Cr in Series B round led by Lightrock",
+      "url": "https://entrackr.com/snippets/metafin-raises-rs-150-cr-in-series-b-round-led-by-lightrock-12936447",
+      "date": "2026-12-22",
+      "detail": "via Entrackr"
+    },
+    {
       "type": "eng_spike",
       "company": "PayPal",
       "date": "2026-12-22",
@@ -26,6 +58,14 @@
       "company": "Presight",
       "date": "2026-12-22",
       "detail": "12 engineering openings vs a usual 1"
+    },
+    {
+      "type": "funding",
+      "company": "Traya",
+      "title": "Traya raises $54 Mn from Verlinvest in Series C round",
+      "url": "https://entrackr.com/news/traya-raises-54-mn-from-verlinvest-in-series-c-round-12936072",
+      "date": "2026-12-22",
+      "detail": "via Entrackr"
     },
     {
       "type": "funding",

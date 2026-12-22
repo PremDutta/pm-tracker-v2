@@ -123,7 +123,7 @@
           "eng": 44
         },
         "2026-12-22": {
-          "total": 116,
+          "total": 115,
           "eng": 44
         }
       },
@@ -3526,7 +3526,7 @@
           "eng": 0
         },
         "2026-12-22": {
-          "total": 10,
+          "total": 8,
           "eng": 0
         }
       },
@@ -6098,8 +6098,8 @@
           "eng": 6
         },
         "2026-12-22": {
-          "total": 14,
-          "eng": 7
+          "total": 13,
+          "eng": 6
         }
       },
       "pm": {}
@@ -6227,7 +6227,7 @@
           "eng": 4
         },
         "2026-12-22": {
-          "total": 76,
+          "total": 73,
           "eng": 4
         }
       },
@@ -6274,7 +6274,8 @@
         "senior product manager amazon now": {
           "ids": [
             "amazon-10431401",
-            "amazon-10576706"
+            "amazon-10576706",
+            "amazon-10617567"
           ],
           "lastSeen": "2026-12-22"
         },
@@ -7634,7 +7635,7 @@
           "eng": 10
         },
         "2026-12-22": {
-          "total": 55,
+          "total": 54,
           "eng": 10
         }
       },
@@ -8941,8 +8942,8 @@
           "eng": 5
         },
         "2026-12-22": {
-          "total": 16,
-          "eng": 5
+          "total": 15,
+          "eng": 4
         }
       },
       "pm": {
@@ -10605,7 +10606,7 @@
           "eng": 11
         },
         "2026-12-22": {
-          "total": 188,
+          "total": 187,
           "eng": 11
         }
       },
@@ -11112,7 +11113,7 @@
           "eng": 2
         },
         "2026-12-22": {
-          "total": 24,
+          "total": 26,
           "eng": 2
         }
       },
@@ -12488,7 +12489,7 @@
           "eng": 2
         },
         "2026-12-22": {
-          "total": 8,
+          "total": 7,
           "eng": 2
         }
       },
@@ -13327,8 +13328,8 @@
           "eng": 29
         },
         "2026-12-22": {
-          "total": 78,
-          "eng": 29
+          "total": 79,
+          "eng": 28
         }
       },
       "pm": {
@@ -13781,7 +13782,7 @@
           "eng": 7
         },
         "2026-12-22": {
-          "total": 49,
+          "total": 48,
           "eng": 7
         }
       },
@@ -14738,7 +14739,7 @@
         },
         "2026-12-22": {
           "total": 68,
-          "eng": 19
+          "eng": 20
         }
       },
       "pm": {
@@ -15020,8 +15021,8 @@
           "eng": 51
         },
         "2026-12-22": {
-          "total": 94,
-          "eng": 51
+          "total": 92,
+          "eng": 50
         }
       },
       "pm": {
@@ -16327,8 +16328,8 @@
           "eng": 456
         },
         "2026-12-22": {
-          "total": 729,
-          "eng": 450
+          "total": 730,
+          "eng": 451
         }
       },
       "pm": {
@@ -17690,7 +17691,8 @@
           "ids": [
             "lever-gushwork-229de84f-34fb-45c2-9ec7-b3bb4abd0984"
           ],
-          "lastSeen": "2026-12-22"
+          "lastSeen": "2026-12-22",
+          "closedOn": "2026-12-22"
         }
       }
     },
@@ -18459,8 +18461,8 @@
           "eng": 209
         },
         "2026-12-22": {
-          "total": 448,
-          "eng": 211
+          "total": 449,
+          "eng": 210
         }
       },
       "pm": {
@@ -19364,8 +19366,8 @@
           "eng": 41
         },
         "2026-12-22": {
-          "total": 115,
-          "eng": 41
+          "total": 114,
+          "eng": 40
         }
       },
       "pm": {
@@ -20364,7 +20366,7 @@
           "eng": 12
         },
         "2026-12-22": {
-          "total": 47,
+          "total": 48,
           "eng": 12
         }
       },
@@ -20645,7 +20647,7 @@
           "eng": 226
         },
         "2026-12-22": {
-          "total": 398,
+          "total": 397,
           "eng": 224
         }
       },
@@ -21276,7 +21278,7 @@
           "eng": 2
         },
         "2026-12-22": {
-          "total": 14,
+          "total": 15,
           "eng": 2
         }
       },
@@ -21714,8 +21716,8 @@
           "eng": 5
         },
         "2026-12-22": {
-          "total": 14,
-          "eng": 5
+          "total": 13,
+          "eng": 4
         }
       },
       "pm": {
@@ -22630,7 +22632,7 @@
           "eng": 9
         },
         "2026-12-22": {
-          "total": 70,
+          "total": 71,
           "eng": 9
         }
       },
@@ -23060,7 +23062,7 @@
         },
         "2026-12-22": {
           "total": 100,
-          "eng": 19
+          "eng": 20
         }
       },
       "pm": {
@@ -23108,6 +23110,12 @@
           ],
           "lastSeen": "2026-12-10",
           "closedOn": "2026-12-11"
+        },
+        "lead product manager physical ai": {
+          "ids": [
+            "smartrecruiters-grab-744000168461139"
+          ],
+          "lastSeen": "2026-12-22"
         }
       }
     },
@@ -23250,10 +23258,6 @@
     },
     "DBS Bank": {
       "daily": {
-        "2026-11-21": {
-          "total": 118,
-          "eng": 8
-        },
         "2026-11-22": {
           "total": 118,
           "eng": 8
@@ -23305,6 +23309,10 @@
         "2026-12-21": {
           "total": 118,
           "eng": 7
+        },
+        "2026-12-22": {
+          "total": 116,
+          "eng": 6
         }
       },
       "pm": {
@@ -23327,7 +23335,7 @@
             "workday-dbs-/job/Singapore---Central/SVP--Wealth-Lending-Product-Manager---Private-Banking--Consumer-Banking-Group_WD88673",
             "workday-dbs-/job/Singapore---Central/SVP--Wealth-Lending-Product-Manager---Private-Banking--Consumer-Banking-Group_WD90692"
           ],
-          "lastSeen": "2026-12-21"
+          "lastSeen": "2026-12-22"
         },
         "avp product manager consumer banking group": {
           "ids": [
@@ -23354,7 +23362,7 @@
           "ids": [
             "workday-dbs-/job/Singapore---Central/VP---AVP--Regional-Product-Manager---Funds--Consumer-Banking-Group_WD86061"
           ],
-          "lastSeen": "2026-12-21"
+          "lastSeen": "2026-12-22"
         },
         "vp product manager consumer banking group": {
           "ids": [
@@ -23368,7 +23376,7 @@
             "workday-dbs-/job/Singapore---Central/VP--Product-Manager--Managed-Solutions--Private-Banking--Consumer-Banking-Group_WD90036",
             "workday-dbs-/job/Singapore---Central/VP--Product-Manager--Managed-Solutions--Private-Banking--Consumer-Banking-Group_WD90864"
           ],
-          "lastSeen": "2026-12-21"
+          "lastSeen": "2026-12-22"
         },
         "vice president regional product manager wealth lending consumer banking group": {
           "ids": [
@@ -23402,7 +23410,7 @@
           "ids": [
             "workday-dbs-/job/Singapore---Central/AVP--Sr-Associate---Specialist--Consumer-Banking-Group--Mortgage-Acquisition-Product-Manager_WD90080"
           ],
-          "lastSeen": "2026-12-21"
+          "lastSeen": "2026-12-22"
         }
       }
     },
@@ -23998,7 +24006,7 @@
           "eng": 2
         },
         "2026-12-22": {
-          "total": 43,
+          "total": 46,
           "eng": 2
         }
       },
@@ -25249,7 +25257,7 @@
           "eng": 130
         },
         "2026-12-22": {
-          "total": 252,
+          "total": 250,
           "eng": 132
         }
       },
@@ -26833,7 +26841,7 @@
           "eng": 46
         },
         "2026-12-22": {
-          "total": 232,
+          "total": 234,
           "eng": 45
         }
       },
@@ -26963,7 +26971,7 @@
           "eng": 65
         },
         "2026-12-22": {
-          "total": 174,
+          "total": 175,
           "eng": 65
         }
       },
@@ -27055,7 +27063,7 @@
           "eng": 116
         },
         "2026-12-22": {
-          "total": 418,
+          "total": 417,
           "eng": 116
         }
       },
@@ -27502,8 +27510,8 @@
           "eng": 13
         },
         "2026-12-22": {
-          "total": 90,
-          "eng": 13
+          "total": 91,
+          "eng": 14
         }
       },
       "pm": {
@@ -27620,7 +27628,7 @@
           "eng": 43
         },
         "2026-12-22": {
-          "total": 181,
+          "total": 180,
           "eng": 42
         }
       },
@@ -27942,7 +27950,7 @@
           "eng": 8
         },
         "2026-12-22": {
-          "total": 56,
+          "total": 57,
           "eng": 8
         }
       },
@@ -28162,7 +28170,7 @@
           "eng": 24
         },
         "2026-12-22": {
-          "total": 120,
+          "total": 119,
           "eng": 24
         }
       },

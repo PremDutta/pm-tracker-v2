@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-22T06:47:08.557Z",
+  "scannedAt": "2026-12-22T09:32:20.801Z",
   "roles": {
     "Amazon": [
       {
@@ -201,22 +201,6 @@
         "url": "https://www.amazon.jobs/en/jobs/10469361/senior-product-manager-alexa-automotive-scaling-initiatives-amazon-smart-vehicles",
         "level": "senior",
         "firstSeen": "2026-09-30"
-      },
-      {
-        "id": "amazon-10431401",
-        "title": "Senior Product Manager, Amazon Now",
-        "location": "Bengaluru, Karnataka, IND",
-        "url": "https://www.amazon.jobs/en/jobs/10431401/senior-product-manager-amazon-now",
-        "level": "senior",
-        "firstSeen": "2026-09-30"
-      },
-      {
-        "id": "amazon-10576706",
-        "title": "Senior Product Manager, Amazon Now",
-        "location": "Bengaluru, Karnataka, IND",
-        "url": "https://www.amazon.jobs/en/jobs/10576706/senior-product-manager-amazon-now",
-        "level": "senior",
-        "firstSeen": "2026-11-16"
       },
       {
         "id": "amazon-10617567",
@@ -443,14 +427,6 @@
         "firstSeen": "2026-11-26"
       },
       {
-        "id": "amazon-10396813",
-        "title": "Sr.Product Manager - Tech, Trustworthy Shopping Experience - Ops",
-        "location": "Bengaluru, Karnataka, IND",
-        "url": "https://www.amazon.jobs/en/jobs/10396813/sr-product-manager-tech-trustworthy-shopping-experience-ops",
-        "level": "senior",
-        "firstSeen": "2026-10-30"
-      },
-      {
         "id": "amazon-10624132",
         "title": "Sr.Product Manager - Tech, Trustworthy Shopping Experience - Ops",
         "location": "Bengaluru, Karnataka, IND",
@@ -479,20 +455,20 @@
         "firstSeen": "2026-10-05"
       },
       {
-        "id": "greenhouse-couchbaseinc-4730330006",
-        "title": "Sr Product Manager",
-        "location": "Bangalore, India",
-        "url": "https://job-boards.greenhouse.io/couchbaseinc/jobs/4730330006",
-        "level": "senior",
-        "firstSeen": "2026-12-07"
-      },
-      {
         "id": "greenhouse-couchbaseinc-4730220006",
         "title": "Sr Product Manager",
         "location": "Bangalore, India",
         "url": "https://job-boards.greenhouse.io/couchbaseinc/jobs/4730220006",
         "level": "senior",
         "firstSeen": "2026-11-25"
+      },
+      {
+        "id": "greenhouse-couchbaseinc-4730330006",
+        "title": "Sr Product Manager",
+        "location": "Bangalore, India",
+        "url": "https://job-boards.greenhouse.io/couchbaseinc/jobs/4730330006",
+        "level": "senior",
+        "firstSeen": "2026-12-07"
       }
     ],
     "Deliveroo": [
@@ -559,16 +535,6 @@
         "url": "https://job-boards.greenhouse.io/glance/jobs/8337703",
         "level": "senior",
         "firstSeen": "2026-11-05"
-      }
-    ],
-    "Gushwork": [
-      {
-        "id": "lever-gushwork-229de84f-34fb-45c2-9ec7-b3bb4abd0984",
-        "title": "Associate Product Manager",
-        "location": "Bengaluru",
-        "url": "https://jobs.lever.co/gushwork/229de84f-34fb-45c2-9ec7-b3bb4abd0984",
-        "level": "pm",
-        "firstSeen": "2026-12-01"
       }
     ],
     "Harness": [
@@ -975,22 +941,6 @@
         "firstSeen": "2026-11-20"
       },
       {
-        "id": "eightfold-microsoft.com-1970393557138472",
-        "title": "Senior Product Manager",
-        "location": "India, Telangana, Hyderabad",
-        "url": "https://apply.careers.microsoft.com/careers/job/1970393557138472",
-        "level": "senior",
-        "firstSeen": "2026-12-16"
-      },
-      {
-        "id": "eightfold-microsoft.com-1970393557131477",
-        "title": "Senior Product Manager",
-        "location": "India, Telangana, Hyderabad",
-        "url": "https://apply.careers.microsoft.com/careers/job/1970393557131477",
-        "level": "senior",
-        "firstSeen": "2026-12-11"
-      },
-      {
         "id": "eightfold-microsoft.com-1970393557075027",
         "title": "Senior Product Manager",
         "location": "India, Karnataka, Bangalore",
@@ -1005,6 +955,22 @@
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557040071",
         "level": "senior",
         "firstSeen": "2026-12-03"
+      },
+      {
+        "id": "eightfold-microsoft.com-1970393557138472",
+        "title": "Senior Product Manager",
+        "location": "India, Telangana, Hyderabad",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557138472",
+        "level": "senior",
+        "firstSeen": "2026-12-16"
+      },
+      {
+        "id": "eightfold-microsoft.com-1970393557131477",
+        "title": "Senior Product Manager",
+        "location": "India, Telangana, Hyderabad",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557131477",
+        "level": "senior",
+        "firstSeen": "2026-12-11"
       },
       {
         "id": "eightfold-microsoft.com-1970393557135771",
@@ -1517,6 +1483,14 @@
         "firstSeen": "2026-12-21"
       },
       {
+        "id": "greenhouse-razorpaysoftwareprivatelimited-4749341005",
+        "title": "Senior Product Manager",
+        "location": "Bengaluru",
+        "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4749341005",
+        "level": "senior",
+        "firstSeen": "2026-12-08"
+      },
+      {
         "id": "greenhouse-razorpaysoftwareprivatelimited-4749337005",
         "title": "Senior Product Manager",
         "location": "Bengaluru",
@@ -1525,12 +1499,12 @@
         "firstSeen": "2026-12-14"
       },
       {
-        "id": "greenhouse-razorpaysoftwareprivatelimited-4749341005",
+        "id": "greenhouse-razorpaysoftwareprivatelimited-4694507005",
         "title": "Senior Product Manager",
         "location": "Bengaluru",
-        "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4749341005",
+        "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4694507005",
         "level": "senior",
-        "firstSeen": "2026-12-08"
+        "firstSeen": "2026-12-22"
       }
     ],
     "Rippling": [
@@ -1976,7 +1950,7 @@
     "CRED": "2026-12-22",
     "Crypto.com": "2026-12-22",
     "Databricks": "2026-12-22",
-    "DBS Bank": "2026-12-21",
+    "DBS Bank": "2026-12-22",
     "Deepgram": "2026-12-22",
     "Deliveroo": "2026-12-22",
     "Delivery Hero / talabat": "2026-12-22",
