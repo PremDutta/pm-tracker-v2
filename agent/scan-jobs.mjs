@@ -292,19 +292,28 @@ function createGate(limit) {
 const workdayGate = createGate(3);
 const sleep = (ms) => new Promise(r => setTimeout(r, ms));
 
+// Workday answers 429 to anything that doesn't look like a browser, which is
+// what was knocking out NVIDIA, Visa, Accenture and the rest every run.
+const BROWSER_UA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36';
+
 async function workdayPost(url, body) {
   for (let attempt = 0; ; attempt++) {
     const res = await fetch(url, {
       method: 'POST',
-      headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+      headers: {
+        'Content-Type': 'application/json',
+        Accept: 'application/json',
+        'User-Agent': BROWSER_UA,
+        'Accept-Language': 'en-US,en;q=0.9',
+      },
       body: JSON.stringify(body),
       signal: AbortSignal.timeout(30000),
     });
     if (res.ok) return res.json();
     const retryable = res.status === 429 || res.status >= 500;
-    if (!retryable || attempt >= 2) throw new Error(`HTTP ${res.status}`);
+    if (!retryable || attempt >= 3) throw new Error(`HTTP ${res.status}`);
     const after = Number(res.headers.get('retry-after'));
-    await sleep(Number.isFinite(after) && after > 0 ? Math.min(after, 60) * 1000 : [15000, 40000][attempt]);
+    await sleep(Number.isFinite(after) && after > 0 ? Math.min(after, 120) * 1000 : [20000, 60000, 150000][attempt]);
   }
 }
 

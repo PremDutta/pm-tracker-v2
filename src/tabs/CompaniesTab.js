@@ -26,6 +26,10 @@ export const GROUPS = {
 };
 
 const DAY_MS = 86_400_000;
+// A scanned company whose feed has not been read for days is not the same as a
+// company with no openings, and the card has to say so.
+const staleRead = (isoDay) => !isoDay || (Date.now() - new Date(`${isoDay}T00:00:00`).getTime()) > 3 * DAY_MS;
+
 const isFresh = (isoDay) => isoDay && (Date.now() - new Date(`${isoDay}T00:00:00`).getTime()) <= 3 * DAY_MS;
 const googleRoles = (name, role) => `https://www.google.com/search?q=${encodeURIComponent(`"${name}" ${role.searchTerm} India (careers OR jobs)`)}&tbs=qdr:m`;
 
@@ -160,6 +164,11 @@ export default function CompaniesTab({ t, card, btnPrimary, btnSecondary, badge,
                     : `Not auto-scanned (${c.ats === 'custom' || c.ats === 'unknown' ? 'custom careers site' : c.ats}): use the links`}
                 </div>
                 {c.note && <div style={{ fontSize:'11px', color:t.textTertiary }}>{c.note}</div>}
+                {c.scanned && staleRead(live.lastRead[c.name]) && (
+                  <div style={{ fontSize:'11px', color:t.warning }}>
+                    Job feed not read since {live.lastRead[c.name] || 'ever'}: their site is blocking the scanner, so check the careers link.
+                  </div>
+                )}
                 {isOpen && roles.length > 0 && (
                   <div style={{ display:'grid', gap:'6px' }}>
                     {roles.map(r => (
