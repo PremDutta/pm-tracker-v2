@@ -1,6 +1,33 @@
 {
   "signals": [
     {
+      "type": "reopened",
+      "company": "GitLab",
+      "date": "2026-12-22",
+      "title": "Principal Product Manager, AI Software Factory",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8987314002",
+      "id": "greenhouse-gitlab-8987314002",
+      "detail": "closed 2026-11-18, reposted today"
+    },
+    {
+      "type": "eng_spike",
+      "company": "KPMG India",
+      "date": "2026-12-22",
+      "detail": "17 engineering openings vs a usual 11"
+    },
+    {
+      "type": "eng_spike",
+      "company": "PayPal",
+      "date": "2026-12-22",
+      "detail": "9 engineering openings vs a usual 4"
+    },
+    {
+      "type": "eng_spike",
+      "company": "Presight",
+      "date": "2026-12-22",
+      "detail": "12 engineering openings vs a usual 1"
+    },
+    {
       "type": "funding",
       "company": "House Of Brands Kharesiya",
       "title": "House Of Brands Kharesiya Raises ₹20 Cr From FAAD, Nandan Capital",
@@ -321,6 +348,14 @@
       "url": "https://entrackr.com/news/country-delight-raises-25-mn-from-temasek-12910649",
       "date": "2026-12-15",
       "detail": "via Entrackr"
+    },
+    {
+      "type": "funding",
+      "company": "Country Delight",
+      "title": "Country Delight raises $25M from existing investor Temasek",
+      "url": "https://yourstory.com/2026/12/funding-country-delight-25million-from-existing-investor-temasek",
+      "date": "2026-12-15",
+      "detail": "via YourStory"
     },
     {
       "type": "funding",
@@ -1739,12 +1774,6 @@
       "type": "eng_spike",
       "company": "Skyroot Aerospace",
       "date": "2026-11-22",
-      "detail": "17 engineering openings vs a usual 5"
-    },
-    {
-      "type": "eng_spike",
-      "company": "Skyroot Aerospace",
-      "date": "2026-11-21",
       "detail": "17 engineering openings vs a usual 5"
     }
   ]

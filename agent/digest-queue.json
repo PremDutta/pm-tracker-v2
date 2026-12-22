@@ -1,51 +1,6 @@
 {
   "jobs": [
     {
-      "id": "oracle-jpmc.fa.oraclecloud.com-210806709",
-      "title": "Vice President - Lending Product Owner",
-      "company": "JPMorgan Chase",
-      "location": "Mumbai, Maharashtra, India",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210806709",
-      "source": "JPMorgan Chase careers",
-      "queuedOn": "2026-11-06"
-    },
-    {
-      "id": "eightfold-microsoft.com-1970393557040068",
-      "title": "Principal Product Manager",
-      "company": "Microsoft",
-      "location": "India, Telangana, Hyderabad",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557040068",
-      "source": "Microsoft careers",
-      "queuedOn": "2026-11-06"
-    },
-    {
-      "id": "vc-accel-99061589",
-      "title": "Principal Product Manager",
-      "company": "Swiggy",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://jobs.smartrecruiters.com/SWIGGY/6000000001553145",
-      "source": "VC board (Accel portfolio)",
-      "queuedOn": "2026-11-06"
-    },
-    {
-      "id": "vc-accel-99058895",
-      "title": "Product Manager - Platform",
-      "company": "Pluang ",
-      "location": "Gurugram, Haryana, India",
-      "url": "https://pluanghrms.darwinbox.com/ms/candidatev2/main/careers/jobDetails/a6aec597e13bd9",
-      "source": "VC board (Accel portfolio)",
-      "queuedOn": "2026-11-06"
-    },
-    {
-      "id": "vc-lightspeed-4727236005",
-      "title": "Staff Product Manager",
-      "company": "Razorpay",
-      "location": "Bengaluru",
-      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4727236005",
-      "source": "VC board (Lightspeed portfolio)",
-      "queuedOn": "2026-11-06"
-    },
-    {
       "id": "greenhouse-scaleai-4751108005",
       "title": "Product Manager, AI Applications",
       "company": "Scale AI",
@@ -3615,42 +3570,54 @@
       "url": "https://revolutpeople.com/aspire/public/careers/position/353c7789-e669-4b5f-8e9d-d00a8bcfc6e8/",
       "source": "VC board (Lightspeed portfolio)",
       "queuedOn": "2026-12-21"
+    },
+    {
+      "id": "lever-paytm-ad86b3f8-98f6-4bbe-b36e-46bd33308f0a",
+      "title": "Product Management - Lending Product(Flexi loan) | Experience : 3 -6 yrs",
+      "company": "Paytm",
+      "location": "Bengaluru, Karnataka",
+      "url": "https://jobs.lever.co/paytm/ad86b3f8-98f6-4bbe-b36e-46bd33308f0a",
+      "source": "Lever (Paytm)",
+      "queuedOn": "2026-12-22"
+    },
+    {
+      "id": "vc-accel-103653600",
+      "title": "Staff Product Manager - Runtime Protection",
+      "company": "Split Software",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://boards.greenhouse.io/harnessinc/jobs/5324184007",
+      "source": "VC board (Accel portfolio)",
+      "queuedOn": "2026-12-22"
+    },
+    {
+      "id": "vc-accel-103658450",
+      "title": "Product Manager, Payments Risk Management",
+      "company": "Google",
+      "location": "Hyderabad, Telangana, India",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/97298435333333702-product-manager-payments-risk-management?page=49",
+      "source": "VC board (Accel portfolio)",
+      "queuedOn": "2026-12-22"
+    },
+    {
+      "id": "vc-accel-103658443",
+      "title": "Senior Product Manager, Merchant Foundations",
+      "company": "Google",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/88058002174550726-senior-product-manager-merchant-foundations?page=44",
+      "source": "VC board (Accel portfolio)",
+      "queuedOn": "2026-12-22"
+    },
+    {
+      "id": "vc-accel-103653810",
+      "title": "Principal Product Manager",
+      "company": "Webroot",
+      "location": "Hyderabad, Telangana, India",
+      "url": "https://careers.opentext.com/us/en/job/54663",
+      "source": "VC board (Accel portfolio)",
+      "queuedOn": "2026-12-22"
     }
   ],
   "signals": [
-    {
-      "type": "reopened",
-      "company": "Talabat (Delivery Hero)",
-      "date": "2026-11-23",
-      "title": "Product Manager - (Logistics, Service Flows)",
-      "url": "https://jobs.smartrecruiters.com/DeliveryHero/744000163194279",
-      "id": "smartrecruiters-DeliveryHero-744000163194279",
-      "detail": "closed 2026-11-16, reposted today"
-    },
-    {
-      "type": "reopened",
-      "company": "Target India",
-      "date": "2026-11-23",
-      "title": "Principal Product Manager",
-      "url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/BangaloreIndia/Principal-Product-Manager_R0000442213",
-      "id": "workday-target-/job/BangaloreIndia/Principal-Product-Manager_R0000442213",
-      "detail": "closed 2026-10-19, reposted today"
-    },
-    {
-      "type": "reopened",
-      "company": "ServiceNow",
-      "date": "2026-11-23",
-      "title": "Sr Staff Inbound Product Manager",
-      "url": "https://jobs.smartrecruiters.com/ServiceNow/744000163209079",
-      "id": "smartrecruiters-ServiceNow-744000163209079",
-      "detail": "closed 2026-11-20, reposted today"
-    },
-    {
-      "type": "eng_spike",
-      "company": "Skyroot Aerospace",
-      "date": "2026-11-24",
-      "detail": "17 engineering openings vs a usual 5"
-    },
     {
       "type": "reopened",
       "company": "Wells Fargo",
@@ -4336,6 +4303,33 @@
       "type": "eng_spike",
       "company": "PayPal",
       "date": "2026-12-21",
+      "detail": "9 engineering openings vs a usual 4"
+    },
+    {
+      "type": "reopened",
+      "company": "GitLab",
+      "date": "2026-12-22",
+      "title": "Principal Product Manager, AI Software Factory",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8987314002",
+      "id": "greenhouse-gitlab-8987314002",
+      "detail": "closed 2026-11-18, reposted today"
+    },
+    {
+      "type": "eng_spike",
+      "company": "KPMG India",
+      "date": "2026-12-22",
+      "detail": "17 engineering openings vs a usual 11"
+    },
+    {
+      "type": "eng_spike",
+      "company": "Presight",
+      "date": "2026-12-22",
+      "detail": "12 engineering openings vs a usual 1"
+    },
+    {
+      "type": "eng_spike",
+      "company": "PayPal",
+      "date": "2026-12-22",
       "detail": "9 engineering openings vs a usual 4"
     }
   ],
