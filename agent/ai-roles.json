@@ -1,6 +1,50 @@
 {
   "roles": [
     {
+      "id": "vc-peakxv-59397",
+      "title": "Product Manager - AI and Agentic",
+      "company": "Brightmoney",
+      "location": "Bangalore Division, Karnataka, India",
+      "url": "https://careers.kula.ai/brightmoney/59397",
+      "source": "VC board (Peak XV portfolio)",
+      "level": "pm",
+      "aiMatch": "title",
+      "firstSeen": "2026-12-22"
+    },
+    {
+      "id": "vc-peakxv-70725",
+      "title": "Senior Product Manager -Agentic Claims",
+      "company": "Plum HQ",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://careers.kula.ai/plumhq/70725",
+      "source": "VC board (Peak XV portfolio)",
+      "level": "senior",
+      "aiMatch": "title",
+      "firstSeen": "2026-12-22"
+    },
+    {
+      "id": "eightfold-qualcomm.com-446721996687",
+      "title": "Staff Product Manager - Smartphones and AI",
+      "company": "Qualcomm",
+      "location": "Hyderabad, Telangāna, India",
+      "url": "https://careers.qualcomm.com/careers/job/446721996687",
+      "source": "Qualcomm careers",
+      "level": "group",
+      "aiMatch": "title",
+      "firstSeen": "2026-12-22"
+    },
+    {
+      "id": "vc-peakxv-4750360005",
+      "title": "Product Manager II - AI",
+      "company": "Razorpay",
+      "location": "Bengaluru",
+      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4750360005",
+      "source": "VC board (Peak XV portfolio)",
+      "level": "pm",
+      "aiMatch": "title",
+      "firstSeen": "2026-12-22"
+    },
+    {
       "id": "greenhouse-harnessinc-5324184007",
       "title": "Staff Product Manager – Runtime Protection",
       "company": "Harness",
@@ -30,17 +74,6 @@
       "url": "https://jobs.lever.co/neuron7/e9d47d0d-6f19-4a59-8bf9-561d721b9efe",
       "source": "Lever (Neuron7.ai)",
       "level": "group",
-      "aiMatch": "title",
-      "firstSeen": "2026-12-21"
-    },
-    {
-      "id": "vc-lightspeed-4750360005",
-      "title": "Product Manager II - AI",
-      "company": "Razorpay",
-      "location": "Bengaluru",
-      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4750360005",
-      "source": "VC board (Lightspeed portfolio)",
-      "level": "pm",
       "aiMatch": "title",
       "firstSeen": "2026-12-21"
     },
@@ -109,39 +142,6 @@
       "level": "group",
       "aiMatch": "company",
       "firstSeen": "2026-12-17"
-    },
-    {
-      "id": "vc-lightspeed-229de84f-34fb-45c2-9ec7-b3bb4abd0984",
-      "title": "Associate Product Manager",
-      "company": "Gushwork",
-      "location": "Bengaluru",
-      "url": "https://jobs.lever.co/gushwork/229de84f-34fb-45c2-9ec7-b3bb4abd0984",
-      "source": "VC board (Lightspeed portfolio)",
-      "level": "pm",
-      "aiMatch": "company",
-      "firstSeen": "2026-12-16"
-    },
-    {
-      "id": "vc-lightspeed-fc01dba6-a320-42f9-8a7f-60afa7556ad8",
-      "title": "Lead Product Manager",
-      "company": "Rippling",
-      "location": "Bangalore, India",
-      "url": "https://ats.rippling.com/rippling/jobs/fc01dba6-a320-42f9-8a7f-60afa7556ad8",
-      "source": "VC board (Lightspeed portfolio)",
-      "level": "group",
-      "aiMatch": "company",
-      "firstSeen": "2026-12-16"
-    },
-    {
-      "id": "vc-lightspeed-c4bb3b2c-7608-4d57-8761-650b4222ac13",
-      "title": "Product Manager",
-      "company": "Sarvam AI",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://jobs.ashbyhq.com/sarvam/c4bb3b2c-7608-4d57-8761-650b4222ac13",
-      "source": "VC board (Lightspeed portfolio)",
-      "level": "pm",
-      "aiMatch": "company",
-      "firstSeen": "2026-12-16"
     },
     {
       "id": "sf-careers.hcltech.com-205439",

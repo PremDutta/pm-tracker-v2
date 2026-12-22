@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-22T00:07:56.439Z",
+  "scannedAt": "2026-12-22T06:31:56.670Z",
   "roles": {
     "Amazon": [
       {
@@ -785,6 +785,14 @@
         "firstSeen": "2026-12-21"
       },
       {
+        "id": "oracle-jpmc.fa.oraclecloud.com-210810703",
+        "title": "Product Director - Debit Product",
+        "location": "Hyderabad, Telangana, India",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810703",
+        "level": "leadership",
+        "firstSeen": "2026-12-22"
+      },
+      {
         "id": "oracle-jpmc.fa.oraclecloud.com-210816523",
         "title": "Product Manager",
         "location": "Hyderabad, Telangana, India",
@@ -917,6 +925,14 @@
     ],
     "Microsoft": [
       {
+        "id": "eightfold-microsoft.com-1970393557038797",
+        "title": "Principal Product Manager",
+        "location": "India, Telangana, Hyderabad; India, Karnataka, Bangalore",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557038797",
+        "level": "group",
+        "firstSeen": "2026-11-18"
+      },
+      {
         "id": "eightfold-microsoft.com-1970393557040068",
         "title": "Principal Product Manager",
         "location": "India, Telangana, Hyderabad",
@@ -941,12 +957,20 @@
         "firstSeen": "2026-11-20"
       },
       {
-        "id": "eightfold-microsoft.com-1970393557038797",
-        "title": "Principal Product Manager",
-        "location": "India, Telangana, Hyderabad; India, Karnataka, Bangalore",
-        "url": "https://apply.careers.microsoft.com/careers/job/1970393557038797",
-        "level": "group",
-        "firstSeen": "2026-11-18"
+        "id": "eightfold-microsoft.com-1970393557138472",
+        "title": "Senior Product Manager",
+        "location": "India, Telangana, Hyderabad",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557138472",
+        "level": "senior",
+        "firstSeen": "2026-12-16"
+      },
+      {
+        "id": "eightfold-microsoft.com-1970393557131477",
+        "title": "Senior Product Manager",
+        "location": "India, Telangana, Hyderabad",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557131477",
+        "level": "senior",
+        "firstSeen": "2026-12-11"
       },
       {
         "id": "eightfold-microsoft.com-1970393557075027",
@@ -963,22 +987,6 @@
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557040071",
         "level": "senior",
         "firstSeen": "2026-12-03"
-      },
-      {
-        "id": "eightfold-microsoft.com-1970393557138472",
-        "title": "Senior Product Manager",
-        "location": "India, Telangana, Hyderabad",
-        "url": "https://apply.careers.microsoft.com/careers/job/1970393557138472",
-        "level": "senior",
-        "firstSeen": "2026-12-16"
-      },
-      {
-        "id": "eightfold-microsoft.com-1970393557131477",
-        "title": "Senior Product Manager",
-        "location": "India, Telangana, Hyderabad",
-        "url": "https://apply.careers.microsoft.com/careers/job/1970393557131477",
-        "level": "senior",
-        "firstSeen": "2026-12-11"
       },
       {
         "id": "eightfold-microsoft.com-1970393557135771",
@@ -1010,14 +1018,6 @@
       }
     ],
     "Morgan Stanley": [
-      {
-        "id": "eightfold-morganstanley.com-549801752647",
-        "title": "Alternative Product Management, Investment Solutions, Analyst, Wealth Management",
-        "location": "Mumbai, Maharashtra, India",
-        "url": "https://morganstanley.eightfold.ai/careers/job/549801752647",
-        "level": "pm",
-        "firstSeen": "2026-12-21"
-      },
       {
         "id": "eightfold-morganstanley.com-549801752568",
         "title": "Alternative Product Management, Investment Solutions, Associate, Wealth Management",
@@ -1217,14 +1217,6 @@
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353682",
         "level": "senior",
         "firstSeen": "2026-12-18"
-      },
-      {
-        "id": "oracle-eeho.fa.us2.oraclecloud.com-353734",
-        "title": "Senior Product Manager",
-        "location": "BENGALURU, KARNATAKA, India",
-        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353734",
-        "level": "senior",
-        "firstSeen": "2026-12-18"
       }
     ],
     "Paytm": [
@@ -1365,6 +1357,14 @@
         "firstSeen": "2026-09-30"
       },
       {
+        "id": "lever-paytm-fec8e98b-d09b-4edb-b5a9-fe04aa079a3c",
+        "title": "Product Management - UPI Product | Experience : 2-3 yrs",
+        "location": "Bangalore, Karnataka",
+        "url": "https://jobs.lever.co/paytm/fec8e98b-d09b-4edb-b5a9-fe04aa079a3c",
+        "level": "pm",
+        "firstSeen": "2026-09-30"
+      },
+      {
         "id": "lever-paytm-3b8bca27-382f-4750-8dee-fa79f1d0a9c6",
         "title": "Product Management - UPI Product | Experience : 3- 6 Years",
         "location": "Noida, Uttar Pradesh",
@@ -1385,14 +1385,6 @@
         "title": "Product Management - UPI Product | Experience : 3-5 yrs",
         "location": "Noida, Uttar Pradesh",
         "url": "https://jobs.lever.co/paytm/c173ccbe-d2ae-42f4-9cd5-72f69ff45a0f",
-        "level": "pm",
-        "firstSeen": "2026-09-30"
-      },
-      {
-        "id": "lever-paytm-fec8e98b-d09b-4edb-b5a9-fe04aa079a3c",
-        "title": "Product Management - UPI Product | Experience : 6-9 yrs",
-        "location": "Bangalore, Karnataka",
-        "url": "https://jobs.lever.co/paytm/fec8e98b-d09b-4edb-b5a9-fe04aa079a3c",
         "level": "pm",
         "firstSeen": "2026-09-30"
       },
@@ -2021,7 +2013,7 @@
     "Presight": "2026-12-22",
     "PwC India": "2026-12-20",
     "Qonto": "2026-12-22",
-    "Qualcomm": "2026-12-21",
+    "Qualcomm": "2026-12-22",
     "Rain": "2026-12-22",
     "Ramp": "2026-12-22",
     "Razorpay": "2026-12-22",
