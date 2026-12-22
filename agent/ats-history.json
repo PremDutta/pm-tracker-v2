@@ -123,7 +123,7 @@
           "eng": 44
         },
         "2026-12-22": {
-          "total": 115,
+          "total": 114,
           "eng": 44
         }
       },
@@ -372,7 +372,7 @@
           "eng": 292
         },
         "2026-12-22": {
-          "total": 732,
+          "total": 731,
           "eng": 296
         }
       },
@@ -5005,8 +5005,8 @@
           "eng": 10
         },
         "2026-12-22": {
-          "total": 16,
-          "eng": 10
+          "total": 14,
+          "eng": 9
         }
       },
       "pm": {
@@ -5014,7 +5014,8 @@
           "ids": [
             "keka-zluri-89845"
           ],
-          "lastSeen": "2026-12-22"
+          "lastSeen": "2026-12-22",
+          "closedOn": "2026-12-22"
         },
         "technical product manager data engineering": {
           "ids": [
@@ -6227,7 +6228,7 @@
           "eng": 4
         },
         "2026-12-22": {
-          "total": 73,
+          "total": 72,
           "eng": 4
         }
       },
@@ -6970,6 +6971,12 @@
           ],
           "lastSeen": "2026-12-21",
           "closedOn": "2026-12-21"
+        },
+        "senior product manager tech amazon now": {
+          "ids": [
+            "amazon-10635114"
+          ],
+          "lastSeen": "2026-12-22"
         }
       }
     },
@@ -7635,7 +7642,7 @@
           "eng": 10
         },
         "2026-12-22": {
-          "total": 54,
+          "total": 53,
           "eng": 10
         }
       },
@@ -7869,7 +7876,7 @@
           "eng": 24
         },
         "2026-12-22": {
-          "total": 86,
+          "total": 88,
           "eng": 24
         }
       },
@@ -8004,6 +8011,12 @@
         "4266 senior product manager risk and quality": {
           "ids": [
             "workable-innovaccer-analytics-51C5A41A4C"
+          ],
+          "lastSeen": "2026-12-22"
+        },
+        "4980 senior product manager": {
+          "ids": [
+            "workable-innovaccer-analytics-49B99EC5C1"
           ],
           "lastSeen": "2026-12-22"
         }
@@ -8366,7 +8379,7 @@
           "eng": 2
         },
         "2026-12-22": {
-          "total": 7,
+          "total": 6,
           "eng": 2
         }
       },
@@ -8621,7 +8634,7 @@
           "eng": 22
         },
         "2026-12-22": {
-          "total": 59,
+          "total": 60,
           "eng": 22
         }
       },
@@ -9086,7 +9099,7 @@
           "eng": 1
         },
         "2026-12-22": {
-          "total": 55,
+          "total": 57,
           "eng": 1
         }
       },
@@ -9359,7 +9372,7 @@
         },
         "2026-12-22": {
           "total": 100,
-          "eng": 31
+          "eng": 34
         }
       },
       "pm": {
@@ -10136,8 +10149,8 @@
           "spike": true
         },
         "2026-12-22": {
-          "total": 19,
-          "eng": 9,
+          "total": 20,
+          "eng": 10,
           "spike": true
         }
       },
@@ -10286,7 +10299,7 @@
         },
         "2026-12-22": {
           "total": 100,
-          "eng": 64
+          "eng": 66
         }
       },
       "pm": {
@@ -10336,7 +10349,8 @@
             "oracle-eeho.fa.us2.oraclecloud.com-353682",
             "oracle-eeho.fa.us2.oraclecloud.com-353734"
           ],
-          "lastSeen": "2026-12-22"
+          "lastSeen": "2026-12-22",
+          "closedOn": "2026-12-22"
         },
         "principal product manager financial consolidation and close": {
           "ids": [
@@ -10921,7 +10935,7 @@
         },
         "2026-12-22": {
           "total": 100,
-          "eng": 28
+          "eng": 26
         }
       },
       "pm": {
@@ -11113,7 +11127,7 @@
           "eng": 2
         },
         "2026-12-22": {
-          "total": 26,
+          "total": 24,
           "eng": 2
         }
       },
@@ -11125,7 +11139,8 @@
             "greenhouse-razorpaysoftwareprivatelimited-4699107005",
             "greenhouse-razorpaysoftwareprivatelimited-4751768005",
             "greenhouse-razorpaysoftwareprivatelimited-4749335005",
-            "greenhouse-razorpaysoftwareprivatelimited-4759463005"
+            "greenhouse-razorpaysoftwareprivatelimited-4759463005",
+            "greenhouse-razorpaysoftwareprivatelimited-4759465005"
           ],
           "lastSeen": "2026-12-22"
         },
@@ -11187,14 +11202,6 @@
     },
     "PwC India": {
       "daily": {
-        "2026-11-20": {
-          "total": 11,
-          "eng": 0
-        },
-        "2026-11-21": {
-          "total": 11,
-          "eng": 0
-        },
         "2026-11-22": {
           "total": 11,
           "eng": 0
@@ -11257,6 +11264,10 @@
         },
         "2026-12-20": {
           "total": 10,
+          "eng": 0
+        },
+        "2026-12-22": {
+          "total": 9,
           "eng": 0
         }
       },
@@ -13328,8 +13339,8 @@
           "eng": 29
         },
         "2026-12-22": {
-          "total": 79,
-          "eng": 28
+          "total": 78,
+          "eng": 27
         }
       },
       "pm": {
@@ -14176,7 +14187,7 @@
         },
         "2026-12-22": {
           "total": 77,
-          "eng": 44
+          "eng": 43
         }
       },
       "pm": {
@@ -15021,8 +15032,8 @@
           "eng": 51
         },
         "2026-12-22": {
-          "total": 92,
-          "eng": 50
+          "total": 94,
+          "eng": 51
         }
       },
       "pm": {
@@ -15556,8 +15567,8 @@
           "eng": 18
         },
         "2026-12-22": {
-          "total": 37,
-          "eng": 18
+          "total": 39,
+          "eng": 19
         }
       },
       "pm": {
@@ -15755,7 +15766,7 @@
           "eng": 3
         },
         "2026-12-22": {
-          "total": 9,
+          "total": 6,
           "eng": 3
         }
       },
@@ -16328,8 +16339,8 @@
           "eng": 456
         },
         "2026-12-22": {
-          "total": 730,
-          "eng": 451
+          "total": 725,
+          "eng": 448
         }
       },
       "pm": {
@@ -16819,7 +16830,7 @@
           "eng": 42
         },
         "2026-12-22": {
-          "total": 113,
+          "total": 110,
           "eng": 42
         }
       },
@@ -18462,7 +18473,7 @@
         },
         "2026-12-22": {
           "total": 449,
-          "eng": 210
+          "eng": 211
         }
       },
       "pm": {
@@ -18676,18 +18687,6 @@
     },
     "Motorola Solutions": {
       "daily": {
-        "2026-11-19": {
-          "total": 69,
-          "eng": 30
-        },
-        "2026-11-20": {
-          "total": 68,
-          "eng": 32
-        },
-        "2026-11-21": {
-          "total": 68,
-          "eng": 32
-        },
         "2026-11-22": {
           "total": 68,
           "eng": 32
@@ -18747,6 +18746,10 @@
         "2026-12-19": {
           "total": 66,
           "eng": 38
+        },
+        "2026-12-22": {
+          "total": 62,
+          "eng": 33
         }
       },
       "pm": {
@@ -18782,7 +18785,7 @@
           "ids": [
             "workday-motorolasolutions-/job/Bangalore-India/Technical-Product-Manager_R68278"
           ],
-          "lastSeen": "2026-12-19"
+          "lastSeen": "2026-12-22"
         },
         "technical product manager sensing solutions": {
           "ids": [
@@ -18796,49 +18799,49 @@
             "workday-motorolasolutions-/job/Bangalore-offsite-India/Oracle-Incentive-Compensation-Product-Owner_R69610",
             "workday-motorolasolutions-/job/Bangalore-offsite-India/Oracle-Incentive-Compensation-Product-Owner_R70485-1"
           ],
-          "lastSeen": "2026-12-19"
+          "lastSeen": "2026-12-22"
         },
         "director of product management electronic warfare": {
           "ids": [
             "workday-motorolasolutions-/job/Irvine-CA/Director-of-Product-Management---Electronic-Warfare--EW-_R70522"
           ],
-          "lastSeen": "2026-12-19"
+          "lastSeen": "2026-12-22"
         },
         "director of product management software spectrum dominance": {
           "ids": [
             "workday-motorolasolutions-/job/Irvine-CA/Director-of-Product-Management---Software---Spectrum-Dominance_R70527"
           ],
-          "lastSeen": "2026-12-19"
+          "lastSeen": "2026-12-22"
         },
         "director of product management tactical communications integrated solutions": {
           "ids": [
             "workday-motorolasolutions-/job/Irvine-CA/Director-of-Product-Management---Tactical-Communications---Integrated-Solutions_R70525"
           ],
-          "lastSeen": "2026-12-19"
+          "lastSeen": "2026-12-22"
         },
         "technical product manager sensing integrated solutions": {
           "ids": [
             "workday-motorolasolutions-/job/Irvine-CA/Technical-Product-Manager---Sensing-Integrated-Solutions_R70947"
           ],
-          "lastSeen": "2026-12-19"
+          "lastSeen": "2026-12-22"
         },
         "technical product manager electronic warfare sensing solutions": {
           "ids": [
             "workday-motorolasolutions-/job/Irvine-CA/Technical-Product-Manager---Electronic-Warfare--EW----Sensing-Solutions_R70946"
           ],
-          "lastSeen": "2026-12-19"
+          "lastSeen": "2026-12-22"
         },
         "technical product manager integrated solutions": {
           "ids": [
             "workday-motorolasolutions-/job/Irvine-CA/Technical-Product-Manager---Integrated-Solutions_R71076"
           ],
-          "lastSeen": "2026-12-19"
+          "lastSeen": "2026-12-22"
         },
         "technical product manager spectrum dominance": {
           "ids": [
             "workday-motorolasolutions-/job/Irvine-CA/Technical-Product-Manager---Spectrum-Dominance_R71078"
           ],
-          "lastSeen": "2026-12-19"
+          "lastSeen": "2026-12-22"
         }
       }
     },
@@ -19366,7 +19369,7 @@
           "eng": 41
         },
         "2026-12-22": {
-          "total": 114,
+          "total": 113,
           "eng": 40
         }
       },
@@ -19455,7 +19458,7 @@
         },
         "2026-12-22": {
           "total": 200,
-          "eng": 113
+          "eng": 112
         }
       },
       "pm": {
@@ -19639,7 +19642,7 @@
         },
         "2026-12-22": {
           "total": 238,
-          "eng": 68
+          "eng": 67
         }
       },
       "pm": {
@@ -19866,8 +19869,8 @@
           "eng": 222
         },
         "2026-12-22": {
-          "total": 734,
-          "eng": 216
+          "total": 739,
+          "eng": 220
         }
       },
       "pm": {
@@ -20366,7 +20369,7 @@
           "eng": 12
         },
         "2026-12-22": {
-          "total": 48,
+          "total": 49,
           "eng": 12
         }
       },
@@ -20647,8 +20650,8 @@
           "eng": 226
         },
         "2026-12-22": {
-          "total": 397,
-          "eng": 224
+          "total": 396,
+          "eng": 223
         }
       },
       "pm": {
@@ -20913,8 +20916,8 @@
           "eng": 1
         },
         "2026-12-22": {
-          "total": 10,
-          "eng": 1
+          "total": 6,
+          "eng": 0
         }
       },
       "pm": {
@@ -21071,7 +21074,7 @@
         },
         "2026-12-22": {
           "total": 104,
-          "eng": 27
+          "eng": 28
         }
       },
       "pm": {
@@ -21876,6 +21879,12 @@
           ],
           "lastSeen": "2026-12-18",
           "closedOn": "2026-12-18"
+        },
+        "senior product manager": {
+          "ids": [
+            "lever-netomi-394447dc-b950-40bb-b4f1-a500cec31607"
+          ],
+          "lastSeen": "2026-12-22"
         }
       }
     },
@@ -22632,7 +22641,7 @@
           "eng": 9
         },
         "2026-12-22": {
-          "total": 71,
+          "total": 72,
           "eng": 9
         }
       },
@@ -24155,7 +24164,7 @@
           "eng": 7
         },
         "2026-12-22": {
-          "total": 40,
+          "total": 39,
           "eng": 7
         }
       },
@@ -24299,7 +24308,7 @@
         },
         "2026-12-22": {
           "total": 100,
-          "eng": 8
+          "eng": 7
         }
       },
       "pm": {
@@ -24345,7 +24354,8 @@
             "smartrecruiters-DeliveryHero-744000164742684",
             "smartrecruiters-DeliveryHero-744000167601773"
           ],
-          "lastSeen": "2026-12-22"
+          "lastSeen": "2026-12-22",
+          "closedOn": "2026-12-22"
         },
         "director product manager": {
           "ids": [
@@ -24821,8 +24831,8 @@
           "eng": 47
         },
         "2026-12-22": {
-          "total": 201,
-          "eng": 44
+          "total": 204,
+          "eng": 45
         }
       },
       "pm": {
@@ -24979,8 +24989,7 @@
           "ids": [
             "greenhouse-adyen-8396282"
           ],
-          "lastSeen": "2026-12-21",
-          "closedOn": "2026-12-21"
+          "lastSeen": "2026-12-22"
         },
         "senior product manager local payment methods emea": {
           "ids": [
@@ -25257,8 +25266,8 @@
           "eng": 130
         },
         "2026-12-22": {
-          "total": 250,
-          "eng": 132
+          "total": 249,
+          "eng": 131
         }
       },
       "pm": {
@@ -25415,7 +25424,7 @@
           "eng": 108
         },
         "2026-12-22": {
-          "total": 230,
+          "total": 231,
           "eng": 108
         }
       },
@@ -25815,8 +25824,8 @@
           "eng": 1
         },
         "2026-12-22": {
-          "total": 2,
-          "eng": 1
+          "total": 0,
+          "eng": 0
         }
       },
       "pm": {}
@@ -26856,7 +26865,8 @@
           "ids": [
             "greenhouse-binance-5002703101"
           ],
-          "lastSeen": "2026-12-22"
+          "lastSeen": "2026-12-22",
+          "closedOn": "2026-12-22"
         },
         "binance accelerator program strategy product manager": {
           "ids": [
@@ -26971,7 +26981,7 @@
           "eng": 65
         },
         "2026-12-22": {
-          "total": 175,
+          "total": 176,
           "eng": 65
         }
       },
@@ -27063,7 +27073,7 @@
           "eng": 116
         },
         "2026-12-22": {
-          "total": 417,
+          "total": 419,
           "eng": 116
         }
       },
@@ -27436,7 +27446,7 @@
           "eng": 34
         },
         "2026-12-22": {
-          "total": 294,
+          "total": 296,
           "eng": 34
         }
       },
@@ -27746,7 +27756,7 @@
         },
         "2026-12-22": {
           "total": 100,
-          "eng": 8
+          "eng": 7
         }
       },
       "pm": {
@@ -27760,13 +27770,15 @@
           "ids": [
             "smartrecruiters-deliveryhero-744000167657930"
           ],
-          "lastSeen": "2026-12-22"
+          "lastSeen": "2026-12-22",
+          "closedOn": "2026-12-22"
         },
         "principal product manager network supply chain": {
           "ids": [
             "smartrecruiters-deliveryhero-744000167601773"
           ],
-          "lastSeen": "2026-12-22"
+          "lastSeen": "2026-12-22",
+          "closedOn": "2026-12-22"
         },
         "product manager talabat pro": {
           "ids": [
@@ -27887,7 +27899,7 @@
           "eng": 11
         },
         "2026-12-22": {
-          "total": 183,
+          "total": 186,
           "eng": 10
         }
       },
@@ -27950,8 +27962,8 @@
           "eng": 8
         },
         "2026-12-22": {
-          "total": 57,
-          "eng": 8
+          "total": 54,
+          "eng": 7
         }
       },
       "pm": {
@@ -28026,7 +28038,7 @@
           "eng": 9
         },
         "2026-12-22": {
-          "total": 78,
+          "total": 77,
           "eng": 9
         }
       },
@@ -28088,7 +28100,7 @@
           "eng": 48
         },
         "2026-12-22": {
-          "total": 117,
+          "total": 115,
           "eng": 48
         }
       },

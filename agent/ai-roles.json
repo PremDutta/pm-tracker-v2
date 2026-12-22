@@ -12,6 +12,17 @@
       "firstSeen": "2026-12-22"
     },
     {
+      "id": "vc-accel-96020960",
+      "title": "Product Manager, Agentic, Customer Engagement",
+      "company": "Google",
+      "location": "Hyderabad, Telangana, India",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/74246624301195974-product-manager-agentic-customer-engagement?page=15",
+      "source": "VC board (Accel portfolio)",
+      "level": "pm",
+      "aiMatch": "title",
+      "firstSeen": "2026-12-22"
+    },
+    {
       "id": "vc-lightspeed-229de84f-34fb-45c2-9ec7-b3bb4abd0984",
       "title": "Associate Product Manager",
       "company": "Gushwork",
@@ -41,6 +52,39 @@
       "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/Principal-Product-Manager--Networking-Services_1215298-2",
       "source": "Workday (HPE)",
       "level": "group",
+      "aiMatch": "company",
+      "firstSeen": "2026-12-22"
+    },
+    {
+      "id": "workday-motorolasolutions-/job/Bangalore-offsite-India/Oracle-Incentive-Compensation-Product-Owner_R70485-1",
+      "title": "Oracle Incentive Compensation Product Owner",
+      "company": "Motorola Solutions",
+      "location": "Bangalore offsite, India",
+      "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-offsite-India/Oracle-Incentive-Compensation-Product-Owner_R70485-1",
+      "source": "Workday (Motorola Solutions)",
+      "level": "pm",
+      "aiMatch": "company",
+      "firstSeen": "2026-12-22"
+    },
+    {
+      "id": "workday-motorolasolutions-/job/Bangalore-India/Technical-Product-Manager_R68278",
+      "title": "Technical Product Manager",
+      "company": "Motorola Solutions",
+      "location": "Bangalore, India",
+      "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-India/Technical-Product-Manager_R68278",
+      "source": "Workday (Motorola Solutions)",
+      "level": "pm",
+      "aiMatch": "company",
+      "firstSeen": "2026-12-22"
+    },
+    {
+      "id": "lever-netomi-394447dc-b950-40bb-b4f1-a500cec31607",
+      "title": "Senior Product Manager",
+      "company": "Netomi",
+      "location": "Remote - India",
+      "url": "https://jobs.lever.co/netomi/394447dc-b950-40bb-b4f1-a500cec31607",
+      "source": "Lever (Netomi)",
+      "level": "senior",
       "aiMatch": "company",
       "firstSeen": "2026-12-22"
     },
@@ -401,7 +445,7 @@
       "title": "Product Manager, Google One, AI Upgrades",
       "company": "Google",
       "location": "Bengaluru, Karnataka, India",
-      "url": "https://www.google.com/about/careers/applications/jobs/results/129588321587208902-product-manager-google-one-ai-upgrades?page=115",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/129588321587208902-product-manager-google-one-ai-upgrades?page=113",
       "source": "VC board (Accel portfolio)",
       "level": "pm",
       "aiMatch": "title",
