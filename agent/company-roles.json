@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-23T09:09:12.630Z",
+  "scannedAt": "2026-12-23T13:24:18.510Z",
   "roles": {
     "Amazon": [
       {
@@ -355,6 +355,14 @@
         "firstSeen": "2026-12-11"
       },
       {
+        "id": "amazon-10635033",
+        "title": "Sr. Product Manager - Tech, Sponsored Ads (Emerging Markets)",
+        "location": "Bengaluru, Karnataka, IND",
+        "url": "https://www.amazon.jobs/en/jobs/10635033/sr-product-manager-tech-sponsored-ads-emerging-markets",
+        "level": "senior",
+        "firstSeen": "2026-12-23"
+      },
+      {
         "id": "amazon-10601873",
         "title": "Sr. Product Manager - Technical, Amazon Business",
         "location": "Hyderabad, Telangana, IND",
@@ -455,20 +463,20 @@
         "firstSeen": "2026-10-05"
       },
       {
-        "id": "greenhouse-couchbaseinc-4730220006",
-        "title": "Sr Product Manager",
-        "location": "Bangalore, India",
-        "url": "https://job-boards.greenhouse.io/couchbaseinc/jobs/4730220006",
-        "level": "senior",
-        "firstSeen": "2026-11-25"
-      },
-      {
         "id": "greenhouse-couchbaseinc-4730330006",
         "title": "Sr Product Manager",
         "location": "Bangalore, India",
         "url": "https://job-boards.greenhouse.io/couchbaseinc/jobs/4730330006",
         "level": "senior",
         "firstSeen": "2026-12-07"
+      },
+      {
+        "id": "greenhouse-couchbaseinc-4730220006",
+        "title": "Sr Product Manager",
+        "location": "Bangalore, India",
+        "url": "https://job-boards.greenhouse.io/couchbaseinc/jobs/4730220006",
+        "level": "senior",
+        "firstSeen": "2026-11-25"
       }
     ],
     "Deliveroo": [
@@ -579,14 +587,6 @@
         "url": "https://careers.hcltech.com/job/Data-Product-Manager/168347-en_US/",
         "level": "pm",
         "firstSeen": "2026-11-10"
-      },
-      {
-        "id": "sf-careers.hcltech.com-169138",
-        "title": "Data Product Manager",
-        "location": "Chennai",
-        "url": "https://careers.hcltech.com/job/Data-Product-Manager/169138-en_US/",
-        "level": "pm",
-        "firstSeen": "2026-12-15"
       },
       {
         "id": "sf-careers.hcltech.com-162176",
@@ -1043,14 +1043,6 @@
         "firstSeen": "2026-12-23"
       },
       {
-        "id": "eightfold-morganstanley.com-549783041795",
-        "title": "Product Control, Director/Associate, Product Controllers",
-        "location": "Mumbai, Maharashtra, India",
-        "url": "https://morganstanley.eightfold.ai/careers/job/549783041795",
-        "level": "leadership",
-        "firstSeen": "2026-09-30"
-      },
-      {
         "id": "eightfold-morganstanley.com-549801721719",
         "title": "Trade Support Liquidity (Night Shift)_Director_Product Support & Service",
         "location": "Bengaluru, Karnataka, India",
@@ -1499,20 +1491,20 @@
         "firstSeen": "2026-12-14"
       },
       {
-        "id": "greenhouse-razorpaysoftwareprivatelimited-4749341005",
-        "title": "Senior Product Manager",
-        "location": "Bengaluru",
-        "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4749341005",
-        "level": "senior",
-        "firstSeen": "2026-12-08"
-      },
-      {
         "id": "greenhouse-razorpaysoftwareprivatelimited-4694507005",
         "title": "Senior Product Manager",
         "location": "Bengaluru",
         "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4694507005",
         "level": "senior",
         "firstSeen": "2026-12-22"
+      },
+      {
+        "id": "greenhouse-razorpaysoftwareprivatelimited-4749341005",
+        "title": "Senior Product Manager",
+        "location": "Bengaluru",
+        "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4749341005",
+        "level": "senior",
+        "firstSeen": "2026-12-08"
       }
     ],
     "Rippling": [

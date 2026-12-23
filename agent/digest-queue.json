@@ -1,42 +1,6 @@
 {
   "jobs": [
     {
-      "id": "vc-peakxv-4749337005",
-      "title": "Senior Product Manager",
-      "company": "Razorpay",
-      "location": "Bengaluru",
-      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4749337005",
-      "source": "VC board (Peak XV portfolio)",
-      "queuedOn": "2026-11-10"
-    },
-    {
-      "id": "oracle-eeho.fa.us2.oraclecloud.com-340054",
-      "title": "Principal Product Manager",
-      "company": "Oracle",
-      "location": "HYDERABAD, TELANGANA, India",
-      "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/340054",
-      "source": "Oracle careers",
-      "queuedOn": "2026-11-10"
-    },
-    {
-      "id": "greenhouse-razorpaysoftwareprivatelimited-4749341005",
-      "title": "Senior Product Manager",
-      "company": "Razorpay",
-      "location": "Bengaluru",
-      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4749341005",
-      "source": "Greenhouse (Razorpay)",
-      "queuedOn": "2026-11-10"
-    },
-    {
-      "id": "vc-accel-99470735",
-      "title": "Senior Product Owner, India",
-      "company": "DriveWealth",
-      "location": "Hyderabad, Telangana, India",
-      "url": "https://boards.greenhouse.io/drivewealth/jobs/8199615003",
-      "source": "VC board (Accel portfolio)",
-      "queuedOn": "2026-11-10"
-    },
-    {
       "id": "greenhouse-anthropic-5477601008",
       "title": "Product Manager, Seller Experience ",
       "company": "Anthropic",
@@ -3626,6 +3590,42 @@
       "flags": [
         "contract"
       ],
+      "queuedOn": "2026-12-23"
+    },
+    {
+      "id": "amazon-10635033",
+      "title": "Sr. Product Manager - Tech, Sponsored Ads (Emerging Markets)",
+      "company": "Amazon",
+      "location": "Bengaluru, Karnataka, IND",
+      "url": "https://www.amazon.jobs/en/jobs/10635033/sr-product-manager-tech-sponsored-ads-emerging-markets",
+      "source": "Amazon careers",
+      "queuedOn": "2026-12-23"
+    },
+    {
+      "id": "vc-accel-103869362",
+      "title": "Director, Product Management",
+      "company": "OPOWER",
+      "location": "Mumbai, Maharashtra, India",
+      "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobearch/jobs/355058",
+      "source": "VC board (Accel portfolio)",
+      "queuedOn": "2026-12-23"
+    },
+    {
+      "id": "vc-peakxv-33647221fc8f10015ecb6f5b89c60000",
+      "title": "Product Manager, Platform Product",
+      "company": "Circles.Life",
+      "location": "India, India",
+      "url": "https://circles.wd103.myworkdayjobs.com/Circles/job/India/Product-Manager--Platform-Product_R-100550-1",
+      "source": "VC board (Peak XV portfolio)",
+      "queuedOn": "2026-12-23"
+    },
+    {
+      "id": "vc-peakxv-33647221fc8f10015b58c6604e780000",
+      "title": "Senior Product Manager",
+      "company": "Circles.Life",
+      "location": "India, India",
+      "url": "https://circles.wd103.myworkdayjobs.com/Circles/job/India/Senior-Product-Manager_R-100551",
+      "source": "VC board (Peak XV portfolio)",
       "queuedOn": "2026-12-23"
     }
   ],
