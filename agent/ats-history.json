@@ -3061,7 +3061,7 @@
           "eng": 455
         },
         "2026-12-23": {
-          "total": 891,
+          "total": 892,
           "eng": 454
         }
       },
@@ -4204,7 +4204,7 @@
           "eng": 7
         },
         "2026-12-23": {
-          "total": 62,
+          "total": 63,
           "eng": 7
         }
       },
@@ -4315,6 +4315,12 @@
           ],
           "lastSeen": "2026-12-17",
           "closedOn": "2026-12-17"
+        },
+        "product manager ii ranking": {
+          "ids": [
+            "lever-meesho-9205b29b-1f94-46b9-93b9-585cb0aebcd9"
+          ],
+          "lastSeen": "2026-12-23"
         }
       }
     },
@@ -5148,7 +5154,7 @@
           "eng": 3
         },
         "2026-12-23": {
-          "total": 5,
+          "total": 6,
           "eng": 3
         }
       },
@@ -5286,7 +5292,7 @@
           "eng": 5
         },
         "2026-12-23": {
-          "total": 26,
+          "total": 25,
           "eng": 5
         }
       },
@@ -6099,8 +6105,8 @@
           "eng": 6
         },
         "2026-12-23": {
-          "total": 12,
-          "eng": 6
+          "total": 11,
+          "eng": 5
         }
       },
       "pm": {}
@@ -6228,7 +6234,7 @@
           "eng": 4
         },
         "2026-12-23": {
-          "total": 72,
+          "total": 71,
           "eng": 4
         }
       },
@@ -6631,7 +6637,8 @@
           "ids": [
             "amazon-10572974"
           ],
-          "lastSeen": "2026-12-23"
+          "lastSeen": "2026-12-23",
+          "closedOn": "2026-12-23"
         },
         "senior product manager rewards amazon pay rewards": {
           "ids": [
@@ -8634,8 +8641,8 @@
           "eng": 22
         },
         "2026-12-23": {
-          "total": 60,
-          "eng": 23
+          "total": 61,
+          "eng": 22
         }
       },
       "pm": {
@@ -9372,7 +9379,7 @@
         },
         "2026-12-23": {
           "total": 100,
-          "eng": 35
+          "eng": 33
         }
       },
       "pm": {
@@ -9552,7 +9559,8 @@
             "oracle-jpmc.fa.oraclecloud.com-210776755",
             "oracle-jpmc.fa.oraclecloud.com-210810703"
           ],
-          "lastSeen": "2026-12-23"
+          "lastSeen": "2026-12-23",
+          "closedOn": "2026-12-23"
         },
         "product manager capture controls": {
           "ids": [
@@ -10150,7 +10158,7 @@
           "spike": true
         },
         "2026-12-23": {
-          "total": 21,
+          "total": 19,
           "eng": 10,
           "spike": true
         }
@@ -10300,7 +10308,7 @@
         },
         "2026-12-23": {
           "total": 100,
-          "eng": 66
+          "eng": 67
         }
       },
       "pm": {
@@ -12182,7 +12190,7 @@
         },
         "2026-12-23": {
           "total": 47,
-          "eng": 28
+          "eng": 29
         }
       },
       "pm": {
@@ -12387,10 +12395,6 @@
     },
     "Slice": {
       "daily": {
-        "2026-11-22": {
-          "total": 22,
-          "eng": 3
-        },
         "2026-11-23": {
           "total": 22,
           "eng": 3
@@ -12510,6 +12514,10 @@
         "2026-12-22": {
           "total": 7,
           "eng": 2
+        },
+        "2026-12-23": {
+          "total": 5,
+          "eng": 0
         }
       },
       "pm": {}
@@ -12561,8 +12569,8 @@
           "eng": 78
         },
         "2026-12-23": {
-          "total": 94,
-          "eng": 75
+          "total": 92,
+          "eng": 74
         }
       },
       "pm": {}
@@ -13674,6 +13682,12 @@
             "eightfold-morganstanley.com-549801721719"
           ],
           "lastSeen": "2026-12-23"
+        },
+        "middle office director product support services im": {
+          "ids": [
+            "eightfold-morganstanley.com-549801088209"
+          ],
+          "lastSeen": "2026-12-23"
         }
       }
     },
@@ -14193,7 +14207,7 @@
           "eng": 43
         },
         "2026-12-23": {
-          "total": 78,
+          "total": 79,
           "eng": 45
         }
       },
@@ -14221,7 +14235,8 @@
           "ids": [
             "workday-visa-/job/IN---Bengaluru-India/Sr-Product-Manager_REF089127W",
             "workday-visa-/job/IN---Bengaluru-India/Sr-Product-Manager_REF090064W-1",
-            "workday-visa-/job/IN---Bengaluru-India/Sr-Product-Manager_REF090037W-1"
+            "workday-visa-/job/IN---Bengaluru-India/Sr-Product-Manager_REF090037W-1",
+            "workday-visa-/job/IN---Bengaluru-India/Sr-Product-Manager_REF092025W"
           ],
           "lastSeen": "2026-12-23"
         },
@@ -14756,7 +14771,7 @@
           "eng": 20
         },
         "2026-12-23": {
-          "total": 56,
+          "total": 55,
           "eng": 18
         }
       },
@@ -15453,7 +15468,7 @@
           "eng": 42
         },
         "2026-12-23": {
-          "total": 72,
+          "total": 73,
           "eng": 42
         }
       },
@@ -15489,10 +15504,6 @@
     },
     "Microsoft": {
       "daily": {
-        "2026-11-22": {
-          "total": 57,
-          "eng": 29
-        },
         "2026-11-23": {
           "total": 57,
           "eng": 29
@@ -15576,6 +15587,10 @@
         "2026-12-22": {
           "total": 39,
           "eng": 19
+        },
+        "2026-12-23": {
+          "total": 38,
+          "eng": 17
         }
       },
       "pm": {
@@ -15592,7 +15607,7 @@
             "eightfold-microsoft.com-1970393557138472",
             "eightfold-microsoft.com-1970393557131477"
           ],
-          "lastSeen": "2026-12-22"
+          "lastSeen": "2026-12-23"
         },
         "principal product manager": {
           "ids": [
@@ -15607,7 +15622,7 @@
             "eightfold-microsoft.com-1970393557111076",
             "eightfold-microsoft.com-1970393557076498"
           ],
-          "lastSeen": "2026-12-22"
+          "lastSeen": "2026-12-23"
         },
         "product manager ii": {
           "ids": [
@@ -15639,7 +15654,7 @@
             "eightfold-microsoft.com-1970393557131477",
             "eightfold-microsoft.com-1970393557135771"
           ],
-          "lastSeen": "2026-12-22"
+          "lastSeen": "2026-12-23"
         },
         "group product manager": {
           "ids": [
@@ -16346,8 +16361,8 @@
           "eng": 448
         },
         "2026-12-23": {
-          "total": 727,
-          "eng": 447
+          "total": 730,
+          "eng": 450
         }
       },
       "pm": {
@@ -19651,8 +19666,8 @@
           "eng": 67
         },
         "2026-12-23": {
-          "total": 239,
-          "eng": 66
+          "total": 232,
+          "eng": 63
         }
       },
       "pm": {
@@ -20224,8 +20239,8 @@
           "eng": 17
         },
         "2026-12-23": {
-          "total": 62,
-          "eng": 17
+          "total": 61,
+          "eng": 16
         }
       },
       "pm": {
@@ -20258,10 +20273,6 @@
     },
     "Sigmoid": {
       "daily": {
-        "2026-11-22": {
-          "total": 47,
-          "eng": 9
-        },
         "2026-11-23": {
           "total": 45,
           "eng": 8
@@ -20381,6 +20392,10 @@
         "2026-12-22": {
           "total": 49,
           "eng": 12
+        },
+        "2026-12-23": {
+          "total": 49,
+          "eng": 12
         }
       },
       "pm": {
@@ -20395,10 +20410,6 @@
     },
     "Simpplr": {
       "daily": {
-        "2026-11-22": {
-          "total": 5,
-          "eng": 0
-        },
         "2026-11-23": {
           "total": 5,
           "eng": 0
@@ -20516,6 +20527,10 @@
           "eng": 1
         },
         "2026-12-22": {
+          "total": 3,
+          "eng": 1
+        },
+        "2026-12-23": {
           "total": 3,
           "eng": 1
         }
@@ -21083,8 +21098,8 @@
           "eng": 28
         },
         "2026-12-23": {
-          "total": 106,
-          "eng": 29
+          "total": 103,
+          "eng": 26
         }
       },
       "pm": {
@@ -21291,8 +21306,8 @@
           "eng": 2
         },
         "2026-12-23": {
-          "total": 15,
-          "eng": 2
+          "total": 17,
+          "eng": 3
         }
       },
       "pm": {
@@ -22150,8 +22165,8 @@
           "eng": 126
         },
         "2026-12-23": {
-          "total": 523,
-          "eng": 126
+          "total": 524,
+          "eng": 128
         }
       },
       "pm": {
@@ -22651,7 +22666,7 @@
           "eng": 9
         },
         "2026-12-23": {
-          "total": 72,
+          "total": 74,
           "eng": 9
         }
       },
@@ -22944,7 +22959,7 @@
           "eng": 0
         },
         "2026-12-23": {
-          "total": 88,
+          "total": 89,
           "eng": 0
         }
       },
@@ -23081,7 +23096,7 @@
         },
         "2026-12-23": {
           "total": 100,
-          "eng": 20
+          "eng": 22
         }
       },
       "pm": {
@@ -23277,10 +23292,6 @@
     },
     "DBS Bank": {
       "daily": {
-        "2026-11-22": {
-          "total": 118,
-          "eng": 8
-        },
         "2026-11-23": {
           "total": 119,
           "eng": 8
@@ -23332,6 +23343,10 @@
         "2026-12-22": {
           "total": 116,
           "eng": 6
+        },
+        "2026-12-23": {
+          "total": 118,
+          "eng": 6
         }
       },
       "pm": {
@@ -23354,7 +23369,7 @@
             "workday-dbs-/job/Singapore---Central/SVP--Wealth-Lending-Product-Manager---Private-Banking--Consumer-Banking-Group_WD88673",
             "workday-dbs-/job/Singapore---Central/SVP--Wealth-Lending-Product-Manager---Private-Banking--Consumer-Banking-Group_WD90692"
           ],
-          "lastSeen": "2026-12-22"
+          "lastSeen": "2026-12-23"
         },
         "avp product manager consumer banking group": {
           "ids": [
@@ -23381,7 +23396,7 @@
           "ids": [
             "workday-dbs-/job/Singapore---Central/VP---AVP--Regional-Product-Manager---Funds--Consumer-Banking-Group_WD86061"
           ],
-          "lastSeen": "2026-12-22"
+          "lastSeen": "2026-12-23"
         },
         "vp product manager consumer banking group": {
           "ids": [
@@ -23395,7 +23410,7 @@
             "workday-dbs-/job/Singapore---Central/VP--Product-Manager--Managed-Solutions--Private-Banking--Consumer-Banking-Group_WD90036",
             "workday-dbs-/job/Singapore---Central/VP--Product-Manager--Managed-Solutions--Private-Banking--Consumer-Banking-Group_WD90864"
           ],
-          "lastSeen": "2026-12-22"
+          "lastSeen": "2026-12-23"
         },
         "vice president regional product manager wealth lending consumer banking group": {
           "ids": [
@@ -23429,7 +23444,13 @@
           "ids": [
             "workday-dbs-/job/Singapore---Central/AVP--Sr-Associate---Specialist--Consumer-Banking-Group--Mortgage-Acquisition-Product-Manager_WD90080"
           ],
-          "lastSeen": "2026-12-22"
+          "lastSeen": "2026-12-23"
+        },
+        "svp team lead regional trade commercialisation pif sif product management global transactions services institutional banking group": {
+          "ids": [
+            "workday-dbs-/job/Singapore---Central/SVP--Team-Lead--Regional-Trade-Commercialisation---PIF-SIF-Product-Management--Global-Transactions-Services--Institutional-Banking-Group_WD91589-1"
+          ],
+          "lastSeen": "2026-12-23"
         }
       }
     },
@@ -24318,7 +24339,7 @@
         },
         "2026-12-23": {
           "total": 100,
-          "eng": 6
+          "eng": 7
         }
       },
       "pm": {
@@ -25442,8 +25463,8 @@
           "eng": 108
         },
         "2026-12-23": {
-          "total": 231,
-          "eng": 105
+          "total": 232,
+          "eng": 106
         }
       },
       "pm": {
@@ -26879,7 +26900,7 @@
           "eng": 45
         },
         "2026-12-23": {
-          "total": 234,
+          "total": 235,
           "eng": 45
         }
       },
@@ -27014,7 +27035,7 @@
           "eng": 65
         },
         "2026-12-23": {
-          "total": 175,
+          "total": 174,
           "eng": 64
         }
       },
@@ -27110,7 +27131,7 @@
           "eng": 116
         },
         "2026-12-23": {
-          "total": 419,
+          "total": 423,
           "eng": 116
         }
       },
@@ -27496,7 +27517,8 @@
           "ids": [
             "greenhouse-agoda-8230094"
           ],
-          "lastSeen": "2026-12-23"
+          "lastSeen": "2026-12-23",
+          "closedOn": "2026-12-23"
         },
         "principal product manager": {
           "ids": [
@@ -27817,7 +27839,7 @@
         },
         "2026-12-23": {
           "total": 100,
-          "eng": 6
+          "eng": 7
         }
       },
       "pm": {
@@ -27975,7 +27997,7 @@
           "eng": 10
         },
         "2026-12-23": {
-          "total": 185,
+          "total": 186,
           "eng": 10
         }
       },

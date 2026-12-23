@@ -1,6 +1,54 @@
 {
   "openings": [
     {
+      "id": "govt-notice-ac36a1234d8752ba",
+      "title": "ENGAGEMENT TO THE POSTS OF INTERNAL OMBUDSMAN AND CHIEF DIGITAL OFFICER ON CONTRACT BASIS [NEW]",
+      "company": "Canara Bank",
+      "location": "",
+      "url": "https://www.canarabank.bank.in/engagement-to-the-posts-of-internal-ombudsman-and-chief-digital-officer-on-contract-basis",
+      "date": null,
+      "deadline": null,
+      "flags": [
+        "contract"
+      ],
+      "role": "digital_it",
+      "isPdf": false,
+      "org": "Canara",
+      "category": "psb",
+      "source": "🏛️ Govt (Canara careers page)",
+      "firstSeen": "2026-12-23"
+    },
+    {
+      "id": "govt-npci-190737000009118242",
+      "title": "Senior Associate Product Management Acceptance",
+      "company": "National Payments Corporation of India",
+      "location": "Mumbai",
+      "url": "https://careers.npci.org.in/jobs/Careers/190737000009118242/Senior-Associate-Product-Management-Acceptance?source=CareerSite",
+      "date": "2026-12-23",
+      "deadline": null,
+      "flags": [
+        "mba_mentioned"
+      ],
+      "org": "NPCI",
+      "category": "govt_backed_other",
+      "source": "🏛️ Govt (NPCI)",
+      "firstSeen": "2026-12-23"
+    },
+    {
+      "id": "govt-npci-190737000009167307",
+      "title": "Lead AePS Product",
+      "company": "National Payments Corporation of India",
+      "location": "Mumbai",
+      "url": "https://careers.npci.org.in/jobs/Careers/190737000009167307/Lead-AePS-Product?source=CareerSite",
+      "date": "2026-12-21",
+      "deadline": null,
+      "flags": [],
+      "org": "NPCI",
+      "category": "govt_backed_other",
+      "source": "🏛️ Govt (NPCI)",
+      "firstSeen": "2026-12-23"
+    },
+    {
       "id": "govt-dic-ora-1558",
       "title": "Technical Product Manager – FHIR, SNOMED CT",
       "company": "National E-Governance Division(NeGD)",
@@ -247,7 +295,7 @@
     "BISAG-N": "2026-12-23",
     "BoB": "2026-12-23",
     "BPCL": "2026-12-23",
-    "C-DAC": "2026-12-22",
+    "C-DAC": "2026-12-23",
     "C-DOT": "2026-12-23",
     "Canara": "2026-12-23",
     "CBI": "2026-12-23",
@@ -282,7 +330,7 @@
     "Invest India": "2026-12-23",
     "IOB": "2026-12-23",
     "IOL": "2026-09-28",
-    "IPPB": "2026-12-22",
+    "IPPB": "2026-12-23",
     "IRCON": "2026-12-23",
     "IRCTC": "2026-12-23",
     "IRDAI": "2026-12-23",
@@ -310,7 +358,7 @@
     "NHB": "2026-10-22",
     "NHIDCL": "2026-12-23",
     "NHPC": "2026-12-23",
-    "NIACL": "2026-12-20",
+    "NIACL": "2026-12-23",
     "NIC": "2026-12-23",
     "NICDC": "2026-12-23",
     "NICSI": "2026-12-23",

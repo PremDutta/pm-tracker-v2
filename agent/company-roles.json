@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-23T05:12:43.194Z",
+  "scannedAt": "2026-12-23T09:09:12.630Z",
   "roles": {
     "Amazon": [
       {
@@ -121,14 +121,6 @@
         "url": "https://www.amazon.jobs/en/jobs/10558784/product-manager-amazon-now-amazon-now",
         "level": "pm",
         "firstSeen": "2026-09-30"
-      },
-      {
-        "id": "amazon-10572974",
-        "title": "Product Manager, IN P3P",
-        "location": "Bengaluru, Karnataka, IND",
-        "url": "https://www.amazon.jobs/en/jobs/10572974/product-manager-in-p3p",
-        "level": "pm",
-        "firstSeen": "2026-10-08"
       },
       {
         "id": "amazon-10630315",
@@ -463,20 +455,20 @@
         "firstSeen": "2026-10-05"
       },
       {
-        "id": "greenhouse-couchbaseinc-4730330006",
-        "title": "Sr Product Manager",
-        "location": "Bangalore, India",
-        "url": "https://job-boards.greenhouse.io/couchbaseinc/jobs/4730330006",
-        "level": "senior",
-        "firstSeen": "2026-12-07"
-      },
-      {
         "id": "greenhouse-couchbaseinc-4730220006",
         "title": "Sr Product Manager",
         "location": "Bangalore, India",
         "url": "https://job-boards.greenhouse.io/couchbaseinc/jobs/4730220006",
         "level": "senior",
         "firstSeen": "2026-11-25"
+      },
+      {
+        "id": "greenhouse-couchbaseinc-4730330006",
+        "title": "Sr Product Manager",
+        "location": "Bangalore, India",
+        "url": "https://job-boards.greenhouse.io/couchbaseinc/jobs/4730330006",
+        "level": "senior",
+        "firstSeen": "2026-12-07"
       }
     ],
     "Deliveroo": [
@@ -785,14 +777,6 @@
         "firstSeen": "2026-12-21"
       },
       {
-        "id": "oracle-jpmc.fa.oraclecloud.com-210810703",
-        "title": "Product Director - Debit Product",
-        "location": "Hyderabad, Telangana, India",
-        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810703",
-        "level": "leadership",
-        "firstSeen": "2026-12-22"
-      },
-      {
         "id": "oracle-jpmc.fa.oraclecloud.com-210816523",
         "title": "Product Manager",
         "location": "Hyderabad, Telangana, India",
@@ -915,6 +899,14 @@
         "firstSeen": "2026-11-26"
       },
       {
+        "id": "lever-meesho-9205b29b-1f94-46b9-93b9-585cb0aebcd9",
+        "title": "Product Manager II - Ranking",
+        "location": "Bangalore, Karnataka",
+        "url": "https://jobs.lever.co/meesho/9205b29b-1f94-46b9-93b9-585cb0aebcd9",
+        "level": "pm",
+        "firstSeen": "2026-12-23"
+      },
+      {
         "id": "lever-meesho-97ce9e5a-a8bb-446d-a8db-9078603b106f",
         "title": "Senior Product Manager - Data & Analytics Platform",
         "location": "Bangalore, Karnataka",
@@ -925,20 +917,20 @@
     ],
     "Microsoft": [
       {
-        "id": "eightfold-microsoft.com-1970393557073389",
-        "title": "Principal Product Manager",
-        "location": "India, Karnataka, Bangalore",
-        "url": "https://apply.careers.microsoft.com/careers/job/1970393557073389",
-        "level": "group",
-        "firstSeen": "2026-11-20"
-      },
-      {
         "id": "eightfold-microsoft.com-1970393557038797",
         "title": "Principal Product Manager",
         "location": "India, Telangana, Hyderabad; India, Karnataka, Bangalore",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557038797",
         "level": "group",
         "firstSeen": "2026-11-18"
+      },
+      {
+        "id": "eightfold-microsoft.com-1970393557073389",
+        "title": "Principal Product Manager",
+        "location": "India, Karnataka, Bangalore",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557073389",
+        "level": "group",
+        "firstSeen": "2026-11-20"
       },
       {
         "id": "eightfold-microsoft.com-1970393557040068",
@@ -957,22 +949,6 @@
         "firstSeen": "2026-11-27"
       },
       {
-        "id": "eightfold-microsoft.com-1970393557075027",
-        "title": "Senior Product Manager",
-        "location": "India, Karnataka, Bangalore",
-        "url": "https://apply.careers.microsoft.com/careers/job/1970393557075027",
-        "level": "senior",
-        "firstSeen": "2026-11-21"
-      },
-      {
-        "id": "eightfold-microsoft.com-1970393557040071",
-        "title": "Senior Product Manager",
-        "location": "India, Telangana, Hyderabad",
-        "url": "https://apply.careers.microsoft.com/careers/job/1970393557040071",
-        "level": "senior",
-        "firstSeen": "2026-12-03"
-      },
-      {
         "id": "eightfold-microsoft.com-1970393557138472",
         "title": "Senior Product Manager",
         "location": "India, Telangana, Hyderabad",
@@ -987,6 +963,22 @@
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557131477",
         "level": "senior",
         "firstSeen": "2026-12-11"
+      },
+      {
+        "id": "eightfold-microsoft.com-1970393557040071",
+        "title": "Senior Product Manager",
+        "location": "India, Telangana, Hyderabad",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557040071",
+        "level": "senior",
+        "firstSeen": "2026-12-03"
+      },
+      {
+        "id": "eightfold-microsoft.com-1970393557075027",
+        "title": "Senior Product Manager",
+        "location": "India, Karnataka, Bangalore",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557075027",
+        "level": "senior",
+        "firstSeen": "2026-11-21"
       },
       {
         "id": "eightfold-microsoft.com-1970393557135771",
@@ -1041,6 +1033,14 @@
         "url": "https://morganstanley.eightfold.ai/careers/job/549801550333",
         "level": "leadership",
         "firstSeen": "2026-12-16"
+      },
+      {
+        "id": "eightfold-morganstanley.com-549801088209",
+        "title": "Middle Office (Portfolio Control)_Director_Product Support & Services IM",
+        "location": "Bengaluru, Karnataka, India",
+        "url": "https://morganstanley.eightfold.ai/careers/job/549801088209",
+        "level": "pm",
+        "firstSeen": "2026-12-23"
       },
       {
         "id": "eightfold-morganstanley.com-549783041795",
@@ -1491,12 +1491,12 @@
         "firstSeen": "2026-12-21"
       },
       {
-        "id": "greenhouse-razorpaysoftwareprivatelimited-4694507005",
+        "id": "greenhouse-razorpaysoftwareprivatelimited-4749337005",
         "title": "Senior Product Manager",
         "location": "Bengaluru",
-        "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4694507005",
+        "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4749337005",
         "level": "senior",
-        "firstSeen": "2026-12-22"
+        "firstSeen": "2026-12-14"
       },
       {
         "id": "greenhouse-razorpaysoftwareprivatelimited-4749341005",
@@ -1507,12 +1507,12 @@
         "firstSeen": "2026-12-08"
       },
       {
-        "id": "greenhouse-razorpaysoftwareprivatelimited-4749337005",
+        "id": "greenhouse-razorpaysoftwareprivatelimited-4694507005",
         "title": "Senior Product Manager",
         "location": "Bengaluru",
-        "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4749337005",
+        "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4694507005",
         "level": "senior",
-        "firstSeen": "2026-12-14"
+        "firstSeen": "2026-12-22"
       }
     ],
     "Rippling": [
@@ -1723,6 +1723,14 @@
         "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Sr-Consultant--Technical-Product-Management--8-to-12-years--Card-Issuance-_REF090961W",
         "level": "senior",
         "firstSeen": "2026-12-19"
+      },
+      {
+        "id": "workday-visa-/job/IN---Bengaluru-India/Sr-Product-Manager_REF092025W",
+        "title": "Sr. Product Manager",
+        "location": "IN - Bengaluru, India",
+        "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Sr-Product-Manager_REF092025W",
+        "level": "senior",
+        "firstSeen": "2026-12-23"
       }
     ],
     "Wing Assistant (M32 AI)": [
@@ -1958,7 +1966,7 @@
     "CRED": "2026-12-23",
     "Crypto.com": "2026-12-23",
     "Databricks": "2026-12-23",
-    "DBS Bank": "2026-12-22",
+    "DBS Bank": "2026-12-23",
     "Deepgram": "2026-12-23",
     "Deliveroo": "2026-12-23",
     "Delivery Hero / talabat": "2026-12-23",
@@ -2010,7 +2018,7 @@
     "MBZUAI": "2026-12-23",
     "Meesho": "2026-12-23",
     "Mensa Brands (BRND.ME)": "2026-12-23",
-    "Microsoft": "2026-12-22",
+    "Microsoft": "2026-12-23",
     "Mihup": "2026-12-23",
     "Mindtickle": "2026-12-23",
     "Miro": "2026-12-23",
@@ -2062,10 +2070,10 @@
     "Scale AI": "2026-12-23",
     "ServiceNow": "2026-12-23",
     "Shopflo": "2026-12-23",
-    "Sigmoid": "2026-12-22",
-    "Simpplr": "2026-12-22",
+    "Sigmoid": "2026-12-23",
+    "Simpplr": "2026-12-23",
     "Skyroot Aerospace": "2026-12-23",
-    "Slice": "2026-12-22",
+    "Slice": "2026-12-23",
     "Snowflake": "2026-12-23",
     "SpotDraft": "2026-12-23",
     "Spotify": "2026-12-23",
