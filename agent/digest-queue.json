@@ -1,42 +1,6 @@
 {
   "jobs": [
     {
-      "id": "vc-accel-99113487",
-      "title": "Product Manager, Google Play App Safety Platform",
-      "company": "Google",
-      "location": "Bengaluru, Karnataka, India, Singapore",
-      "url": "https://www.google.com/about/careers/applications/jobs/results/74376339829727942-product-manager-google-play-app-safety-platform?page=44",
-      "source": "VC board (Accel portfolio)",
-      "queuedOn": "2026-11-07"
-    },
-    {
-      "id": "amazon-10599305",
-      "title": "Principal Product Manager, Technical, Customer Anecdote Miner (CAM)",
-      "company": "Amazon",
-      "location": "Bengaluru, Karnataka, IND",
-      "url": "https://www.amazon.jobs/en/jobs/10599305/principal-product-manager-technical-customer-anecdote-miner-cam",
-      "source": "Amazon careers",
-      "queuedOn": "2026-11-07"
-    },
-    {
-      "id": "vc-accel-99284714",
-      "title": "Product Manager/Strategy 3-ProdDev",
-      "company": "OPOWER",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobearch/jobs/349703",
-      "source": "VC board (Accel portfolio)",
-      "queuedOn": "2026-11-08"
-    },
-    {
-      "id": "greenhouse-asana-7586966",
-      "title": "Product Manager",
-      "company": "Asana",
-      "location": "Warsaw",
-      "url": "https://www.asana.com/jobs/apply/7586966?gh_jid=7586966",
-      "source": "Greenhouse (Asana)",
-      "queuedOn": "2026-11-10"
-    },
-    {
       "id": "greenhouse-razorpaysoftwareprivatelimited-4751768005",
       "title": "Product Manager II",
       "company": "Razorpay",
@@ -3617,27 +3581,45 @@
       "url": "https://jobs.lever.co/netomi/394447dc-b950-40bb-b4f1-a500cec31607",
       "source": "Lever (Netomi)",
       "queuedOn": "2026-12-22"
+    },
+    {
+      "id": "oracle-eeho.fa.us2.oraclecloud.com-355058",
+      "title": "Director, Product Management",
+      "company": "Oracle",
+      "location": "MUMBAI, MAHARASHTRA, India",
+      "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/355058",
+      "source": "Oracle careers",
+      "queuedOn": "2026-12-23"
+    },
+    {
+      "id": "vc-accel-103817394",
+      "title": "Finance Systems Manager (Data Product Management, Databricks Lakehouse, Finance Data Platform) (8-12 years)",
+      "company": "Pismo",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Finance-Systems-Manager--Data-Product-Management--Databricks-Lakehouse--Finance-Data-Platform---8-12-years-_REF091607W",
+      "source": "VC board (Accel portfolio)",
+      "queuedOn": "2026-12-23"
+    },
+    {
+      "id": "vc-accel-103802403",
+      "title": "Senior Product Manager",
+      "company": "TRUORA",
+      "location": "Brazil, Por, Gujarat3, India",
+      "url": "https://truora.peopleforce.io/careers/v/261835-senior-product-manager",
+      "source": "VC board (Accel portfolio)",
+      "queuedOn": "2026-12-23"
+    },
+    {
+      "id": "vc-peakxv-4694507005",
+      "title": "Senior Product Manager",
+      "company": "Razorpay",
+      "location": "Bengaluru",
+      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4694507005",
+      "source": "VC board (Peak XV portfolio)",
+      "queuedOn": "2026-12-23"
     }
   ],
   "signals": [
-    {
-      "type": "reopened",
-      "company": "Wells Fargo",
-      "date": "2026-11-24",
-      "title": "Lead Digital Product Manager",
-      "url": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Bengaluru-India/Lead-Digital-Product-Manager_R-577836-1",
-      "id": "workday-wf-/job/Bengaluru-India/Lead-Digital-Product-Manager_R-577836-1",
-      "detail": "closed 2026-11-19, reposted today"
-    },
-    {
-      "type": "reopened",
-      "company": "DBS Bank",
-      "date": "2026-11-24",
-      "title": "SVP, Wealth Lending Product Manager,  Private Banking, Consumer Banking Group",
-      "url": "https://dbs.wd3.myworkdayjobs.com/DBS_Careers/job/Singapore---Central/SVP--Wealth-Lending-Product-Manager---Private-Banking--Consumer-Banking-Group_WD90692",
-      "id": "workday-dbs-/job/Singapore---Central/SVP--Wealth-Lending-Product-Manager---Private-Banking--Consumer-Banking-Group_WD90692",
-      "detail": "closed 2026-11-17, reposted today"
-    },
     {
       "type": "reopened",
       "company": "Couchbase",
@@ -4333,6 +4315,18 @@
       "company": "PayPal",
       "date": "2026-12-22",
       "detail": "9 engineering openings vs a usual 4"
+    },
+    {
+      "type": "eng_spike",
+      "company": "PayPal",
+      "date": "2026-12-23",
+      "detail": "10 engineering openings vs a usual 4"
+    },
+    {
+      "type": "eng_spike",
+      "company": "Presight",
+      "date": "2026-12-23",
+      "detail": "12 engineering openings vs a usual 1"
     }
   ],
   "reminders": {}

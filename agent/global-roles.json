@@ -1,6 +1,47 @@
 {
-  "scannedAt": "2026-12-22T13:47:49.168Z",
+  "scannedAt": "2026-12-23T05:12:43.236Z",
   "roles": [
+    {
+      "id": "smartrecruiters-deliveryhero-744000168529781",
+      "title": "Technical Product Manager - (Logistics, Customer Choice)",
+      "company": "Delivery Hero / talabat",
+      "location": "Berlin, , Germany",
+      "url": "https://jobs.smartrecruiters.com/DeliveryHero/744000168529781",
+      "source": "SmartRecruiters (Delivery Hero / talabat)",
+      "level": "pm",
+      "regions": [
+        "germany",
+        "europe"
+      ],
+      "firstSeen": "2026-12-23"
+    },
+    {
+      "id": "smartrecruiters-DeliveryHero-744000168529781",
+      "title": "Technical Product Manager - (Logistics, Customer Choice)",
+      "company": "Talabat (Delivery Hero)",
+      "location": "Berlin, , Germany",
+      "url": "https://jobs.smartrecruiters.com/DeliveryHero/744000168529781",
+      "source": "SmartRecruiters (Talabat (Delivery Hero))",
+      "level": "pm",
+      "regions": [
+        "germany",
+        "europe"
+      ],
+      "firstSeen": "2026-12-23"
+    },
+    {
+      "id": "smartrecruiters-wise-744000168670534",
+      "title": "Senior Product Manager - APAC Expansion",
+      "company": "Wise",
+      "location": "Singapore, , Singapore",
+      "url": "https://jobs.smartrecruiters.com/Wise/744000168670534",
+      "source": "SmartRecruiters (Wise)",
+      "level": "senior",
+      "regions": [
+        "singapore"
+      ],
+      "firstSeen": "2026-12-23"
+    },
     {
       "id": "greenhouse-adyen-8396282",
       "title": "Principal Product Manager -  Data Foundations",
@@ -1113,19 +1154,6 @@
       "firstSeen": "2026-12-18"
     },
     {
-      "id": "smartrecruiters-deliveryhero-744000167664609",
-      "title": "Product Manager",
-      "company": "Delivery Hero / talabat",
-      "location": "Dubai, Dubai, United Arab Emirates",
-      "url": "https://jobs.smartrecruiters.com/DeliveryHero/744000167664609",
-      "source": "SmartRecruiters (Delivery Hero / talabat)",
-      "level": "pm",
-      "regions": [
-        "uae"
-      ],
-      "firstSeen": "2026-12-18"
-    },
-    {
       "id": "smartrecruiters-deliveryhero-744000167862719",
       "title": "Product Manager - talabat pro (Acquisition)",
       "company": "Delivery Hero / talabat",
@@ -1315,19 +1343,6 @@
       "firstSeen": "2026-12-18"
     },
     {
-      "id": "greenhouse-okx-8233835003",
-      "title": "(Senior) Product Manager, DEX Institution Trading",
-      "company": "OKX",
-      "location": "Singapore, Singapore",
-      "url": "https://job-boards.greenhouse.io/okx/jobs/8233835003",
-      "source": "Greenhouse (OKX)",
-      "level": "senior",
-      "regions": [
-        "singapore"
-      ],
-      "firstSeen": "2026-12-18"
-    },
-    {
       "id": "greenhouse-okx-8233831003",
       "title": "(Senior) Product Manager, DEX Institution Trading",
       "company": "OKX",
@@ -1341,15 +1356,15 @@
       "firstSeen": "2026-12-18"
     },
     {
-      "id": "greenhouse-okx-8200181003",
-      "title": "(Senior) Product Manager, Web3 Security and Risk Control",
+      "id": "greenhouse-okx-8233835003",
+      "title": "(Senior) Product Manager, DEX Institution Trading",
       "company": "OKX",
-      "location": "Hong Kong, Hong Kong SAR",
-      "url": "https://job-boards.greenhouse.io/okx/jobs/8200181003",
+      "location": "Singapore, Singapore",
+      "url": "https://job-boards.greenhouse.io/okx/jobs/8233835003",
       "source": "Greenhouse (OKX)",
       "level": "senior",
       "regions": [
-        "apac"
+        "singapore"
       ],
       "firstSeen": "2026-12-18"
     },
@@ -1367,13 +1382,13 @@
       "firstSeen": "2026-12-18"
     },
     {
-      "id": "greenhouse-okx-8025867003",
-      "title": "(Senior/Principal) Product Manager, Perp DEX Trading & API",
+      "id": "greenhouse-okx-8200181003",
+      "title": "(Senior) Product Manager, Web3 Security and Risk Control",
       "company": "OKX",
       "location": "Hong Kong, Hong Kong SAR",
-      "url": "https://job-boards.greenhouse.io/okx/jobs/8025867003",
+      "url": "https://job-boards.greenhouse.io/okx/jobs/8200181003",
       "source": "Greenhouse (OKX)",
-      "level": "group",
+      "level": "senior",
       "regions": [
         "apac"
       ],
@@ -1393,6 +1408,19 @@
       "firstSeen": "2026-12-18"
     },
     {
+      "id": "greenhouse-okx-8025867003",
+      "title": "(Senior/Principal) Product Manager, Perp DEX Trading & API",
+      "company": "OKX",
+      "location": "Hong Kong, Hong Kong SAR",
+      "url": "https://job-boards.greenhouse.io/okx/jobs/8025867003",
+      "source": "Greenhouse (OKX)",
+      "level": "group",
+      "regions": [
+        "apac"
+      ],
+      "firstSeen": "2026-12-18"
+    },
+    {
       "id": "greenhouse-okx-8222706003",
       "title": "Global Head of Product Legal",
       "company": "OKX",
@@ -1406,19 +1434,6 @@
       "firstSeen": "2026-12-18"
     },
     {
-      "id": "greenhouse-okx-7821265003",
-      "title": "Growth Product Manager, Listing Campaign",
-      "company": "OKX",
-      "location": "Singapore, Singapore",
-      "url": "https://job-boards.greenhouse.io/okx/jobs/7821265003",
-      "source": "Greenhouse (OKX)",
-      "level": "pm",
-      "regions": [
-        "singapore"
-      ],
-      "firstSeen": "2026-12-18"
-    },
-    {
       "id": "greenhouse-okx-7821266003",
       "title": "Growth Product Manager, Listing Campaign",
       "company": "OKX",
@@ -1428,6 +1443,19 @@
       "level": "pm",
       "regions": [
         "apac"
+      ],
+      "firstSeen": "2026-12-18"
+    },
+    {
+      "id": "greenhouse-okx-7821265003",
+      "title": "Growth Product Manager, Listing Campaign",
+      "company": "OKX",
+      "location": "Singapore, Singapore",
+      "url": "https://job-boards.greenhouse.io/okx/jobs/7821265003",
+      "source": "Greenhouse (OKX)",
+      "level": "pm",
+      "regions": [
+        "singapore"
       ],
       "firstSeen": "2026-12-18"
     },
@@ -1471,19 +1499,6 @@
       "firstSeen": "2026-12-18"
     },
     {
-      "id": "greenhouse-okx-6194768003",
-      "title": "Principal / Senior Product Manager, Payment",
-      "company": "OKX",
-      "location": "Hong Kong, Hong Kong SAR",
-      "url": "https://job-boards.greenhouse.io/okx/jobs/6194768003",
-      "source": "Greenhouse (OKX)",
-      "level": "group",
-      "regions": [
-        "apac"
-      ],
-      "firstSeen": "2026-12-18"
-    },
-    {
       "id": "greenhouse-okx-7525131003",
       "title": "Principal / Senior Product Manager, Payment",
       "company": "OKX",
@@ -1493,6 +1508,19 @@
       "level": "group",
       "regions": [
         "singapore"
+      ],
+      "firstSeen": "2026-12-18"
+    },
+    {
+      "id": "greenhouse-okx-6194768003",
+      "title": "Principal / Senior Product Manager, Payment",
+      "company": "OKX",
+      "location": "Hong Kong, Hong Kong SAR",
+      "url": "https://job-boards.greenhouse.io/okx/jobs/6194768003",
+      "source": "Greenhouse (OKX)",
+      "level": "group",
+      "regions": [
+        "apac"
       ],
       "firstSeen": "2026-12-18"
     },
@@ -1616,19 +1644,6 @@
       "firstSeen": "2026-12-18"
     },
     {
-      "id": "greenhouse-okx-6656276003",
-      "title": "Product Director, VIP Products",
-      "company": "OKX",
-      "location": "Singapore, Singapore",
-      "url": "https://job-boards.greenhouse.io/okx/jobs/6656276003",
-      "source": "Greenhouse (OKX)",
-      "level": "leadership",
-      "regions": [
-        "singapore"
-      ],
-      "firstSeen": "2026-12-18"
-    },
-    {
       "id": "greenhouse-okx-6656277003",
       "title": "Product Director, VIP Products",
       "company": "OKX",
@@ -1642,15 +1657,15 @@
       "firstSeen": "2026-12-18"
     },
     {
-      "id": "greenhouse-okx-8009075003",
-      "title": "Product Lead, Growth Platform",
+      "id": "greenhouse-okx-6656276003",
+      "title": "Product Director, VIP Products",
       "company": "OKX",
-      "location": "Hong Kong, Hong Kong SAR",
-      "url": "https://job-boards.greenhouse.io/okx/jobs/8009075003",
+      "location": "Singapore, Singapore",
+      "url": "https://job-boards.greenhouse.io/okx/jobs/6656276003",
       "source": "Greenhouse (OKX)",
-      "level": "group",
+      "level": "leadership",
       "regions": [
-        "apac"
+        "singapore"
       ],
       "firstSeen": "2026-12-18"
     },
@@ -1668,15 +1683,15 @@
       "firstSeen": "2026-12-18"
     },
     {
-      "id": "greenhouse-okx-8044023003",
-      "title": "Product Manager / Director, Community & Livestream",
+      "id": "greenhouse-okx-8009075003",
+      "title": "Product Lead, Growth Platform",
       "company": "OKX",
-      "location": "Singapore, Singapore",
-      "url": "https://job-boards.greenhouse.io/okx/jobs/8044023003",
+      "location": "Hong Kong, Hong Kong SAR",
+      "url": "https://job-boards.greenhouse.io/okx/jobs/8009075003",
       "source": "Greenhouse (OKX)",
-      "level": "leadership",
+      "level": "group",
       "regions": [
-        "singapore"
+        "apac"
       ],
       "firstSeen": "2026-12-18"
     },
@@ -1690,6 +1705,19 @@
       "level": "leadership",
       "regions": [
         "apac"
+      ],
+      "firstSeen": "2026-12-18"
+    },
+    {
+      "id": "greenhouse-okx-8044023003",
+      "title": "Product Manager / Director, Community & Livestream",
+      "company": "OKX",
+      "location": "Singapore, Singapore",
+      "url": "https://job-boards.greenhouse.io/okx/jobs/8044023003",
+      "source": "Greenhouse (OKX)",
+      "level": "leadership",
+      "regions": [
+        "singapore"
       ],
       "firstSeen": "2026-12-18"
     },
@@ -1720,19 +1748,6 @@
       "firstSeen": "2026-12-18"
     },
     {
-      "id": "greenhouse-okx-7809310003",
-      "title": "Product Manager / Director, Event Contracts",
-      "company": "OKX",
-      "location": "Singapore, Singapore",
-      "url": "https://job-boards.greenhouse.io/okx/jobs/7809310003",
-      "source": "Greenhouse (OKX)",
-      "level": "leadership",
-      "regions": [
-        "singapore"
-      ],
-      "firstSeen": "2026-12-18"
-    },
-    {
       "id": "greenhouse-okx-7809311003",
       "title": "Product Manager / Director, Event Contracts",
       "company": "OKX",
@@ -1742,6 +1757,19 @@
       "level": "leadership",
       "regions": [
         "apac"
+      ],
+      "firstSeen": "2026-12-18"
+    },
+    {
+      "id": "greenhouse-okx-7809310003",
+      "title": "Product Manager / Director, Event Contracts",
+      "company": "OKX",
+      "location": "Singapore, Singapore",
+      "url": "https://job-boards.greenhouse.io/okx/jobs/7809310003",
+      "source": "Greenhouse (OKX)",
+      "level": "leadership",
+      "regions": [
+        "singapore"
       ],
       "firstSeen": "2026-12-18"
     },
@@ -1772,19 +1800,6 @@
       "firstSeen": "2026-12-18"
     },
     {
-      "id": "greenhouse-okx-7738699003",
-      "title": "Product Manager / Director, Institutional Liquidity & Growth",
-      "company": "OKX",
-      "location": "Hong Kong, Hong Kong SAR",
-      "url": "https://job-boards.greenhouse.io/okx/jobs/7738699003",
-      "source": "Greenhouse (OKX)",
-      "level": "leadership",
-      "regions": [
-        "apac"
-      ],
-      "firstSeen": "2026-12-18"
-    },
-    {
       "id": "greenhouse-okx-7738698003",
       "title": "Product Manager / Director, Institutional Liquidity & Growth",
       "company": "OKX",
@@ -1798,15 +1813,15 @@
       "firstSeen": "2026-12-18"
     },
     {
-      "id": "greenhouse-okx-7996697003",
-      "title": "Product Manager / Director, Institutional Product",
+      "id": "greenhouse-okx-7738699003",
+      "title": "Product Manager / Director, Institutional Liquidity & Growth",
       "company": "OKX",
-      "location": "Singapore, Singapore",
-      "url": "https://job-boards.greenhouse.io/okx/jobs/7996697003",
+      "location": "Hong Kong, Hong Kong SAR",
+      "url": "https://job-boards.greenhouse.io/okx/jobs/7738699003",
       "source": "Greenhouse (OKX)",
       "level": "leadership",
       "regions": [
-        "singapore"
+        "apac"
       ],
       "firstSeen": "2026-12-18"
     },
@@ -1824,15 +1839,15 @@
       "firstSeen": "2026-12-18"
     },
     {
-      "id": "greenhouse-okx-7792230003",
-      "title": "Product Manager / Director, Structured Products",
+      "id": "greenhouse-okx-7996697003",
+      "title": "Product Manager / Director, Institutional Product",
       "company": "OKX",
-      "location": "Hong Kong, Hong Kong SAR",
-      "url": "https://job-boards.greenhouse.io/okx/jobs/7792230003",
+      "location": "Singapore, Singapore",
+      "url": "https://job-boards.greenhouse.io/okx/jobs/7996697003",
       "source": "Greenhouse (OKX)",
       "level": "leadership",
       "regions": [
-        "apac"
+        "singapore"
       ],
       "firstSeen": "2026-12-18"
     },
@@ -1850,11 +1865,11 @@
       "firstSeen": "2026-12-18"
     },
     {
-      "id": "greenhouse-okx-8016000003",
-      "title": "Product Manager / Director, Trading API",
+      "id": "greenhouse-okx-7792230003",
+      "title": "Product Manager / Director, Structured Products",
       "company": "OKX",
       "location": "Hong Kong, Hong Kong SAR",
-      "url": "https://job-boards.greenhouse.io/okx/jobs/8016000003",
+      "url": "https://job-boards.greenhouse.io/okx/jobs/7792230003",
       "source": "Greenhouse (OKX)",
       "level": "leadership",
       "regions": [
@@ -1876,15 +1891,15 @@
       "firstSeen": "2026-12-18"
     },
     {
-      "id": "greenhouse-okx-7739030003",
-      "title": "Product Manager / Director, Trading Infrastructure",
+      "id": "greenhouse-okx-8016000003",
+      "title": "Product Manager / Director, Trading API",
       "company": "OKX",
-      "location": "Singapore, Singapore",
-      "url": "https://job-boards.greenhouse.io/okx/jobs/7739030003",
+      "location": "Hong Kong, Hong Kong SAR",
+      "url": "https://job-boards.greenhouse.io/okx/jobs/8016000003",
       "source": "Greenhouse (OKX)",
       "level": "leadership",
       "regions": [
-        "singapore"
+        "apac"
       ],
       "firstSeen": "2026-12-18"
     },
@@ -1898,6 +1913,19 @@
       "level": "leadership",
       "regions": [
         "apac"
+      ],
+      "firstSeen": "2026-12-18"
+    },
+    {
+      "id": "greenhouse-okx-7739030003",
+      "title": "Product Manager / Director, Trading Infrastructure",
+      "company": "OKX",
+      "location": "Singapore, Singapore",
+      "url": "https://job-boards.greenhouse.io/okx/jobs/7739030003",
+      "source": "Greenhouse (OKX)",
+      "level": "leadership",
+      "regions": [
+        "singapore"
       ],
       "firstSeen": "2026-12-18"
     },
@@ -2006,19 +2034,6 @@
       "firstSeen": "2026-12-18"
     },
     {
-      "id": "greenhouse-okx-6679537003",
-      "title": "Product Manager / Product Director, Copy Trading / Trading Bot",
-      "company": "OKX",
-      "location": "Singapore, Singapore",
-      "url": "https://job-boards.greenhouse.io/okx/jobs/6679537003",
-      "source": "Greenhouse (OKX)",
-      "level": "leadership",
-      "regions": [
-        "singapore"
-      ],
-      "firstSeen": "2026-12-18"
-    },
-    {
       "id": "greenhouse-okx-6679538003",
       "title": "Product Manager / Product Director, Copy Trading / Trading Bot",
       "company": "OKX",
@@ -2028,6 +2043,19 @@
       "level": "leadership",
       "regions": [
         "apac"
+      ],
+      "firstSeen": "2026-12-18"
+    },
+    {
+      "id": "greenhouse-okx-6679537003",
+      "title": "Product Manager / Product Director, Copy Trading / Trading Bot",
+      "company": "OKX",
+      "location": "Singapore, Singapore",
+      "url": "https://job-boards.greenhouse.io/okx/jobs/6679537003",
+      "source": "Greenhouse (OKX)",
+      "level": "leadership",
+      "regions": [
+        "singapore"
       ],
       "firstSeen": "2026-12-18"
     },
@@ -2046,19 +2074,6 @@
       "firstSeen": "2026-12-18"
     },
     {
-      "id": "greenhouse-okx-7793353003",
-      "title": "Product Owner, Structured Products",
-      "company": "OKX",
-      "location": "Hong Kong, Hong Kong SAR",
-      "url": "https://job-boards.greenhouse.io/okx/jobs/7793353003",
-      "source": "Greenhouse (OKX)",
-      "level": "pm",
-      "regions": [
-        "apac"
-      ],
-      "firstSeen": "2026-12-18"
-    },
-    {
       "id": "greenhouse-okx-7793352003",
       "title": "Product Owner, Structured Products",
       "company": "OKX",
@@ -2068,6 +2083,19 @@
       "level": "pm",
       "regions": [
         "singapore"
+      ],
+      "firstSeen": "2026-12-18"
+    },
+    {
+      "id": "greenhouse-okx-7793353003",
+      "title": "Product Owner, Structured Products",
+      "company": "OKX",
+      "location": "Hong Kong, Hong Kong SAR",
+      "url": "https://job-boards.greenhouse.io/okx/jobs/7793353003",
+      "source": "Greenhouse (OKX)",
+      "level": "pm",
+      "regions": [
+        "apac"
       ],
       "firstSeen": "2026-12-18"
     },
@@ -2112,19 +2140,6 @@
       "firstSeen": "2026-12-18"
     },
     {
-      "id": "greenhouse-okx-8010273003",
-      "title": "Senior Product Manager / Director, Trading Products",
-      "company": "OKX",
-      "location": "Singapore, Singapore",
-      "url": "https://job-boards.greenhouse.io/okx/jobs/8010273003",
-      "source": "Greenhouse (OKX)",
-      "level": "leadership",
-      "regions": [
-        "singapore"
-      ],
-      "firstSeen": "2026-12-18"
-    },
-    {
       "id": "greenhouse-okx-8010274003",
       "title": "Senior Product Manager / Director, Trading Products",
       "company": "OKX",
@@ -2138,15 +2153,15 @@
       "firstSeen": "2026-12-18"
     },
     {
-      "id": "greenhouse-okx-7800112003",
-      "title": "Senior Product Manager, Advanced Trading (Onshore)",
+      "id": "greenhouse-okx-8010273003",
+      "title": "Senior Product Manager / Director, Trading Products",
       "company": "OKX",
-      "location": "Hong Kong, Hong Kong SAR",
-      "url": "https://job-boards.greenhouse.io/okx/jobs/7800112003",
+      "location": "Singapore, Singapore",
+      "url": "https://job-boards.greenhouse.io/okx/jobs/8010273003",
       "source": "Greenhouse (OKX)",
-      "level": "senior",
+      "level": "leadership",
       "regions": [
-        "apac"
+        "singapore"
       ],
       "firstSeen": "2026-12-18"
     },
@@ -2160,6 +2175,19 @@
       "level": "senior",
       "regions": [
         "singapore"
+      ],
+      "firstSeen": "2026-12-18"
+    },
+    {
+      "id": "greenhouse-okx-7800112003",
+      "title": "Senior Product Manager, Advanced Trading (Onshore)",
+      "company": "OKX",
+      "location": "Hong Kong, Hong Kong SAR",
+      "url": "https://job-boards.greenhouse.io/okx/jobs/7800112003",
+      "source": "Greenhouse (OKX)",
+      "level": "senior",
+      "regions": [
+        "apac"
       ],
       "firstSeen": "2026-12-18"
     },
@@ -2257,19 +2285,6 @@
       "firstSeen": "2026-12-18"
     },
     {
-      "id": "greenhouse-okx-8226394003",
-      "title": "Senior Product Manager, Trading Growth",
-      "company": "OKX",
-      "location": "Hong Kong, Hong Kong SAR",
-      "url": "https://job-boards.greenhouse.io/okx/jobs/8226394003",
-      "source": "Greenhouse (OKX)",
-      "level": "senior",
-      "regions": [
-        "apac"
-      ],
-      "firstSeen": "2026-12-18"
-    },
-    {
       "id": "greenhouse-okx-8226393003",
       "title": "Senior Product Manager, Trading Growth",
       "company": "OKX",
@@ -2279,6 +2294,19 @@
       "level": "senior",
       "regions": [
         "singapore"
+      ],
+      "firstSeen": "2026-12-18"
+    },
+    {
+      "id": "greenhouse-okx-8226394003",
+      "title": "Senior Product Manager, Trading Growth",
+      "company": "OKX",
+      "location": "Hong Kong, Hong Kong SAR",
+      "url": "https://job-boards.greenhouse.io/okx/jobs/8226394003",
+      "source": "Greenhouse (OKX)",
+      "level": "senior",
+      "regions": [
+        "apac"
       ],
       "firstSeen": "2026-12-18"
     },
@@ -2493,32 +2521,6 @@
       "firstSeen": "2026-12-18"
     },
     {
-      "id": "smartrecruiters-DeliveryHero-744000167664609",
-      "title": "Product Manager",
-      "company": "Talabat (Delivery Hero)",
-      "location": "Dubai, Dubai, United Arab Emirates",
-      "url": "https://jobs.smartrecruiters.com/DeliveryHero/744000167664609",
-      "source": "SmartRecruiters (Talabat (Delivery Hero))",
-      "level": "pm",
-      "regions": [
-        "uae"
-      ],
-      "firstSeen": "2026-12-17"
-    },
-    {
-      "id": "smartrecruiters-DeliveryHero-744000167657930",
-      "title": "Sr. Product Manager ",
-      "company": "Talabat (Delivery Hero)",
-      "location": "Dubai, Dubai, United Arab Emirates",
-      "url": "https://jobs.smartrecruiters.com/DeliveryHero/744000167657930",
-      "source": "SmartRecruiters (Talabat (Delivery Hero))",
-      "level": "senior",
-      "regions": [
-        "uae"
-      ],
-      "firstSeen": "2026-12-17"
-    },
-    {
       "id": "greenhouse-gitlab-8987324002",
       "title": "Senior Product Manager, Authentication",
       "company": "GitLab",
@@ -2597,19 +2599,6 @@
       "firstSeen": "2026-12-12"
     },
     {
-      "id": "greenhouse-mongodb-8398699",
-      "title": "Senior Product Manager, Analytics Engine",
-      "company": "MongoDB",
-      "location": "Montreal; Quebec; Toronto",
-      "url": "https://www.mongodb.com/careers/job/?gh_jid=8398699",
-      "source": "Greenhouse (MongoDB)",
-      "level": "senior",
-      "regions": [
-        "canada"
-      ],
-      "firstSeen": "2026-12-12"
-    },
-    {
       "id": "greenhouse-mongodb-8398697",
       "title": "Senior Product Manager, Analytics Engine",
       "company": "MongoDB",
@@ -2623,10 +2612,23 @@
       "firstSeen": "2026-12-12"
     },
     {
+      "id": "greenhouse-mongodb-8398699",
+      "title": "Senior Product Manager, Analytics Engine",
+      "company": "MongoDB",
+      "location": "Montreal; Quebec; Toronto",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8398699",
+      "source": "Greenhouse (MongoDB)",
+      "level": "senior",
+      "regions": [
+        "canada"
+      ],
+      "firstSeen": "2026-12-12"
+    },
+    {
       "id": "rippling-rippling-25d693f9-e47c-4138-9f21-b8c065d1187a",
       "title": "Product Lead, AI Growth & Monetization",
       "company": "Rippling",
-      "location": "Seattle, WA",
+      "location": "New York, NY",
       "url": "https://ats.rippling.com/rippling/jobs/25d693f9-e47c-4138-9f21-b8c065d1187a",
       "source": "Rippling (Rippling)",
       "level": "group",
@@ -2962,19 +2964,6 @@
         "us"
       ],
       "firstSeen": "2026-12-02"
-    },
-    {
-      "id": "greenhouse-mongodb-8397111",
-      "title": "Staff Data Product Manager, Finance",
-      "company": "MongoDB",
-      "location": "New York City; Palo Alto",
-      "url": "https://www.mongodb.com/careers/job/?gh_jid=8397111",
-      "source": "Greenhouse (MongoDB)",
-      "level": "group",
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-12-01"
     },
     {
       "id": "ashby-openai-c33c271c-bb15-4b26-b63c-180a23e1d0f1",
@@ -3595,7 +3584,7 @@
       "id": "rippling-rippling-c2045722-3cee-4987-9a3a-1aac03c98c99",
       "title": "Product Manager, Growth Platform (Cross-Sell Marketing)",
       "company": "Rippling",
-      "location": "Hybrid (New York, New York, US)",
+      "location": "Hybrid (San Francisco, California, US)",
       "url": "https://ats.rippling.com/rippling/jobs/c2045722-3cee-4987-9a3a-1aac03c98c99",
       "source": "Rippling (Rippling)",
       "level": "pm",
@@ -3656,19 +3645,6 @@
         "europe"
       ],
       "firstSeen": "2026-10-29"
-    },
-    {
-      "id": "greenhouse-mongodb-8327081",
-      "title": "Product Manager, S2P",
-      "company": "MongoDB",
-      "location": "Palo Alto",
-      "url": "https://www.mongodb.com/careers/job/?gh_jid=8327081",
-      "source": "Greenhouse (MongoDB)",
-      "level": "pm",
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-10-28"
     },
     {
       "id": "greenhouse-adyen-7862254",
@@ -3790,19 +3766,6 @@
       "firstSeen": "2026-10-26"
     },
     {
-      "id": "greenhouse-gleanwork-4525519005",
-      "title": "Product Manager, AI",
-      "company": "Glean",
-      "location": "San Francisco Bay Area",
-      "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4525519005",
-      "source": "Greenhouse (Glean)",
-      "level": "pm",
-      "regions": [
-        "us"
-      ],
-      "firstSeen": "2026-10-23"
-    },
-    {
       "id": "greenhouse-gleanwork-4694764005",
       "title": "Product Manager, AI",
       "company": "Glean",
@@ -3816,11 +3779,11 @@
       "firstSeen": "2026-10-23"
     },
     {
-      "id": "greenhouse-gleanwork-4694761005",
-      "title": "Product Manager, Billing and Monetization",
+      "id": "greenhouse-gleanwork-4525519005",
+      "title": "Product Manager, AI",
       "company": "Glean",
       "location": "San Francisco Bay Area",
-      "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4694761005",
+      "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4525519005",
       "source": "Greenhouse (Glean)",
       "level": "pm",
       "regions": [
@@ -3834,6 +3797,19 @@
       "company": "Glean",
       "location": "Mountain View, CA",
       "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4579657005",
+      "source": "Greenhouse (Glean)",
+      "level": "pm",
+      "regions": [
+        "us"
+      ],
+      "firstSeen": "2026-10-23"
+    },
+    {
+      "id": "greenhouse-gleanwork-4694761005",
+      "title": "Product Manager, Billing and Monetization",
+      "company": "Glean",
+      "location": "San Francisco Bay Area",
+      "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4694761005",
       "source": "Greenhouse (Glean)",
       "level": "pm",
       "regions": [
@@ -4273,11 +4249,11 @@
       "firstSeen": "2026-10-21"
     },
     {
-      "id": "greenhouse-databricks-8235785002",
+      "id": "greenhouse-databricks-7680573002",
       "title": "Sr. Product Manager, Databricks Free Edition",
       "company": "Databricks",
-      "location": "Seattle, Washington",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8235785002",
+      "location": "San Francisco, California",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7680573002",
       "source": "Greenhouse (Databricks)",
       "level": "senior",
       "regions": [
@@ -4286,11 +4262,11 @@
       "firstSeen": "2026-10-21"
     },
     {
-      "id": "greenhouse-databricks-7680573002",
+      "id": "greenhouse-databricks-8235785002",
       "title": "Sr. Product Manager, Databricks Free Edition",
       "company": "Databricks",
-      "location": "San Francisco, California",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7680573002",
+      "location": "Seattle, Washington",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8235785002",
       "source": "Greenhouse (Databricks)",
       "level": "senior",
       "regions": [
@@ -4365,20 +4341,6 @@
       "firstSeen": "2026-10-21"
     },
     {
-      "id": "greenhouse-databricks-7649411002",
-      "title": "Staff Product Manager",
-      "company": "Databricks",
-      "location": "Berlin, Germany",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7649411002",
-      "source": "Greenhouse (Databricks)",
-      "level": "group",
-      "regions": [
-        "germany",
-        "europe"
-      ],
-      "firstSeen": "2026-10-21"
-    },
-    {
       "id": "greenhouse-databricks-7649409002",
       "title": "Staff Product Manager",
       "company": "Databricks",
@@ -4388,6 +4350,20 @@
       "level": "group",
       "regions": [
         "netherlands",
+        "europe"
+      ],
+      "firstSeen": "2026-10-21"
+    },
+    {
+      "id": "greenhouse-databricks-7649411002",
+      "title": "Staff Product Manager",
+      "company": "Databricks",
+      "location": "Berlin, Germany",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7649411002",
+      "source": "Greenhouse (Databricks)",
+      "level": "group",
+      "regions": [
+        "germany",
         "europe"
       ],
       "firstSeen": "2026-10-21"
@@ -4734,20 +4710,6 @@
       "firstSeen": "2026-10-21"
     },
     {
-      "id": "greenhouse-mongodb-8177496",
-      "title": "Staff Product Manager, Atlas Clusters",
-      "company": "MongoDB",
-      "location": "Dublin, Ireland",
-      "url": "https://www.mongodb.com/careers/job/?gh_jid=8177496",
-      "source": "Greenhouse (MongoDB)",
-      "level": "group",
-      "regions": [
-        "ireland",
-        "europe"
-      ],
-      "firstSeen": "2026-10-21"
-    },
-    {
       "id": "greenhouse-mongodb-8274029",
       "title": "Staff Product Manager, Atlas Infinite",
       "company": "MongoDB",
@@ -4933,7 +4895,7 @@
       "id": "rippling-rippling-74d11f76-3bdc-4ce3-809c-75f95eff3225",
       "title": "Director, Product Marketing (Hybrid in NYC, SF, or Seattle)",
       "company": "Rippling",
-      "location": "New York, NY",
+      "location": "Seattle, WA",
       "url": "https://ats.rippling.com/rippling/jobs/74d11f76-3bdc-4ce3-809c-75f95eff3225",
       "source": "Rippling (Rippling)",
       "level": "leadership",
@@ -5125,19 +5087,6 @@
       "firstSeen": "2026-10-21"
     },
     {
-      "id": "greenhouse-scaleai-4589749005",
-      "title": "Product Manager of AI Applications, Global Public Sector",
-      "company": "Scale AI",
-      "location": "Doha, Qatar ; Dubai, UAE",
-      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4589749005",
-      "source": "Greenhouse (Scale AI)",
-      "level": "pm",
-      "regions": [
-        "uae"
-      ],
-      "firstSeen": "2026-10-21"
-    },
-    {
       "id": "greenhouse-scaleai-4650514005",
       "title": "Product Manager of AI Applications, Global Public Sector",
       "company": "Scale AI",
@@ -5147,6 +5096,19 @@
       "level": "pm",
       "regions": [
         "saudi"
+      ],
+      "firstSeen": "2026-10-21"
+    },
+    {
+      "id": "greenhouse-scaleai-4589749005",
+      "title": "Product Manager of AI Applications, Global Public Sector",
+      "company": "Scale AI",
+      "location": "Doha, Qatar ; Dubai, UAE",
+      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4589749005",
+      "source": "Greenhouse (Scale AI)",
+      "level": "pm",
+      "regions": [
+        "uae"
       ],
       "firstSeen": "2026-10-21"
     },

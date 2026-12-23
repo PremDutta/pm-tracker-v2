@@ -2,6 +2,34 @@
   "signals": [
     {
       "type": "funding",
+      "company": "Deeptech’s Gravity Check, Traya",
+      "title": "Deeptech’s Gravity Check, Traya Nets ₹500 Cr & More",
+      "url": "https://inc42.com/buzz/deeptechs-gravity-check-traya-nets-%e2%82%b9500-cr-more/",
+      "date": "2026-12-23",
+      "detail": "via Inc42"
+    },
+    {
+      "type": "funding",
+      "company": "Hocco",
+      "title": "Ice cream brand Hocco raises Rs 460 Cr from Sofina",
+      "url": "https://entrackr.com/news/ice-cream-brand-hocco-raises-rs-460-cr-from-sofina-12938683",
+      "date": "2026-12-23",
+      "detail": "via Entrackr"
+    },
+    {
+      "type": "eng_spike",
+      "company": "PayPal",
+      "date": "2026-12-23",
+      "detail": "10 engineering openings vs a usual 4"
+    },
+    {
+      "type": "eng_spike",
+      "company": "Presight",
+      "date": "2026-12-23",
+      "detail": "12 engineering openings vs a usual 1"
+    },
+    {
+      "type": "funding",
       "company": "[Update] Exclusive: Traya",
       "title": "[Update] Exclusive: Traya Raises ₹500 Cr From Verlinvest",
       "url": "https://inc42.com/buzz/update-exclusive-traya-raises-%e2%82%b9500-cr-from-verlinvest/",
@@ -325,6 +353,14 @@
       "url": "https://entrackr.com/snippets/aktoria-robotics-raises-6-mn-seed-round-led-by-accel-12913627",
       "date": "2026-12-16",
       "detail": "via Entrackr"
+    },
+    {
+      "type": "funding",
+      "company": "Aktoria Robotics",
+      "title": "Aktoria Robotics raises $6M in seed round led by Accel",
+      "url": "https://yourstory.com/2026/12/aktoria-robotics-raises-6-million-in-seed-led-by-accel",
+      "date": "2026-12-16",
+      "detail": "via YourStory"
     },
     {
       "type": "funding",
@@ -1833,12 +1869,6 @@
       "url": "https://entrackr.com/snippets/jewellery-brand-zavya-raises-rs-226-cr-in-pre-series-a-round-12833612",
       "date": "2026-11-23",
       "detail": "via Entrackr"
-    },
-    {
-      "type": "eng_spike",
-      "company": "Skyroot Aerospace",
-      "date": "2026-11-22",
-      "detail": "17 engineering openings vs a usual 5"
     }
   ]
 }
