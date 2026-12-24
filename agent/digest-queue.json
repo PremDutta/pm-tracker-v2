@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "amazon-10601744",
-      "title": "Principal Product Manager, WW Seller Economics and Fees",
-      "company": "Amazon",
-      "location": "Bengaluru, Karnataka, IND",
-      "url": "https://www.amazon.jobs/en/jobs/10601744/principal-product-manager-ww-seller-economics-and-fees",
-      "source": "Amazon careers",
-      "queuedOn": "2026-11-11"
-    },
-    {
       "id": "oracle-eeho.fa.us2.oraclecloud.com-349259",
       "title": "Principal Product Manager",
       "company": "Oracle",
@@ -3627,24 +3618,18 @@
       "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4694507005",
       "source": "VC board (Lightspeed portfolio)",
       "queuedOn": "2026-12-24"
+    },
+    {
+      "id": "vc-peakxv-9205b29b-1f94-46b9-93b9-585cb0aebcd9",
+      "title": "Product Manager II - Ranking",
+      "company": "Meesho",
+      "location": "Bangalore, Karnataka",
+      "url": "https://jobs.lever.co/meesho/9205b29b-1f94-46b9-93b9-585cb0aebcd9",
+      "source": "VC board (Peak XV portfolio)",
+      "queuedOn": "2026-12-24"
     }
   ],
   "signals": [
-    {
-      "type": "reopened",
-      "company": "Couchbase",
-      "date": "2026-11-25",
-      "title": "Sr Product Manager",
-      "url": "https://job-boards.greenhouse.io/couchbaseinc/jobs/4730220006",
-      "id": "greenhouse-couchbaseinc-4730220006",
-      "detail": "closed 2026-11-17, reposted today"
-    },
-    {
-      "type": "eng_spike",
-      "company": "KPMG India",
-      "date": "2026-11-25",
-      "detail": "12 engineering openings vs a usual 7"
-    },
     {
       "type": "eng_spike",
       "company": "Skyroot Aerospace",
@@ -4337,6 +4322,18 @@
       "company": "Presight",
       "date": "2026-12-23",
       "detail": "12 engineering openings vs a usual 1"
+    },
+    {
+      "type": "eng_spike",
+      "company": "Presight",
+      "date": "2026-12-24",
+      "detail": "12 engineering openings vs a usual 1"
+    },
+    {
+      "type": "eng_spike",
+      "company": "PayPal",
+      "date": "2026-12-24",
+      "detail": "9 engineering openings vs a usual 4"
     }
   ],
   "reminders": {}

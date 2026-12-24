@@ -2,6 +2,26 @@
   "signals": [
     {
       "type": "funding",
+      "company": "Atomberg Innovation",
+      "title": "Atomberg Innovation raises Rs 81.99 Cr in Series A funding round",
+      "url": "https://yourstory.com/2026/12/atomberg-innovation-raises-rs-8199-cr-in-series-a-funding-round",
+      "date": "2026-12-24",
+      "detail": "via YourStory"
+    },
+    {
+      "type": "eng_spike",
+      "company": "PayPal",
+      "date": "2026-12-24",
+      "detail": "9 engineering openings vs a usual 4"
+    },
+    {
+      "type": "eng_spike",
+      "company": "Presight",
+      "date": "2026-12-24",
+      "detail": "12 engineering openings vs a usual 1"
+    },
+    {
+      "type": "funding",
       "company": "Bounce",
       "title": "Bounce raises $27 Mn led by Sofina, Eicher Motors joins the round",
       "url": "https://entrackr.com/news/bounce-raises-27-mn-led-by-sofina-eicher-motors-joins-the-round-12940405",
@@ -1827,80 +1847,6 @@
       "url": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Bengaluru-India/Lead-Digital-Product-Manager_R-577836-1",
       "id": "workday-wf-/job/Bengaluru-India/Lead-Digital-Product-Manager_R-577836-1",
       "detail": "closed 2026-11-19, reposted today"
-    },
-    {
-      "type": "funding",
-      "company": "Ionic Wealth",
-      "title": "Ionic Wealth raises Rs 177 Cr from Angel One, marquee families",
-      "url": "https://entrackr.com/news/ionic-wealth-raises-rs-177-cr-from-angel-one-marquee-families-12833453",
-      "date": "2026-11-23",
-      "detail": "via Entrackr"
-    },
-    {
-      "type": "funding",
-      "company": "Ionic Wealth",
-      "title": "Ionic Wealth secures Rs 177 Cr from Angel One, others",
-      "url": "https://yourstory.com/2026/11/ionic-wealth-secures-rs-177-cr-from-angel-one-others",
-      "date": "2026-11-23",
-      "detail": "via YourStory"
-    },
-    {
-      "type": "funding",
-      "company": "Matters.AI",
-      "title": "Enterprise data security startup Matters.AI raises Rs 115 Cr in pre-Series A round",
-      "url": "https://yourstory.com/2026/11/enterprise-data-security-startup-matters-ai-raises-rs-115-cr-pre-series-a-round",
-      "date": "2026-11-23",
-      "detail": "via YourStory"
-    },
-    {
-      "type": "reopened",
-      "company": "ServiceNow",
-      "date": "2026-11-23",
-      "title": "Sr Staff Inbound Product Manager",
-      "url": "https://jobs.smartrecruiters.com/ServiceNow/744000163209079",
-      "id": "smartrecruiters-ServiceNow-744000163209079",
-      "detail": "closed 2026-11-20, reposted today"
-    },
-    {
-      "type": "eng_spike",
-      "company": "Skyroot Aerospace",
-      "date": "2026-11-23",
-      "detail": "17 engineering openings vs a usual 5"
-    },
-    {
-      "type": "reopened",
-      "company": "Talabat (Delivery Hero)",
-      "date": "2026-11-23",
-      "title": "Product Manager - (Logistics, Service Flows)",
-      "url": "https://jobs.smartrecruiters.com/DeliveryHero/744000163194279",
-      "id": "smartrecruiters-DeliveryHero-744000163194279",
-      "detail": "closed 2026-11-16, reposted today"
-    },
-    {
-      "type": "reopened",
-      "company": "Target India",
-      "date": "2026-11-23",
-      "title": "Principal Product Manager",
-      "url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/BangaloreIndia/Principal-Product-Manager_R0000442213",
-      "id": "workday-target-/job/BangaloreIndia/Principal-Product-Manager_R0000442213",
-      "detail": "closed 2026-10-19, reposted today"
-    },
-    {
-      "type": "reopened",
-      "company": "Wells Fargo",
-      "date": "2026-11-23",
-      "title": "Digital Product Manager",
-      "url": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Hyderabad-India/Digital-Product-Manager_R-535136",
-      "id": "workday-wf-/job/Hyderabad-India/Digital-Product-Manager_R-535136",
-      "detail": "closed 2026-10-22, reposted today"
-    },
-    {
-      "type": "funding",
-      "company": "Zavya",
-      "title": "Jewellery brand Zavya raises Rs 22.6 Cr in pre-Series A round",
-      "url": "https://entrackr.com/snippets/jewellery-brand-zavya-raises-rs-226-cr-in-pre-series-a-round-12833612",
-      "date": "2026-11-23",
-      "detail": "via Entrackr"
     }
   ]
 }
