@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-24T13:29:08.020Z",
+  "scannedAt": "2026-12-24T22:42:50.959Z",
   "roles": {
     "Amazon": [
       {
@@ -925,6 +925,14 @@
     ],
     "Microsoft": [
       {
+        "id": "eightfold-microsoft.com-1970393557038797",
+        "title": "Principal Product Manager",
+        "location": "India, Telangana, Hyderabad; India, Karnataka, Bangalore",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557038797",
+        "level": "group",
+        "firstSeen": "2026-11-18"
+      },
+      {
         "id": "eightfold-microsoft.com-1970393557040068",
         "title": "Principal Product Manager",
         "location": "India, Telangana, Hyderabad",
@@ -941,20 +949,12 @@
         "firstSeen": "2026-11-27"
       },
       {
-        "id": "eightfold-microsoft.com-1970393557038797",
-        "title": "Principal Product Manager",
-        "location": "India, Telangana, Hyderabad; India, Karnataka, Bangalore",
-        "url": "https://apply.careers.microsoft.com/careers/job/1970393557038797",
-        "level": "group",
-        "firstSeen": "2026-11-18"
-      },
-      {
-        "id": "eightfold-microsoft.com-1970393557040071",
+        "id": "eightfold-microsoft.com-1970393557131477",
         "title": "Senior Product Manager",
         "location": "India, Telangana, Hyderabad",
-        "url": "https://apply.careers.microsoft.com/careers/job/1970393557040071",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557131477",
         "level": "senior",
-        "firstSeen": "2026-12-03"
+        "firstSeen": "2026-12-11"
       },
       {
         "id": "eightfold-microsoft.com-1970393557075027",
@@ -965,12 +965,12 @@
         "firstSeen": "2026-11-21"
       },
       {
-        "id": "eightfold-microsoft.com-1970393557131477",
+        "id": "eightfold-microsoft.com-1970393557040071",
         "title": "Senior Product Manager",
         "location": "India, Telangana, Hyderabad",
-        "url": "https://apply.careers.microsoft.com/careers/job/1970393557131477",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557040071",
         "level": "senior",
-        "firstSeen": "2026-12-11"
+        "firstSeen": "2026-12-03"
       },
       {
         "id": "eightfold-microsoft.com-1970393557135771",
@@ -1162,14 +1162,6 @@
       }
     ],
     "Oracle": [
-      {
-        "id": "oracle-eeho.fa.us2.oraclecloud.com-355058",
-        "title": "Director, Product Management",
-        "location": "MUMBAI, MAHARASHTRA, India",
-        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/355058",
-        "level": "leadership",
-        "firstSeen": "2026-12-23"
-      },
       {
         "id": "oracle-eeho.fa.us2.oraclecloud.com-352461",
         "title": "Principal Product Manager",
@@ -1475,12 +1467,12 @@
         "firstSeen": "2026-12-21"
       },
       {
-        "id": "greenhouse-razorpaysoftwareprivatelimited-4749337005",
+        "id": "greenhouse-razorpaysoftwareprivatelimited-4749341005",
         "title": "Senior Product Manager",
         "location": "Bengaluru",
-        "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4749337005",
+        "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4749341005",
         "level": "senior",
-        "firstSeen": "2026-12-14"
+        "firstSeen": "2026-12-08"
       },
       {
         "id": "greenhouse-razorpaysoftwareprivatelimited-4694507005",
@@ -1491,12 +1483,12 @@
         "firstSeen": "2026-12-22"
       },
       {
-        "id": "greenhouse-razorpaysoftwareprivatelimited-4749341005",
+        "id": "greenhouse-razorpaysoftwareprivatelimited-4749337005",
         "title": "Senior Product Manager",
         "location": "Bengaluru",
-        "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4749341005",
+        "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4749337005",
         "level": "senior",
-        "firstSeen": "2026-12-08"
+        "firstSeen": "2026-12-14"
       }
     ],
     "Rippling": [
