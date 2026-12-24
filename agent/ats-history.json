@@ -1551,7 +1551,7 @@
           "eng": 68
         },
         "2026-12-24": {
-          "total": 147,
+          "total": 145,
           "eng": 68
         }
       },
@@ -4335,6 +4335,12 @@
             "lever-meesho-9205b29b-1f94-46b9-93b9-585cb0aebcd9"
           ],
           "lastSeen": "2026-12-24"
+        },
+        "product manager ii mall": {
+          "ids": [
+            "lever-meesho-e7f700a1-9d17-4cd5-ba42-1a6c3a8dbe3a"
+          ],
+          "lastSeen": "2026-12-24"
         }
       }
     },
@@ -5025,17 +5031,17 @@
           "eng": 9
         },
         "2026-12-24": {
-          "total": 14,
+          "total": 15,
           "eng": 9
         }
       },
       "pm": {
         "senior product manager": {
           "ids": [
-            "keka-zluri-89845"
+            "keka-zluri-89845",
+            "keka-zluri-101758"
           ],
-          "lastSeen": "2026-12-22",
-          "closedOn": "2026-12-22"
+          "lastSeen": "2026-12-24"
         },
         "technical product manager data engineering": {
           "ids": [
@@ -5306,7 +5312,7 @@
           "eng": 5
         },
         "2026-12-24": {
-          "total": 24,
+          "total": 22,
           "eng": 5
         }
       },
@@ -7478,10 +7484,6 @@
     },
     "Browserstack": {
       "daily": {
-        "2026-11-23": {
-          "total": 36,
-          "eng": 6
-        },
         "2026-11-24": {
           "total": 35,
           "eng": 6
@@ -7542,6 +7544,10 @@
         "2026-12-23": {
           "total": 23,
           "eng": 5
+        },
+        "2026-12-24": {
+          "total": 19,
+          "eng": 2
         }
       },
       "pm": {}
@@ -7669,7 +7675,7 @@
           "eng": 10
         },
         "2026-12-24": {
-          "total": 54,
+          "total": 55,
           "eng": 10
         }
       },
@@ -7903,7 +7909,7 @@
           "eng": 24
         },
         "2026-12-24": {
-          "total": 90,
+          "total": 91,
           "eng": 24
         }
       },
@@ -8982,7 +8988,7 @@
           "eng": 4
         },
         "2026-12-24": {
-          "total": 15,
+          "total": 14,
           "eng": 4
         }
       },
@@ -9755,7 +9761,7 @@
           "eng": 6
         },
         "2026-12-24": {
-          "total": 18,
+          "total": 17,
           "eng": 6
         }
       },
@@ -9901,7 +9907,7 @@
         },
         "2026-12-24": {
           "total": 100,
-          "eng": 14
+          "eng": 13
         }
       },
       "pm": {
@@ -10329,7 +10335,7 @@
         },
         "2026-12-24": {
           "total": 100,
-          "eng": 72
+          "eng": 73
         }
       },
       "pm": {
@@ -10656,7 +10662,7 @@
           "eng": 9
         },
         "2026-12-24": {
-          "total": 186,
+          "total": 188,
           "eng": 9
         }
       },
@@ -10844,6 +10850,18 @@
             "lever-paytm-fec8e98b-d09b-4edb-b5a9-fe04aa079a3c"
           ],
           "lastSeen": "2026-12-24"
+        },
+        "product management corporate travel": {
+          "ids": [
+            "lever-paytm-ebb76d2d-56a4-44b1-ad2d-861bf926ce49"
+          ],
+          "lastSeen": "2026-12-24"
+        },
+        "product management product manager experience 2 5 yrs": {
+          "ids": [
+            "lever-paytm-54bf71dc-4496-4d3d-a6db-24d7e71f54b9"
+          ],
+          "lastSeen": "2026-12-24"
         }
       }
     },
@@ -10971,7 +10989,7 @@
         },
         "2026-12-24": {
           "total": 100,
-          "eng": 26
+          "eng": 27
         }
       },
       "pm": {
@@ -11163,7 +11181,7 @@
           "eng": 2
         },
         "2026-12-24": {
-          "total": 23,
+          "total": 21,
           "eng": 2
         }
       },
@@ -13374,8 +13392,8 @@
           "eng": 25
         },
         "2026-12-24": {
-          "total": 63,
-          "eng": 25
+          "total": 61,
+          "eng": 23
         }
       },
       "pm": {
@@ -13594,7 +13612,7 @@
           "eng": 2
         },
         "2026-12-24": {
-          "total": 19,
+          "total": 16,
           "eng": 2
         }
       },
@@ -13665,7 +13683,8 @@
           "ids": [
             "eightfold-morganstanley.com-549801427329"
           ],
-          "lastSeen": "2026-12-24"
+          "lastSeen": "2026-12-24",
+          "closedOn": "2026-12-24"
         },
         "alternative product management investment solutions associate wealth management": {
           "ids": [
@@ -13696,7 +13715,8 @@
           "ids": [
             "eightfold-morganstanley.com-549801550333"
           ],
-          "lastSeen": "2026-12-24"
+          "lastSeen": "2026-12-24",
+          "closedOn": "2026-12-24"
         },
         "trade support liquidity director product support service": {
           "ids": [
@@ -13835,7 +13855,7 @@
           "eng": 7
         },
         "2026-12-24": {
-          "total": 55,
+          "total": 56,
           "eng": 7
         }
       },
@@ -13916,7 +13936,7 @@
           "eng": 11
         },
         "2026-12-24": {
-          "total": 32,
+          "total": 33,
           "eng": 11
         }
       },
@@ -14140,7 +14160,7 @@
           "eng": 16
         },
         "2026-12-24": {
-          "total": 30,
+          "total": 31,
           "eng": 16
         }
       },
@@ -14168,6 +14188,12 @@
         "senior director product and solutions engineering": {
           "ids": [
             "lever-zeta-17bc3788-4101-4c32-b852-6a1650115b46"
+          ],
+          "lastSeen": "2026-12-24"
+        },
+        "senior product manager lead product manager": {
+          "ids": [
+            "lever-zeta-06627b3f-1eac-4fca-9ca2-dc992e2fdcd5"
           ],
           "lastSeen": "2026-12-24"
         }
@@ -14793,7 +14819,7 @@
           "eng": 19
         },
         "2026-12-24": {
-          "total": 55,
+          "total": 54,
           "eng": 19
         }
       },
@@ -15076,8 +15102,8 @@
           "eng": 52
         },
         "2026-12-24": {
-          "total": 88,
-          "eng": 52
+          "total": 92,
+          "eng": 51
         }
       },
       "pm": {
@@ -15526,10 +15552,6 @@
     },
     "Microsoft": {
       "daily": {
-        "2026-11-23": {
-          "total": 57,
-          "eng": 29
-        },
         "2026-11-27": {
           "total": 58,
           "eng": 30
@@ -15613,6 +15635,10 @@
         "2026-12-23": {
           "total": 38,
           "eng": 17
+        },
+        "2026-12-24": {
+          "total": 37,
+          "eng": 19
         }
       },
       "pm": {
@@ -15629,7 +15655,7 @@
             "eightfold-microsoft.com-1970393557138472",
             "eightfold-microsoft.com-1970393557131477"
           ],
-          "lastSeen": "2026-12-23"
+          "lastSeen": "2026-12-24"
         },
         "principal product manager": {
           "ids": [
@@ -15644,7 +15670,7 @@
             "eightfold-microsoft.com-1970393557111076",
             "eightfold-microsoft.com-1970393557076498"
           ],
-          "lastSeen": "2026-12-23"
+          "lastSeen": "2026-12-24"
         },
         "product manager ii": {
           "ids": [
@@ -15676,7 +15702,7 @@
             "eightfold-microsoft.com-1970393557131477",
             "eightfold-microsoft.com-1970393557135771"
           ],
-          "lastSeen": "2026-12-23"
+          "lastSeen": "2026-12-24"
         },
         "group product manager": {
           "ids": [
@@ -16233,8 +16259,8 @@
           "eng": 9
         },
         "2026-12-24": {
-          "total": 21,
-          "eng": 9
+          "total": 22,
+          "eng": 10
         }
       },
       "pm": {
@@ -16383,8 +16409,8 @@
           "eng": 450
         },
         "2026-12-24": {
-          "total": 722,
-          "eng": 448
+          "total": 725,
+          "eng": 450
         }
       },
       "pm": {
@@ -16726,7 +16752,7 @@
           "eng": 21
         },
         "2026-12-24": {
-          "total": 38,
+          "total": 37,
           "eng": 21
         }
       },
@@ -16874,7 +16900,7 @@
           "eng": 44
         },
         "2026-12-24": {
-          "total": 110,
+          "total": 111,
           "eng": 44
         }
       },
@@ -18517,8 +18543,8 @@
           "eng": 211
         },
         "2026-12-24": {
-          "total": 445,
-          "eng": 211
+          "total": 444,
+          "eng": 209
         }
       },
       "pm": {
@@ -19016,8 +19042,8 @@
           "eng": 14
         },
         "2026-12-24": {
-          "total": 20,
-          "eng": 14
+          "total": 19,
+          "eng": 13
         }
       },
       "pm": {
@@ -19417,7 +19443,7 @@
           "eng": 43
         },
         "2026-12-24": {
-          "total": 115,
+          "total": 117,
           "eng": 43
         }
       },
@@ -19689,7 +19715,7 @@
           "eng": 68
         },
         "2026-12-24": {
-          "total": 235,
+          "total": 236,
           "eng": 68
         }
       },
@@ -19917,7 +19943,7 @@
           "eng": 215
         },
         "2026-12-24": {
-          "total": 737,
+          "total": 740,
           "eng": 215
         }
       },
@@ -20423,7 +20449,7 @@
           "eng": 12
         },
         "2026-12-24": {
-          "total": 49,
+          "total": 48,
           "eng": 12
         }
       },
@@ -20705,7 +20731,7 @@
         },
         "2026-12-24": {
           "total": 398,
-          "eng": 225
+          "eng": 226
         }
       },
       "pm": {
@@ -20970,8 +20996,8 @@
           "eng": 0
         },
         "2026-12-24": {
-          "total": 6,
-          "eng": 0
+          "total": 7,
+          "eng": 1
         }
       },
       "pm": {
@@ -21127,8 +21153,8 @@
           "eng": 27
         },
         "2026-12-24": {
-          "total": 101,
-          "eng": 27
+          "total": 105,
+          "eng": 28
         }
       },
       "pm": {
@@ -21774,8 +21800,8 @@
           "eng": 4
         },
         "2026-12-24": {
-          "total": 12,
-          "eng": 4
+          "total": 14,
+          "eng": 5
         }
       },
       "pm": {
@@ -21910,8 +21936,8 @@
           "eng": 7
         },
         "2026-12-24": {
-          "total": 18,
-          "eng": 7
+          "total": 19,
+          "eng": 8
         }
       },
       "pm": {
@@ -22195,7 +22221,7 @@
           "eng": 127
         },
         "2026-12-24": {
-          "total": 529,
+          "total": 527,
           "eng": 133
         }
       },
@@ -22847,8 +22873,8 @@
           "eng": 5
         },
         "2026-12-24": {
-          "total": 30,
-          "eng": 5
+          "total": 31,
+          "eng": 6
         }
       },
       "pm": {
@@ -23127,7 +23153,7 @@
         },
         "2026-12-24": {
           "total": 100,
-          "eng": 22
+          "eng": 21
         }
       },
       "pm": {
@@ -24370,7 +24396,7 @@
         },
         "2026-12-24": {
           "total": 100,
-          "eng": 5
+          "eng": 4
         }
       },
       "pm": {
@@ -24904,7 +24930,7 @@
           "eng": 42
         },
         "2026-12-24": {
-          "total": 195,
+          "total": 194,
           "eng": 42
         }
       },
@@ -25063,7 +25089,8 @@
           "ids": [
             "greenhouse-adyen-8396282"
           ],
-          "lastSeen": "2026-12-24"
+          "lastSeen": "2026-12-24",
+          "closedOn": "2026-12-24"
         },
         "senior product manager local payment methods emea": {
           "ids": [
@@ -25498,7 +25525,7 @@
           "eng": 110
         },
         "2026-12-24": {
-          "total": 243,
+          "total": 244,
           "eng": 110
         }
       },
@@ -26156,8 +26183,8 @@
           "eng": 10
         },
         "2026-12-24": {
-          "total": 40,
-          "eng": 10
+          "total": 39,
+          "eng": 9
         }
       },
       "pm": {
@@ -26307,7 +26334,7 @@
           "eng": 0
         },
         "2026-12-24": {
-          "total": 19,
+          "total": 17,
           "eng": 0
         }
       },
@@ -26940,7 +26967,7 @@
           "eng": 45
         },
         "2026-12-24": {
-          "total": 233,
+          "total": 236,
           "eng": 44
         }
       },
@@ -27079,7 +27106,7 @@
           "eng": 63
         },
         "2026-12-24": {
-          "total": 174,
+          "total": 171,
           "eng": 63
         }
       },
@@ -27207,7 +27234,8 @@
           "ids": [
             "greenhouse-okx-8004117003"
           ],
-          "lastSeen": "2026-12-24"
+          "lastSeen": "2026-12-24",
+          "closedOn": "2026-12-24"
         },
         "principal product manager simple trading growth retention": {
           "ids": [
@@ -27560,7 +27588,7 @@
           "eng": 34
         },
         "2026-12-24": {
-          "total": 300,
+          "total": 297,
           "eng": 34
         }
       },
@@ -27777,7 +27805,7 @@
           "eng": 43
         },
         "2026-12-24": {
-          "total": 185,
+          "total": 181,
           "eng": 43
         }
       },
@@ -27877,7 +27905,7 @@
           "eng": 14
         },
         "2026-12-24": {
-          "total": 62,
+          "total": 63,
           "eng": 14
         }
       },
@@ -27911,7 +27939,7 @@
         },
         "2026-12-24": {
           "total": 100,
-          "eng": 5
+          "eng": 4
         }
       },
       "pm": {
@@ -28080,7 +28108,7 @@
           "eng": 10
         },
         "2026-12-24": {
-          "total": 186,
+          "total": 190,
           "eng": 10
         }
       },
@@ -28218,8 +28246,8 @@
           "eng": 9
         },
         "2026-12-24": {
-          "total": 24,
-          "eng": 9
+          "total": 25,
+          "eng": 10
         }
       },
       "pm": {
@@ -28332,7 +28360,7 @@
         },
         "2026-12-24": {
           "total": 117,
-          "eng": 50
+          "eng": 51
         }
       },
       "pm": {

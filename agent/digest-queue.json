@@ -1,51 +1,6 @@
 {
   "jobs": [
     {
-      "id": "oracle-eeho.fa.us2.oraclecloud.com-349259",
-      "title": "Principal Product Manager",
-      "company": "Oracle",
-      "location": "BENGALURU, KARNATAKA, India",
-      "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/349259",
-      "source": "Oracle careers",
-      "queuedOn": "2026-11-11"
-    },
-    {
-      "id": "vc-peakxv-4749341005",
-      "title": "Senior Product Manager",
-      "company": "Razorpay",
-      "location": "Bengaluru",
-      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4749341005",
-      "source": "VC board (Peak XV portfolio)",
-      "queuedOn": "2026-11-11"
-    },
-    {
-      "id": "amazon-10563368",
-      "title": "Sr. Product Manager - Tech, Cross Border and International Expansions",
-      "company": "Amazon",
-      "location": "Bengaluru, Karnataka, IND",
-      "url": "https://www.amazon.jobs/en/jobs/10563368/sr-product-manager-tech-cross-border-and-international-expansions",
-      "source": "Amazon careers",
-      "queuedOn": "2026-11-11"
-    },
-    {
-      "id": "greenhouse-rhythmx-ai-5478899008",
-      "title": "Technical Product Manager – AI Platform, Interoperability & & Revenue Cycle Data",
-      "company": "GW RhythmX",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://job-boards.greenhouse.io/rhythmx-ai/jobs/5478899008",
-      "source": "Greenhouse (GW RhythmX)",
-      "queuedOn": "2026-11-11"
-    },
-    {
-      "id": "amazon-10599321",
-      "title": "Senior Product Manager - Technical, RBS Tech",
-      "company": "Amazon",
-      "location": "Bengaluru, Karnataka, IND",
-      "url": "https://www.amazon.jobs/en/jobs/10599321/senior-product-manager-technical-rbs-tech",
-      "source": "Amazon careers",
-      "queuedOn": "2026-11-11"
-    },
-    {
       "id": "greenhouse-couchbaseinc-4726542006",
       "title": " Sr Product Manager",
       "company": "Couchbase",
@@ -3627,15 +3582,54 @@
       "url": "https://jobs.lever.co/meesho/9205b29b-1f94-46b9-93b9-585cb0aebcd9",
       "source": "VC board (Peak XV portfolio)",
       "queuedOn": "2026-12-24"
+    },
+    {
+      "id": "lever-meesho-e7f700a1-9d17-4cd5-ba42-1a6c3a8dbe3a",
+      "title": "Product Manager II - Mall",
+      "company": "Meesho",
+      "location": "Bangalore, Karnataka",
+      "url": "https://jobs.lever.co/meesho/e7f700a1-9d17-4cd5-ba42-1a6c3a8dbe3a",
+      "source": "Lever (Meesho)",
+      "queuedOn": "2026-12-24"
+    },
+    {
+      "id": "keka-zluri-101758",
+      "title": "Senior Product Manager",
+      "company": "Zluri",
+      "location": "",
+      "url": "https://zluri.keka.com/careers/jobdetails/101758",
+      "source": "Keka (Zluri)",
+      "queuedOn": "2026-12-24"
+    },
+    {
+      "id": "lever-paytm-ebb76d2d-56a4-44b1-ad2d-861bf926ce49",
+      "title": "Product Management - Corporate Travel(Exp : 5-7 yrs)",
+      "company": "Paytm",
+      "location": "Gurugram, Haryana",
+      "url": "https://jobs.lever.co/paytm/ebb76d2d-56a4-44b1-ad2d-861bf926ce49",
+      "source": "Lever (Paytm)",
+      "queuedOn": "2026-12-24"
+    },
+    {
+      "id": "lever-paytm-54bf71dc-4496-4d3d-a6db-24d7e71f54b9",
+      "title": "Product Management - Product Manager | Experience :2 - 5 yrs",
+      "company": "Paytm",
+      "location": "Noida, Uttar Pradesh",
+      "url": "https://jobs.lever.co/paytm/54bf71dc-4496-4d3d-a6db-24d7e71f54b9",
+      "source": "Lever (Paytm)",
+      "queuedOn": "2026-12-24"
+    },
+    {
+      "id": "lever-zeta-06627b3f-1eac-4fca-9ca2-dc992e2fdcd5",
+      "title": "Senior Product Manager/ Lead Product Manager",
+      "company": "Zeta",
+      "location": "Bangalore",
+      "url": "https://jobs.lever.co/zeta/06627b3f-1eac-4fca-9ca2-dc992e2fdcd5",
+      "source": "Lever (Zeta)",
+      "queuedOn": "2026-12-24"
     }
   ],
   "signals": [
-    {
-      "type": "eng_spike",
-      "company": "Skyroot Aerospace",
-      "date": "2026-11-25",
-      "detail": "17 engineering openings vs a usual 5"
-    },
     {
       "type": "reopened",
       "company": "Target India",
@@ -4334,6 +4328,15 @@
       "company": "PayPal",
       "date": "2026-12-24",
       "detail": "9 engineering openings vs a usual 4"
+    },
+    {
+      "type": "reopened",
+      "company": "Zluri",
+      "date": "2026-12-24",
+      "title": "Senior Product Manager",
+      "url": "https://zluri.keka.com/careers/jobdetails/101758",
+      "id": "keka-zluri-101758",
+      "detail": "closed 2026-12-22, reposted today"
     }
   ],
   "reminders": {}

@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-24T05:17:48.544Z",
+  "scannedAt": "2026-12-24T13:29:08.020Z",
   "roles": {
     "Amazon": [
       {
@@ -899,6 +899,14 @@
         "firstSeen": "2026-11-26"
       },
       {
+        "id": "lever-meesho-e7f700a1-9d17-4cd5-ba42-1a6c3a8dbe3a",
+        "title": "Product Manager II - Mall",
+        "location": "Bangalore, Karnataka",
+        "url": "https://jobs.lever.co/meesho/e7f700a1-9d17-4cd5-ba42-1a6c3a8dbe3a",
+        "level": "pm",
+        "firstSeen": "2026-12-24"
+      },
+      {
         "id": "lever-meesho-9205b29b-1f94-46b9-93b9-585cb0aebcd9",
         "title": "Product Manager II - Ranking",
         "location": "Bangalore, Karnataka",
@@ -957,14 +965,6 @@
         "firstSeen": "2026-11-21"
       },
       {
-        "id": "eightfold-microsoft.com-1970393557138472",
-        "title": "Senior Product Manager",
-        "location": "India, Telangana, Hyderabad",
-        "url": "https://apply.careers.microsoft.com/careers/job/1970393557138472",
-        "level": "senior",
-        "firstSeen": "2026-12-16"
-      },
-      {
         "id": "eightfold-microsoft.com-1970393557131477",
         "title": "Senior Product Manager",
         "location": "India, Telangana, Hyderabad",
@@ -1019,14 +1019,6 @@
         "firstSeen": "2026-12-09"
       },
       {
-        "id": "eightfold-morganstanley.com-549801550333",
-        "title": "Global Cash Equity - Director - Product Support & Services",
-        "location": "Mumbai, Maharashtra, India",
-        "url": "https://morganstanley.eightfold.ai/careers/job/549801550333",
-        "level": "leadership",
-        "firstSeen": "2026-12-16"
-      },
-      {
         "id": "eightfold-morganstanley.com-549801088209",
         "title": "Middle Office (Portfolio Control)_Director_Product Support & Services IM",
         "location": "Bengaluru, Karnataka, India",
@@ -1057,14 +1049,6 @@
         "url": "https://morganstanley.eightfold.ai/careers/job/549799346380",
         "level": "leadership",
         "firstSeen": "2026-12-10"
-      },
-      {
-        "id": "eightfold-morganstanley.com-549801427329",
-        "title": "Wealth Management- Executive Director, Head Product Owner Field Experience & Platforms (Mumbai)",
-        "location": "Mumbai, Maharashtra, India",
-        "url": "https://morganstanley.eightfold.ai/careers/job/549801427329",
-        "level": "leadership",
-        "firstSeen": "2026-11-20"
       }
     ],
     "Motorola Solutions": [
@@ -1245,6 +1229,14 @@
         "firstSeen": "2026-12-18"
       },
       {
+        "id": "lever-paytm-ebb76d2d-56a4-44b1-ad2d-861bf926ce49",
+        "title": "Product Management - Corporate Travel(Exp : 5-7 yrs)",
+        "location": "Gurugram, Haryana",
+        "url": "https://jobs.lever.co/paytm/ebb76d2d-56a4-44b1-ad2d-861bf926ce49",
+        "level": "pm",
+        "firstSeen": "2026-12-24"
+      },
+      {
         "id": "lever-paytm-26a6a342-55db-4262-8e75-648bd8338fd0",
         "title": "Product Management - Data Product | Experience : 5-8 yrs",
         "location": "Bengaluru, Karnataka",
@@ -1323,6 +1315,14 @@
         "url": "https://jobs.lever.co/paytm/d73b511b-ae92-46f0-9aa1-ac10f2fbb84a",
         "level": "pm",
         "firstSeen": "2026-09-30"
+      },
+      {
+        "id": "lever-paytm-54bf71dc-4496-4d3d-a6db-24d7e71f54b9",
+        "title": "Product Management - Product Manager | Experience :2 - 5 yrs",
+        "location": "Noida, Uttar Pradesh",
+        "url": "https://jobs.lever.co/paytm/54bf71dc-4496-4d3d-a6db-24d7e71f54b9",
+        "level": "pm",
+        "firstSeen": "2026-12-24"
       },
       {
         "id": "lever-paytm-cf1076c8-e8be-4fc4-8112-aa55051de742",
@@ -1897,6 +1897,14 @@
         "url": "https://jobs.lever.co/zeta/dbefd5b1-cc6a-4fe6-86d8-89800acee903",
         "level": "pm",
         "firstSeen": "2026-11-13"
+      },
+      {
+        "id": "lever-zeta-06627b3f-1eac-4fca-9ca2-dc992e2fdcd5",
+        "title": "Senior Product Manager/ Lead Product Manager",
+        "location": "Bangalore",
+        "url": "https://jobs.lever.co/zeta/06627b3f-1eac-4fca-9ca2-dc992e2fdcd5",
+        "level": "group",
+        "firstSeen": "2026-12-24"
       }
     ],
     "Zetwerk": [
@@ -1927,7 +1935,7 @@
     "Autodesk": "2026-12-24",
     "Back Market": "2026-12-24",
     "Binance": "2026-12-24",
-    "Browserstack": "2026-12-23",
+    "Browserstack": "2026-12-24",
     "Bybit": "2026-12-24",
     "Canonical": "2026-12-24",
     "Careem": "2026-12-24",
@@ -1994,7 +2002,7 @@
     "MBZUAI": "2026-12-24",
     "Meesho": "2026-12-24",
     "Mensa Brands (BRND.ME)": "2026-12-24",
-    "Microsoft": "2026-12-23",
+    "Microsoft": "2026-12-24",
     "Mihup": "2026-12-24",
     "Mindtickle": "2026-12-24",
     "Miro": "2026-12-24",
