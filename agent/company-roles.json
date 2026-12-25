@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-25T05:02:46.984Z",
+  "scannedAt": "2026-12-25T09:25:55.272Z",
   "roles": {
     "Amazon": [
       {
@@ -925,14 +925,6 @@
     ],
     "Microsoft": [
       {
-        "id": "eightfold-microsoft.com-1970393557038797",
-        "title": "Principal Product Manager",
-        "location": "India, Telangana, Hyderabad; India, Karnataka, Bangalore",
-        "url": "https://apply.careers.microsoft.com/careers/job/1970393557038797",
-        "level": "group",
-        "firstSeen": "2026-11-18"
-      },
-      {
         "id": "eightfold-microsoft.com-1970393557040068",
         "title": "Principal Product Manager",
         "location": "India, Telangana, Hyderabad",
@@ -949,12 +941,20 @@
         "firstSeen": "2026-11-27"
       },
       {
-        "id": "eightfold-microsoft.com-1970393557075027",
+        "id": "eightfold-microsoft.com-1970393557038797",
+        "title": "Principal Product Manager",
+        "location": "India, Telangana, Hyderabad; India, Karnataka, Bangalore",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557038797",
+        "level": "group",
+        "firstSeen": "2026-11-18"
+      },
+      {
+        "id": "eightfold-microsoft.com-1970393557131477",
         "title": "Senior Product Manager",
-        "location": "India, Karnataka, Bangalore",
-        "url": "https://apply.careers.microsoft.com/careers/job/1970393557075027",
+        "location": "India, Telangana, Hyderabad",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557131477",
         "level": "senior",
-        "firstSeen": "2026-11-21"
+        "firstSeen": "2026-12-11"
       },
       {
         "id": "eightfold-microsoft.com-1970393557040071",
@@ -965,12 +965,12 @@
         "firstSeen": "2026-12-03"
       },
       {
-        "id": "eightfold-microsoft.com-1970393557131477",
+        "id": "eightfold-microsoft.com-1970393557075027",
         "title": "Senior Product Manager",
-        "location": "India, Telangana, Hyderabad",
-        "url": "https://apply.careers.microsoft.com/careers/job/1970393557131477",
+        "location": "India, Karnataka, Bangalore",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557075027",
         "level": "senior",
-        "firstSeen": "2026-12-11"
+        "firstSeen": "2026-11-21"
       },
       {
         "id": "eightfold-microsoft.com-1970393557135771",
@@ -2029,9 +2029,9 @@
     "Polygon Labs": "2026-12-25",
     "Postman": "2026-12-25",
     "Presight": "2026-12-25",
-    "PwC India": "2026-12-23",
+    "PwC India": "2026-12-25",
     "Qonto": "2026-12-25",
-    "Qualcomm": "2026-12-24",
+    "Qualcomm": "2026-12-25",
     "Rain": "2026-12-25",
     "Ramp": "2026-12-25",
     "Razorpay": "2026-12-25",
