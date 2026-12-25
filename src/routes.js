@@ -17,7 +17,11 @@ export const TAB_PATHS = {
   templates: '/templates',
 };
 
-const BY_PATH = Object.fromEntries(Object.entries(TAB_PATHS).map(([tab, path]) => [path, tab]));
+// "Search" and "Outreach" each hold two views; their tab-bar buttons open the
+// first one, and these paths land there too, so an old bookmark still works.
+const ALIASES = { '/search': 'jobs', '/outreach': 'referral' };
+
+const BY_PATH = { ...Object.fromEntries(Object.entries(TAB_PATHS).map(([tab, path]) => [path, tab])), ...ALIASES };
 
 /** Tab id for a URL path, or 'home' for anything unknown. */
 export const tabForPath = (pathname = '/') =>

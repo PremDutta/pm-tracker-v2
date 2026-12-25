@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { ExternalLink, Search, ChevronDown, ChevronUp, RefreshCw } from 'lucide-react';
-import { LEVELS } from './AiPmTab';
+import { LEVELS, matchesLevels } from '../data/levels';
 import { timeAgo } from '../storage';
 import { COMPANY_DIRECTORY, COMPANY_DIRECTORY_VERIFIED } from '../data/companyDirectory';
 import { getNetwork } from '../storage';
@@ -63,7 +63,7 @@ export default function CompaniesTab({ t, card, btnPrimary, btnSecondary, badge,
   const CITIES = ['Bengaluru|Bangalore', 'Delhi|Gurugram|Gurgaon|Noida|NCR', 'Hyderabad', 'Mumbai', 'Pune', 'Chennai', 'Remote'];
   const cityLabel = (c) => c.split('|')[0] + (c.startsWith('Delhi') ? ' NCR' : '');
   const roleMatches = (r) =>
-    (!levels.length || levels.includes(r.level || 'pm')) &&
+    matchesLevels(r, levels) &&
     (city === 'all' || new RegExp(city, 'i').test(r.location || '')) &&
     (!newOnly || isFresh(r.firstSeen)) &&
     (!hideStale || !isStale(r.firstSeen));
@@ -125,7 +125,7 @@ export default function CompaniesTab({ t, card, btnPrimary, btnSecondary, badge,
         </select>
       </div>
       <div style={{ display:'flex', gap:'6px', flexWrap:'wrap', marginBottom:'12px' }}>
-        <button onClick={()=>setLevels([])} style={chip(!levels.length)}>All levels</button>
+        <button onClick={()=>setLevels([])} style={chip(!levels.length)}>All PM levels</button>
         {LEVELS.map(l => (
           <button key={l.id} onClick={()=>setLevels(ls => ls.includes(l.id) ? ls.filter(x => x !== l.id) : [...ls, l.id])} aria-pressed={levels.includes(l.id)} style={chip(levels.includes(l.id))}>{l.label}</button>
         ))}

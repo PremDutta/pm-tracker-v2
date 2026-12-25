@@ -82,6 +82,10 @@ export const WHATS_NEW = [
   { id:'tab:referral', date:'2026-12-21', tab:'referral', title:'Find a referral', desc:'Paste a job link or description and get the people worth contacting at that company, as free LinkedIn and Google searches, plus the message to send once they accept' },
   { id:'scan:workday-retry', date:'2026-12-22', tab:'companies', title:'Blocked feeds now say so', desc:'Workday blocks the scanner in waves, so NVIDIA, Visa, Accenture and others looked like they had no openings. Their cards now say when the feed was last read instead of showing a silent zero' },
   { id:'hacks:deadsites', hackCategory:'ats', date:'2026-12-22', tab:'hacks', title:'Dead job sites swapped out', desc:'Freshteam shut down and Oracle is retiring Taleo, so those searches were finding nothing. Replaced with Avature and peopleHum, and the X and Hirist searches now use their current domains' },
+  { id:'tab:home', date:'2026-12-25', tab:'home', title:'One list of everything new', desc:'The landing page now lists every new role from companies, AI startups, govt & PSU and global boards in one list, newest first, instead of four tabs you had to check one by one' },
+  { id:'home:leadership', date:'2026-12-25', tab:'home', title:'Head / Director / VP kept separate', desc:'Those titles were 12% of every list and buried the IC roles. They now have their own chip on Today and their own level filter on Companies, AI PM and Global, so you see them only when you go looking' },
+  { id:'nav:merged', date:'2026-12-25', tab:'jobs', title:'Eleven tabs became eight', desc:'All Jobs and Hacks are one Search tab; Referral and Templates are one Outreach tab' },
+  { id:'govt:deadfeeds', date:'2026-12-25', tab:'govt', title:'Three govt feeds reading again', desc:'BECIL, NSIL and MMTC had moved their careers pages, so the scanner had not read them since October. Their new pages are wired up and carry 66 notice PDFs between them' },
 ];
 
 const byId = new Map(WHATS_NEW.map(f => [f.id, f]));

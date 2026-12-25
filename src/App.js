@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { Briefcase, Target, Lightbulb, MessageSquare, Sun, Moon, Sparkles, Users, FileSearch, Landmark, Radar, Building, Bot } from 'lucide-react';
+import { Briefcase, Target, Lightbulb, MessageSquare, Sun, Moon, Sparkles, Users, FileSearch, Landmark, Radar, Building, Bot, Search } from 'lucide-react';
 import { getProfile, getTheme, setTheme as saveTheme, getHackLocation, setHackLocation } from './storage';
 import { DEFAULT_LOCATION } from './data/location';
 import { tabForPath, pathForTab } from './routes';
@@ -8,7 +8,7 @@ import IntlTab from './tabs/IntlTab';
 import HacksTab from './tabs/HacksTab';
 import TemplatesTab from './tabs/TemplatesTab';
 import ReferralTab from './tabs/ReferralTab';
-import HomeTab from './tabs/HomeTab';
+import TodayTab from './tabs/TodayTab';
 import JobsTab from './tabs/JobsTab';
 import GovtTab from './tabs/GovtTab';
 import SignalsTab from './tabs/SignalsTab';
@@ -17,10 +17,16 @@ import AiPmTab from './tabs/AiPmTab';
 import { themes } from './theme';
 import Announcements from './components/Announcements';
 import TabBar from './components/TabBar';
+import SubTabs from './components/SubTabs';
 import { getCardStyle, getBtnPrimaryStyle, getBtnSecondaryStyle, getBadgeStyle } from './styles';
 import { PLATFORMS } from './data/platforms';
 import { COMPANY_DIRECTORY } from './data/companyDirectory';
 import { ROLES, FRESHNESS_OPTIONS, EXPERIENCE_LEVELS, roleByKeyword } from './data/roles';
+
+// Two tabs now hold two views each, so the tab bar shows one button per tab and
+// highlights it for either view. NAV_ENTRY is the view each button opens.
+const NAV_FOR = { jobs:'search', hacks:'search', referral:'outreach', templates:'outreach' };
+const NAV_ENTRY = { search:'jobs', outreach:'referral' };
 
 export default function App() {
   const [theme, setThemeState]    = useState(() => getTheme()); // light by default; remembers your toggle
@@ -55,6 +61,7 @@ export default function App() {
   const [isOpening, setIsOpening] = useState(false);
   const [profile, setProfileState] = useState(() => getProfile());
   const t = themes[theme];
+  const navTab = NAV_FOR[activeTab] || activeTab;
   const role = roleByKeyword(selectedRole);
   const [hackLoc, setHackLocState] = useState(() => getHackLocation(DEFAULT_LOCATION));
   const setHackLoc = (loc) => { setHackLocState(loc); setHackLocation(loc); };
@@ -123,23 +130,19 @@ export default function App() {
           </div>
         </div>
         <div className="nav-tabs" style={{ maxWidth:'1440px', margin:'0 auto', padding:'0 24px' }}>
-          <TabBar t={t} activeTab={activeTab} onSelect={(id) => { setActiveTab(id); window.scrollTo({ top: 0 }); }} groups={[
-            { tabs: [{ id:'home', icon:<Sparkles size={14}/>, label:'Home' }] },
-            { label:'Find roles', tabs: [
+          <TabBar t={t} activeTab={navTab} onSelect={(id) => { setActiveTab(NAV_ENTRY[id] || id); window.scrollTo({ top: 0 }); }} groups={[
+            { tabs: [{ id:'home', icon:<Sparkles size={14}/>, label:'Today' }] },
+            { label:'Browse', tabs: [
               { id:'companies', icon:<Building size={14}/>, label:'Companies' },
               { id:'ai',        icon:<Bot size={14}/>,      label:'AI PM' },
               { id:'govt',      icon:<Landmark size={14}/>, label:'Govt & PSU' },
               { id:'intl',      icon:<Target size={14}/>,   label:'Global' },
               { id:'signals',   icon:<Radar size={14}/>,    label:'Signals' },
             ] },
-            { label:'Search', tabs: [
-              { id:'jobs',       icon:<Briefcase size={14}/>, label:'All Jobs' },
-              { id:'hacks',      icon:<Lightbulb size={14}/>, label:'Hacks' },
-            ] },
-            { label:'Apply', tabs: [
-              { id:'referral',   icon:<Users size={14}/>,       label:'Referral' },
-              { id:'resumematch', icon:<FileSearch size={14}/>,    label:'Resume Match' },
-              { id:'templates',   icon:<MessageSquare size={14}/>, label:'Templates' },
+            { label:'Tools', tabs: [
+              { id:'search',      icon:<Search size={14}/>,     label:'Search' },
+              { id:'outreach',    icon:<Users size={14}/>,      label:'Outreach' },
+              { id:'resumematch', icon:<FileSearch size={14}/>, label:'Resume Match' },
             ] },
           ]} />
         </div>
@@ -162,18 +165,21 @@ export default function App() {
 
       <main style={{ maxWidth:'1200px', margin:'0 auto', padding:'24px 24px 80px', position:'relative', zIndex:10 }}>
 
-        {/* ── HOME ── */}
+        {/* ── TODAY (home) ── */}
         {activeTab==='home' && (
-          <HomeTab
-            t={t} card={card} btnPrimary={btnPrimary} btnSecondary={btnSecondary} badge={badge} isLoaded={isLoaded}
-            setActiveTab={setActiveTab} setSelectedRegion={setSelectedRegion} goToFeature={goToFeature}
-            selectedRole={selectedRole} selectedLocation={selectedLocation}
-            selectedFreshness={selectedFreshness} selectedExperience={selectedExperience}
-            openMultiple={openMultiple} getQuickLaunchUrls={getQuickLaunchUrls} isOpening={isOpening}
+          <TodayTab
+            t={t} card={card} btnPrimary={btnPrimary} btnSecondary={btnSecondary}
+            setActiveTab={setActiveTab} goToFeature={goToFeature}
           />
         )}
 
-        {/* ── JOBS ── */}
+        {/* ── SEARCH: job boards + search strings ── */}
+        {(activeTab==='jobs' || activeTab==='hacks') && (
+          <SubTabs t={t} active={activeTab} onSelect={setActiveTab} views={[
+            { id:'jobs',  icon:<Briefcase size={14}/>, label:'Job boards' },
+            { id:'hacks', icon:<Lightbulb size={14}/>, label:'Search strings' },
+          ]} />
+        )}
         {activeTab==='jobs' && (
           <JobsTab
             t={t} card={card} btnPrimary={btnPrimary} badge={badge}
@@ -198,7 +204,13 @@ export default function App() {
         {/* ── SIGNALS ── */}
         {activeTab==='signals' && <SignalsTab t={t} card={card} btnSecondary={btnSecondary} badge={badge} role={role} setActiveTab={setActiveTab} />}
 
-        {/* ── RESUME MATCH ── */}
+        {/* ── OUTREACH: referral finder + message templates ── */}
+        {(activeTab==='referral' || activeTab==='templates') && (
+          <SubTabs t={t} active={activeTab} onSelect={setActiveTab} views={[
+            { id:'referral',  icon:<Users size={14}/>,         label:'Find a referral' },
+            { id:'templates', icon:<MessageSquare size={14}/>, label:'Message templates' },
+          ]} />
+        )}
         {activeTab==='referral' && <ReferralTab t={t} card={card} btnPrimary={btnPrimary} btnSecondary={btnSecondary} badge={badge} />}
 
         {activeTab==='resumematch' && <ResumeMatch t={t} card={card} btnPrimary={btnPrimary} btnSecondary={btnSecondary} />}

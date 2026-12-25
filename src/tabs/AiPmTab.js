@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from 'react';
+import { LEVELS, levelOf, matchesLevels } from '../data/levels';
 import { ExternalLink, Search } from 'lucide-react';
 import { GOOGLE_HACKS } from '../data/googleHacks';
 import { fillRole } from '../data/roles';
@@ -17,12 +18,6 @@ import { isStale, byNewest, STALE_AFTER_DAYS } from '../data/freshness';
 // boards, YC and job aggregators. REACT_APP_AI_ROLES_URL overrides it locally.
 export const AI_ROLES_URL = process.env.REACT_APP_AI_ROLES_URL || 'https://raw.githubusercontent.com/PremDutta/pm-tracker-v2/main/agent/ai-roles.json';
 
-export const LEVELS = [
-  { id:'pm',         label:'Product Manager' },
-  { id:'senior',     label:'Senior PM' },
-  { id:'group',      label:'Group / Principal / Lead' },
-  { id:'leadership', label:'Head / Director / VP' },
-];
 const LEVEL_LABEL = Object.fromEntries(LEVELS.map(l => [l.id, l.label]));
 const isFresh = (d) => d && Date.now() - new Date(`${d}T00:00:00`).getTime() <= 3 * 86_400_000;
 
@@ -47,12 +42,12 @@ export default function AiPmTab({ t, theme, card, btnPrimary, btnSecondary, badg
   const q = query.trim().toLowerCase();
   const anyOld = live.roles.some(r => !isFresh(r.firstSeen));
   const visible = live.roles
-    .filter(r => !levels.length || levels.includes(r.level))
+    .filter(r => matchesLevels(r, levels))
     .filter(r => !ycOnly || r.id.startsWith('yc-'))
     .filter(r => !q || `${r.title} ${r.company} ${r.location}`.toLowerCase().includes(q))
     .filter(r => !hideStale || !isStale(r.firstSeen))
     .sort(byNewest);
-  const countBy = (id) => live.roles.filter(r => r.level === id).length;
+  const countBy = (id) => live.roles.filter(r => levelOf(r) === id).length;
 
   const aiHacks = GOOGLE_HACKS.filter(h => h.category === 'ai').map(h => ({ ...h, ...fillLocation(fillRole(h.query, role), loc) }));
   const aiCompanies = COMPANY_DIRECTORY.filter(c => c.sector === 'ai');
@@ -83,7 +78,7 @@ export default function AiPmTab({ t, theme, card, btnPrimary, btnSecondary, badg
           </div>
         </div>
         <div style={{ display:'flex', gap:'6px', flexWrap:'wrap', marginBottom:'14px' }}>
-          <button onClick={()=>setLevels([])} style={chip(!levels.length)}>All levels</button>
+          <button onClick={()=>setLevels([])} style={chip(!levels.length)}>All PM levels</button>
           {LEVELS.map(l => <button key={l.id} onClick={()=>toggleLevel(l.id)} aria-pressed={levels.includes(l.id)} style={chip(levels.includes(l.id))}>{l.label} · {countBy(l.id)}</button>)}
           <button onClick={()=>setYcOnly(v=>!v)} aria-pressed={ycOnly} style={chip(ycOnly)}>🟧 YC startups only</button>
         </div>
@@ -98,7 +93,7 @@ export default function AiPmTab({ t, theme, card, btnPrimary, btnSecondary, badg
                 <div style={{ flex:'1 1 280px', minWidth:0 }}>
                   <div style={{ display:'flex', alignItems:'center', gap:'6px', flexWrap:'wrap', marginBottom:'3px' }}>
                     <span style={{ fontSize:'14px', fontWeight:'600' }}>{r.title}</span>
-                    <span style={{ ...badge(t.badgeText, t.badgeBg), fontSize:'9px' }}>{(LEVEL_LABEL[r.level] || 'PM').toUpperCase()}</span>
+                    <span style={{ ...badge(t.badgeText, t.badgeBg), fontSize:'9px' }}>{(LEVEL_LABEL[levelOf(r)] || 'PM').toUpperCase()}</span>
                     {r.eligibility === 'remote' && <span style={{ ...badge('#fff', t.success), fontSize:'9px' }}>REMOTE</span>}
                     {r.id.startsWith('yc-') && <span style={{ ...badge('#fff', '#FF6600'), fontSize:'9px' }}>YC</span>}
                     {anyOld && isFresh(r.firstSeen) && <span style={{ ...badge('#fff', t.accent), fontSize:'9px' }}>NEW ROLE</span>}

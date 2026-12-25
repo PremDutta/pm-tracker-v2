@@ -27,17 +27,54 @@ beforeEach(() => {
   window.localStorage.setItem('pmt_seen_releases', JSON.stringify(WHATS_NEW.map(f => f.id)));
 });
 
+// "Search" and "Outreach" each hold two views now, so reaching one of those
+// views means clicking its tab-bar button first, then the view.
+const SUB_PARENT = { 'Job boards': 'Search', 'Search strings': 'Search', 'Find a referral': 'Outreach', 'Message templates': 'Outreach' };
+const openTab = async (user, name) => {
+  if (SUB_PARENT[name]) await user.click(screen.getByRole('button', { name: SUB_PARENT[name] }));
+  await user.click(screen.getByRole('button', { name }));
+};
+
 const isoDaysFromToday = (n) => {
   const d = new Date();
   d.setDate(d.getDate() + n);
   return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
 };
 
-test('renders the home page without crashing', () => {
+test('Today: the landing page lists the newest roles from every source in one list', async () => {
+  const day = isoDaysFromToday(-1);
+  global.fetch = jest.fn((url) => {
+    const u = String(url);
+    const body =
+      u.includes('company-roles') ? { scannedAt: '2026-12-25T05:00:00.000Z', roles: { NVIDIA: [
+        { id: 'c1', title: 'Senior Product Manager, Cloud', location: 'Bengaluru', url: 'https://x/c1', level: 'senior', firstSeen: day },
+        { id: 'c2', title: 'Director of Product Management', location: 'Pune', url: 'https://x/c2', level: 'leadership', firstSeen: day },
+      ] } } :
+      u.includes('ai-roles') ? { roles: [{ id: 'a1', title: 'Product Manager, Agents', company: 'Sarvam', location: 'Bengaluru', url: 'https://x/a1', level: 'pm', firstSeen: day }] } :
+      u.includes('global-roles') ? { roles: [{ id: 'g1', title: 'Product Manager', company: 'Grab', location: 'Singapore', url: 'https://x/g1', level: 'pm', firstSeen: day }] } :
+      u.includes('govt-openings') ? { openings: [{ id: 'v1', title: 'Chief Digital Officer', company: 'Canara Bank', url: 'https://x/v1', firstSeen: day }] } :
+      { roles: [] };
+    return Promise.resolve({ ok: true, json: () => Promise.resolve(body) });
+  });
+
   render(<App />);
   expect(screen.getByText('PM Jobs Tracker')).toBeInTheDocument();
-  expect(screen.getByRole('heading', { name: /Every PM role in India\.\s*Found before the crowd\./ })).toBeInTheDocument();
-  expect(screen.getByText(/Live · \d+ companies, YC & \d+ govt orgs scanned every 6 hours/)).toBeInTheDocument();
+
+  // Three roles, not five: the Director and the Chief Digital Officer notice
+  // are leadership titles and get dropped from every source.
+  expect(await screen.findByRole('heading', { name: /^3 new PM roles/ })).toBeInTheDocument();
+  expect(screen.getByText('Senior Product Manager, Cloud')).toBeInTheDocument();
+  expect(screen.getByText('Product Manager, Agents')).toBeInTheDocument();
+  expect(screen.getByText(/Grab · Singapore/)).toBeInTheDocument();
+  expect(screen.queryByText('Director of Product Management')).not.toBeInTheDocument();
+  expect(screen.queryByText('Chief Digital Officer')).not.toBeInTheDocument();
+
+  // They are tracked, not discarded: their own chip holds both.
+  const user = userEvent.setup();
+  await user.click(screen.getByRole('button', { name: 'Head / Director / VP 2' }));
+  expect(screen.getByText('Director of Product Management')).toBeInTheDocument();
+  expect(screen.getByText('Chief Digital Officer')).toBeInTheDocument();
+  expect(screen.queryByText('Product Manager, Agents')).not.toBeInTheDocument();
 });
 
 test('Govt & PSU: filters orgs, and opening a careers page records it as checked', async () => {
@@ -215,7 +252,7 @@ test('Templates: saving a profile fills the [X] years / [domain] placeholders', 
   const user = userEvent.setup();
   render(<App />);
 
-  await user.click(screen.getByRole('button', { name: /^Templates$/i }));
+  await openTab(user, 'Message templates');
   await user.type(screen.getByPlaceholderText('Prem Dutta'), 'Test User');
   await user.type(screen.getByPlaceholderText('8'), '9');
   await user.type(screen.getByPlaceholderText(/video\/streaming/i), 'fintech');
@@ -232,13 +269,13 @@ test('Senior PM toggle: every search string switches to the senior term (incl. S
   render(<App />);
   await user.click(screen.getByRole('button', { name: 'Senior PM' }));
 
-  for (const tab of ['Hacks', 'Global', 'Govt & PSU', 'Signals', 'Companies']) {
-    await user.click(screen.getByRole('button', { name: tab }));
+  for (const tab of ['Search strings', 'Global', 'Govt & PSU', 'Signals', 'Companies']) {
+    await openTab(user, tab);
     expect(document.body.textContent).not.toMatch(/\{(ROLE|KW|KWTEXT|KW\+)\}/);
     for (const a of document.querySelectorAll('a[href]')) expect(a.getAttribute('href')).not.toMatch(/\{(ROLE|KW)/);
   }
 
-  await user.click(screen.getByRole('button', { name: 'Hacks' }));
+  await openTab(user, 'Search strings');
   const senior = '("senior product manager" OR "sr. product manager" OR "senior PM" OR "SPM")';
   expect(screen.getAllByText((_, el) => el?.tagName === 'DIV' && el.textContent.startsWith(`site:jobs.ashbyhq.com ${senior} (Delhi OR Noida`)).length).toBeGreaterThan(0);
   expect(document.body.textContent).not.toMatch(/site:jobs\.lever\.co "product manager"/);
@@ -349,7 +386,7 @@ test('AI PM tab: level and YC filters, and remote badge', async () => {
   expect(screen.getByText('Senior Product Manager, GenAI')).toBeInTheDocument();
   await user.click(screen.getByRole('button', { name: /^Group \/ Principal \/ Lead · 1$/ }));
   expect(screen.getByText('2 of 3')).toBeInTheDocument();
-  await user.click(screen.getByRole('button', { name: 'All levels' }));
+  await user.click(screen.getByRole('button', { name: 'All PM levels' }));
   await user.click(screen.getByRole('button', { name: /YC startups only/ }));
   expect(screen.getByText('1 of 3')).toBeInTheDocument();
   expect(screen.getByText('REMOTE')).toBeInTheDocument();
@@ -360,7 +397,7 @@ test('Group PM toggle: searches switch to the group / principal / lead PM term',
   const user = userEvent.setup();
   render(<App />);
   await user.click(screen.getByRole('button', { name: 'Group PM' }));
-  await user.click(screen.getByRole('button', { name: 'Hacks' }));
+  await openTab(user, 'Search strings');
   expect(document.body.textContent).toContain('("group product manager" OR "GPM" OR "principal product manager" OR "lead product manager")');
 });
 
@@ -393,7 +430,7 @@ test('All Jobs: LinkedIn "new since your last check" uses the last check time, a
   window.localStorage.setItem('pmt_platform_meta', JSON.stringify({ linkedin: { lastChecked: last } }));
   const user = userEvent.setup();
   render(<App />);
-  await user.click(screen.getByRole('button', { name: 'All Jobs' }));
+  await openTab(user, 'Job boards');
   const since = screen.getByRole('link', { name: /New since your last check/ });
   expect(since.getAttribute('href')).toContain(`f_TPR=a${Math.floor(last / 1000)}-`);
   expect(since.getAttribute('href')).toContain('/jobs/search-results/');
@@ -404,7 +441,7 @@ test('All Jobs: LinkedIn "new since your last check" uses the last check time, a
 test('Hack cards: copy the search string, or the full Google link with the time filter', async () => {
   const user = userEvent.setup();
   render(<App />);
-  await user.click(screen.getByRole('button', { name: 'Hacks' }));
+  await openTab(user, 'Search strings');
   const writeText = jest.spyOn(navigator.clipboard, 'writeText');
   await user.click(screen.getByRole('button', { name: 'Copy search string: Singapore PM Roles' }));
   // Default window is "past week", which stamps a real cutoff date into the string
@@ -420,7 +457,7 @@ test('Hack cards: copy the search string, or the full Google link with the time 
 test('Each tab has its own URL, and back returns to the previous tab', async () => {
   const user = userEvent.setup();
   render(<App />);
-  await user.click(screen.getByRole('button', { name: 'Hacks' }));
+  await openTab(user, 'Search strings');
   expect(window.location.pathname).toBe('/hacks');
   await user.click(screen.getByRole('button', { name: 'Companies' }));
   expect(window.location.pathname).toBe('/companies');

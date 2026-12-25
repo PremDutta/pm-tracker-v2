@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { ExternalLink } from 'lucide-react';
-import { LEVELS } from '../tabs/AiPmTab';
+import { LEVELS, matchesLevels } from '../data/levels';
 import NewBadge from './NewBadge';
 import AgePill from './AgePill';
 import { isStale, byNewest, STALE_AFTER_DAYS } from '../data/freshness';
@@ -24,7 +24,7 @@ export default function GlobalRoles({ t, card, btnSecondary, badge }) {
   }, []);
 
   const count = (id) => (roles || []).filter(r => r.regions?.includes(id)).length;
-  const shown = (roles || []).filter(r => r.regions?.includes(region) && (level === 'all' || r.level === level))
+  const shown = (roles || []).filter(r => r.regions?.includes(region) && matchesLevels(r, level === 'all' ? [] : [level]))
     .filter(r => !hideStale || !isStale(r.firstSeen)).sort(byNewest);
   const chip = (on) => ({ padding:'7px 12px', borderRadius:'980px', border:`1px solid ${on ? t.accent : t.border}`, background:on ? t.accent : t.cardBg, color:on ? '#fff' : t.textSecondary, fontSize:'12px', cursor:'pointer', whiteSpace:'nowrap' });
 
@@ -36,7 +36,7 @@ export default function GlobalRoles({ t, card, btnSecondary, badge }) {
         {REGIONS.map(([id, label]) => <button key={id} onClick={() => setRegion(id)} aria-pressed={region === id} style={chip(region === id)}>{label} · {count(id)}</button>)}
       </div>
       <div style={{ display:'flex', gap:'6px', flexWrap:'wrap', marginBottom:'12px' }}>
-        {[['all', 'All levels'], ...LEVELS.map(l => [l.id, l.label])].map(([id, label]) => <button key={id} onClick={() => setLevel(id)} style={chip(level === id)}>{label}</button>)}
+        {[['all', 'All PM levels'], ...LEVELS.map(l => [l.id, l.label])].map(([id, label]) => <button key={id} onClick={() => setLevel(id)} style={chip(level === id)}>{label}</button>)}
         <button onClick={() => setHideStale(v => !v)} aria-pressed={hideStale} style={chip(hideStale)}>Hide {STALE_AFTER_DAYS}d+ old</button>
       </div>
       {roles === null ? <div style={{ fontSize:'13px', color:t.textSecondary }}>Loading…</div>
