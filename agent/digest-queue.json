@@ -3632,24 +3632,6 @@
   "signals": [
     {
       "type": "reopened",
-      "company": "Target India",
-      "date": "2026-11-25",
-      "title": "Sr. Product Manager",
-      "url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/L4-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Sr-Product-Manager_R0000481212",
-      "id": "workday-target-/job/L4-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Sr-Product-Manager_R0000481212",
-      "detail": "closed 2026-11-23, reposted today"
-    },
-    {
-      "type": "reopened",
-      "company": "Wise",
-      "date": "2026-11-25",
-      "title": "Senior Product Manager – Payment integrations",
-      "url": "https://jobs.smartrecruiters.com/Wise/744000163654279",
-      "id": "smartrecruiters-wise-744000163654279",
-      "detail": "closed 2026-11-24, reposted today"
-    },
-    {
-      "type": "reopened",
       "company": "Razorpay",
       "date": "2026-11-25",
       "title": "Product Manager II - AI ",
@@ -4337,6 +4319,18 @@
       "url": "https://zluri.keka.com/careers/jobdetails/101758",
       "id": "keka-zluri-101758",
       "detail": "closed 2026-12-22, reposted today"
+    },
+    {
+      "type": "eng_spike",
+      "company": "PayPal",
+      "date": "2026-12-25",
+      "detail": "9 engineering openings vs a usual 4"
+    },
+    {
+      "type": "eng_spike",
+      "company": "Presight",
+      "date": "2026-12-25",
+      "detail": "12 engineering openings vs a usual 1"
     }
   ],
   "reminders": {}
