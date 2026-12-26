@@ -3631,21 +3631,6 @@
   ],
   "signals": [
     {
-      "type": "reopened",
-      "company": "Razorpay",
-      "date": "2026-11-25",
-      "title": "Product Manager II - AI ",
-      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4750360005",
-      "id": "greenhouse-razorpaysoftwareprivatelimited-4750360005",
-      "detail": "closed 2026-10-06, reposted today"
-    },
-    {
-      "type": "eng_spike",
-      "company": "Adobe",
-      "date": "2026-11-26",
-      "detail": "24 engineering openings vs a usual 15"
-    },
-    {
       "type": "eng_spike",
       "company": "KPMG India",
       "date": "2026-11-26",
@@ -4330,6 +4315,18 @@
       "type": "eng_spike",
       "company": "Presight",
       "date": "2026-12-25",
+      "detail": "12 engineering openings vs a usual 1"
+    },
+    {
+      "type": "eng_spike",
+      "company": "PayPal",
+      "date": "2026-12-26",
+      "detail": "9 engineering openings vs a usual 4"
+    },
+    {
+      "type": "eng_spike",
+      "company": "Presight",
+      "date": "2026-12-26",
       "detail": "12 engineering openings vs a usual 1"
     }
   ],
