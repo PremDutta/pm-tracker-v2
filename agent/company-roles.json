@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-26T04:59:21.798Z",
+  "scannedAt": "2026-12-26T09:02:14.728Z",
   "roles": {
     "Amazon": [
       {
@@ -241,6 +241,14 @@
         "url": "https://www.amazon.jobs/en/jobs/10635114/senior-product-manager-tech-amazon-now",
         "level": "senior",
         "firstSeen": "2026-12-22"
+      },
+      {
+        "id": "amazon-10637633",
+        "title": "Senior Product Manager, Technical",
+        "location": "Bengaluru, Karnataka, IND",
+        "url": "https://www.amazon.jobs/en/jobs/10637633/senior-product-manager-technical",
+        "level": "senior",
+        "firstSeen": "2026-12-26"
       },
       {
         "id": "amazon-10622095",
@@ -933,6 +941,14 @@
         "firstSeen": "2026-11-18"
       },
       {
+        "id": "eightfold-microsoft.com-1970393557040068",
+        "title": "Principal Product Manager",
+        "location": "India, Telangana, Hyderabad",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557040068",
+        "level": "group",
+        "firstSeen": "2026-11-06"
+      },
+      {
         "id": "eightfold-microsoft.com-1970393557076498",
         "title": "Principal Product Manager",
         "location": "India, Telangana, Hyderabad",
@@ -941,12 +957,12 @@
         "firstSeen": "2026-11-27"
       },
       {
-        "id": "eightfold-microsoft.com-1970393557040068",
-        "title": "Principal Product Manager",
+        "id": "eightfold-microsoft.com-1970393557131477",
+        "title": "Senior Product Manager",
         "location": "India, Telangana, Hyderabad",
-        "url": "https://apply.careers.microsoft.com/careers/job/1970393557040068",
-        "level": "group",
-        "firstSeen": "2026-11-06"
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557131477",
+        "level": "senior",
+        "firstSeen": "2026-12-11"
       },
       {
         "id": "eightfold-microsoft.com-1970393557075027",
@@ -963,14 +979,6 @@
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557040071",
         "level": "senior",
         "firstSeen": "2026-12-03"
-      },
-      {
-        "id": "eightfold-microsoft.com-1970393557131477",
-        "title": "Senior Product Manager",
-        "location": "India, Telangana, Hyderabad",
-        "url": "https://apply.careers.microsoft.com/careers/job/1970393557131477",
-        "level": "senior",
-        "firstSeen": "2026-12-11"
       },
       {
         "id": "eightfold-microsoft.com-1970393557135771",
@@ -1911,7 +1919,7 @@
     ]
   },
   "lastRead": {
-    "Accenture": "2026-12-01",
+    "Accenture": "2026-12-26",
     "Adobe": "2026-12-26",
     "Adyen": "2026-12-26",
     "Agoda": "2026-12-26",

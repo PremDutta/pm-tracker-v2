@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "vc-accel-99548473",
-      "title": "Sr Product Manager",
-      "company": "Couchbase",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://boards.greenhouse.io/couchbaseinc/jobs/4726542006",
-      "source": "VC board (Accel portfolio)",
-      "queuedOn": "2026-11-11"
-    },
-    {
       "id": "vc-lightspeed-e3bb317700ec10013041f1a5da190000",
       "title": "Senior Product Manager - Managed Detection Response(MDR)",
       "company": "Arctic Wolf Networks",
@@ -3627,15 +3618,18 @@
       "url": "https://ats.rippling.com/rippling/jobs/1b2bd0fa-cfd3-4774-8c8f-7c00685f3476",
       "source": "VC board (Lightspeed portfolio)",
       "queuedOn": "2026-12-25"
+    },
+    {
+      "id": "amazon-10637633",
+      "title": "Senior Product Manager, Technical",
+      "company": "Amazon",
+      "location": "Bengaluru, Karnataka, IND",
+      "url": "https://www.amazon.jobs/en/jobs/10637633/senior-product-manager-technical",
+      "source": "Amazon careers",
+      "queuedOn": "2026-12-26"
     }
   ],
   "signals": [
-    {
-      "type": "eng_spike",
-      "company": "KPMG India",
-      "date": "2026-11-26",
-      "detail": "12 engineering openings vs a usual 7"
-    },
     {
       "type": "eng_spike",
       "company": "Skyroot Aerospace",
@@ -4328,6 +4322,12 @@
       "company": "Presight",
       "date": "2026-12-26",
       "detail": "12 engineering openings vs a usual 1"
+    },
+    {
+      "type": "eng_spike",
+      "company": "Accenture",
+      "date": "2026-12-26",
+      "detail": "73 engineering openings vs a usual 46"
     }
   ],
   "reminders": {}

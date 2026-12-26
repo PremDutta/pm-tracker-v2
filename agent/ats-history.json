@@ -6254,7 +6254,7 @@
           "eng": 4
         },
         "2026-12-26": {
-          "total": 72,
+          "total": 73,
           "eng": 4
         }
       },
@@ -15098,8 +15098,8 @@
           "eng": 51
         },
         "2026-12-26": {
-          "total": 90,
-          "eng": 51
+          "total": 91,
+          "eng": 54
         }
       },
       "pm": {
@@ -15136,108 +15136,6 @@
     },
     "Accenture": {
       "daily": {
-        "2026-11-01": {
-          "total": 200,
-          "eng": 53
-        },
-        "2026-11-02": {
-          "total": 200,
-          "eng": 51
-        },
-        "2026-11-03": {
-          "total": 200,
-          "eng": 44,
-          "spike": true
-        },
-        "2026-11-04": {
-          "total": 198,
-          "eng": 45
-        },
-        "2026-11-05": {
-          "total": 200,
-          "eng": 53,
-          "spike": true
-        },
-        "2026-11-06": {
-          "total": 200,
-          "eng": 51
-        },
-        "2026-11-07": {
-          "total": 199,
-          "eng": 47
-        },
-        "2026-11-08": {
-          "total": 198,
-          "eng": 45
-        },
-        "2026-11-09": {
-          "total": 198,
-          "eng": 46
-        },
-        "2026-11-10": {
-          "total": 199,
-          "eng": 46
-        },
-        "2026-11-11": {
-          "total": 198,
-          "eng": 42
-        },
-        "2026-11-12": {
-          "total": 198,
-          "eng": 41
-        },
-        "2026-11-13": {
-          "total": 199,
-          "eng": 42
-        },
-        "2026-11-14": {
-          "total": 197,
-          "eng": 45
-        },
-        "2026-11-15": {
-          "total": 191,
-          "eng": 42
-        },
-        "2026-11-16": {
-          "total": 191,
-          "eng": 45
-        },
-        "2026-11-17": {
-          "total": 191,
-          "eng": 44
-        },
-        "2026-11-18": {
-          "total": 188,
-          "eng": 42
-        },
-        "2026-11-19": {
-          "total": 187,
-          "eng": 35
-        },
-        "2026-11-20": {
-          "total": 186,
-          "eng": 43
-        },
-        "2026-11-21": {
-          "total": 192,
-          "eng": 44
-        },
-        "2026-11-22": {
-          "total": 199,
-          "eng": 50
-        },
-        "2026-11-23": {
-          "total": 197,
-          "eng": 48
-        },
-        "2026-11-24": {
-          "total": 197,
-          "eng": 49
-        },
-        "2026-11-25": {
-          "total": 195,
-          "eng": 48
-        },
         "2026-11-26": {
           "total": 193,
           "eng": 50
@@ -15262,6 +15160,11 @@
         "2026-12-01": {
           "total": 200,
           "eng": 58
+        },
+        "2026-12-26": {
+          "total": 200,
+          "eng": 73,
+          "spike": true
         }
       },
       "pm": {
@@ -15271,7 +15174,7 @@
             "workday-accenture-/job/Hyderabad/Product-Owner_ATCI-5311650-S1993708-1",
             "workday-accenture-/job/Hyderabad/Product-Owner_ATCI-5822106-S2072465-1"
           ],
-          "lastSeen": "2026-12-01"
+          "lastSeen": "2026-12-26"
         },
         "product management analyst": {
           "ids": [
@@ -15285,7 +15188,7 @@
             "workday-accenture-/job/Bengaluru/Product-Management-Lead_14620244",
             "workday-accenture-/job/Bengaluru/Product-Management-Lead_ATCI-5770043-S2070035-1"
           ],
-          "lastSeen": "2026-12-01"
+          "lastSeen": "2026-12-26"
         },
         "ai product management practitioner": {
           "ids": [
@@ -15295,14 +15198,15 @@
             "workday-accenture-/job/Pune/AI-Product-Management-Practitioner_ATCI-5528584-S2023541-1",
             "workday-accenture-/job/Hyderabad/Data-Engineer_ATCI-5850446-S2073705-1"
           ],
-          "lastSeen": "2026-12-01"
+          "lastSeen": "2026-12-26"
         },
         "portal product owner life and annuity business unit": {
           "ids": [
             "workday-accenture-/job/Hartford-280-Trumbull-Corp/Portal-Product-Owner---Life-and-Annuity-Business-Unit_R00322456",
             "workday-accenture-/job/Hartford-280-Trumbull-Corp/Portal-Product-Owner---Life-and-Annuity-Business-Unit_R00368178"
           ],
-          "lastSeen": "2026-12-01"
+          "lastSeen": "2026-12-01",
+          "closedOn": "2026-12-26"
         },
         "product management specialist aftermarket service supply chain": {
           "ids": [
@@ -15322,7 +15226,7 @@
           "ids": [
             "workday-accenture-/job/Chicago-Accenture-Tower-Corp/Software-Product-Management-Pre-Sales-Senior-Manager---Consumer-Goods---Services_R00364470"
           ],
-          "lastSeen": "2026-12-01"
+          "lastSeen": "2026-12-26"
         },
         "software product management pre sales senior manager alip": {
           "ids": [
@@ -15335,13 +15239,13 @@
           "ids": [
             "workday-accenture-/job/Chicago-Accenture-Tower-Corp/Software-Product-Management-Pre-Sales-Senior-Manager---Supply-Chain_R00364474"
           ],
-          "lastSeen": "2026-12-01"
+          "lastSeen": "2026-12-26"
         },
         "software product management pre sales senior manager marketing analytics software": {
           "ids": [
             "workday-accenture-/job/San-Francisco-415-Mission-Street-Corp/Software-Product-Management-Pre-Sales-Senior-Manager---Marketing-Analytics-Software_R00364502"
           ],
-          "lastSeen": "2026-12-01"
+          "lastSeen": "2026-12-26"
         },
         "software product management pre sales assoc director health human services software": {
           "ids": [
@@ -15354,50 +15258,53 @@
           "ids": [
             "workday-accenture-/job/Chicago-Accenture-Tower-Corp/Software-Product-Management-Pre-Sales-Senior-Manager--Pre-Sales---Manufacturing-Software_R00364472"
           ],
-          "lastSeen": "2026-12-01"
+          "lastSeen": "2026-12-26"
         },
         "product management senior analyst": {
           "ids": [
             "workday-accenture-/job/Navi-Mumbai/Product-Management-Senior-Analyst_AIOC-S01674243-1",
             "workday-accenture-/job/Navi-Mumbai/Product-Management-Senior-Analyst_AIOC-S01674241-1"
           ],
-          "lastSeen": "2026-12-01"
+          "lastSeen": "2026-12-26"
         },
         "software product management pre sales senior manager health human services software": {
           "ids": [
             "workday-accenture-/job/Seattle-1191-2nd-Avenue-Corp/Software-Product-Management-Pre-Sales-Senior-Manager---Health---Human-Services-Software_R00373473"
           ],
-          "lastSeen": "2026-12-01"
+          "lastSeen": "2026-12-26"
         },
         "ai leadership and executive training product lead": {
           "ids": [
             "workday-accenture-/job/New-York-One-Manhattan-West-Corp/AI-Leadership-and-Executive-Training-Product-Lead_R00372535"
           ],
-          "lastSeen": "2026-12-01"
+          "lastSeen": "2026-12-01",
+          "closedOn": "2026-12-26"
         },
         "product owner digital sales": {
           "ids": [
             "workday-accenture-/job/Bengaluru/Product-Owner---Digital-Sales_14965760"
           ],
-          "lastSeen": "2026-12-01"
+          "lastSeen": "2026-12-01",
+          "closedOn": "2026-12-26"
         },
         "product owner lead to order": {
           "ids": [
             "workday-accenture-/job/Bengaluru/Product-Owner----Lead-to-Order_14965729"
           ],
-          "lastSeen": "2026-12-01"
+          "lastSeen": "2026-12-01",
+          "closedOn": "2026-12-26"
         },
         "product manager master s programs": {
           "ids": [
             "workday-accenture-/job/New-York-One-Manhattan-West-Corp/Product-Manager--Master-s-Programs_R00372624"
           ],
-          "lastSeen": "2026-12-01"
+          "lastSeen": "2026-12-26"
         },
         "pre sales software product management manager": {
           "ids": [
             "workday-accenture-/job/Seattle-1191-2nd-Avenue-Corp/Pre-Sales-Software-Product-Management-Manager_R00373484"
           ],
-          "lastSeen": "2026-12-01"
+          "lastSeen": "2026-12-26"
         }
       }
     },
@@ -15642,7 +15549,7 @@
         },
         "2026-12-26": {
           "total": 36,
-          "eng": 18
+          "eng": 19
         }
       },
       "pm": {
@@ -19536,7 +19443,7 @@
         },
         "2026-12-26": {
           "total": 200,
-          "eng": 111
+          "eng": 112
         }
       },
       "pm": {
@@ -27625,7 +27532,7 @@
           "eng": 34
         },
         "2026-12-26": {
-          "total": 296,
+          "total": 295,
           "eng": 34
         }
       },

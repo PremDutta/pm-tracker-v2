@@ -2,6 +2,12 @@
   "signals": [
     {
       "type": "eng_spike",
+      "company": "Accenture",
+      "date": "2026-12-26",
+      "detail": "73 engineering openings vs a usual 46"
+    },
+    {
+      "type": "eng_spike",
       "company": "PayPal",
       "date": "2026-12-26",
       "detail": "9 engineering openings vs a usual 4"
