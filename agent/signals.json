@@ -2,6 +2,18 @@
   "signals": [
     {
       "type": "eng_spike",
+      "company": "PayPal",
+      "date": "2026-12-27",
+      "detail": "9 engineering openings vs a usual 4"
+    },
+    {
+      "type": "eng_spike",
+      "company": "Presight",
+      "date": "2026-12-27",
+      "detail": "12 engineering openings vs a usual 1"
+    },
+    {
+      "type": "eng_spike",
       "company": "Accenture",
       "date": "2026-12-26",
       "detail": "73 engineering openings vs a usual 46"
@@ -1702,94 +1714,6 @@
       "url": "https://jobs.smartrecruiters.com/Wise/744000164040481",
       "id": "smartrecruiters-wise-744000164040481",
       "detail": "closed 2026-11-19, reposted today"
-    },
-    {
-      "type": "eng_spike",
-      "company": "Adobe",
-      "date": "2026-11-26",
-      "detail": "24 engineering openings vs a usual 15"
-    },
-    {
-      "type": "funding",
-      "company": "Capri Global",
-      "title": "Capri Global raises $30M in bonds from BlueOrchard Microfinance",
-      "url": "https://yourstory.com/2026/11/capri-global-raises-30-million-in-bonds-from-blueorchard-microfinance",
-      "date": "2026-11-26",
-      "detail": "via YourStory"
-    },
-    {
-      "type": "funding",
-      "company": "Finnable",
-      "title": "Finnable Nets ₹405 Cr To Scale Digital Lending Business",
-      "url": "https://inc42.com/buzz/finnable-nets-%e2%82%b9405-cr-to-scale-digital-lending-business/",
-      "date": "2026-11-26",
-      "detail": "via Inc42"
-    },
-    {
-      "type": "funding",
-      "company": "GIVA",
-      "title": "GIVA raises Rs 90 Cr from BlackSoil for retail expansion",
-      "url": "https://entrackr.com/news/giva-raises-rs-90-cr-from-blacksoil-for-retail-expansion-12842327",
-      "date": "2026-11-26",
-      "detail": "via Entrackr"
-    },
-    {
-      "type": "funding",
-      "company": "GIVA",
-      "title": "GIVA raises Rs 90 Cr from alternative credit platform BlackSoil",
-      "url": "https://yourstory.com/2026/11/giva-raises-rs-90-crore-from-alternative-credit-platform-blacksoil",
-      "date": "2026-11-26",
-      "detail": "via YourStory"
-    },
-    {
-      "type": "funding",
-      "company": "Green Aero",
-      "title": "Green Aero raises $14 Mn led by Crane Ventures",
-      "url": "https://entrackr.com/snippets/green-aero-raises-14-mn-led-by-crane-ventures-12842280",
-      "date": "2026-11-26",
-      "detail": "via Entrackr"
-    },
-    {
-      "type": "funding",
-      "company": "Green Aero",
-      "title": "Green Aero raises $14M as India pushes for indigenous jet propulsion",
-      "url": "https://yourstory.com/2026/11/green-aero-raises-usd-14m-as-india-pushes-for-indigenous-jet-propulsion",
-      "date": "2026-11-26",
-      "detail": "via YourStory"
-    },
-    {
-      "type": "eng_spike",
-      "company": "KPMG India",
-      "date": "2026-11-26",
-      "detail": "12 engineering openings vs a usual 7"
-    },
-    {
-      "type": "eng_spike",
-      "company": "Nium",
-      "date": "2026-11-26",
-      "detail": "6 engineering openings vs a usual 0"
-    },
-    {
-      "type": "eng_spike",
-      "company": "Skyroot Aerospace",
-      "date": "2026-11-26",
-      "detail": "17 engineering openings vs a usual 5"
-    },
-    {
-      "type": "funding",
-      "company": "Vegapay",
-      "title": "Vegapay Bags $10 Mn To Scale Credit Line On UPI Infrastructure",
-      "url": "https://inc42.com/buzz/vegapay-bags-10-mn-to-scale-credit-line-on-upi-infrastructure/",
-      "date": "2026-11-26",
-      "detail": "via Inc42"
-    },
-    {
-      "type": "funding",
-      "company": "XEBO.ai",
-      "title": "XEBO.ai Bags $10.5 Mn To Expand Its Customer Experience Platform",
-      "url": "https://inc42.com/buzz/xebo-ai-bags-10-5-mn-to-strengthen-ai-solutions-stack/",
-      "date": "2026-11-26",
-      "detail": "via Inc42"
     }
   ]
 }
