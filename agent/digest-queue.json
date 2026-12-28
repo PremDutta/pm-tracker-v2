@@ -1,33 +1,6 @@
 {
   "jobs": [
     {
-      "id": "vc-accel-99539128",
-      "title": "Senior Product Manager",
-      "company": "Swiftkey",
-      "location": "Hyderabad, Telangana, India",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557070058",
-      "source": "VC board (Accel portfolio)",
-      "queuedOn": "2026-11-12"
-    },
-    {
-      "id": "ashby-perplexity-f4312e0a-7d39-4af9-9a7d-b0fe041a228a",
-      "title": "Product Manager, Legal",
-      "company": "Perplexity",
-      "location": "San Francisco",
-      "url": "https://jobs.ashbyhq.com/Perplexity/f4312e0a-7d39-4af9-9a7d-b0fe041a228a",
-      "source": "Ashby (Perplexity)",
-      "queuedOn": "2026-11-12"
-    },
-    {
-      "id": "amazon-10603030",
-      "title": "Sr. Product Manager, IN Prime",
-      "company": "Amazon",
-      "location": "Bengaluru, Karnataka, IND",
-      "url": "https://www.amazon.jobs/en/jobs/10603030/sr-product-manager-in-prime",
-      "source": "Amazon careers",
-      "queuedOn": "2026-11-12"
-    },
-    {
       "id": "workable-innovaccer-analytics-7F0483C6C3",
       "title": "4822-Product Manager (Gravity)",
       "company": "Innovaccer",
@@ -3635,21 +3608,36 @@
       "deadline": "2027-02-09",
       "flags": [],
       "queuedOn": "2026-12-27"
+    },
+    {
+      "id": "sf-careers.hcltech.com-210518",
+      "title": "Product Manager/ Product Lead",
+      "company": "HCLTech",
+      "location": "Noida",
+      "url": "https://careers.hcltech.com/job/Product-Manager-Product-Lead/210518-en_US/",
+      "source": "HCLTech careers",
+      "queuedOn": "2026-12-28"
+    },
+    {
+      "id": "workday-salesforce-/job/India---Hyderabad/Security-Solution-Product-Manager--Office-of-the-CISO_JR368736",
+      "title": "Security Solution Product Manager, Office of the CISO",
+      "company": "Salesforce",
+      "location": "India - Hyderabad",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Security-Solution-Product-Manager--Office-of-the-CISO_JR368736",
+      "source": "Workday (Salesforce)",
+      "queuedOn": "2026-12-28"
+    },
+    {
+      "id": "workday-visa-/job/IN---Bengaluru-India/Sr-Product-Manager--Data-Science-Data-Analytics-_REF091924W",
+      "title": "Sr. Product Manager (Data Science/Data Analytics)",
+      "company": "Visa",
+      "location": "IN - Bengaluru, India",
+      "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Sr-Product-Manager--Data-Science-Data-Analytics-_REF091924W",
+      "source": "Workday (Visa)",
+      "queuedOn": "2026-12-28"
     }
   ],
   "signals": [
-    {
-      "type": "eng_spike",
-      "company": "Adobe",
-      "date": "2026-11-27",
-      "detail": "25 engineering openings vs a usual 15"
-    },
-    {
-      "type": "eng_spike",
-      "company": "Nium",
-      "date": "2026-11-27",
-      "detail": "6 engineering openings vs a usual 0"
-    },
     {
       "type": "eng_spike",
       "company": "Skyroot Aerospace",
@@ -4336,6 +4324,18 @@
       "company": "Presight",
       "date": "2026-12-27",
       "detail": "12 engineering openings vs a usual 1"
+    },
+    {
+      "type": "eng_spike",
+      "company": "PayPal",
+      "date": "2026-12-28",
+      "detail": "9 engineering openings vs a usual 4"
+    },
+    {
+      "type": "eng_spike",
+      "company": "Presight",
+      "date": "2026-12-28",
+      "detail": "15 engineering openings vs a usual 1"
     }
   ],
   "reminders": {}

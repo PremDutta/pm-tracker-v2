@@ -1,6 +1,34 @@
 {
   "signals": [
     {
+      "type": "funding",
+      "company": "KleeNest",
+      "title": "Homecare startup KleeNest raises $2.4 Mn led by Sharrp Ventures",
+      "url": "https://entrackr.com/snippets/homecare-startup-kleenest-raises-24-mn-led-by-sharrp-ventures-12956941",
+      "date": "2026-12-28",
+      "detail": "via Entrackr"
+    },
+    {
+      "type": "eng_spike",
+      "company": "PayPal",
+      "date": "2026-12-28",
+      "detail": "9 engineering openings vs a usual 4"
+    },
+    {
+      "type": "eng_spike",
+      "company": "Presight",
+      "date": "2026-12-28",
+      "detail": "15 engineering openings vs a usual 1"
+    },
+    {
+      "type": "funding",
+      "company": "UNMANND",
+      "title": "Defence-tech startup UNMANND raises $5 Mn led by Accel, Speciale Invest",
+      "url": "https://entrackr.com/snippets/defence-tech-startup-unmannd-raises-5-mn-led-by-accel-speciale-invest-12956252",
+      "date": "2026-12-28",
+      "detail": "via Entrackr"
+    },
+    {
       "type": "eng_spike",
       "company": "PayPal",
       "date": "2026-12-27",
@@ -1665,55 +1693,6 @@
       "company": "Skyroot Aerospace",
       "date": "2026-11-28",
       "detail": "21 engineering openings vs a usual 10"
-    },
-    {
-      "type": "eng_spike",
-      "company": "Adobe",
-      "date": "2026-11-27",
-      "detail": "25 engineering openings vs a usual 15"
-    },
-    {
-      "type": "funding",
-      "company": "Kabeer Biswas’ M",
-      "title": "Kabeer Biswas’ M Raises $9 Mn Led By RTP Global",
-      "url": "https://inc42.com/buzz/kabeer-biswas-m-raises-9-mn-led-by-rtp-global/",
-      "date": "2026-11-27",
-      "detail": "via Inc42"
-    },
-    {
-      "type": "eng_spike",
-      "company": "KPMG India",
-      "date": "2026-11-27",
-      "detail": "12 engineering openings vs a usual 7"
-    },
-    {
-      "type": "funding",
-      "company": "Namma Yatri",
-      "title": "Exclusive: Namma Yatri raises Rs 27.25 Cr led by Michael & Susan Dell Foundation",
-      "url": "https://entrackr.com/exclusive/exclusive-namma-yatri-raises-rs-2725-cr-led-by-michael-susan-dell-foundation-12844724",
-      "date": "2026-11-27",
-      "detail": "via Entrackr"
-    },
-    {
-      "type": "eng_spike",
-      "company": "Nium",
-      "date": "2026-11-27",
-      "detail": "6 engineering openings vs a usual 0"
-    },
-    {
-      "type": "eng_spike",
-      "company": "Skyroot Aerospace",
-      "date": "2026-11-27",
-      "detail": "20 engineering openings vs a usual 10"
-    },
-    {
-      "type": "reopened",
-      "company": "Wise",
-      "date": "2026-11-27",
-      "title": "Product Lead, Wise for Banks",
-      "url": "https://jobs.smartrecruiters.com/Wise/744000164040481",
-      "id": "smartrecruiters-wise-744000164040481",
-      "detail": "closed 2026-11-19, reposted today"
     }
   ]
 }
