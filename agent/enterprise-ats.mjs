@@ -10,6 +10,8 @@
 // India, reads a bounded number of pages, and the scanner filters titles.
 
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36';
+import { sleepWithin } from './deadline.mjs';
+
 const sleep = (ms) => new Promise(r => setTimeout(r, ms));
 
 // One retry after a pause on 429 / 5xx: these hosts throttle bursts.
@@ -17,13 +19,13 @@ async function getJson(url, init = {}) {
   for (let attempt = 0; ; attempt++) {
     const res = await fetch(url, { ...init, headers: { 'User-Agent': UA, Accept: 'application/json', ...init.headers }, signal: AbortSignal.timeout(30000) });
     if ((res.status === 429 || res.status >= 500) && attempt === 0) {
-      await sleep(15000);
+      if (!await sleepWithin(15000)) throw new Error(`HTTP ${res.status} (no time left to retry)`);
       continue;
     }
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     const text = await res.text();
     if (/^\s*please try again later/i.test(text) && attempt === 0) { // Eightfold's soft throttle (HTTP 200)
-      await sleep(15000);
+      if (!await sleepWithin(15000)) throw new Error('throttled (no time left to retry)');
       continue;
     }
     return JSON.parse(text);

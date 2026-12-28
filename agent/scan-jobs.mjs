@@ -29,6 +29,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { sendAlert } from './notify.mjs';
 import { fetchGovtOpenings, mapLimited } from './govt.mjs';
+import { sleepWithin, outOfTime } from './deadline.mjs';
 import { updateAtsSignals, saveSignals } from './signals.mjs';
 import { fetchFundingSignals } from './funding.mjs';
 import { fetchVcBoards } from './vc-boards.mjs';
@@ -311,9 +312,11 @@ async function workdayPost(url, body) {
     });
     if (res.ok) return res.json();
     const retryable = res.status === 429 || res.status >= 500;
-    if (!retryable || attempt >= 3) throw new Error(`HTTP ${res.status}`);
+    if (!retryable || attempt >= 2) throw new Error(`HTTP ${res.status}`);
     const after = Number(res.headers.get('retry-after'));
-    await sleep(Number.isFinite(after) && after > 0 ? Math.min(after, 120) * 1000 : [20000, 60000, 150000][attempt]);
+    const wait = Number.isFinite(after) && after > 0 ? Math.min(after, 90) * 1000 : [15000, 45000][attempt];
+    // Waiting is only worth it if the run can still finish and save.
+    if (!await sleepWithin(wait)) throw new Error(`HTTP ${res.status} (no time left to retry)`);
   }
 }
 
@@ -477,6 +480,7 @@ async function main() {
   const [adzuna, jsearch, atsResult, govtResult, vcResult, fundingSignals, ycResult] = await Promise.all([
     fetchAdzuna(), fetchJSearch(), fetchCompanyATS(), fetchGovtOpenings(), fetchVcBoards(isPm), fetchFundingSignals(), fetchYcJobs(isPm),
   ]);
+  if (outOfTime()) console.warn('Soft time budget spent: some throttled feeds skipped their retries. Saving what was read.');
   const yc = ycResult.jobs;
   if (ycResult.ok) await saveRoleSnapshot(YC_ROLES_FILE, yc);
   const vc = vcResult.jobs;
@@ -587,10 +591,12 @@ async function main() {
 // half-updated for the commit step. With the loop held open those timeouts
 // fire and the stalled requests fail normally; the watchdog is the backstop.
 const keepAlive = setInterval(() => {}, 60_000);
+// Backstop only. Retries give up at the soft budget in deadline.mjs (11 min),
+// so a healthy run saves well before this; reaching it means something hung.
 const watchdog = setTimeout(() => {
-  console.error('Agent run exceeded 15 minutes; aborting without saving.');
+  console.error('Agent run exceeded 20 minutes; aborting without saving.');
   process.exit(1);
-}, 15 * 60_000);
+}, 20 * 60_000);
 
 main()
   .catch(err => {

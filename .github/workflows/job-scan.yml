@@ -26,6 +26,9 @@ permissions:
 jobs:
   scan:
     runs-on: ubuntu-latest
+    # Above the scanner's own 20-minute watchdog, so the script gets to report
+    # and save rather than being killed mid-write by the runner.
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
 
