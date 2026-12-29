@@ -1,6 +1,12 @@
 {
   "signals": [
     {
+      "type": "eng_spike",
+      "company": "Presight",
+      "date": "2026-12-29",
+      "detail": "15 engineering openings vs a usual 1"
+    },
+    {
       "type": "funding",
       "company": "KleeNest",
       "title": "Homecare startup KleeNest raises $2.4 Mn led by Sharrp Ventures",
@@ -1668,30 +1674,6 @@
       "type": "eng_spike",
       "company": "Skyroot Aerospace",
       "date": "2026-11-29",
-      "detail": "21 engineering openings vs a usual 10"
-    },
-    {
-      "type": "eng_spike",
-      "company": "Accenture",
-      "date": "2026-11-28",
-      "detail": "159 engineering openings vs a usual 46"
-    },
-    {
-      "type": "eng_spike",
-      "company": "Adobe",
-      "date": "2026-11-28",
-      "detail": "25 engineering openings vs a usual 15"
-    },
-    {
-      "type": "eng_spike",
-      "company": "Nium",
-      "date": "2026-11-28",
-      "detail": "6 engineering openings vs a usual 0"
-    },
-    {
-      "type": "eng_spike",
-      "company": "Skyroot Aerospace",
-      "date": "2026-11-28",
       "detail": "21 engineering openings vs a usual 10"
     }
   ]

@@ -1,42 +1,6 @@
 {
   "jobs": [
     {
-      "id": "workable-innovaccer-analytics-7F0483C6C3",
-      "title": "4822-Product Manager (Gravity)",
-      "company": "Innovaccer",
-      "location": "Noida, India",
-      "url": "https://apply.workable.com/j/7F0483C6C3",
-      "source": "Workable (Innovaccer)",
-      "queuedOn": "2026-11-12"
-    },
-    {
-      "id": "sf-careers.hcltech.com-177905",
-      "title": "AI Product Manager I",
-      "company": "HCLTech",
-      "location": "Pune",
-      "url": "https://careers.hcltech.com/job/AI-Product-Manager-I/177905-en_US/",
-      "source": "HCLTech careers",
-      "queuedOn": "2026-11-12"
-    },
-    {
-      "id": "eightfold-qualcomm.com-446721996687",
-      "title": "Staff Product Manager - Smartphones and AI",
-      "company": "Qualcomm",
-      "location": "Hyderabad, Telangāna, India",
-      "url": "https://careers.qualcomm.com/careers/job/446721996687",
-      "source": "Qualcomm careers",
-      "queuedOn": "2026-11-12"
-    },
-    {
-      "id": "vc-accel-99679829",
-      "title": "Senior Product Manager I",
-      "company": "Sumo Logic",
-      "location": "Noida, Uttar Pradesh, India",
-      "url": "https://boards.greenhouse.io/sumologic/jobs/8382629",
-      "source": "VC board (Accel portfolio)",
-      "queuedOn": "2026-11-12"
-    },
-    {
       "id": "vc-accel-99679832",
       "title": "Senior Product Manager I",
       "company": "Sumo Logic",
@@ -3635,15 +3599,45 @@
       "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Sr-Product-Manager--Data-Science-Data-Analytics-_REF091924W",
       "source": "Workday (Visa)",
       "queuedOn": "2026-12-28"
+    },
+    {
+      "id": "ashby-photoroom-d8d11cd1-5445-4d2a-bea9-654f1eb2914b",
+      "title": "Senior Product Manager, Growth Onboarding",
+      "company": "Photoroom",
+      "location": "Paris",
+      "url": "https://jobs.ashbyhq.com/photoroom/d8d11cd1-5445-4d2a-bea9-654f1eb2914b",
+      "source": "Ashby (Photoroom)",
+      "queuedOn": "2026-12-29"
+    },
+    {
+      "id": "ashby-photoroom-8ed0f597-bbc4-49ed-be93-8793e36b132c",
+      "title": "Senior Product Manager, Self-Serve API",
+      "company": "Photoroom",
+      "location": "Paris",
+      "url": "https://jobs.ashbyhq.com/photoroom/8ed0f597-bbc4-49ed-be93-8793e36b132c",
+      "source": "Ashby (Photoroom)",
+      "queuedOn": "2026-12-29"
+    },
+    {
+      "id": "ashby-photoroom-73bf92ec-317c-4fb1-b964-1465958d9fc6",
+      "title": "Staff Product Manager, Agentic Experience",
+      "company": "Photoroom",
+      "location": "Paris",
+      "url": "https://jobs.ashbyhq.com/photoroom/73bf92ec-317c-4fb1-b964-1465958d9fc6",
+      "source": "Ashby (Photoroom)",
+      "queuedOn": "2026-12-29"
+    },
+    {
+      "id": "vc-accel-104175830",
+      "title": "Sr. Product Manager (Data Science/Data Analytics)",
+      "company": "Pismo",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Sr-Product-Manager--Data-Science-Data-Analytics-_REF091924W",
+      "source": "VC board (Accel portfolio)",
+      "queuedOn": "2026-12-29"
     }
   ],
   "signals": [
-    {
-      "type": "eng_spike",
-      "company": "Skyroot Aerospace",
-      "date": "2026-11-27",
-      "detail": "20 engineering openings vs a usual 10"
-    },
     {
       "type": "eng_spike",
       "company": "KPMG India",
@@ -4335,6 +4329,12 @@
       "type": "eng_spike",
       "company": "Presight",
       "date": "2026-12-28",
+      "detail": "15 engineering openings vs a usual 1"
+    },
+    {
+      "type": "eng_spike",
+      "company": "Presight",
+      "date": "2026-12-29",
       "detail": "15 engineering openings vs a usual 1"
     }
   ],
