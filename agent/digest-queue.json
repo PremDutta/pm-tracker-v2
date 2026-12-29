@@ -1,24 +1,6 @@
 {
   "jobs": [
     {
-      "id": "vc-peakxv-132016",
-      "title": "Product Manager",
-      "company": "Jupiter",
-      "location": "Bengaluru, KA, India",
-      "url": "https://jupiter.keka.com/careers/jobdetails/132016",
-      "source": "VC board (Peak XV portfolio)",
-      "queuedOn": "2026-11-12"
-    },
-    {
-      "id": "ashby-ramp-a84ae1e2-8c88-4e05-9cb6-fa3e11b55aeb",
-      "title": "Product Manager | Bill Pay",
-      "company": "Ramp",
-      "location": "New York, NY (HQ)",
-      "url": "https://jobs.ashbyhq.com/ramp/a84ae1e2-8c88-4e05-9cb6-fa3e11b55aeb",
-      "source": "Ashby (Ramp)",
-      "queuedOn": "2026-11-13"
-    },
-    {
       "id": "vc-accel-99635305",
       "title": "Product Manager- Booking and Payments",
       "company": "Zoca",
@@ -3634,6 +3616,24 @@
       "location": "Bengaluru",
       "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4767351005",
       "source": "Greenhouse (Razorpay)",
+      "queuedOn": "2026-12-29"
+    },
+    {
+      "id": "vc-accel-104245381",
+      "title": "Senior Product Manager Copiar",
+      "company": "TRUORA",
+      "location": "Brazil, Por, Gujarat3, India",
+      "url": "https://truora.peopleforce.io/careers/v/265227-senior-product-manager-copiar",
+      "source": "VC board (Accel portfolio)",
+      "queuedOn": "2026-12-29"
+    },
+    {
+      "id": "vc-accel-104231680",
+      "title": "Security Solution Product Manager, Office of the CISO",
+      "company": "Spindle Ai (spindle.ai)",
+      "location": "Hyderabad, Telangana, India",
+      "url": "https://www.salesforce.com/company/careers/jobs/JR368736/security-solution-product-manager-office-of-the-ciso/",
+      "source": "VC board (Accel portfolio)",
       "queuedOn": "2026-12-29"
     }
   ],
