@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-29T01:34:01.799Z",
+  "scannedAt": "2026-12-29T09:54:31.085Z",
   "roles": {
     "Amazon": [
       {
@@ -597,14 +597,6 @@
         "firstSeen": "2026-11-10"
       },
       {
-        "id": "sf-careers.hcltech.com-162176",
-        "title": "Product Manager/ Product Lead",
-        "location": "Noida",
-        "url": "https://careers.hcltech.com/job/Product-Manager-Product-Lead/162176-en_US/",
-        "level": "group",
-        "firstSeen": "2026-09-30"
-      },
-      {
         "id": "sf-careers.hcltech.com-210518",
         "title": "Product Manager/ Product Lead",
         "location": "Noida",
@@ -939,20 +931,20 @@
         "firstSeen": "2026-11-21"
       },
       {
-        "id": "eightfold-microsoft.com-1970393557131477",
-        "title": "Senior Product Manager",
-        "location": "India, Telangana, Hyderabad",
-        "url": "https://apply.careers.microsoft.com/careers/job/1970393557131477",
-        "level": "senior",
-        "firstSeen": "2026-12-11"
-      },
-      {
         "id": "eightfold-microsoft.com-1970393557040071",
         "title": "Senior Product Manager",
         "location": "India, Telangana, Hyderabad",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557040071",
         "level": "senior",
         "firstSeen": "2026-12-03"
+      },
+      {
+        "id": "eightfold-microsoft.com-1970393557131477",
+        "title": "Senior Product Manager",
+        "location": "India, Telangana, Hyderabad",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557131477",
+        "level": "senior",
+        "firstSeen": "2026-12-11"
       },
       {
         "id": "eightfold-microsoft.com-1970393557135771",
@@ -1449,12 +1441,20 @@
         "firstSeen": "2026-12-21"
       },
       {
-        "id": "greenhouse-razorpaysoftwareprivatelimited-4749337005",
+        "id": "greenhouse-razorpaysoftwareprivatelimited-4767351005",
+        "title": "Product Manager II - Rize  ",
+        "location": "Bengaluru",
+        "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4767351005",
+        "level": "pm",
+        "firstSeen": "2026-12-29"
+      },
+      {
+        "id": "greenhouse-razorpaysoftwareprivatelimited-4694507005",
         "title": "Senior Product Manager",
         "location": "Bengaluru",
-        "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4749337005",
+        "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4694507005",
         "level": "senior",
-        "firstSeen": "2026-12-14"
+        "firstSeen": "2026-12-22"
       },
       {
         "id": "greenhouse-razorpaysoftwareprivatelimited-4749341005",
@@ -1465,12 +1465,12 @@
         "firstSeen": "2026-12-08"
       },
       {
-        "id": "greenhouse-razorpaysoftwareprivatelimited-4694507005",
+        "id": "greenhouse-razorpaysoftwareprivatelimited-4749337005",
         "title": "Senior Product Manager",
         "location": "Bengaluru",
-        "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4694507005",
+        "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4749337005",
         "level": "senior",
-        "firstSeen": "2026-12-22"
+        "firstSeen": "2026-12-14"
       }
     ],
     "Rippling": [
@@ -1683,20 +1683,20 @@
         "firstSeen": "2026-12-19"
       },
       {
+        "id": "workday-visa-/job/IN---Bengaluru-India/Sr-Product-Manager--Data-Science-Data-Analytics-_REF091924W",
+        "title": "Sr. Product Manager",
+        "location": "IN - Bengaluru, India",
+        "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Sr-Product-Manager--Data-Science-Data-Analytics-_REF091924W",
+        "level": "senior",
+        "firstSeen": "2026-12-28"
+      },
+      {
         "id": "workday-visa-/job/IN---Bengaluru-India/Sr-Product-Manager_REF092025W",
         "title": "Sr. Product Manager",
         "location": "IN - Bengaluru, India",
         "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Sr-Product-Manager_REF092025W",
         "level": "senior",
         "firstSeen": "2026-12-23"
-      },
-      {
-        "id": "workday-visa-/job/IN---Bengaluru-India/Sr-Product-Manager--Data-Science-Data-Analytics-_REF091924W",
-        "title": "Sr. Product Manager (Data Science/Data Analytics)",
-        "location": "IN - Bengaluru, India",
-        "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Sr-Product-Manager--Data-Science-Data-Analytics-_REF091924W",
-        "level": "senior",
-        "firstSeen": "2026-12-28"
       }
     ],
     "Wing Assistant (M32 AI)": [
@@ -2003,7 +2003,7 @@
     "Noise": "2026-12-22",
     "Notion": "2026-12-29",
     "Nurix AI": "2026-12-29",
-    "NVIDIA": "2026-12-28",
+    "NVIDIA": "2026-12-29",
     "Observe.AI": "2026-12-29",
     "OKX": "2026-12-29",
     "OneTrust": "2026-12-29",
