@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-29T14:44:45.856Z",
+  "scannedAt": "2026-12-29T23:14:30.392Z",
   "roles": {
     "Amazon": [
       {
@@ -775,24 +775,6 @@
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818667",
         "level": "senior",
         "firstSeen": "2026-12-21"
-      }
-    ],
-    "KPMG India": [
-      {
-        "id": "oracle-ejgk.fa.em2.oraclecloud.com-30052209",
-        "title": "Assistant Manager / SA2  - GTS - Product Management",
-        "location": "Bangalore, Karnataka, India",
-        "url": "https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30052209",
-        "level": "pm",
-        "firstSeen": "2026-11-23"
-      },
-      {
-        "id": "oracle-ejgk.fa.em2.oraclecloud.com-30052212",
-        "title": "Assistant Manager / SA2  - GTS - Product Management",
-        "location": "Bangalore, Karnataka, India",
-        "url": "https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30052212",
-        "level": "pm",
-        "firstSeen": "2026-11-23"
       }
     ],
     "LetsTransport": [

@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "vc-accel-99635305",
-      "title": "Product Manager- Booking and Payments",
-      "company": "Zoca",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://app.pyjamahr.com/careers?company=ZOCAAI+Technologies+Private+Limited&job_id=427361&company_uuid=6FFECB46A0&utm_source=DIRECT&source=DIRECT&isHeaderVisible=true",
-      "source": "VC board (Accel portfolio)",
-      "queuedOn": "2026-11-13"
-    },
-    {
       "id": "amazon-10603954",
       "title": "Senior Product Manager, PV Commerce & Int'l Product",
       "company": "Amazon",
@@ -3635,6 +3626,15 @@
       "url": "https://www.salesforce.com/company/careers/jobs/JR368736/security-solution-product-manager-office-of-the-ciso/",
       "source": "VC board (Accel portfolio)",
       "queuedOn": "2026-12-29"
+    },
+    {
+      "id": "vc-peakxv-4767351005",
+      "title": "Product Manager II - Rize",
+      "company": "Razorpay",
+      "location": "Bengaluru",
+      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4767351005",
+      "source": "VC board (Peak XV portfolio)",
+      "queuedOn": "2026-12-30"
     }
   ],
   "signals": [
