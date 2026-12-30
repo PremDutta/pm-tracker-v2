@@ -1,6 +1,61 @@
 {
   "roles": [
     {
+      "id": "greenhouse-couchbaseinc-4733680006",
+      "title": " Sr Product Manager",
+      "company": "Couchbase",
+      "location": "Bangalore, India",
+      "url": "https://job-boards.greenhouse.io/couchbaseinc/jobs/4733680006",
+      "source": "Greenhouse (Couchbase)",
+      "level": "senior",
+      "aiMatch": "company",
+      "firstSeen": "2026-12-30"
+    },
+    {
+      "id": "workday-hpe-/job/Bengaluru-Karntaka-India/Principal-Product-Manager---Switching_1209920-3",
+      "title": "Principal Product Manager - Switching",
+      "company": "HPE",
+      "location": "Bengaluru, Karnātaka, India",
+      "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/Principal-Product-Manager---Switching_1209920-3",
+      "source": "Workday (HPE)",
+      "level": "group",
+      "aiMatch": "company",
+      "firstSeen": "2026-12-30"
+    },
+    {
+      "id": "workday-hpe-/job/Bengaluru-Karntaka-India/Principal-Product-Manager--Networking-Services_1215298-2",
+      "title": "Principal Product Manager, Networking Services",
+      "company": "HPE",
+      "location": "Bengaluru, Karnātaka, India",
+      "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/Principal-Product-Manager--Networking-Services_1215298-2",
+      "source": "Workday (HPE)",
+      "level": "group",
+      "aiMatch": "company",
+      "firstSeen": "2026-12-30"
+    },
+    {
+      "id": "workday-motorolasolutions-/job/Bangalore-offsite-India/Oracle-Incentive-Compensation-Product-Owner_R70485-1",
+      "title": "Oracle Incentive Compensation Product Owner",
+      "company": "Motorola Solutions",
+      "location": "Bangalore offsite, India",
+      "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-offsite-India/Oracle-Incentive-Compensation-Product-Owner_R70485-1",
+      "source": "Workday (Motorola Solutions)",
+      "level": "pm",
+      "aiMatch": "company",
+      "firstSeen": "2026-12-30"
+    },
+    {
+      "id": "workday-motorolasolutions-/job/Bangalore-India/Technical-Product-Manager_R68278",
+      "title": "Technical Product Manager",
+      "company": "Motorola Solutions",
+      "location": "Bangalore, India",
+      "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-India/Technical-Product-Manager_R68278",
+      "source": "Workday (Motorola Solutions)",
+      "level": "pm",
+      "aiMatch": "company",
+      "firstSeen": "2026-12-30"
+    },
+    {
       "id": "vc-lightspeed-fc01dba6-a320-42f9-8a7f-60afa7556ad8",
       "title": "Lead Product Manager",
       "company": "Rippling",
@@ -34,6 +89,28 @@
       "firstSeen": "2026-12-30"
     },
     {
+      "id": "workday-zendesk-/job/Pune-India/Senior-Product-Manager_R33982",
+      "title": "Senior Product Manager",
+      "company": "Zendesk",
+      "location": "Pune, India",
+      "url": "https://zendesk.wd1.myworkdayjobs.com/zendesk/job/Pune-India/Senior-Product-Manager_R33982",
+      "source": "Workday (Zendesk)",
+      "level": "senior",
+      "aiMatch": "company",
+      "firstSeen": "2026-12-30"
+    },
+    {
+      "id": "workday-zendesk-/job/Pune-India/Senior-Product-Manager_R34220",
+      "title": "Senior Product Manager",
+      "company": "Zendesk",
+      "location": "Pune, India",
+      "url": "https://zendesk.wd1.myworkdayjobs.com/zendesk/job/Pune-India/Senior-Product-Manager_R34220",
+      "source": "Workday (Zendesk)",
+      "level": "senior",
+      "aiMatch": "company",
+      "firstSeen": "2026-12-30"
+    },
+    {
       "id": "workday-mastercard-/job/Pune-India/Lead-Product-Manager--AI--1_R-292456",
       "title": "Lead Product Manager (AI)-1",
       "company": "Mastercard",
@@ -41,17 +118,6 @@
       "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Lead-Product-Manager--AI--1_R-292456",
       "source": "Workday (Mastercard)",
       "level": "group",
-      "aiMatch": "title",
-      "firstSeen": "2026-12-29"
-    },
-    {
-      "id": "vc-accel-104175830",
-      "title": "Sr. Product Manager (Data Science/Data Analytics)",
-      "company": "Pismo",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Sr-Product-Manager--Data-Science-Data-Analytics-_REF091924W",
-      "source": "VC board (Accel portfolio)",
-      "level": "senior",
       "aiMatch": "title",
       "firstSeen": "2026-12-29"
     },
@@ -74,17 +140,6 @@
       "url": "https://careers.kula.ai/plumhq/70725",
       "source": "VC board (Peak XV portfolio)",
       "level": "senior",
-      "aiMatch": "title",
-      "firstSeen": "2026-12-28"
-    },
-    {
-      "id": "vc-peakxv-4750360005",
-      "title": "Product Manager II - AI",
-      "company": "Razorpay",
-      "location": "Bengaluru",
-      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4750360005",
-      "source": "VC board (Peak XV portfolio)",
-      "level": "pm",
       "aiMatch": "title",
       "firstSeen": "2026-12-28"
     },

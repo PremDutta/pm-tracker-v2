@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "amazon-10601873",
-      "title": "Sr. Product Manager - Technical, Amazon Business",
-      "company": "Amazon",
-      "location": "Hyderabad, Telangana, IND",
-      "url": "https://www.amazon.jobs/en/jobs/10601873/sr-product-manager-technical-amazon-business",
-      "source": "Amazon careers",
-      "queuedOn": "2026-11-13"
-    },
-    {
       "id": "smartrecruiters-freshworks-744000161428419",
       "title": "Senior Product Manager",
       "company": "Freshworks",
@@ -3635,6 +3626,15 @@
       "url": "https://www.amazon.jobs/en/jobs/10639043/senior-product-manager-amazon-now",
       "source": "Amazon careers",
       "queuedOn": "2026-12-30"
+    },
+    {
+      "id": "greenhouse-couchbaseinc-4733680006",
+      "title": " Sr Product Manager",
+      "company": "Couchbase",
+      "location": "Bangalore, India",
+      "url": "https://job-boards.greenhouse.io/couchbaseinc/jobs/4733680006",
+      "source": "Greenhouse (Couchbase)",
+      "queuedOn": "2026-12-31"
     }
   ],
   "signals": [
