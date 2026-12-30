@@ -3528,7 +3528,7 @@
           "eng": 0
         },
         "2026-12-30": {
-          "total": 8,
+          "total": 9,
           "eng": 0
         }
       },
@@ -9346,7 +9346,7 @@
         },
         "2026-12-30": {
           "total": 100,
-          "eng": 24
+          "eng": 25
         }
       },
       "pm": {
@@ -10278,7 +10278,7 @@
         },
         "2026-12-30": {
           "total": 100,
-          "eng": 72
+          "eng": 73
         }
       },
       "pm": {
@@ -11125,7 +11125,7 @@
           "eng": 3
         },
         "2026-12-30": {
-          "total": 24,
+          "total": 20,
           "eng": 2
         }
       },
@@ -11140,7 +11140,8 @@
             "greenhouse-razorpaysoftwareprivatelimited-4759463005",
             "greenhouse-razorpaysoftwareprivatelimited-4759465005"
           ],
-          "lastSeen": "2026-12-30"
+          "lastSeen": "2026-12-30",
+          "closedOn": "2026-12-30"
         },
         "product manager ii ads": {
           "ids": [
@@ -11154,7 +11155,8 @@
             "greenhouse-razorpaysoftwareprivatelimited-4699107005",
             "greenhouse-razorpaysoftwareprivatelimited-4750360005"
           ],
-          "lastSeen": "2026-12-30"
+          "lastSeen": "2026-12-30",
+          "closedOn": "2026-12-30"
         },
         "senior product manager": {
           "ids": [
@@ -11183,13 +11185,15 @@
           "ids": [
             "greenhouse-razorpaysoftwareprivatelimited-4727236005"
           ],
-          "lastSeen": "2026-12-30"
+          "lastSeen": "2026-12-30",
+          "closedOn": "2026-12-30"
         },
         "product manager ii pos": {
           "ids": [
             "greenhouse-razorpaysoftwareprivatelimited-4715389005"
           ],
-          "lastSeen": "2026-12-30"
+          "lastSeen": "2026-12-30",
+          "closedOn": "2026-12-30"
         },
         "product manager ii payment platforms": {
           "ids": [
@@ -12683,7 +12687,7 @@
           "eng": 26
         },
         "2026-12-30": {
-          "total": 54,
+          "total": 55,
           "eng": 26
         }
       },
@@ -13329,8 +13333,8 @@
           "eng": 21
         },
         "2026-12-30": {
-          "total": 60,
-          "eng": 22
+          "total": 59,
+          "eng": 21
         }
       },
       "pm": {
@@ -18397,7 +18401,7 @@
           "eng": 202
         },
         "2026-12-30": {
-          "total": 431,
+          "total": 430,
           "eng": 202
         }
       },
@@ -19789,7 +19793,7 @@
           "eng": 211
         },
         "2026-12-30": {
-          "total": 739,
+          "total": 738,
           "eng": 211
         }
       },
@@ -20136,7 +20140,7 @@
           "eng": 14
         },
         "2026-12-30": {
-          "total": 59,
+          "total": 58,
           "eng": 14
         }
       },
@@ -21784,8 +21788,8 @@
           "eng": 8
         },
         "2026-12-30": {
-          "total": 18,
-          "eng": 8
+          "total": 19,
+          "eng": 9
         }
       },
       "pm": {
@@ -22571,7 +22575,7 @@
           "eng": 10
         },
         "2026-12-30": {
-          "total": 78,
+          "total": 77,
           "eng": 10
         }
       },
@@ -23931,8 +23935,8 @@
           "eng": 2
         },
         "2026-12-30": {
-          "total": 44,
-          "eng": 2
+          "total": 43,
+          "eng": 1
         }
       },
       "pm": {
@@ -24759,7 +24763,7 @@
           "eng": 42
         },
         "2026-12-30": {
-          "total": 191,
+          "total": 190,
           "eng": 42
         }
       },
@@ -25193,8 +25197,8 @@
           "eng": 130
         },
         "2026-12-30": {
-          "total": 247,
-          "eng": 130
+          "total": 245,
+          "eng": 128
         }
       },
       "pm": {
@@ -26348,8 +26352,8 @@
           "spike": true
         },
         "2026-12-30": {
-          "total": 16,
-          "eng": 14,
+          "total": 18,
+          "eng": 15,
           "spike": true
         }
       },
@@ -26753,7 +26757,8 @@
           "ids": [
             "smartrecruiters-wise-744000165235651"
           ],
-          "lastSeen": "2026-12-30"
+          "lastSeen": "2026-12-30",
+          "closedOn": "2026-12-30"
         },
         "principal product manager eu uk money movement": {
           "ids": [
@@ -26828,7 +26833,7 @@
           "eng": 45
         },
         "2026-12-30": {
-          "total": 243,
+          "total": 244,
           "eng": 45
         }
       },
@@ -26992,7 +26997,7 @@
         },
         "2026-12-30": {
           "total": 165,
-          "eng": 60
+          "eng": 61
         }
       },
       "pm": {
@@ -27012,7 +27017,8 @@
           "ids": [
             "greenhouse-bybit-4996016101"
           ],
-          "lastSeen": "2026-12-30"
+          "lastSeen": "2026-12-30",
+          "closedOn": "2026-12-30"
         },
         "head of product governance localization": {
           "ids": [
@@ -27059,6 +27065,12 @@
         "senior product manager trading onchain": {
           "ids": [
             "greenhouse-bybit-4968567101"
+          ],
+          "lastSeen": "2026-12-30"
+        },
+        "payments product owner": {
+          "ids": [
+            "greenhouse-bybit-4996016101"
           ],
           "lastSeen": "2026-12-30"
         }
@@ -27115,7 +27127,7 @@
           "eng": 119
         },
         "2026-12-30": {
-          "total": 420,
+          "total": 418,
           "eng": 116
         }
       },
@@ -27816,7 +27828,7 @@
           "eng": 44
         },
         "2026-12-30": {
-          "total": 178,
+          "total": 179,
           "eng": 44
         }
       },
@@ -27940,7 +27952,7 @@
           "eng": 14
         },
         "2026-12-30": {
-          "total": 60,
+          "total": 59,
           "eng": 14
         }
       },
@@ -28425,7 +28437,7 @@
           "eng": 9
         },
         "2026-12-30": {
-          "total": 23,
+          "total": 25,
           "eng": 9
         }
       },
