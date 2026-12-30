@@ -4206,7 +4206,7 @@
           "eng": 7
         },
         "2026-12-30": {
-          "total": 62,
+          "total": 61,
           "eng": 7
         }
       },
@@ -6002,10 +6002,6 @@
     },
     "Cisco": {
       "daily": {
-        "2026-11-29": {
-          "total": 9,
-          "eng": 5
-        },
         "2026-11-30": {
           "total": 9,
           "eng": 5
@@ -6099,6 +6095,10 @@
           "eng": 5
         },
         "2026-12-29": {
+          "total": 10,
+          "eng": 5
+        },
+        "2026-12-30": {
           "total": 10,
           "eng": 5
         }
@@ -7451,10 +7451,6 @@
     },
     "Browserstack": {
       "daily": {
-        "2026-11-29": {
-          "total": 32,
-          "eng": 6
-        },
         "2026-11-30": {
           "total": 32,
           "eng": 6
@@ -7514,6 +7510,10 @@
         },
         "2026-12-29": {
           "total": 20,
+          "eng": 1
+        },
+        "2026-12-30": {
+          "total": 24,
           "eng": 1
         }
       },
@@ -8395,10 +8395,6 @@
     },
     "Fractal": {
       "daily": {
-        "2026-11-29": {
-          "total": 44,
-          "eng": 30
-        },
         "2026-11-30": {
           "total": 44,
           "eng": 31
@@ -8498,6 +8494,10 @@
         "2026-12-29": {
           "total": 44,
           "eng": 29
+        },
+        "2026-12-30": {
+          "total": 44,
+          "eng": 29
         }
       },
       "pm": {
@@ -8519,11 +8519,6 @@
     },
     "Adobe": {
       "daily": {
-        "2026-11-29": {
-          "total": 62,
-          "eng": 25,
-          "spike": true
-        },
         "2026-11-30": {
           "total": 60,
           "eng": 25,
@@ -8620,6 +8615,10 @@
           "eng": 22
         },
         "2026-12-29": {
+          "total": 58,
+          "eng": 22
+        },
+        "2026-12-30": {
           "total": 58,
           "eng": 22
         }
@@ -9347,7 +9346,7 @@
         },
         "2026-12-30": {
           "total": 100,
-          "eng": 23
+          "eng": 24
         }
       },
       "pm": {
@@ -10130,8 +10129,8 @@
           "eng": 7
         },
         "2026-12-30": {
-          "total": 17,
-          "eng": 7
+          "total": 18,
+          "eng": 8
         }
       },
       "pm": {
@@ -10279,7 +10278,7 @@
         },
         "2026-12-30": {
           "total": 100,
-          "eng": 73
+          "eng": 72
         }
       },
       "pm": {
@@ -10607,7 +10606,7 @@
           "eng": 8
         },
         "2026-12-30": {
-          "total": 188,
+          "total": 187,
           "eng": 8
         }
       },
@@ -11126,8 +11125,8 @@
           "eng": 3
         },
         "2026-12-30": {
-          "total": 25,
-          "eng": 3
+          "total": 24,
+          "eng": 2
         }
       },
       "pm": {
@@ -11208,10 +11207,6 @@
     },
     "PwC India": {
       "daily": {
-        "2026-11-29": {
-          "total": 10,
-          "eng": 0
-        },
         "2026-11-30": {
           "total": 10,
           "eng": 0
@@ -11265,6 +11260,10 @@
           "eng": 0
         },
         "2026-12-29": {
+          "total": 9,
+          "eng": 0
+        },
+        "2026-12-30": {
           "total": 9,
           "eng": 0
         }
@@ -11471,8 +11470,8 @@
           "eng": 22
         },
         "2026-12-30": {
-          "total": 47,
-          "eng": 22
+          "total": 48,
+          "eng": 23
         }
       },
       "pm": {
@@ -13330,8 +13329,8 @@
           "eng": 21
         },
         "2026-12-30": {
-          "total": 59,
-          "eng": 21
+          "total": 60,
+          "eng": 22
         }
       },
       "pm": {
@@ -13556,8 +13555,8 @@
           "eng": 2
         },
         "2026-12-30": {
-          "total": 15,
-          "eng": 2
+          "total": 12,
+          "eng": 1
         }
       },
       "pm": {
@@ -13634,7 +13633,8 @@
           "ids": [
             "eightfold-morganstanley.com-549801752568"
           ],
-          "lastSeen": "2026-12-30"
+          "lastSeen": "2026-12-30",
+          "closedOn": "2026-12-30"
         },
         "alternative product management investment solutions analyst wealth management": {
           "ids": [
@@ -14198,7 +14198,7 @@
           "eng": 46
         },
         "2026-12-30": {
-          "total": 80,
+          "total": 79,
           "eng": 46
         }
       },
@@ -14757,7 +14757,7 @@
           "eng": 19
         },
         "2026-12-30": {
-          "total": 47,
+          "total": 48,
           "eng": 19
         }
       },
@@ -15040,8 +15040,8 @@
           "eng": 49
         },
         "2026-12-30": {
-          "total": 80,
-          "eng": 49
+          "total": 78,
+          "eng": 47
         }
       },
       "pm": {
@@ -16112,8 +16112,8 @@
           "eng": 11
         },
         "2026-12-30": {
-          "total": 23,
-          "eng": 11
+          "total": 22,
+          "eng": 10
         }
       },
       "pm": {
@@ -16262,7 +16262,7 @@
           "eng": 426
         },
         "2026-12-30": {
-          "total": 686,
+          "total": 685,
           "eng": 427
         }
       },
@@ -17052,10 +17052,6 @@
     },
     "Autodesk": {
       "daily": {
-        "2026-11-29": {
-          "total": 0,
-          "eng": 0
-        },
         "2026-11-30": {
           "total": 0,
           "eng": 0
@@ -17153,6 +17149,10 @@
           "eng": 0
         },
         "2026-12-29": {
+          "total": 0,
+          "eng": 0
+        },
+        "2026-12-30": {
           "total": 0,
           "eng": 0
         }
@@ -19561,7 +19561,7 @@
           "eng": 66
         },
         "2026-12-30": {
-          "total": 234,
+          "total": 233,
           "eng": 66
         }
       },
@@ -19790,7 +19790,7 @@
         },
         "2026-12-30": {
           "total": 739,
-          "eng": 210
+          "eng": 211
         }
       },
       "pm": {
@@ -22069,8 +22069,8 @@
           "eng": 134
         },
         "2026-12-30": {
-          "total": 520,
-          "eng": 134
+          "total": 518,
+          "eng": 133
         }
       },
       "pm": {
@@ -22721,7 +22721,7 @@
           "eng": 6
         },
         "2026-12-30": {
-          "total": 30,
+          "total": 29,
           "eng": 6
         }
       },
@@ -23001,7 +23001,7 @@
         },
         "2026-12-30": {
           "total": 100,
-          "eng": 21
+          "eng": 20
         }
       },
       "pm": {
@@ -23197,14 +23197,6 @@
     },
     "DBS Bank": {
       "daily": {
-        "2026-11-28": {
-          "total": 125,
-          "eng": 7
-        },
-        "2026-11-29": {
-          "total": 125,
-          "eng": 7
-        },
         "2026-11-30": {
           "total": 124,
           "eng": 7
@@ -23240,6 +23232,10 @@
         "2026-12-28": {
           "total": 114,
           "eng": 6
+        },
+        "2026-12-30": {
+          "total": 109,
+          "eng": 5
         }
       },
       "pm": {
@@ -23262,7 +23258,7 @@
             "workday-dbs-/job/Singapore---Central/SVP--Wealth-Lending-Product-Manager---Private-Banking--Consumer-Banking-Group_WD88673",
             "workday-dbs-/job/Singapore---Central/SVP--Wealth-Lending-Product-Manager---Private-Banking--Consumer-Banking-Group_WD90692"
           ],
-          "lastSeen": "2026-12-28"
+          "lastSeen": "2026-12-30"
         },
         "avp product manager consumer banking group": {
           "ids": [
@@ -23289,7 +23285,7 @@
           "ids": [
             "workday-dbs-/job/Singapore---Central/VP---AVP--Regional-Product-Manager---Funds--Consumer-Banking-Group_WD86061"
           ],
-          "lastSeen": "2026-12-28"
+          "lastSeen": "2026-12-30"
         },
         "vp product manager consumer banking group": {
           "ids": [
@@ -23303,7 +23299,7 @@
             "workday-dbs-/job/Singapore---Central/VP--Product-Manager--Managed-Solutions--Private-Banking--Consumer-Banking-Group_WD90036",
             "workday-dbs-/job/Singapore---Central/VP--Product-Manager--Managed-Solutions--Private-Banking--Consumer-Banking-Group_WD90864"
           ],
-          "lastSeen": "2026-12-28"
+          "lastSeen": "2026-12-30"
         },
         "vice president regional product manager wealth lending consumer banking group": {
           "ids": [
@@ -23337,13 +23333,13 @@
           "ids": [
             "workday-dbs-/job/Singapore---Central/AVP--Sr-Associate---Specialist--Consumer-Banking-Group--Mortgage-Acquisition-Product-Manager_WD90080"
           ],
-          "lastSeen": "2026-12-28"
+          "lastSeen": "2026-12-30"
         },
         "svp team lead regional trade commercialisation pif sif product management global transactions services institutional banking group": {
           "ids": [
             "workday-dbs-/job/Singapore---Central/SVP--Team-Lead--Regional-Trade-Commercialisation---PIF-SIF-Product-Management--Global-Transactions-Services--Institutional-Banking-Group_WD91589-1"
           ],
-          "lastSeen": "2026-12-28"
+          "lastSeen": "2026-12-30"
         }
       }
     },
@@ -23935,7 +23931,7 @@
           "eng": 2
         },
         "2026-12-30": {
-          "total": 46,
+          "total": 44,
           "eng": 2
         }
       },
@@ -23951,7 +23947,8 @@
           "ids": [
             "greenhouse-tamara-4999809101"
           ],
-          "lastSeen": "2026-12-30"
+          "lastSeen": "2026-12-30",
+          "closedOn": "2026-12-30"
         },
         "senior product manager card issuance": {
           "ids": [
@@ -26756,8 +26753,7 @@
           "ids": [
             "smartrecruiters-wise-744000165235651"
           ],
-          "lastSeen": "2026-12-29",
-          "closedOn": "2026-12-29"
+          "lastSeen": "2026-12-30"
         },
         "principal product manager eu uk money movement": {
           "ids": [
@@ -26832,7 +26828,7 @@
           "eng": 45
         },
         "2026-12-30": {
-          "total": 242,
+          "total": 243,
           "eng": 45
         }
       },
@@ -26995,7 +26991,7 @@
           "eng": 60
         },
         "2026-12-30": {
-          "total": 166,
+          "total": 165,
           "eng": 60
         }
       },
@@ -27119,8 +27115,8 @@
           "eng": 119
         },
         "2026-12-30": {
-          "total": 422,
-          "eng": 117
+          "total": 420,
+          "eng": 116
         }
       },
       "pm": {
@@ -27820,7 +27816,7 @@
           "eng": 44
         },
         "2026-12-30": {
-          "total": 179,
+          "total": 178,
           "eng": 44
         }
       },
@@ -28219,7 +28215,7 @@
           "eng": 11
         },
         "2026-12-30": {
-          "total": 195,
+          "total": 192,
           "eng": 11
         }
       },
@@ -28346,7 +28342,7 @@
           "eng": 8
         },
         "2026-12-30": {
-          "total": 49,
+          "total": 54,
           "eng": 8
         }
       },
