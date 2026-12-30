@@ -3,6 +3,12 @@
     {
       "type": "eng_spike",
       "company": "Presight",
+      "date": "2026-12-30",
+      "detail": "14 engineering openings vs a usual 2"
+    },
+    {
+      "type": "eng_spike",
+      "company": "Presight",
       "date": "2026-12-29",
       "detail": "15 engineering openings vs a usual 1"
     },
@@ -1659,30 +1665,6 @@
       "url": "https://jobs.smartrecruiters.com/Wise/744000164279159",
       "id": "smartrecruiters-wise-744000164279159",
       "detail": "closed 2026-11-14, reposted today"
-    },
-    {
-      "type": "eng_spike",
-      "company": "Adobe",
-      "date": "2026-11-29",
-      "detail": "25 engineering openings vs a usual 15"
-    },
-    {
-      "type": "eng_spike",
-      "company": "KPMG India",
-      "date": "2026-11-29",
-      "detail": "14 engineering openings vs a usual 7"
-    },
-    {
-      "type": "eng_spike",
-      "company": "Nium",
-      "date": "2026-11-29",
-      "detail": "6 engineering openings vs a usual 1"
-    },
-    {
-      "type": "eng_spike",
-      "company": "Skyroot Aerospace",
-      "date": "2026-11-29",
-      "detail": "21 engineering openings vs a usual 10"
     }
   ]
 }

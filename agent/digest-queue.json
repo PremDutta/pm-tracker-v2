@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "amazon-10603954",
-      "title": "Senior Product Manager, PV Commerce & Int'l Product",
-      "company": "Amazon",
-      "location": "Bengaluru, Karnataka, IND",
-      "url": "https://www.amazon.jobs/en/jobs/10603954/senior-product-manager-pv-commerce-int-l-product",
-      "source": "Amazon careers",
-      "queuedOn": "2026-11-13"
-    },
-    {
       "id": "amazon-10601873",
       "title": "Sr. Product Manager - Technical, Amazon Business",
       "company": "Amazon",
@@ -3635,15 +3626,18 @@
       "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4767351005",
       "source": "VC board (Peak XV portfolio)",
       "queuedOn": "2026-12-30"
+    },
+    {
+      "id": "amazon-10639043",
+      "title": "Senior Product Manager, Amazon Now",
+      "company": "Amazon",
+      "location": "Bengaluru, Karnataka, IND",
+      "url": "https://www.amazon.jobs/en/jobs/10639043/senior-product-manager-amazon-now",
+      "source": "Amazon careers",
+      "queuedOn": "2026-12-30"
     }
   ],
   "signals": [
-    {
-      "type": "eng_spike",
-      "company": "KPMG India",
-      "date": "2026-11-27",
-      "detail": "12 engineering openings vs a usual 7"
-    },
     {
       "type": "reopened",
       "company": "Wise",
@@ -4336,6 +4330,12 @@
       "company": "Presight",
       "date": "2026-12-29",
       "detail": "15 engineering openings vs a usual 1"
+    },
+    {
+      "type": "eng_spike",
+      "company": "Presight",
+      "date": "2026-12-30",
+      "detail": "14 engineering openings vs a usual 2"
     }
   ],
   "reminders": {}

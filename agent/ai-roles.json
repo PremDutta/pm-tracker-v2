@@ -1,6 +1,39 @@
 {
   "roles": [
     {
+      "id": "vc-lightspeed-fc01dba6-a320-42f9-8a7f-60afa7556ad8",
+      "title": "Lead Product Manager",
+      "company": "Rippling",
+      "location": "Bangalore, India",
+      "url": "https://ats.rippling.com/rippling/jobs/fc01dba6-a320-42f9-8a7f-60afa7556ad8",
+      "source": "VC board (Lightspeed portfolio)",
+      "level": "group",
+      "aiMatch": "company",
+      "firstSeen": "2026-12-30"
+    },
+    {
+      "id": "vc-lightspeed-1b2bd0fa-cfd3-4774-8c8f-7c00685f3476",
+      "title": "Lead Product Manager(Data Cloud Team)",
+      "company": "Rippling",
+      "location": "Bangalore, India",
+      "url": "https://ats.rippling.com/rippling/jobs/1b2bd0fa-cfd3-4774-8c8f-7c00685f3476",
+      "source": "VC board (Lightspeed portfolio)",
+      "level": "group",
+      "aiMatch": "company",
+      "firstSeen": "2026-12-30"
+    },
+    {
+      "id": "vc-lightspeed-c4bb3b2c-7608-4d57-8761-650b4222ac13",
+      "title": "Product Manager",
+      "company": "Sarvam AI",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://jobs.ashbyhq.com/sarvam/c4bb3b2c-7608-4d57-8761-650b4222ac13",
+      "source": "VC board (Lightspeed portfolio)",
+      "level": "pm",
+      "aiMatch": "company",
+      "firstSeen": "2026-12-30"
+    },
+    {
       "id": "workday-hpe-/job/Bengaluru-Karntaka-India/Principal-Product-Manager---Switching_1209920-3",
       "title": "Principal Product Manager - Switching",
       "company": "HPE",
@@ -63,17 +96,6 @@
       "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Sr-Product-Manager--Data-Science-Data-Analytics-_REF091924W",
       "source": "VC board (Accel portfolio)",
       "level": "senior",
-      "aiMatch": "title",
-      "firstSeen": "2026-12-29"
-    },
-    {
-      "id": "eightfold-qualcomm.com-446721996687",
-      "title": "Staff Product Manager - Smartphones and AI",
-      "company": "Qualcomm",
-      "location": "Hyderabad, Telangāna, India",
-      "url": "https://careers.qualcomm.com/careers/job/446721996687",
-      "source": "Qualcomm careers",
-      "level": "group",
       "aiMatch": "title",
       "firstSeen": "2026-12-29"
     },
