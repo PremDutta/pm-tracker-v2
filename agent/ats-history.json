@@ -4563,7 +4563,7 @@
           "eng": 1
         },
         "2026-12-31": {
-          "total": 15,
+          "total": 13,
           "eng": 1
         }
       },
@@ -5822,7 +5822,7 @@
           "eng": 7
         },
         "2026-12-31": {
-          "total": 76,
+          "total": 77,
           "eng": 7
         }
       },
@@ -10255,7 +10255,7 @@
         },
         "2026-12-31": {
           "total": 100,
-          "eng": 70
+          "eng": 71
         }
       },
       "pm": {
@@ -10583,7 +10583,7 @@
           "eng": 8
         },
         "2026-12-31": {
-          "total": 188,
+          "total": 189,
           "eng": 8
         }
       },
@@ -13521,7 +13521,7 @@
           "eng": 1
         },
         "2026-12-31": {
-          "total": 12,
+          "total": 11,
           "eng": 1
         }
       },
@@ -13551,7 +13551,8 @@
           "ids": [
             "eightfold-morganstanley.com-549799809963"
           ],
-          "lastSeen": "2026-12-31"
+          "lastSeen": "2026-12-31",
+          "closedOn": "2026-12-31"
         },
         "equity investment team support director product support services": {
           "ids": [
@@ -14104,10 +14105,6 @@
     },
     "Visa": {
       "daily": {
-        "2026-11-30": {
-          "total": 83,
-          "eng": 47
-        },
         "2026-12-01": {
           "total": 74,
           "eng": 44
@@ -14159,6 +14156,10 @@
         "2026-12-30": {
           "total": 79,
           "eng": 46
+        },
+        "2026-12-31": {
+          "total": 78,
+          "eng": 43
         }
       },
       "pm": {
@@ -14189,7 +14190,7 @@
             "workday-visa-/job/IN---Bengaluru-India/Sr-Product-Manager_REF092025W",
             "workday-visa-/job/IN---Bengaluru-India/Sr-Product-Manager--Data-Science-Data-Analytics-_REF091924W"
           ],
-          "lastSeen": "2026-12-30"
+          "lastSeen": "2026-12-31"
         },
         "technical product manager": {
           "ids": [
@@ -14209,31 +14210,31 @@
           "ids": [
             "workday-visa-/job/IN---Bengaluru-India/Senior-Product-Manager--Cyber-Product-Management_REF085004W"
           ],
-          "lastSeen": "2026-12-30"
+          "lastSeen": "2026-12-31"
         },
         "sr consultant technical product management": {
           "ids": [
             "workday-visa-/job/IN---Bengaluru-India/Sr-Consultant--Technical-Product-Management--8-to-12-years--Card-Issuance-_REF090961W"
           ],
-          "lastSeen": "2026-12-30"
+          "lastSeen": "2026-12-31"
         },
         "manager product management ai ml generative ai platforms": {
           "ids": [
             "workday-visa-/job/IN---Bengaluru-India/Manager--Product-Management---AI-ML---Generative-AI-Platforms_REF091152W-1"
           ],
-          "lastSeen": "2026-12-30"
+          "lastSeen": "2026-12-31"
         },
         "senior product manager": {
           "ids": [
             "workday-visa-/job/IN---Bengaluru-India/Senior-Product-Manager_REF091694W"
           ],
-          "lastSeen": "2026-12-30"
+          "lastSeen": "2026-12-31"
         },
         "finance systems manager": {
           "ids": [
             "workday-visa-/job/IN---Bengaluru-India/Finance-Systems-Manager--Data-Product-Management--Databricks-Lakehouse--Finance-Data-Platform---8-12-years-_REF091607W"
           ],
-          "lastSeen": "2026-12-30"
+          "lastSeen": "2026-12-31"
         }
       }
     },
@@ -14999,7 +15000,7 @@
           "eng": 33
         },
         "2026-12-31": {
-          "total": 57,
+          "total": 55,
           "eng": 33
         }
       },
@@ -15449,7 +15450,7 @@
           "eng": 17
         },
         "2026-12-31": {
-          "total": 35,
+          "total": 36,
           "eng": 17
         }
       },
@@ -16228,8 +16229,8 @@
           "eng": 426
         },
         "2026-12-31": {
-          "total": 684,
-          "eng": 427
+          "total": 683,
+          "eng": 426
         }
       },
       "pm": {
@@ -19527,7 +19528,7 @@
           "eng": 66
         },
         "2026-12-31": {
-          "total": 235,
+          "total": 239,
           "eng": 67
         }
       },
@@ -23903,8 +23904,8 @@
           "eng": 1
         },
         "2026-12-31": {
-          "total": 43,
-          "eng": 1
+          "total": 44,
+          "eng": 2
         }
       },
       "pm": {
@@ -24307,7 +24308,8 @@
           "ids": [
             "smartrecruiters-DeliveryHero-744000168529781"
           ],
-          "lastSeen": "2026-12-31"
+          "lastSeen": "2026-12-31",
+          "closedOn": "2026-12-31"
         }
       }
     },
@@ -26138,7 +26140,7 @@
           "eng": 0
         },
         "2026-12-31": {
-          "total": 16,
+          "total": 17,
           "eng": 0
         }
       },
@@ -26805,7 +26807,7 @@
           "eng": 44
         },
         "2026-12-31": {
-          "total": 245,
+          "total": 243,
           "eng": 44
         }
       },
@@ -26972,7 +26974,7 @@
           "eng": 61
         },
         "2026-12-31": {
-          "total": 168,
+          "total": 170,
           "eng": 61
         }
       },
@@ -27517,7 +27519,7 @@
           "eng": 31
         },
         "2026-12-31": {
-          "total": 285,
+          "total": 284,
           "eng": 31
         }
       },
@@ -28064,7 +28066,8 @@
           "ids": [
             "smartrecruiters-deliveryhero-744000168529781"
           ],
-          "lastSeen": "2026-12-31"
+          "lastSeen": "2026-12-31",
+          "closedOn": "2026-12-31"
         }
       }
     },
@@ -28239,7 +28242,7 @@
           "eng": 11
         },
         "2026-12-31": {
-          "total": 193,
+          "total": 192,
           "eng": 11
         }
       },
@@ -28785,7 +28788,7 @@
           "eng": 23
         },
         "2026-12-31": {
-          "total": 121,
+          "total": 122,
           "eng": 23
         }
       },

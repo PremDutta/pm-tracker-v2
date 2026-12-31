@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "vc-peakxv-744000161428139",
-      "title": "Staff Product Manager",
-      "company": "Freshworks",
-      "location": "Chennai, IN",
-      "url": "https://jobs.smartrecruiters.com/Freshworks/744000161428139-staff-product-manager",
-      "source": "VC board (Peak XV portfolio)",
-      "queuedOn": "2026-11-13"
-    },
-    {
       "id": "vc-peakxv-744000161428419",
       "title": "Senior Product Manager",
       "company": "Freshworks",
@@ -3634,6 +3625,15 @@
       "location": "Bengaluru",
       "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4767351005",
       "source": "VC board (Lightspeed portfolio)",
+      "queuedOn": "2026-12-31"
+    },
+    {
+      "id": "vc-accel-104414595",
+      "title": "Sr Product Manager",
+      "company": "Couchbase",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://boards.greenhouse.io/couchbaseinc/jobs/4733680006",
+      "source": "VC board (Accel portfolio)",
       "queuedOn": "2026-12-31"
     }
   ],

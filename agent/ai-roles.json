@@ -1,24 +1,24 @@
 {
   "roles": [
     {
-      "id": "workday-hpe-/job/Bengaluru-Karntaka-India/Principal-Product-Manager---Switching_1209920-3",
-      "title": "Principal Product Manager - Switching",
-      "company": "HPE",
-      "location": "Bengaluru, Karnātaka, India",
-      "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/Principal-Product-Manager---Switching_1209920-3",
-      "source": "Workday (HPE)",
-      "level": "group",
-      "aiMatch": "company",
+      "id": "vc-peakxv-59397",
+      "title": "Product Manager - AI and Agentic",
+      "company": "Brightmoney",
+      "location": "Bangalore Division, Karnataka, India",
+      "url": "https://careers.kula.ai/brightmoney/59397",
+      "source": "VC board (Peak XV portfolio)",
+      "level": "pm",
+      "aiMatch": "title",
       "firstSeen": "2026-12-31"
     },
     {
-      "id": "workday-hpe-/job/Bengaluru-Karntaka-India/Principal-Product-Manager--Networking-Services_1215298-2",
-      "title": "Principal Product Manager, Networking Services",
-      "company": "HPE",
-      "location": "Bengaluru, Karnātaka, India",
-      "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/Principal-Product-Manager--Networking-Services_1215298-2",
-      "source": "Workday (HPE)",
-      "level": "group",
+      "id": "vc-accel-104414595",
+      "title": "Sr Product Manager",
+      "company": "Couchbase",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://boards.greenhouse.io/couchbaseinc/jobs/4733680006",
+      "source": "VC board (Accel portfolio)",
+      "level": "senior",
       "aiMatch": "company",
       "firstSeen": "2026-12-31"
     },
@@ -34,13 +34,13 @@
       "firstSeen": "2026-12-31"
     },
     {
-      "id": "eightfold-qualcomm.com-446721996687",
-      "title": "Staff Product Manager - Smartphones and AI",
-      "company": "Qualcomm",
-      "location": "Hyderabad, Telangāna, India",
-      "url": "https://careers.qualcomm.com/careers/job/446721996687",
-      "source": "Qualcomm careers",
-      "level": "group",
+      "id": "vc-peakxv-70725",
+      "title": "Senior Product Manager -Agentic Claims",
+      "company": "Plum HQ",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://careers.kula.ai/plumhq/70725",
+      "source": "VC board (Peak XV portfolio)",
+      "level": "senior",
       "aiMatch": "title",
       "firstSeen": "2026-12-31"
     },
@@ -56,6 +56,28 @@
       "firstSeen": "2026-12-31"
     },
     {
+      "id": "workday-visa-/job/IN---Bengaluru-India/Finance-Systems-Manager--Data-Product-Management--Databricks-Lakehouse--Finance-Data-Platform---8-12-years-_REF091607W",
+      "title": "Finance Systems Manager (Data Product Management, Databricks Lakehouse, Finance Data Platform) (8-12 years)",
+      "company": "Visa",
+      "location": "IN - Bengaluru, India",
+      "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Finance-Systems-Manager--Data-Product-Management--Databricks-Lakehouse--Finance-Data-Platform---8-12-years-_REF091607W",
+      "source": "Workday (Visa)",
+      "level": "pm",
+      "aiMatch": "title",
+      "firstSeen": "2026-12-31"
+    },
+    {
+      "id": "workday-visa-/job/IN---Bengaluru-India/Manager--Product-Management---AI-ML---Generative-AI-Platforms_REF091152W-1",
+      "title": "Manager, Product Management | AI/ML & Generative AI Platforms",
+      "company": "Visa",
+      "location": "IN - Bengaluru, India",
+      "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Manager--Product-Management---AI-ML---Generative-AI-Platforms_REF091152W-1",
+      "source": "Workday (Visa)",
+      "level": "pm",
+      "aiMatch": "title",
+      "firstSeen": "2026-12-31"
+    },
+    {
       "id": "greenhouse-couchbaseinc-4733680006",
       "title": " Sr Product Manager",
       "company": "Couchbase",
@@ -63,28 +85,6 @@
       "url": "https://job-boards.greenhouse.io/couchbaseinc/jobs/4733680006",
       "source": "Greenhouse (Couchbase)",
       "level": "senior",
-      "aiMatch": "company",
-      "firstSeen": "2026-12-30"
-    },
-    {
-      "id": "workday-motorolasolutions-/job/Bangalore-offsite-India/Oracle-Incentive-Compensation-Product-Owner_R70485-1",
-      "title": "Oracle Incentive Compensation Product Owner",
-      "company": "Motorola Solutions",
-      "location": "Bangalore offsite, India",
-      "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-offsite-India/Oracle-Incentive-Compensation-Product-Owner_R70485-1",
-      "source": "Workday (Motorola Solutions)",
-      "level": "pm",
-      "aiMatch": "company",
-      "firstSeen": "2026-12-30"
-    },
-    {
-      "id": "workday-motorolasolutions-/job/Bangalore-India/Technical-Product-Manager_R68278",
-      "title": "Technical Product Manager",
-      "company": "Motorola Solutions",
-      "location": "Bangalore, India",
-      "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-India/Technical-Product-Manager_R68278",
-      "source": "Workday (Motorola Solutions)",
-      "level": "pm",
       "aiMatch": "company",
       "firstSeen": "2026-12-30"
     },
@@ -122,28 +122,6 @@
       "firstSeen": "2026-12-30"
     },
     {
-      "id": "workday-zendesk-/job/Pune-India/Senior-Product-Manager_R33982",
-      "title": "Senior Product Manager",
-      "company": "Zendesk",
-      "location": "Pune, India",
-      "url": "https://zendesk.wd1.myworkdayjobs.com/zendesk/job/Pune-India/Senior-Product-Manager_R33982",
-      "source": "Workday (Zendesk)",
-      "level": "senior",
-      "aiMatch": "company",
-      "firstSeen": "2026-12-30"
-    },
-    {
-      "id": "workday-zendesk-/job/Pune-India/Senior-Product-Manager_R34220",
-      "title": "Senior Product Manager",
-      "company": "Zendesk",
-      "location": "Pune, India",
-      "url": "https://zendesk.wd1.myworkdayjobs.com/zendesk/job/Pune-India/Senior-Product-Manager_R34220",
-      "source": "Workday (Zendesk)",
-      "level": "senior",
-      "aiMatch": "company",
-      "firstSeen": "2026-12-30"
-    },
-    {
       "id": "vc-accel-103817394",
       "title": "Finance Systems Manager (Data Product Management, Databricks Lakehouse, Finance Data Platform) (8-12 years)",
       "company": "Pismo",
@@ -153,17 +131,6 @@
       "level": "pm",
       "aiMatch": "title",
       "firstSeen": "2026-12-23"
-    },
-    {
-      "id": "vc-accel-96020960",
-      "title": "Product Manager, Agentic, Customer Engagement",
-      "company": "Google",
-      "location": "Hyderabad, Telangana, India",
-      "url": "https://www.google.com/about/careers/applications/jobs/results/74246624301195974-product-manager-agentic-customer-engagement?page=15",
-      "source": "VC board (Accel portfolio)",
-      "level": "pm",
-      "aiMatch": "title",
-      "firstSeen": "2026-12-22"
     },
     {
       "id": "lever-netomi-394447dc-b950-40bb-b4f1-a500cec31607",

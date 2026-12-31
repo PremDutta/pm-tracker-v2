@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-31T09:47:50.689Z",
+  "scannedAt": "2026-12-31T14:03:31.598Z",
   "roles": {
     "Amazon": [
       {
@@ -487,20 +487,20 @@
         "firstSeen": "2026-10-05"
       },
       {
-        "id": "greenhouse-couchbaseinc-4730220006",
-        "title": "Sr Product Manager",
-        "location": "Bangalore, India",
-        "url": "https://job-boards.greenhouse.io/couchbaseinc/jobs/4730220006",
-        "level": "senior",
-        "firstSeen": "2026-11-25"
-      },
-      {
         "id": "greenhouse-couchbaseinc-4730330006",
         "title": "Sr Product Manager",
         "location": "Bangalore, India",
         "url": "https://job-boards.greenhouse.io/couchbaseinc/jobs/4730330006",
         "level": "senior",
         "firstSeen": "2026-12-07"
+      },
+      {
+        "id": "greenhouse-couchbaseinc-4730220006",
+        "title": "Sr Product Manager",
+        "location": "Bangalore, India",
+        "url": "https://job-boards.greenhouse.io/couchbaseinc/jobs/4730220006",
+        "level": "senior",
+        "firstSeen": "2026-11-25"
       }
     ],
     "Deliveroo": [
@@ -919,20 +919,20 @@
         "firstSeen": "2026-11-21"
       },
       {
-        "id": "eightfold-microsoft.com-1970393557040071",
-        "title": "Senior Product Manager",
-        "location": "India, Telangana, Hyderabad",
-        "url": "https://apply.careers.microsoft.com/careers/job/1970393557040071",
-        "level": "senior",
-        "firstSeen": "2026-12-03"
-      },
-      {
         "id": "eightfold-microsoft.com-1970393557131477",
         "title": "Senior Product Manager",
         "location": "India, Telangana, Hyderabad",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557131477",
         "level": "senior",
         "firstSeen": "2026-12-11"
+      },
+      {
+        "id": "eightfold-microsoft.com-1970393557040071",
+        "title": "Senior Product Manager",
+        "location": "India, Telangana, Hyderabad",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557040071",
+        "level": "senior",
+        "firstSeen": "2026-12-03"
       },
       {
         "id": "eightfold-microsoft.com-1970393557135771",
@@ -971,14 +971,6 @@
         "url": "https://morganstanley.eightfold.ai/careers/job/549801573854",
         "level": "pm",
         "firstSeen": "2026-12-09"
-      },
-      {
-        "id": "eightfold-morganstanley.com-549799809963",
-        "title": "Investment Management Finance , Director, Product Controllers",
-        "location": "Mumbai, Maharashtra, India",
-        "url": "https://morganstanley.eightfold.ai/careers/job/549799809963",
-        "level": "leadership",
-        "firstSeen": "2026-12-28"
       },
       {
         "id": "eightfold-morganstanley.com-549801088209",
@@ -1371,14 +1363,6 @@
         "firstSeen": "2026-12-29"
       },
       {
-        "id": "greenhouse-razorpaysoftwareprivatelimited-4694507005",
-        "title": "Senior Product Manager",
-        "location": "Bengaluru",
-        "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4694507005",
-        "level": "senior",
-        "firstSeen": "2026-12-22"
-      },
-      {
         "id": "greenhouse-razorpaysoftwareprivatelimited-4749341005",
         "title": "Senior Product Manager",
         "location": "Bengaluru",
@@ -1393,6 +1377,14 @@
         "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4749337005",
         "level": "senior",
         "firstSeen": "2026-12-14"
+      },
+      {
+        "id": "greenhouse-razorpaysoftwareprivatelimited-4694507005",
+        "title": "Senior Product Manager",
+        "location": "Bengaluru",
+        "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4694507005",
+        "level": "senior",
+        "firstSeen": "2026-12-22"
       }
     ],
     "Rippling": [
@@ -1969,7 +1961,7 @@
     "Uniphore": "2026-12-31",
     "Vedantu": "2026-12-31",
     "Verse Innovation (Dailyhunt/Josh)": "2026-12-31",
-    "Visa": "2026-12-30",
+    "Visa": "2026-12-31",
     "VMware/Broadcom": "2026-12-31",
     "Wells Fargo": "2026-12-31",
     "Wing Assistant (M32 AI)": "2026-12-31",
