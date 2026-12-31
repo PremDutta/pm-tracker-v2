@@ -1,6 +1,22 @@
 {
   "signals": [
     {
+      "type": "funding",
+      "company": "Drivers4Me",
+      "title": "Exclusive: Drivers4Me Raises $2 Mn To Scale Driver Booking Platform",
+      "url": "https://inc42.com/buzz/exclusive-drivers4me-raises-2-mn-to-scale-driver-booking-platform/",
+      "date": "2026-12-31",
+      "detail": "via Inc42"
+    },
+    {
+      "type": "funding",
+      "company": "ProcMart",
+      "title": "Exclusive: ProcMart raises Rs 50 Cr from Fundamentum and Alteria Capital",
+      "url": "https://entrackr.com/exclusive/exclusive-procmart-raises-rs-50-cr-from-fundamentum-and-alteria-capital-12968138",
+      "date": "2026-12-31",
+      "detail": "via Entrackr"
+    },
+    {
       "type": "eng_spike",
       "company": "Presight",
       "date": "2026-12-30",

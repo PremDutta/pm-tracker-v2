@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "eightfold-morganstanley.com-549801119307",
-      "title": "Trade Support_Director_Product Support & Service ISG",
-      "company": "Morgan Stanley",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://morganstanley.eightfold.ai/careers/job/549801119307",
-      "source": "Morgan Stanley careers",
-      "queuedOn": "2026-11-13"
-    },
-    {
       "id": "vc-peakxv-744000161428139",
       "title": "Staff Product Manager",
       "company": "Freshworks",
@@ -3633,6 +3624,15 @@
       "company": "Snabbit",
       "location": "Bangalore",
       "url": "https://www.instahyre.com/job-616509-product-manager-at-snabbit-bangalore/",
+      "source": "VC board (Lightspeed portfolio)",
+      "queuedOn": "2026-12-31"
+    },
+    {
+      "id": "vc-lightspeed-4767351005",
+      "title": "Product Manager II - Rize",
+      "company": "Razorpay",
+      "location": "Bengaluru",
+      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4767351005",
       "source": "VC board (Lightspeed portfolio)",
       "queuedOn": "2026-12-31"
     }
