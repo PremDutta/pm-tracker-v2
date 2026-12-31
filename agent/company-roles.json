@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-31T14:03:31.598Z",
+  "scannedAt": "2026-12-31T23:19:05.713Z",
   "roles": {
     "Amazon": [
       {
@@ -487,20 +487,20 @@
         "firstSeen": "2026-10-05"
       },
       {
-        "id": "greenhouse-couchbaseinc-4730330006",
-        "title": "Sr Product Manager",
-        "location": "Bangalore, India",
-        "url": "https://job-boards.greenhouse.io/couchbaseinc/jobs/4730330006",
-        "level": "senior",
-        "firstSeen": "2026-12-07"
-      },
-      {
         "id": "greenhouse-couchbaseinc-4730220006",
         "title": "Sr Product Manager",
         "location": "Bangalore, India",
         "url": "https://job-boards.greenhouse.io/couchbaseinc/jobs/4730220006",
         "level": "senior",
         "firstSeen": "2026-11-25"
+      },
+      {
+        "id": "greenhouse-couchbaseinc-4730330006",
+        "title": "Sr Product Manager",
+        "location": "Bangalore, India",
+        "url": "https://job-boards.greenhouse.io/couchbaseinc/jobs/4730330006",
+        "level": "senior",
+        "firstSeen": "2026-12-07"
       }
     ],
     "Deliveroo": [
@@ -895,20 +895,20 @@
         "firstSeen": "2026-11-06"
       },
       {
-        "id": "eightfold-microsoft.com-1970393557076498",
-        "title": "Principal Product Manager",
-        "location": "India, Telangana, Hyderabad",
-        "url": "https://apply.careers.microsoft.com/careers/job/1970393557076498",
-        "level": "group",
-        "firstSeen": "2026-11-27"
-      },
-      {
         "id": "eightfold-microsoft.com-1970393557038797",
         "title": "Principal Product Manager - CoreAI",
         "location": "India, Telangana, Hyderabad; India, Karnataka, Bangalore",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557038797",
         "level": "group",
         "firstSeen": "2026-11-18"
+      },
+      {
+        "id": "eightfold-microsoft.com-1970393557040071",
+        "title": "Senior Product Manager",
+        "location": "India, Telangana, Hyderabad",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557040071",
+        "level": "senior",
+        "firstSeen": "2026-12-03"
       },
       {
         "id": "eightfold-microsoft.com-1970393557075027",
@@ -925,14 +925,6 @@
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557131477",
         "level": "senior",
         "firstSeen": "2026-12-11"
-      },
-      {
-        "id": "eightfold-microsoft.com-1970393557040071",
-        "title": "Senior Product Manager",
-        "location": "India, Telangana, Hyderabad",
-        "url": "https://apply.careers.microsoft.com/careers/job/1970393557040071",
-        "level": "senior",
-        "firstSeen": "2026-12-03"
       },
       {
         "id": "eightfold-microsoft.com-1970393557135771",
@@ -1363,6 +1355,14 @@
         "firstSeen": "2026-12-29"
       },
       {
+        "id": "greenhouse-razorpaysoftwareprivatelimited-4694507005",
+        "title": "Senior Product Manager",
+        "location": "Bengaluru",
+        "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4694507005",
+        "level": "senior",
+        "firstSeen": "2026-12-22"
+      },
+      {
         "id": "greenhouse-razorpaysoftwareprivatelimited-4749341005",
         "title": "Senior Product Manager",
         "location": "Bengaluru",
@@ -1377,14 +1377,6 @@
         "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4749337005",
         "level": "senior",
         "firstSeen": "2026-12-14"
-      },
-      {
-        "id": "greenhouse-razorpaysoftwareprivatelimited-4694507005",
-        "title": "Senior Product Manager",
-        "location": "Bengaluru",
-        "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4694507005",
-        "level": "senior",
-        "firstSeen": "2026-12-22"
       }
     ],
     "Rippling": [
@@ -1463,14 +1455,6 @@
         "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Product-Management-Director--Employee-Service-_JR369576",
         "level": "leadership",
         "firstSeen": "2026-12-18"
-      },
-      {
-        "id": "workday-salesforce-/job/India---Hyderabad/Security-Solution-Product-Manager--Office-of-the-CISO_JR368736",
-        "title": "Security Solution Product Manager, Office of the CISO",
-        "location": "India - Hyderabad",
-        "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Security-Solution-Product-Manager--Office-of-the-CISO_JR368736",
-        "level": "pm",
-        "firstSeen": "2026-12-28"
       }
     ],
     "Sarvam AI": [
