@@ -1,33 +1,6 @@
 {
   "jobs": [
     {
-      "id": "smartrecruiters-freshworks-744000161428419",
-      "title": "Senior Product Manager",
-      "company": "Freshworks",
-      "location": "Chennai, , India",
-      "url": "https://jobs.smartrecruiters.com/Freshworks/744000161428419",
-      "source": "SmartRecruiters (Freshworks)",
-      "queuedOn": "2026-11-13"
-    },
-    {
-      "id": "smartrecruiters-freshworks-744000161428139",
-      "title": "Staff Product Manager",
-      "company": "Freshworks",
-      "location": "Chennai, , India",
-      "url": "https://jobs.smartrecruiters.com/Freshworks/744000161428139",
-      "source": "SmartRecruiters (Freshworks)",
-      "queuedOn": "2026-11-13"
-    },
-    {
-      "id": "eightfold-morganstanley.com-549800817695",
-      "title": "Fund Accounting_Director_Product Support & Services IM",
-      "company": "Morgan Stanley",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://morganstanley.eightfold.ai/careers/job/549800817695",
-      "source": "Morgan Stanley careers",
-      "queuedOn": "2026-11-13"
-    },
-    {
       "id": "eightfold-morganstanley.com-549801119307",
       "title": "Trade Support_Director_Product Support & Service ISG",
       "company": "Morgan Stanley",
@@ -3634,6 +3607,33 @@
       "location": "Bangalore, India",
       "url": "https://job-boards.greenhouse.io/couchbaseinc/jobs/4733680006",
       "source": "Greenhouse (Couchbase)",
+      "queuedOn": "2026-12-31"
+    },
+    {
+      "id": "vc-peakxv-447449",
+      "title": "Product Manager",
+      "company": "Zomato",
+      "location": "Bangalore",
+      "url": "https://www.instahyre.com/job-447449-product-manager-at-paytm-bangalore/",
+      "source": "VC board (Peak XV portfolio)",
+      "queuedOn": "2026-12-31"
+    },
+    {
+      "id": "vc-peakxv-658302",
+      "title": "Product Manager",
+      "company": "Practo",
+      "location": "Bangalore",
+      "url": "https://www.instahyre.com/job-658302-product-manager-at-practo-bangalore/",
+      "source": "VC board (Peak XV portfolio)",
+      "queuedOn": "2026-12-31"
+    },
+    {
+      "id": "vc-lightspeed-616509",
+      "title": "Product Manager",
+      "company": "Snabbit",
+      "location": "Bangalore",
+      "url": "https://www.instahyre.com/job-616509-product-manager-at-snabbit-bangalore/",
+      "source": "VC board (Lightspeed portfolio)",
       "queuedOn": "2026-12-31"
     }
   ],
