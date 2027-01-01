@@ -8240,10 +8240,6 @@
     },
     "Lowe's India": {
       "daily": {
-        "2026-12-01": {
-          "total": 9,
-          "eng": 2
-        },
         "2026-12-03": {
           "total": 10,
           "eng": 2
@@ -8345,6 +8341,10 @@
           "eng": 1
         },
         "2026-12-31": {
+          "total": 2,
+          "eng": 1
+        },
+        "2027-01-01": {
           "total": 2,
           "eng": 1
         }
@@ -9317,7 +9317,7 @@
         },
         "2027-01-01": {
           "total": 100,
-          "eng": 27
+          "eng": 29
         }
       },
       "pm": {
@@ -10902,7 +10902,7 @@
         },
         "2027-01-01": {
           "total": 100,
-          "eng": 27
+          "eng": 28
         }
       },
       "pm": {
@@ -11180,10 +11180,6 @@
     },
     "PwC India": {
       "daily": {
-        "2026-12-01": {
-          "total": 10,
-          "eng": 0
-        },
         "2026-12-06": {
           "total": 10,
           "eng": 0
@@ -11239,16 +11235,16 @@
         "2026-12-31": {
           "total": 9,
           "eng": 0
+        },
+        "2027-01-01": {
+          "total": 9,
+          "eng": 0
         }
       },
       "pm": {}
     },
     "Samsung R&D India": {
       "daily": {
-        "2026-12-01": {
-          "total": 10,
-          "eng": 7
-        },
         "2026-12-06": {
           "total": 14,
           "eng": 7
@@ -11307,6 +11303,10 @@
         },
         "2026-12-31": {
           "total": 5,
+          "eng": 2
+        },
+        "2027-01-01": {
+          "total": 6,
           "eng": 2
         }
       },
@@ -15193,10 +15193,6 @@
     },
     "Qualcomm": {
       "daily": {
-        "2026-12-01": {
-          "total": 62,
-          "eng": 37
-        },
         "2026-12-03": {
           "total": 53,
           "eng": 29
@@ -15296,6 +15292,10 @@
         "2026-12-31": {
           "total": 66,
           "eng": 38
+        },
+        "2027-01-01": {
+          "total": 66,
+          "eng": 38
         }
       },
       "pm": {
@@ -15304,7 +15304,7 @@
             "eightfold-qualcomm.com-446721309717",
             "eightfold-qualcomm.com-446721309713"
           ],
-          "lastSeen": "2026-12-31"
+          "lastSeen": "2027-01-01"
         },
         "staff director ai hw product management": {
           "ids": [
@@ -15324,7 +15324,7 @@
           "ids": [
             "eightfold-qualcomm.com-446721996687"
           ],
-          "lastSeen": "2026-12-31"
+          "lastSeen": "2027-01-01"
         }
       }
     },
@@ -19288,10 +19288,6 @@
     },
     "HPE": {
       "daily": {
-        "2026-12-01": {
-          "total": 200,
-          "eng": 125
-        },
         "2026-12-04": {
           "total": 200,
           "eng": 135
@@ -19327,6 +19323,10 @@
         "2026-12-31": {
           "total": 200,
           "eng": 117
+        },
+        "2027-01-01": {
+          "total": 200,
+          "eng": 113
         }
       },
       "pm": {
@@ -19341,7 +19341,7 @@
           "ids": [
             "workday-hpe-/job/Bengaluru-Karntaka-India/Principal-Product-Manager---Switching_1209920-3"
           ],
-          "lastSeen": "2026-12-31"
+          "lastSeen": "2027-01-01"
         },
         "product manager support insights": {
           "ids": [
@@ -19382,7 +19382,7 @@
           "ids": [
             "workday-hpe-/job/Bengaluru-Karntaka-India/Principal-Product-Manager--Networking-Services_1215298-2"
           ],
-          "lastSeen": "2026-12-31"
+          "lastSeen": "2027-01-01"
         }
       }
     },
@@ -21505,10 +21505,6 @@
     },
     "Zendesk": {
       "daily": {
-        "2026-12-01": {
-          "total": 17,
-          "eng": 5
-        },
         "2026-12-03": {
           "total": 17,
           "eng": 5
@@ -21604,6 +21600,10 @@
         "2026-12-31": {
           "total": 17,
           "eng": 6
+        },
+        "2027-01-01": {
+          "total": 17,
+          "eng": 6
         }
       },
       "pm": {
@@ -21611,7 +21611,7 @@
           "ids": [
             "workday-zendesk-/job/Pune-India/Senior-Product-Manager_R33982"
           ],
-          "lastSeen": "2026-12-31"
+          "lastSeen": "2027-01-01"
         }
       }
     },
@@ -23151,10 +23151,6 @@
     },
     "DBS Bank": {
       "daily": {
-        "2026-12-01": {
-          "total": 125,
-          "eng": 7
-        },
         "2026-12-05": {
           "total": 125,
           "eng": 7
@@ -23190,6 +23186,10 @@
         "2026-12-31": {
           "total": 108,
           "eng": 5
+        },
+        "2027-01-01": {
+          "total": 111,
+          "eng": 5
         }
       },
       "pm": {
@@ -23212,7 +23212,7 @@
             "workday-dbs-/job/Singapore---Central/SVP--Wealth-Lending-Product-Manager---Private-Banking--Consumer-Banking-Group_WD88673",
             "workday-dbs-/job/Singapore---Central/SVP--Wealth-Lending-Product-Manager---Private-Banking--Consumer-Banking-Group_WD90692"
           ],
-          "lastSeen": "2026-12-31"
+          "lastSeen": "2027-01-01"
         },
         "avp product manager consumer banking group": {
           "ids": [
@@ -23239,7 +23239,7 @@
           "ids": [
             "workday-dbs-/job/Singapore---Central/VP---AVP--Regional-Product-Manager---Funds--Consumer-Banking-Group_WD86061"
           ],
-          "lastSeen": "2026-12-31"
+          "lastSeen": "2027-01-01"
         },
         "vp product manager consumer banking group": {
           "ids": [
@@ -23253,7 +23253,7 @@
             "workday-dbs-/job/Singapore---Central/VP--Product-Manager--Managed-Solutions--Private-Banking--Consumer-Banking-Group_WD90036",
             "workday-dbs-/job/Singapore---Central/VP--Product-Manager--Managed-Solutions--Private-Banking--Consumer-Banking-Group_WD90864"
           ],
-          "lastSeen": "2026-12-31"
+          "lastSeen": "2027-01-01"
         },
         "vice president regional product manager wealth lending consumer banking group": {
           "ids": [
@@ -23287,7 +23287,7 @@
           "ids": [
             "workday-dbs-/job/Singapore---Central/AVP--Sr-Associate---Specialist--Consumer-Banking-Group--Mortgage-Acquisition-Product-Manager_WD90080"
           ],
-          "lastSeen": "2026-12-31"
+          "lastSeen": "2027-01-01"
         },
         "svp team lead regional trade commercialisation pif sif product management global transactions services institutional banking group": {
           "ids": [
@@ -26791,7 +26791,7 @@
           "eng": 44
         },
         "2027-01-01": {
-          "total": 240,
+          "total": 239,
           "eng": 44
         }
       },
@@ -26820,7 +26820,8 @@
           "ids": [
             "greenhouse-binance-5036521101"
           ],
-          "lastSeen": "2027-01-01"
+          "lastSeen": "2027-01-01",
+          "closedOn": "2027-01-01"
         },
         "kyb product manager": {
           "ids": [

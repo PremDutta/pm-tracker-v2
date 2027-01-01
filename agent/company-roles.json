@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2027-01-01T10:04:38.824Z",
+  "scannedAt": "2027-01-01T14:40:09.932Z",
   "roles": {
     "Amazon": [
       {
@@ -479,20 +479,20 @@
         "firstSeen": "2026-10-05"
       },
       {
-        "id": "greenhouse-couchbaseinc-4730330006",
-        "title": "Sr Product Manager",
-        "location": "Bangalore, India",
-        "url": "https://job-boards.greenhouse.io/couchbaseinc/jobs/4730330006",
-        "level": "senior",
-        "firstSeen": "2026-12-07"
-      },
-      {
         "id": "greenhouse-couchbaseinc-4730220006",
         "title": "Sr Product Manager",
         "location": "Bangalore, India",
         "url": "https://job-boards.greenhouse.io/couchbaseinc/jobs/4730220006",
         "level": "senior",
         "firstSeen": "2026-11-25"
+      },
+      {
+        "id": "greenhouse-couchbaseinc-4730330006",
+        "title": "Sr Product Manager",
+        "location": "Bangalore, India",
+        "url": "https://job-boards.greenhouse.io/couchbaseinc/jobs/4730330006",
+        "level": "senior",
+        "firstSeen": "2026-12-07"
       }
     ],
     "Deliveroo": [
@@ -1347,6 +1347,14 @@
         "firstSeen": "2026-12-29"
       },
       {
+        "id": "greenhouse-razorpaysoftwareprivatelimited-4694507005",
+        "title": "Senior Product Manager",
+        "location": "Bengaluru",
+        "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4694507005",
+        "level": "senior",
+        "firstSeen": "2026-12-22"
+      },
+      {
         "id": "greenhouse-razorpaysoftwareprivatelimited-4749341005",
         "title": "Senior Product Manager",
         "location": "Bengaluru",
@@ -1361,14 +1369,6 @@
         "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4749337005",
         "level": "senior",
         "firstSeen": "2026-12-14"
-      },
-      {
-        "id": "greenhouse-razorpaysoftwareprivatelimited-4694507005",
-        "title": "Senior Product Manager",
-        "location": "Bengaluru",
-        "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4694507005",
-        "level": "senior",
-        "firstSeen": "2026-12-22"
       }
     ],
     "Rippling": [
@@ -1812,7 +1812,7 @@
     "CRED": "2027-01-01",
     "Crypto.com": "2027-01-01",
     "Databricks": "2027-01-01",
-    "DBS Bank": "2026-12-31",
+    "DBS Bank": "2027-01-01",
     "Deepgram": "2027-01-01",
     "Deliveroo": "2027-01-01",
     "Delivery Hero / talabat": "2027-01-01",
@@ -1846,7 +1846,7 @@
     "HCLTech": "2027-01-01",
     "Hevo Data": "2027-01-01",
     "HighRadius": "2027-01-01",
-    "HPE": "2026-12-31",
+    "HPE": "2027-01-01",
     "Icertis": "2027-01-01",
     "InMobi": "2027-01-01",
     "Innovaccer": "2027-01-01",
@@ -1857,7 +1857,7 @@
     "Ledger": "2027-01-01",
     "LetsTransport": "2026-12-22",
     "Linear": "2027-01-01",
-    "Lowe's India": "2026-12-31",
+    "Lowe's India": "2027-01-01",
     "Lyzr": "2026-10-22",
     "Mastercard": "2027-01-01",
     "MBC Group (Shahid)": "2027-01-01",
@@ -1899,9 +1899,9 @@
     "Polygon Labs": "2027-01-01",
     "Postman": "2027-01-01",
     "Presight": "2027-01-01",
-    "PwC India": "2026-12-31",
+    "PwC India": "2027-01-01",
     "Qonto": "2027-01-01",
-    "Qualcomm": "2026-12-31",
+    "Qualcomm": "2027-01-01",
     "Rain": "2027-01-01",
     "Ramp": "2027-01-01",
     "Razorpay": "2027-01-01",
@@ -1910,7 +1910,7 @@
     "Runway": "2027-01-01",
     "Salesforce": "2027-01-01",
     "Salla": "2027-01-01",
-    "Samsung R&D India": "2026-12-31",
+    "Samsung R&D India": "2027-01-01",
     "Sarvam AI": "2027-01-01",
     "Saviynt": "2027-01-01",
     "Scale AI": "2027-01-01",
@@ -1946,7 +1946,7 @@
     "Wolt": "2027-01-01",
     "Xendit": "2027-01-01",
     "Yubi": "2027-01-01",
-    "Zendesk": "2026-12-31",
+    "Zendesk": "2027-01-01",
     "Zenoti": "2027-01-01",
     "Zensar": "2027-01-01",
     "Zeta": "2027-01-01",

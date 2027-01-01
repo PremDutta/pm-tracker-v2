@@ -1,6 +1,28 @@
 {
   "roles": [
     {
+      "id": "workday-hpe-/job/Bengaluru-Karntaka-India/Principal-Product-Manager---Switching_1209920-3",
+      "title": "Principal Product Manager - Switching",
+      "company": "HPE",
+      "location": "Bengaluru, Karnātaka, India",
+      "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/Principal-Product-Manager---Switching_1209920-3",
+      "source": "Workday (HPE)",
+      "level": "group",
+      "aiMatch": "company",
+      "firstSeen": "2027-01-01"
+    },
+    {
+      "id": "workday-hpe-/job/Bengaluru-Karntaka-India/Principal-Product-Manager--Networking-Services_1215298-2",
+      "title": "Principal Product Manager, Networking Services",
+      "company": "HPE",
+      "location": "Bengaluru, Karnātaka, India",
+      "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/Principal-Product-Manager--Networking-Services_1215298-2",
+      "source": "Workday (HPE)",
+      "level": "group",
+      "aiMatch": "company",
+      "firstSeen": "2027-01-01"
+    },
+    {
       "id": "workable-innovaccer-analytics-A9A35765A4",
       "title": "4483- Senior Product Manager, AI",
       "company": "Innovaccer",
@@ -8,6 +30,28 @@
       "url": "https://apply.workable.com/j/A9A35765A4",
       "source": "Workable (Innovaccer)",
       "level": "senior",
+      "aiMatch": "title",
+      "firstSeen": "2027-01-01"
+    },
+    {
+      "id": "workday-mastercard-/job/Pune-India/Lead-Product-Manager--AI--1_R-292456",
+      "title": "Lead Product Manager (AI)-1",
+      "company": "Mastercard",
+      "location": "Pune, India",
+      "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Lead-Product-Manager--AI--1_R-292456",
+      "source": "Workday (Mastercard)",
+      "level": "group",
+      "aiMatch": "title",
+      "firstSeen": "2027-01-01"
+    },
+    {
+      "id": "eightfold-qualcomm.com-446721996687",
+      "title": "Staff Product Manager - Smartphones and AI",
+      "company": "Qualcomm",
+      "location": "Hyderabad, Telangāna, India",
+      "url": "https://careers.qualcomm.com/careers/job/446721996687",
+      "source": "Qualcomm careers",
+      "level": "group",
       "aiMatch": "title",
       "firstSeen": "2027-01-01"
     },
@@ -45,6 +89,17 @@
       "firstSeen": "2027-01-01"
     },
     {
+      "id": "workday-target-/job/L4-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Director--Product-Management---Enterprise-Data-Platform_R0000479728",
+      "title": "Director, Product Management – Enterprise Data Platform",
+      "company": "Target India",
+      "location": "L4, Manyata Embassy Business Park, Racenahali & Nagawara Villages. Outer Ring Rd, Bangalore 540065",
+      "url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/L4-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Director--Product-Management---Enterprise-Data-Platform_R0000479728",
+      "source": "Workday (Target India)",
+      "level": "leadership",
+      "aiMatch": "title",
+      "firstSeen": "2027-01-01"
+    },
+    {
       "id": "workday-visa-/job/IN---Bengaluru-India/Finance-Systems-Manager--Data-Product-Management--Databricks-Lakehouse--Finance-Data-Platform---8-12-years-_REF091607W",
       "title": "Finance Systems Manager (Data Product Management, Databricks Lakehouse, Finance Data Platform) (8-12 years)",
       "company": "Visa",
@@ -64,6 +119,28 @@
       "source": "Workday (Visa)",
       "level": "pm",
       "aiMatch": "title",
+      "firstSeen": "2027-01-01"
+    },
+    {
+      "id": "workday-zendesk-/job/Pune-India/Senior-Product-Manager_R33982",
+      "title": "Senior Product Manager",
+      "company": "Zendesk",
+      "location": "Pune, India",
+      "url": "https://zendesk.wd1.myworkdayjobs.com/zendesk/job/Pune-India/Senior-Product-Manager_R33982",
+      "source": "Workday (Zendesk)",
+      "level": "senior",
+      "aiMatch": "company",
+      "firstSeen": "2027-01-01"
+    },
+    {
+      "id": "workday-zendesk-/job/Pune-India/Senior-Product-Manager_R34220",
+      "title": "Senior Product Manager",
+      "company": "Zendesk",
+      "location": "Pune, India",
+      "url": "https://zendesk.wd1.myworkdayjobs.com/zendesk/job/Pune-India/Senior-Product-Manager_R34220",
+      "source": "Workday (Zendesk)",
+      "level": "senior",
+      "aiMatch": "company",
       "firstSeen": "2027-01-01"
     },
     {
@@ -390,7 +467,7 @@
       "title": "Product Manager, Google One, AI Upgrades",
       "company": "Google",
       "location": "Bengaluru, Karnataka, India",
-      "url": "https://www.google.com/about/careers/applications/jobs/results/129588321587208902-product-manager-google-one-ai-upgrades?page=104",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/129588321587208902-product-manager-google-one-ai-upgrades?page=101",
       "source": "VC board (Accel portfolio)",
       "level": "pm",
       "aiMatch": "title",
