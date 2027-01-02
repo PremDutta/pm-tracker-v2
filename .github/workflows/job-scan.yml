@@ -22,6 +22,7 @@ concurrency:
 
 permissions:
   contents: write # needed to commit the scanner's state files back
+  issues: write # the failure alert below opens and closes an issue
 
 jobs:
   scan:
@@ -57,3 +58,35 @@ jobs:
           # The queue and reminder state must land, or a digest/reminder could be
           # re-sent: if main moved during the run, rebase onto it and retry.
           for i in 1 2 3; do git push && break; git pull --rebase origin main; done
+
+      # Both runs on 28 Dec failed and the only symptom was listings that
+      # quietly stopped moving. GitHub emails the repo owner about a new issue
+      # and about comments on one they are subscribed to, so this is an alert
+      # with no secret to set up. One issue is reused for a run of failures
+      # rather than opening a fresh one each time.
+      - name: Open or update the scan-failure issue
+        if: failure()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          existing=$(gh issue list --label scan-failure --state open --limit 1 --json number --jq '.[0].number')
+          if [ -n "$existing" ]; then
+            gh issue comment "$existing" --body "Failed again: $RUN_URL"
+          else
+            gh label create scan-failure --color B60205 --description "The job scan workflow failed" --force
+            body="The scan stopped updating the listings. Latest failed run: $RUN_URL"
+            body="$body"$'\n\n'"Until this is fixed the app keeps serving the last successful scan, so the roles look current but are not. This issue closes itself on the next green run."
+            gh issue create --title "Job scan is failing" --label scan-failure --body "$body"
+          fi
+
+      - name: Close the scan-failure issue once a run is green
+        if: success()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          existing=$(gh issue list --label scan-failure --state open --limit 1 --json number --jq '.[0].number')
+          if [ -n "$existing" ]; then
+            gh issue close "$existing" --comment "Scanning again: $RUN_URL"
+          fi
