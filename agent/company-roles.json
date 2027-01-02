@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2027-01-02T05:08:00.720Z",
+  "scannedAt": "2027-01-02T09:29:50.512Z",
   "roles": {
     "Amazon": [
       {
@@ -233,6 +233,14 @@
         "url": "https://www.amazon.jobs/en/jobs/10619794/senior-product-manager-row-sharp-rest-of-world-supply-chain-analytics-research-product",
         "level": "senior",
         "firstSeen": "2026-12-15"
+      },
+      {
+        "id": "amazon-10640539",
+        "title": "Senior Product Manager, ROW UPB SupplyChain",
+        "location": "Bengaluru, Karnataka, IND",
+        "url": "https://www.amazon.jobs/en/jobs/10640539/senior-product-manager-row-upb-supplychain",
+        "level": "senior",
+        "firstSeen": "2027-01-02"
       },
       {
         "id": "amazon-10635114",
@@ -479,20 +487,20 @@
         "firstSeen": "2026-10-05"
       },
       {
-        "id": "greenhouse-couchbaseinc-4730330006",
-        "title": "Sr Product Manager",
-        "location": "Bangalore, India",
-        "url": "https://job-boards.greenhouse.io/couchbaseinc/jobs/4730330006",
-        "level": "senior",
-        "firstSeen": "2026-12-07"
-      },
-      {
         "id": "greenhouse-couchbaseinc-4730220006",
         "title": "Sr Product Manager",
         "location": "Bangalore, India",
         "url": "https://job-boards.greenhouse.io/couchbaseinc/jobs/4730220006",
         "level": "senior",
         "firstSeen": "2026-11-25"
+      },
+      {
+        "id": "greenhouse-couchbaseinc-4730330006",
+        "title": "Sr Product Manager",
+        "location": "Bangalore, India",
+        "url": "https://job-boards.greenhouse.io/couchbaseinc/jobs/4730330006",
+        "level": "senior",
+        "firstSeen": "2026-12-07"
       }
     ],
     "Deliveroo": [
@@ -903,20 +911,20 @@
         "firstSeen": "2026-12-03"
       },
       {
-        "id": "eightfold-microsoft.com-1970393557075027",
-        "title": "Senior Product Manager",
-        "location": "India, Karnataka, Bangalore",
-        "url": "https://apply.careers.microsoft.com/careers/job/1970393557075027",
-        "level": "senior",
-        "firstSeen": "2026-11-21"
-      },
-      {
         "id": "eightfold-microsoft.com-1970393557131477",
         "title": "Senior Product Manager",
         "location": "India, Telangana, Hyderabad",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557131477",
         "level": "senior",
         "firstSeen": "2026-12-11"
+      },
+      {
+        "id": "eightfold-microsoft.com-1970393557075027",
+        "title": "Senior Product Manager",
+        "location": "India, Karnataka, Bangalore",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557075027",
+        "level": "senior",
+        "firstSeen": "2026-11-21"
       },
       {
         "id": "eightfold-microsoft.com-1970393557135771",
@@ -1347,6 +1355,14 @@
         "firstSeen": "2026-12-29"
       },
       {
+        "id": "greenhouse-razorpaysoftwareprivatelimited-4694507005",
+        "title": "Senior Product Manager",
+        "location": "Bengaluru",
+        "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4694507005",
+        "level": "senior",
+        "firstSeen": "2026-12-22"
+      },
+      {
         "id": "greenhouse-razorpaysoftwareprivatelimited-4749341005",
         "title": "Senior Product Manager",
         "location": "Bengaluru",
@@ -1361,14 +1377,6 @@
         "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4749337005",
         "level": "senior",
         "firstSeen": "2026-12-14"
-      },
-      {
-        "id": "greenhouse-razorpaysoftwareprivatelimited-4694507005",
-        "title": "Senior Product Manager",
-        "location": "Bengaluru",
-        "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4694507005",
-        "level": "senior",
-        "firstSeen": "2026-12-22"
       }
     ],
     "Rippling": [
@@ -1802,7 +1810,7 @@
     "Asana": "2027-01-02",
     "Ashby": "2027-01-02",
     "Atlan": "2027-01-02",
-    "Autodesk": "2027-01-01",
+    "Autodesk": "2027-01-02",
     "Back Market": "2027-01-02",
     "Binance": "2027-01-02",
     "Browserstack": "2027-01-01",
@@ -1820,7 +1828,7 @@
     "CRED": "2027-01-02",
     "Crypto.com": "2027-01-02",
     "Databricks": "2027-01-02",
-    "DBS Bank": "2027-01-01",
+    "DBS Bank": "2027-01-02",
     "Deepgram": "2027-01-02",
     "Deliveroo": "2027-01-02",
     "Delivery Hero / talabat": "2027-01-02",
@@ -1854,7 +1862,7 @@
     "HCLTech": "2027-01-02",
     "Hevo Data": "2027-01-02",
     "HighRadius": "2027-01-02",
-    "HPE": "2027-01-01",
+    "HPE": "2027-01-02",
     "Icertis": "2027-01-02",
     "InMobi": "2027-01-02",
     "Innovaccer": "2027-01-02",
@@ -1865,14 +1873,14 @@
     "Ledger": "2027-01-02",
     "LetsTransport": "2026-12-22",
     "Linear": "2027-01-02",
-    "Lowe's India": "2027-01-01",
+    "Lowe's India": "2027-01-02",
     "Lyzr": "2026-10-22",
     "Mastercard": "2027-01-02",
     "MBC Group (Shahid)": "2027-01-02",
     "MBZUAI": "2027-01-02",
     "Meesho": "2027-01-02",
     "Mensa Brands (BRND.ME)": "2027-01-02",
-    "Microsoft": "2026-12-31",
+    "Microsoft": "2027-01-02",
     "Mihup": "2027-01-02",
     "Mindtickle": "2027-01-02",
     "Miro": "2027-01-02",
@@ -1909,7 +1917,7 @@
     "Presight": "2027-01-02",
     "PwC India": "2027-01-02",
     "Qonto": "2027-01-02",
-    "Qualcomm": "2027-01-01",
+    "Qualcomm": "2027-01-02",
     "Rain": "2027-01-02",
     "Ramp": "2027-01-02",
     "Razorpay": "2027-01-02",
@@ -1918,7 +1926,7 @@
     "Runway": "2027-01-02",
     "Salesforce": "2027-01-02",
     "Salla": "2027-01-02",
-    "Samsung R&D India": "2027-01-01",
+    "Samsung R&D India": "2027-01-02",
     "Sarvam AI": "2027-01-02",
     "Saviynt": "2027-01-02",
     "Scale AI": "2027-01-02",
@@ -1946,7 +1954,7 @@
     "Vedantu": "2027-01-02",
     "Verse Innovation (Dailyhunt/Josh)": "2027-01-02",
     "Visa": "2027-01-02",
-    "VMware/Broadcom": "2027-01-01",
+    "VMware/Broadcom": "2027-01-02",
     "Wells Fargo": "2027-01-02",
     "Wing Assistant (M32 AI)": "2027-01-02",
     "Wipro": "2027-01-02",
@@ -1954,7 +1962,7 @@
     "Wolt": "2027-01-02",
     "Xendit": "2027-01-02",
     "Yubi": "2027-01-02",
-    "Zendesk": "2027-01-01",
+    "Zendesk": "2027-01-02",
     "Zenoti": "2027-01-02",
     "Zensar": "2027-01-02",
     "Zeta": "2027-01-02",
