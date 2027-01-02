@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2027-01-02T09:29:50.512Z",
+  "scannedAt": "2027-01-02T11:53:43.345Z",
   "roles": {
     "Amazon": [
       {
@@ -487,20 +487,20 @@
         "firstSeen": "2026-10-05"
       },
       {
-        "id": "greenhouse-couchbaseinc-4730220006",
-        "title": "Sr Product Manager",
-        "location": "Bangalore, India",
-        "url": "https://job-boards.greenhouse.io/couchbaseinc/jobs/4730220006",
-        "level": "senior",
-        "firstSeen": "2026-11-25"
-      },
-      {
         "id": "greenhouse-couchbaseinc-4730330006",
         "title": "Sr Product Manager",
         "location": "Bangalore, India",
         "url": "https://job-boards.greenhouse.io/couchbaseinc/jobs/4730330006",
         "level": "senior",
         "firstSeen": "2026-12-07"
+      },
+      {
+        "id": "greenhouse-couchbaseinc-4730220006",
+        "title": "Sr Product Manager",
+        "location": "Bangalore, India",
+        "url": "https://job-boards.greenhouse.io/couchbaseinc/jobs/4730220006",
+        "level": "senior",
+        "firstSeen": "2026-11-25"
       }
     ],
     "Deliveroo": [
@@ -903,6 +903,14 @@
         "firstSeen": "2026-11-18"
       },
       {
+        "id": "eightfold-microsoft.com-1970393557075027",
+        "title": "Senior Product Manager",
+        "location": "India, Karnataka, Bangalore",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557075027",
+        "level": "senior",
+        "firstSeen": "2026-11-21"
+      },
+      {
         "id": "eightfold-microsoft.com-1970393557040071",
         "title": "Senior Product Manager",
         "location": "India, Telangana, Hyderabad",
@@ -917,14 +925,6 @@
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557131477",
         "level": "senior",
         "firstSeen": "2026-12-11"
-      },
-      {
-        "id": "eightfold-microsoft.com-1970393557075027",
-        "title": "Senior Product Manager",
-        "location": "India, Karnataka, Bangalore",
-        "url": "https://apply.careers.microsoft.com/careers/job/1970393557075027",
-        "level": "senior",
-        "firstSeen": "2026-11-21"
       },
       {
         "id": "eightfold-microsoft.com-1970393557135771",
@@ -1355,14 +1355,6 @@
         "firstSeen": "2026-12-29"
       },
       {
-        "id": "greenhouse-razorpaysoftwareprivatelimited-4694507005",
-        "title": "Senior Product Manager",
-        "location": "Bengaluru",
-        "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4694507005",
-        "level": "senior",
-        "firstSeen": "2026-12-22"
-      },
-      {
         "id": "greenhouse-razorpaysoftwareprivatelimited-4749341005",
         "title": "Senior Product Manager",
         "location": "Bengaluru",
@@ -1377,6 +1369,14 @@
         "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4749337005",
         "level": "senior",
         "firstSeen": "2026-12-14"
+      },
+      {
+        "id": "greenhouse-razorpaysoftwareprivatelimited-4694507005",
+        "title": "Senior Product Manager",
+        "location": "Bengaluru",
+        "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4694507005",
+        "level": "senior",
+        "firstSeen": "2026-12-22"
       }
     ],
     "Rippling": [
@@ -1797,7 +1797,7 @@
     ]
   },
   "lastRead": {
-    "Accenture": "2026-12-27",
+    "Accenture": "2027-01-02",
     "Adobe": "2027-01-02",
     "Adyen": "2027-01-02",
     "Agoda": "2027-01-02",
@@ -1888,7 +1888,7 @@
     "MongoDB": "2027-01-02",
     "Monzo": "2027-01-02",
     "Morgan Stanley": "2027-01-02",
-    "Motorola Solutions": "2027-01-01",
+    "Motorola Solutions": "2027-01-02",
     "MyOperator": "2027-01-02",
     "N26": "2027-01-02",
     "Netomi": "2027-01-02",

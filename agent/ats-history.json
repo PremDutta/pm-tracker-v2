@@ -15057,27 +15057,6 @@
     },
     "Accenture": {
       "daily": {
-        "2026-11-27": {
-          "total": 200,
-          "eng": 50
-        },
-        "2026-11-28": {
-          "total": 200,
-          "eng": 50,
-          "spike": true
-        },
-        "2026-11-29": {
-          "total": 200,
-          "eng": 50
-        },
-        "2026-11-30": {
-          "total": 199,
-          "eng": 51
-        },
-        "2026-12-01": {
-          "total": 200,
-          "eng": 58
-        },
         "2026-12-26": {
           "total": 200,
           "eng": 73,
@@ -15086,6 +15065,10 @@
         "2026-12-27": {
           "total": 200,
           "eng": 73
+        },
+        "2027-01-02": {
+          "total": 200,
+          "eng": 75
         }
       },
       "pm": {
@@ -15095,7 +15078,7 @@
             "workday-accenture-/job/Hyderabad/Product-Owner_ATCI-5311650-S1993708-1",
             "workday-accenture-/job/Hyderabad/Product-Owner_ATCI-5822106-S2072465-1"
           ],
-          "lastSeen": "2026-12-27"
+          "lastSeen": "2027-01-02"
         },
         "product management analyst": {
           "ids": [
@@ -15109,7 +15092,7 @@
             "workday-accenture-/job/Bengaluru/Product-Management-Lead_14620244",
             "workday-accenture-/job/Bengaluru/Product-Management-Lead_ATCI-5770043-S2070035-1"
           ],
-          "lastSeen": "2026-12-27"
+          "lastSeen": "2027-01-02"
         },
         "ai product management practitioner": {
           "ids": [
@@ -15119,7 +15102,7 @@
             "workday-accenture-/job/Pune/AI-Product-Management-Practitioner_ATCI-5528584-S2023541-1",
             "workday-accenture-/job/Hyderabad/Data-Engineer_ATCI-5850446-S2073705-1"
           ],
-          "lastSeen": "2026-12-27"
+          "lastSeen": "2027-01-02"
         },
         "portal product owner life and annuity business unit": {
           "ids": [
@@ -15147,7 +15130,7 @@
           "ids": [
             "workday-accenture-/job/Chicago-Accenture-Tower-Corp/Software-Product-Management-Pre-Sales-Senior-Manager---Consumer-Goods---Services_R00364470"
           ],
-          "lastSeen": "2026-12-27"
+          "lastSeen": "2027-01-02"
         },
         "software product management pre sales senior manager alip": {
           "ids": [
@@ -15160,13 +15143,13 @@
           "ids": [
             "workday-accenture-/job/Chicago-Accenture-Tower-Corp/Software-Product-Management-Pre-Sales-Senior-Manager---Supply-Chain_R00364474"
           ],
-          "lastSeen": "2026-12-27"
+          "lastSeen": "2027-01-02"
         },
         "software product management pre sales senior manager marketing analytics software": {
           "ids": [
             "workday-accenture-/job/San-Francisco-415-Mission-Street-Corp/Software-Product-Management-Pre-Sales-Senior-Manager---Marketing-Analytics-Software_R00364502"
           ],
-          "lastSeen": "2026-12-27"
+          "lastSeen": "2027-01-02"
         },
         "software product management pre sales assoc director health human services software": {
           "ids": [
@@ -15179,20 +15162,20 @@
           "ids": [
             "workday-accenture-/job/Chicago-Accenture-Tower-Corp/Software-Product-Management-Pre-Sales-Senior-Manager--Pre-Sales---Manufacturing-Software_R00364472"
           ],
-          "lastSeen": "2026-12-27"
+          "lastSeen": "2027-01-02"
         },
         "product management senior analyst": {
           "ids": [
             "workday-accenture-/job/Navi-Mumbai/Product-Management-Senior-Analyst_AIOC-S01674243-1",
             "workday-accenture-/job/Navi-Mumbai/Product-Management-Senior-Analyst_AIOC-S01674241-1"
           ],
-          "lastSeen": "2026-12-27"
+          "lastSeen": "2027-01-02"
         },
         "software product management pre sales senior manager health human services software": {
           "ids": [
             "workday-accenture-/job/Seattle-1191-2nd-Avenue-Corp/Software-Product-Management-Pre-Sales-Senior-Manager---Health---Human-Services-Software_R00373473"
           ],
-          "lastSeen": "2026-12-27"
+          "lastSeen": "2027-01-02"
         },
         "ai leadership and executive training product lead": {
           "ids": [
@@ -15219,13 +15202,19 @@
           "ids": [
             "workday-accenture-/job/New-York-One-Manhattan-West-Corp/Product-Manager--Master-s-Programs_R00372624"
           ],
-          "lastSeen": "2026-12-27"
+          "lastSeen": "2027-01-02"
         },
         "pre sales software product management manager": {
           "ids": [
             "workday-accenture-/job/Seattle-1191-2nd-Avenue-Corp/Pre-Sales-Software-Product-Management-Manager_R00373484"
           ],
-          "lastSeen": "2026-12-27"
+          "lastSeen": "2027-01-02"
+        },
+        "product manager": {
+          "ids": [
+            "workday-accenture-/job/Hyderabad/Product-Manager_15068583"
+          ],
+          "lastSeen": "2027-01-02"
         }
       }
     },
@@ -18672,6 +18661,10 @@
         "2027-01-01": {
           "total": 61,
           "eng": 33
+        },
+        "2027-01-02": {
+          "total": 61,
+          "eng": 33
         }
       },
       "pm": {
@@ -18707,7 +18700,7 @@
           "ids": [
             "workday-motorolasolutions-/job/Bangalore-India/Technical-Product-Manager_R68278"
           ],
-          "lastSeen": "2027-01-01"
+          "lastSeen": "2027-01-02"
         },
         "technical product manager sensing solutions": {
           "ids": [
@@ -18721,49 +18714,49 @@
             "workday-motorolasolutions-/job/Bangalore-offsite-India/Oracle-Incentive-Compensation-Product-Owner_R69610",
             "workday-motorolasolutions-/job/Bangalore-offsite-India/Oracle-Incentive-Compensation-Product-Owner_R70485-1"
           ],
-          "lastSeen": "2027-01-01"
+          "lastSeen": "2027-01-02"
         },
         "director of product management electronic warfare": {
           "ids": [
             "workday-motorolasolutions-/job/Irvine-CA/Director-of-Product-Management---Electronic-Warfare--EW-_R70522"
           ],
-          "lastSeen": "2027-01-01"
+          "lastSeen": "2027-01-02"
         },
         "director of product management software spectrum dominance": {
           "ids": [
             "workday-motorolasolutions-/job/Irvine-CA/Director-of-Product-Management---Software---Spectrum-Dominance_R70527"
           ],
-          "lastSeen": "2027-01-01"
+          "lastSeen": "2027-01-02"
         },
         "director of product management tactical communications integrated solutions": {
           "ids": [
             "workday-motorolasolutions-/job/Irvine-CA/Director-of-Product-Management---Tactical-Communications---Integrated-Solutions_R70525"
           ],
-          "lastSeen": "2027-01-01"
+          "lastSeen": "2027-01-02"
         },
         "technical product manager sensing integrated solutions": {
           "ids": [
             "workday-motorolasolutions-/job/Irvine-CA/Technical-Product-Manager---Sensing-Integrated-Solutions_R70947"
           ],
-          "lastSeen": "2027-01-01"
+          "lastSeen": "2027-01-02"
         },
         "technical product manager electronic warfare sensing solutions": {
           "ids": [
             "workday-motorolasolutions-/job/Irvine-CA/Technical-Product-Manager---Electronic-Warfare--EW----Sensing-Solutions_R70946"
           ],
-          "lastSeen": "2027-01-01"
+          "lastSeen": "2027-01-02"
         },
         "technical product manager integrated solutions": {
           "ids": [
             "workday-motorolasolutions-/job/Irvine-CA/Technical-Product-Manager---Integrated-Solutions_R71076"
           ],
-          "lastSeen": "2027-01-01"
+          "lastSeen": "2027-01-02"
         },
         "technical product manager spectrum dominance": {
           "ids": [
             "workday-motorolasolutions-/job/Irvine-CA/Technical-Product-Manager---Spectrum-Dominance_R71078"
           ],
-          "lastSeen": "2027-01-01"
+          "lastSeen": "2027-01-02"
         }
       }
     },
@@ -22081,7 +22074,7 @@
           "eng": 133
         },
         "2027-01-02": {
-          "total": 513,
+          "total": 512,
           "eng": 133
         }
       },
@@ -27930,7 +27923,7 @@
           "eng": 44
         },
         "2027-01-02": {
-          "total": 180,
+          "total": 179,
           "eng": 44
         }
       },
